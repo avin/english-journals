@@ -3,7 +3,7 @@
   display: inline-block;
   max-width: 100%;
   text-align: start;
-  color: var(--lesson-answer-color);
+  color: var(--lesson-masked-text-color);
 }
 
 .hidden {
@@ -17,11 +17,11 @@
   padding: 0;
   border: none;
   border-radius: 2px;
-  background: #c73e3a;
+  background: var(--lesson-mask-color);
   cursor: pointer;
 
   &:hover {
-    outline: 1px solid #8b2e2b;
+    outline: 1px solid var(--lesson-mask-color);
   }
 
   &:focus-visible {

@@ -23,6 +23,8 @@ import { useSpeechSynthesis } from "@/lib/use-speech-synthesis";
 import styles from "./SectionViewPage.module.scss";
 
 const hoverColorStorageKey = "english-journals-hover-color";
+const maskColorStorageKey = "english-journals-mask-color";
+const maskedTextColorStorageKey = "english-journals-masked-text-color";
 
 function isCourseId(value: string): value is CourseId {
   return value in courses;
@@ -36,10 +38,26 @@ export function SectionViewPage() {
   const [hoverColor, setHoverColor] = useState(
     () => localStorage.getItem(hoverColorStorageKey) ?? "#f6f6f4",
   );
+  const [maskColor, setMaskColor] = useState(
+    () => localStorage.getItem(maskColorStorageKey) ?? "#c73e3a",
+  );
+  const [maskedTextColor, setMaskedTextColor] = useState(
+    () => localStorage.getItem(maskedTextColorStorageKey) ?? "#ad3e3a",
+  );
 
   const changeHoverColor = (color: string) => {
     setHoverColor(color);
     localStorage.setItem(hoverColorStorageKey, color);
+  };
+
+  const changeMaskColor = (color: string) => {
+    setMaskColor(color);
+    localStorage.setItem(maskColorStorageKey, color);
+  };
+
+  const changeMaskedTextColor = (color: string) => {
+    setMaskedTextColor(color);
+    localStorage.setItem(maskedTextColorStorageKey, color);
   };
 
   useLayoutEffect(() => {
@@ -97,11 +115,20 @@ export function SectionViewPage() {
         nextSection={toc[index + 1]}
         settings={
           <>
-            <TranslationPractice speech={speech} headerHeight={headerHeight} />
+            <TranslationPractice
+              speech={speech}
+              headerHeight={headerHeight}
+              maskColor={maskColor}
+              maskedTextColor={maskedTextColor}
+            />
             <SpeechSettings
               {...speech}
               hoverColor={hoverColor}
               changeHoverColor={changeHoverColor}
+              maskColor={maskColor}
+              changeMaskColor={changeMaskColor}
+              maskedTextColor={maskedTextColor}
+              changeMaskedTextColor={changeMaskedTextColor}
             />
           </>
         }
@@ -112,6 +139,8 @@ export function SectionViewPage() {
         style={
           {
             "--lesson-hover-color": hoverColor,
+            "--lesson-mask-color": maskColor,
+            "--lesson-masked-text-color": maskedTextColor,
             "--section-header-height": `${headerHeight}px`,
           } as CSSProperties
         }

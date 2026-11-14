@@ -6,6 +6,10 @@ import styles from "./SpeechSettings.module.scss";
 interface Props {
   hoverColor: string;
   changeHoverColor: (color: string) => void;
+  maskColor: string;
+  changeMaskColor: (color: string) => void;
+  maskedTextColor: string;
+  changeMaskedTextColor: (color: string) => void;
   supported: boolean;
   speechSupported: boolean;
   voices: SpeechSynthesisVoice[];
@@ -28,6 +32,10 @@ interface Props {
 export function SpeechSettings({
   hoverColor,
   changeHoverColor,
+  maskColor,
+  changeMaskColor,
+  maskedTextColor,
+  changeMaskedTextColor,
   supported,
   speechSupported,
   voices,
@@ -72,16 +80,29 @@ export function SpeechSettings({
       </button>
       <dialog ref={dialogRef} className={styles.dialog} aria-labelledby="speech-settings-title">
         <h2 id="speech-settings-title">Настройки</h2>
-        <div className={styles.hoverColor}>
-          <label className={styles.label} htmlFor="lesson-hover-color">
-            Фон строки при наведении
-          </label>
-          <input
-            id="lesson-hover-color"
-            type="color"
-            value={hoverColor}
-            onChange={(event) => changeHoverColor(event.target.value)}
-          />
+        <div className={styles.colors}>
+          {[
+            {
+              label: "Фон строки при наведении",
+              value: hoverColor,
+              changeColor: changeHoverColor,
+            },
+            { label: "Цвет маскировки", value: maskColor, changeColor: changeMaskColor },
+            {
+              label: "Цвет текста под маскировкой",
+              value: maskedTextColor,
+              changeColor: changeMaskedTextColor,
+            },
+          ].map(({ label, value, changeColor }) => (
+            <label key={label} className={styles.color}>
+              {label}
+              <input
+                type="color"
+                value={value}
+                onChange={(event) => changeColor(event.target.value)}
+              />
+            </label>
+          ))}
         </div>
         {speechSupported ? (
           <>

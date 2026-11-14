@@ -11,9 +11,11 @@ const soundStorageKey = "english-journals-practice-speech";
 interface Props {
   speech: ReturnType<typeof useSpeechSynthesis>;
   headerHeight: number;
+  maskColor: string;
+  maskedTextColor: string;
 }
 
-export function TranslationPractice({ speech, headerHeight }: Props) {
+export function TranslationPractice({ speech, headerHeight, maskColor, maskedTextColor }: Props) {
   const pairs = usePracticePairs();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -178,8 +180,13 @@ export function TranslationPractice({ speech, headerHeight }: Props) {
     warning = `Недоступна озвучка: ${unavailable.map((language) => (language === "ru" ? "русский" : "английский")).join(", ")}. Проверьте дикторов в настройках.`;
   }
   const dialogStyle = useMemo(
-    () => ({ "--section-header-height": `${headerHeight}px` }) as CSSProperties,
-    [headerHeight],
+    () =>
+      ({
+        "--section-header-height": `${headerHeight}px`,
+        "--lesson-mask-color": maskColor,
+        "--lesson-masked-text-color": maskedTextColor,
+      }) as CSSProperties,
+    [headerHeight, maskColor, maskedTextColor],
   );
 
   return (

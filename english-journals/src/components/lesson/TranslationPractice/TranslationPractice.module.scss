@@ -147,12 +147,12 @@
 }
 
 .answer {
-  color: #1a4d8f;
+  color: var(--lesson-masked-text-color);
   background: transparent;
 }
 
 .mask {
-  background: #ad3e3a;
+  background: var(--lesson-mask-color);
 }
 
 .hiddenAnswer {
