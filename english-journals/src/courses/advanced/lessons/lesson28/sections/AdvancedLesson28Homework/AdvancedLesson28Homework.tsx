@@ -1,0 +1,94 @@
+import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
+import { Group } from "@/components/common/Group/Group";
+export function AdvancedLesson28Homework() {
+  return (
+    <>
+      <h2>ДОМАШНЯЯ РАБОТА УРОКА 28</h2>
+      <ExerciseSection title="A.">
+        <Group>
+          <p>Переведите предложения на русский язык:</p>
+          <ol>
+            <li>
+              The property shall be handed over to the local community immediately after I die.
+            </li>
+            <li>
+              According to one of the student hostel rules no visitors shall be allowed in after ten
+              p.m. unless in an emergency.
+            </li>
+            <li>They refused to give the names of persons suspected of extortion.</li>
+            <li>Soon two years will have passed since she was killed in a plane crash.</li>
+            <li>How much money do we need to raise to bail them out?</li>
+            <li>They are the sort of criminals who have no right to apply for parole.</li>
+          </ol>
+        </Group>
+      </ExerciseSection>
+      <ExerciseSection title="B.">
+        <Group>
+          <p>
+            Переведите предложения на английский язык. Там, где это возможно, используйте слова, с
+            которыми Вы познакомились в этой тетради:
+          </p>
+          <ol>
+            <li>С тех пор как они пришли к власти, преступность резко снизилась.</li>
+            <li>Становится все более пасмурно. Наверное, будет дождь.</li>
+            <li>
+              Условия публикации этой книги таковы, что она не будет содержать описаний насилия.
+            </li>
+            <li>Прежде чем его арестуют, он обманет многих людей и обворует много домов.</li>
+            <li>Мы заплатим этот налог до конца следующего месяца.</li>
+            <li>
+              Хотя у них и много проблем, требующих решения, они не сдались и по-прежнему стараются
+              склонить нас к своим планам.
+            </li>
+          </ol>
+        </Group>
+      </ExerciseSection>
+      <ExerciseSection title="C.">
+        <Group>
+          <p>Выберите правильный ответ:</p>
+          <ol>
+            <li>
+              _____ I bring you a cup of tea?
+              <br />
+              a. Shall
+              <br />
+              b. Will
+              <br />
+              c. Have
+            </li>
+            <li>
+              There _____ be no race discrimination in this school.
+              <br />
+              a. shall
+              <br />
+              b. will
+              <br />
+              c. ought
+            </li>
+            <li>
+              By the time he _____, we'll have finished the work.
+              <br />
+              a. will protest
+              <br />
+              b. shall protest
+              <br />
+              c. protests
+            </li>
+            <li>
+              This time next year we _____ together for a year.
+              <br />
+              a. have been
+              <br />
+              b. are
+              <br />
+              c. will have been
+            </li>
+          </ol>
+        </Group>
+      </ExerciseSection>
+      <p>
+        <em>Удачи!</em>
+      </p>
+    </>
+  );
+}

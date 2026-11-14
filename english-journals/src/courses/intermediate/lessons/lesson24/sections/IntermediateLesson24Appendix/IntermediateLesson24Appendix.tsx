@@ -1,0 +1,147 @@
+import { Group } from "@/components/common/Group/Group";
+import { TransExercise } from "@/components/common/TransExercise/TransExercise";
+
+export function IntermediateLesson24Appendix() {
+  return (
+    <>
+      <h2>ПРИЛОЖЕНИЕ К УРОКУ 24</h2>
+      <Group>
+        <p>
+          24.1. После глаголов <strong>to forget, to regret, to resemble</strong> инфинитив с
+          частицей to выражает настоящее или будущее время, а отглагольное существительное —
+          прошедшее:
+        </p>
+        <TransExercise
+          direction="en-ru"
+          items={[
+            {
+              en: "Don’t **forget** __to close__ the door.",
+              ru: "Не забудь закрыть дверь.",
+            },
+            {
+              en: "He will never **forget** __driving__ the car.",
+              ru: "Он никогда не забудет, как вел этот автомобиль.",
+            },
+          ]}
+        />
+      </Group>
+      <Group>
+        <p>
+          24.2. После глагола <strong>to forget</strong> в прошедшем времени можно употреблять
+          только инфинитив:
+        </p>
+        <TransExercise
+          direction="en-ru"
+          items={[
+            {
+              en: "He **forgot** __to shave__ before leaving.",
+              ru: "Он забыл побриться перед выходом.",
+            },
+            {
+              en: "She **has forgotten** __to change__ the money.",
+              ru: "Она забыла поменять деньги.",
+            },
+          ]}
+        />
+      </Group>
+      <Group>
+        <p>
+          24.3. Чтобы выразить то, что кто-то забыл нечто, случившееся перед определенным моментом в
+          прошлом, нужно применять <strong>придаточное</strong> предложение:
+        </p>
+        <TransExercise
+          direction="en-ru"
+          items={[
+            {
+              en: "The secretary **forgot** __that__ the letter has already been dictated.",
+              ru: "Секретарша забыла, что это письмо уже диктовалось.",
+            },
+          ]}
+        />
+      </Group>
+      <Group>
+        <p>
+          24.4. <strong>Герундий</strong> в страдательном залоге употребляется:
+        </p>
+
+        <p>
+          1) после глагола <strong>to bear</strong> в вопросительных и отрицательных предложениях,
+          например:
+        </p>
+        <TransExercise
+          direction="en-ru"
+          items={[
+            {
+              en: "This work can’t **bear** __comparing__ with his previous compositions.",
+              ru: "Эта работа не выдерживает сравнения с его предыдущими сочинениями.",
+            },
+          ]}
+        />
+
+        <p>
+          2) после слов <strong>worth, beyond</strong> а также <strong>past</strong>, например:
+        </p>
+        <TransExercise
+          direction="en-ru"
+          items={[
+            {
+              en: "It is **worth** __reading__.",
+              ru: "Это стоит прочесть.",
+            },
+            {
+              en: "Those criminals are **beyond** __saving__.",
+              ru: "Тех преступников уже невозможно спасти.",
+            },
+            {
+              en: "The patient is **past** __operating on__.",
+              ru: "(Этого) пациента уже нельзя оперировать.",
+            },
+          ]}
+        />
+      </Group>
+      <Group>
+        <p>
+          24.5. <strong>Простое настоящее время</strong> можно применять для выражения будущего:
+        </p>
+        <TransExercise
+          direction="en-ru"
+          items={[
+            {
+              en: "It **takes place** on the sixth.",
+              ru: "Это состоится в шесть.",
+            },
+            {
+              en: "Wait till they **get** there.",
+              ru: "Подождите, пока они туда попадут.",
+            },
+          ]}
+        />
+      </Group>
+      <Group>
+        <p>
+          24.6. <strong>Простое настоящее</strong> время также употребляется при описании событий,
+          которые произошли в прошлом:
+        </p>
+        <TransExercise
+          direction="en-ru"
+          items={[
+            {
+              en: "In 1939 the Second World War **begins**.",
+              ru: "В 1939 году началась Вторая Мировая война.",
+            },
+          ]}
+        />
+      </Group>
+      <Group>
+        <p>24.7. Выражения, которые пригодятся в разговоре:</p>
+        <TransExercise
+          direction="en-ru"
+          items={[
+            { en: "That’s really too bad.", ru: "Действительно, жаль." },
+            { en: "Let me have a short at it.", ru: "Позволь мне попытаться." },
+          ]}
+        />
+      </Group>
+    </>
+  );
+}

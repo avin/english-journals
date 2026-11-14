@@ -1,0 +1,137 @@
+import { Group } from "@/components/common/Group/Group";
+import { VocabList } from "@/components/common/VocabList/VocabList";
+export function IntermediateLesson2728Vocabulary() {
+  return (
+    <>
+      <h2>СЛОВАРИК К УРОКАМ 27 И 28</h2>
+      <Group>
+        <div>
+          <VocabList
+            items={[
+              { en: "absurd", ru: "абсурдный" },
+              { en: "absurdity", ru: "абсурд" },
+              { en: "access", ru: "доступ, вход, вступление" },
+              { en: "accessories", ru: "аксессуары, принадлежности" },
+              { en: "to accomplish", ru: "достичь, выполнить" },
+              { en: "accomplishment", ru: "достижение, выполнение" },
+              { en: "accuracy", ru: "точность, аккуратность" },
+              { en: "afterwards", ru: "потом" },
+              { en: "alarm-clock", ru: "будильник" },
+              { en: "antique", ru: "античный" },
+              { en: "antiquity", ru: "античность" },
+              { en: "anxiety", ru: "беспокойство, тревога" },
+              { en: "as if", ru: "как если бы" },
+              { en: "aspect", ru: "аспект" },
+              { en: "at a stretch", ru: "без перерыва, непрерывно" },
+              { en: "at first", ru: "прежде всего, сначала" },
+              { en: "at last", ru: "наконец" },
+              { en: "at the moment", ru: "в этот момент, сейчас" },
+              { en: "brevity", ru: "краткость" },
+              { en: "centenarian", ru: "человек ста и более лет, долгожитель" },
+              { en: "childhood", ru: "детство" },
+              { en: "to corrupt", ru: "подкупать, портить (морально)" },
+              { en: "corruption", ru: "коррупция" },
+              { en: "denial", ru: "отрицание, опровержение" },
+              { en: "to deny", ru: "отказываться, отговаривать, отрекаться" },
+              { en: "dexterity", ru: "удобство" },
+              { en: "dimension", ru: "измерение, размеры" },
+              { en: "endeavours", ru: "усилия, старания" },
+              { en: "to endeavour", ru: "стараться, прикладывать усилия" },
+              { en: "every other day", ru: "через день" },
+              { en: "expanse", ru: "пространство, протяжение" },
+              { en: "expansion", ru: "экспансия, расширение, развитие" },
+              { en: "to expand", ru: "расширять(ся), развивать(ся)" },
+              { en: "to extend", ru: "расширить, продолжить" },
+              { en: "extension", ru: "протяженность, расширение" },
+              { en: "extent", ru: "размер, мера, степень, диапазон" },
+              { en: "fertility", ru: "изобилие, плодородие" },
+              { en: "to float", ru: "плыть, удерживаться на поверхности" },
+              { en: "for instance", ru: "например" },
+              { en: "to gain", ru: "зарабатывать, выигрывать, добиваться, извлекать прибыль" },
+              { en: "grudge", ru: "недовольство, зависть;" },
+            ]}
+          />
+
+          <p>
+            <em>в словосочетании:</em> to bear grudge against - иметь зуб (на кого-то)
+          </p>
+          <VocabList
+            items={[
+              { en: "to grudge", ru: "завидовать, жалеть (о чем-либо)" },
+              { en: "hospitality", ru: "гостеприимство, радушие" },
+              { en: "immortality", ru: "бессмертие" },
+              { en: "in case", ru: "в случае, если..." },
+              { en: "indifference", ru: "безразличие, равнодушие" },
+              { en: "infirm", ru: "слабый" },
+              { en: "in order that", ru: "для того, чтобы; чтобы" },
+              { en: "instance", ru: "пример" },
+              { en: "instant", ru: "мгновение, момент, немедленный, мгновенный, растворимый" },
+              { en: "instantly", ru: "в мгновение ока, в тот же миг" },
+              { en: "intensity", ru: "интенсивность" },
+              { en: "justification", ru: "оправдание, извинение" },
+              { en: "to justify", ru: "оправдывать, объяснять" },
+              { en: "lest", ru: "чтобы не" },
+              { en: "margin", ru: "поле (страницы), прибыль" },
+
+              { en: "meanwhile", ru: "тем временем" },
+              { en: "to memorize", ru: "запомнить, выучить наизусть" },
+              { en: "modification", ru: "модификация, видоизменение" },
+              { en: "to modify", ru: "модифицировать, видоизменять" },
+              { en: "momentous", ru: "важный, значительный" },
+              { en: "necessity", ru: "необходимость" },
+              { en: "neutral", ru: "нейтральный" },
+              { en: "neutrality", ru: "нейтралитет" },
+              { en: "nuisance", ru: "огорчение, беда" },
+              { en: "to make a nuisance of oneself", ru: "надоедать" },
+              { en: "odd", ru: "особенный, странный" },
+              { en: "oddity", ru: "особенность, странность" },
+              { en: "option", ru: "выбор, вариант" },
+              { en: "to overhear", ru: "подслушивать" },
+              { en: "particulars", ru: "детали, подробности" },
+              { en: "peculiarity", ru: "особенность" },
+              { en: "perseverance", ru: "настойчивость, упорство" },
+              { en: "to persevere", ru: "упорно продолжать, стойко добиваться" },
+              { en: "to predict", ru: "предсказывать" },
+              { en: "prediction", ru: "прогноз, предвидение" },
+              { en: "present-day", ru: "современный" },
+              { en: "profundity", ru: "глубина" },
+              { en: "prospect", ru: "перспектива" },
+              { en: "prosperity", ru: "процветание" },
+              { en: "prosperous", ru: "процветающий" },
+              { en: "provided", ru: "при условии, что..." },
+              { en: "pure", ru: "чистый" },
+              { en: "purity", ru: "чистота" },
+              { en: "rapid", ru: "скорый" },
+              { en: "rapidity", ru: "скорость" },
+              { en: "to recede", ru: "отступать, удаляться" },
+              { en: "to recede into background", ru: "терять значение" },
+              { en: "sane", ru: "здравый" },
+              { en: "sanity", ru: "здравомыслие" },
+              { en: "severity", ru: "строгость, жестокость" },
+              { en: "simplicity", ru: "простота" },
+              { en: "sincerity", ru: "искренность" },
+              { en: "spring", ru: "пружина" },
+              { en: "stupidity", ru: "глупость" },
+              { en: "supremacy", ru: "верховенство, превосходство" },
+              { en: "temporary", ru: "временный" },
+              { en: "this instant", ru: "мгновенно, в этот момент, сейчас же" },
+              { en: "throughout", ru: "через, сквозь" },
+              { en: "timely", ru: "своевременный, в нужный момент" },
+              { en: "timid", ru: "застенчивый" },
+              { en: "timidity", ru: "застенчивость" },
+              { en: "today week", ru: "неделю спустя (после сегодняшнего дня)" },
+              { en: "treaty", ru: "трактат, договор" },
+              { en: "unless", ru: "если не, кроме" },
+              { en: "urge", ru: "толчок, побуждение, импульс, потребность" },
+              { en: "to urge", ru: "убеждать, настаивать" },
+              { en: "vanity", ru: "тщеславие, тщета" },
+              { en: "to violate", ru: "нарушать" },
+              { en: "violation", ru: "нарушение" },
+              { en: "wreckage", ru: "обломки, осколки, остатки" },
+            ]}
+          />
+        </div>
+      </Group>
+    </>
+  );
+}

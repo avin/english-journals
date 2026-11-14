@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <title>English speech range regression tests</title>
+  <pre id="result">Running…</pre>
+  <script type="module">
+    import { getEnglishSpeechRanges } from "../src/lib/english-speech-ranges.ts";
+
+    const mask = (text) =>
+      `<span style="display:inline-block"><span data-speech-hidden style="visibility:hidden">${text}</span><button aria-label="Reveal answer"></button></span>`;
+    const cases = [
+      ["hidden word in a sentence", `<p>Send this parcel ${mask("by rail")}.</p>`, []],
+      [
+        "neighboring sentences remain available",
+        `<p>Hello there! Send this parcel ${mask("by rail")}. See you soon.</p>`,
+        ["Hello there!", "See you soon."],
+      ],
+      [
+        "hidden word at the beginning",
+        `<p>${mask("Your ticket")} is no longer valid. Buy another one.</p>`,
+        ["Buy another one."],
+      ],
+      [
+        "hidden formatting within a word",
+        `<p>He is un${mask("<strong>happy</strong>")}. I am fine.</p>`,
+        ["I am fine."],
+      ],
+      [
+        "one mask crosses sentence boundaries",
+        `<p>First ${mask("sentence. Second")} sentence. Third sentence.</p>`,
+        ["Third sentence."],
+      ],
+      [
+        "fully hidden sentences",
+        `<p>${mask("Hello there. Goodbye.")} See you soon.</p>`,
+        ["See you soon."],
+      ],
+      [
+        "visible formatting and translations",
+        "<p><strong>shopping street</strong> — торговая улица</p><p>Hello <em>world</em>! How are you?</p>",
+        ["shopping street", "Hello world!", "How are you?"],
+      ],
+      [
+        "transcriptions remain excluded",
+        "<p>shop <span data-transcription>[ʃɒp]</span> — магазин</p>",
+        ["shop"],
+      ],
+      [
+        "multiple masks: reveal all before speaking",
+        `<p>Send ${mask("this")} parcel ${mask("by rail")}.</p>`,
+        [],
+        [[], ["Send this parcel by rail."]],
+      ],
+    ];
+
+    let failures = 0;
+    const lines = [];
+    for (const [name, html, expected, afterReveal = []] of cases) {
+      const root = document.createElement("div");
+      root.innerHTML = html;
+      document.body.append(root);
+      const check = (label, expectedTexts) => {
+        const ranges = getEnglishSpeechRanges(root);
+        const actual = ranges.map(({ text }) => text);
+        const passed =
+          JSON.stringify(actual) === JSON.stringify(expectedTexts) &&
+          ranges.every(({ range, text }) => range.toString().replace(/\s+/g, " ") === text);
+        if (!passed) failures++;
+        lines.push(
+          `${passed ? "PASS" : "FAIL"}: ${label}${passed ? "" : `; got ${JSON.stringify(actual)}`}`,
+        );
+      };
+      check(name, expected);
+      for (const [index, texts] of afterReveal.entries()) {
+        const hidden = root.querySelector("[data-speech-hidden]");
+        hidden.removeAttribute("data-speech-hidden");
+        hidden.style.visibility = "";
+        hidden.nextElementSibling.remove();
+        check(`${name}, reveal ${index + 1}`, texts);
+      }
+      root.remove();
+    }
+    document.querySelector("#result").textContent = lines.join("\n");
+    document.documentElement.dataset.testResult = failures ? "failed" : "passed";
+    if (failures) throw new Error(`${failures} speech range regression tests failed`);
+  </script>
+</html>

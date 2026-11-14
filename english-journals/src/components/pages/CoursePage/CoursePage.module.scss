@@ -1,0 +1,48 @@
+.page {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1.25rem 1.5rem 2rem;
+}
+
+.title {
+  margin: 0.5rem 0;
+}
+
+.toc {
+  margin: 1.25rem 0 0;
+}
+
+.tocGroup {
+  margin: 0 0 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+.groupTitle {
+  float: right;
+  margin-left: 0.75rem;
+  color: #555;
+}
+
+.groupItems {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tocItem {
+  margin-bottom: 0.75rem;
+}
+
+.tocItem:last-child {
+  margin-bottom: 0;
+}
+
+.tocLink {
+  font-weight: 600;
+}
+
+.empty {
+  color: #555;
+}

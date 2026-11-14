@@ -1,0 +1,52 @@
+import { Group } from "@/components/common/Group/Group";
+
+export function BeginnerLesson21Homework() {
+  return (
+    <>
+      <h2>ДОМАШНЕЕ ЗАДАНИЕ К УРОКУ 21</h2>
+      <Group>
+        <p>
+          <strong>А.</strong> <em>Переведите на русский язык:</em>
+        </p>
+        <ol>
+          <li>Which is the more exciting of these two films?</li>
+          <li>The fast ones are very expensive.</li>
+          <li>The scene was very moving.</li>
+          <li>I shall do this job for you.</li>
+          <li>We smoke as little as they do.</li>
+          <li>It is getting more and more cloudy.</li>
+        </ol>
+      </Group>
+      <Group>
+        <p>
+          <strong>В.</strong> <em>Переведите на английский язык:</em>
+        </p>
+        <ol>
+          <li>Я попросила его выбрать, и он так и сделал.</li>
+          <li>Я прошу этот, экономичный.</li>
+          <li>Он зарабатывает меньше, чем она (зарабатывает).</li>
+          <li>Эта запасная покрышка надёжна?</li>
+          <li>Что делает этот механик?</li>
+          <li>
+            Я все чаще и чаще испытываю сонливость (<em>досл.:</em> чувствую себя сонным).
+          </li>
+        </ol>
+      </Group>
+      <Group>
+        <p>
+          <strong>С.</strong> <em>Исправьте ошибку в каждом из следующих предложений:</em>
+        </p>
+        <ol>
+          <li>This is a useles task.</li>
+          <li>I drink less then he do.</li>
+          <li>The red one are sweeter.</li>
+          <li>I can do it more easier.</li>
+          <li>Is the engine accelerating good?</li>
+        </ol>
+      </Group>
+      <p>
+        <em>Удачи!</em>
+      </p>
+    </>
+  );
+}

@@ -1,0 +1,96 @@
+import { Group } from "@/components/common/Group/Group";
+import { VocabList } from "@/components/common/VocabList/VocabList";
+
+export function BeginnerLesson0304Vocabulary() {
+  return (
+    <>
+      <h2>СЛОВАРИК К УРОКАМ 3 И 4</h2>
+      <Group>
+        <div>
+          <VocabList
+            items={[
+              { en: "afternoon", ru: "время после полудня" },
+              { en: "in the afternoon", ru: "после полудня (днем)" },
+              { en: "you are", ru: "вы (ты) есть" },
+              { en: "to ask", ru: "спрашивать, просить" },
+              { en: "to ask for", ru: "просить о..." },
+              { en: "along", ru: "вдоль, по" },
+              { en: "at", ru: "в" },
+              { en: "at first", ru: "сначала, во-первых" },
+              { en: "at five o’clock", ru: "в 5 часов" },
+              { en: "at work", ru: "на работе" },
+              { en: "to be", ru: "быть, находиться, являться" },
+              { en: "behind", ru: "за, с тыльной стороны" },
+              { en: "big", ru: "большой" },
+              { en: "blue", ru: "голубой" },
+              { en: "chair", ru: "стул" },
+              { en: "clock", ru: "часы" },
+              { en: "country", ru: "страна" },
+              { en: "day", ru: "день" },
+              { en: "for a day", ru: "в течение дня" },
+              { en: "to do", ru: "делать" },
+              { en: "we do", ru: "мы делаем" },
+              { en: "he does", ru: "он делает" },
+              { en: "eight", ru: "восемь" },
+              { en: "father", ru: "отец" },
+              { en: "first", ru: "первый" },
+              { en: "five", ru: "пять" },
+              { en: "for", ru: "для, на" },
+              { en: "four", ru: "четыре" },
+              { en: "girl", ru: "девушка, девочка" },
+              { en: "to give", ru: "давать" },
+              { en: "to give to", ru: "давать кому-то" },
+              { en: "green", ru: "зеленый" },
+              { en: "half", ru: "половина" },
+              { en: "her", ru: "её" },
+              { en: "his", ru: "его" },
+              { en: "home", ru: "дом (семейный)" },
+              { en: "at home", ru: "дома (у себя)" },
+              { en: "hour", ru: "час" },
+              { en: "in an hour", ru: "через час" },
+              { en: "into", ru: "в, в середину" },
+              { en: "to live", ru: "жить, проживать" },
+              { en: "long", ru: "долгий, длинный" },
+              { en: "minute", ru: "минута" },
+              { en: "mother", ru: "мать" },
+              { en: "nice", ru: "милый, приятный" },
+              { en: "nine", ru: "девять" },
+              { en: "one", ru: "один" },
+              { en: "past", ru: "после" },
+              { en: "second", ru: "второй" },
+              { en: "seven", ru: "семь" },
+              { en: "several", ru: "несколько" },
+              { en: "short", ru: "короткий" },
+              { en: "six", ru: "шесть" },
+              { en: "some", ru: "немного, несколько, некоторые" },
+              { en: "statue", ru: "статуя" },
+              { en: "square", ru: "площадь" },
+              { en: "table", ru: "стол" },
+              { en: "on the table", ru: "на столе" },
+              { en: "to take", ru: "брать" },
+              { en: "ten", ru: "десять" },
+              { en: "to thank", ru: "благодарить" },
+              { en: "that", ru: "тот, та, то" },
+              { en: "these", ru: "эти" },
+              { en: "to think", ru: "думать" },
+              { en: "this", ru: "этот, эта, это" },
+              { en: "those", ru: "те" },
+              { en: "three", ru: "три" },
+              { en: "through", ru: "через" },
+              { en: "through train", ru: "поезд-экспресс" },
+              { en: "time", ru: "время" },
+              { en: "in time", ru: "вовремя" },
+              { en: "today", ru: "сегодня" },
+              { en: "town", ru: "город" },
+              { en: "to want", ru: "хотеть" },
+              { en: "where", ru: "где, куда" },
+              { en: "well", ru: "хорошо" },
+              { en: "to write", ru: "писать" },
+              { en: "to write to", ru: "писать (кому-то)" },
+            ]}
+          />
+        </div>
+      </Group>
+    </>
+  );
+}

@@ -1,0 +1,105 @@
+.gear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  color: #1a4d8f;
+  background: #fff;
+  cursor: pointer;
+
+  svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+.dialog {
+  width: min(44rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  padding: 1.5rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  color: #111;
+  background: #fff;
+
+  &::backdrop {
+    background: rgb(0 0 0 / 35%);
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 1.2rem;
+  }
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: 600;
+}
+
+.hoverColor {
+  margin-top: 1rem;
+}
+
+.select {
+  width: 100%;
+  padding: 0.5rem;
+  font: inherit;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+
+  button {
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+  }
+}
+
+.checkbox {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.rate {
+  margin-top: 1rem;
+}
+
+.language {
+  margin: 1rem 0 0;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+
+  legend {
+    font-weight: 600;
+  }
+}
+
+.testVoice {
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+.range {
+  width: 100%;
+  margin: 0;
+}
+
+.error {
+  color: var(--lesson-answer-color);
+  font-size: 0.85rem;
+}

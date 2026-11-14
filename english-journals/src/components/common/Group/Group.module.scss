@@ -1,0 +1,32 @@
+.group {
+  margin: 1rem 0;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #fff;
+
+  &.group > * {
+    margin: 0;
+    padding: 0.75rem 1rem;
+  }
+
+  > * + * {
+    border-top: 1px solid #333;
+  }
+
+  > table {
+    width: 100%;
+  }
+
+  &.group > ul,
+  &.group > ol {
+    padding-left: 2rem;
+  }
+
+  &.group > ul[data-columns] {
+    padding-left: 1rem;
+  }
+
+  > [data-translation-exercise] > [data-vocabulary] {
+    padding-left: 1rem;
+  }
+}

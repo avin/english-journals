@@ -1,0 +1,37 @@
+.content {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 2.5rem;
+
+  [data-transcription] {
+    color: var(--lesson-answer-color);
+  }
+
+  > h2 {
+    margin: 0 0 1rem;
+    font-size: 1.15rem;
+    text-align: center;
+  }
+}
+
+:where(.content) p {
+  margin: 0.5rem 0;
+}
+
+:where(.content) h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+@media (hover: hover) {
+  .content :where([data-columns] > li, [data-vocabulary] > li, tbody > tr):hover {
+    background-color: var(--lesson-hover-color);
+    box-shadow: 0 0 0 3px var(--lesson-hover-color);
+  }
+}
+
+@media (max-width: 936px) {
+  .content:has([data-translation-exercise]) {
+    padding-right: 4.75rem;
+  }
+}

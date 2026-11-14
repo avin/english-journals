@@ -1,0 +1,96 @@
+import { Group } from "@/components/common/Group/Group";
+import { VocabList } from "@/components/common/VocabList/VocabList";
+
+export function BeginnerLesson3132Vocabulary() {
+  return (
+    <>
+      <h2>СЛОВАРЬ К УРОКАМ 31 И 32</h2>
+      <Group>
+        <div>
+          <VocabList
+            items={[
+              { en: "abstract", ru: "абстрактный" },
+              { en: "to agree", ru: "соглашаться" },
+              { en: "aircraft", ru: "самолет(ы)" },
+              { en: "aircraft carrier", ru: "авианосец" },
+              { en: "air force", ru: "военно-воздушные силы" },
+              { en: "ally", ru: "союзник" },
+              { en: "ammunition", ru: "боеприпасы, снаряды" },
+              { en: "anti-aircraft gun", ru: "зенитное орудие" },
+              { en: "to arm", ru: "вооружать(ся)" },
+              { en: "armoured", ru: "бронированный" },
+              { en: "army", ru: "армия, войско" },
+              { en: "atom-bomb", ru: "атомная бомба" },
+              { en: "attack", ru: "атака" },
+              { en: "to attack", ru: "атаковать" },
+              { en: "battle", ru: "битва, бой" },
+              { en: "to bomb", ru: "бомбить" },
+              { en: "bomber", ru: "бомбардировщик" },
+              { en: "to bring down", ru: "сбить, сбивать" },
+              { en: "brought down", ru: "сбитый, сбил (также с have или has)" },
+              { en: "to carry", ru: "(пере)возить, (пере)носить (на борту)" },
+              { en: "cartridge", ru: "патрон" },
+              { en: "casualties", ru: "потери в живой силе" },
+              { en: "civilian", ru: "гражданский" },
+              { en: "to complain", ru: "жаловаться" },
+              { en: "complaint", ru: "жалоба, недовольство" },
+              { en: "concrete", ru: "конкретный" },
+              { en: "to decide", ru: "решать(ся)" },
+              { en: "decisive", ru: "решающий" },
+              { en: "to defend", ru: "оборонять, защищать" },
+              { en: "defensive", ru: "оборонительный" },
+              { en: "to destroy", ru: "уничтожать, разрушать" },
+              { en: "to disagree", ru: "не соглашаться" },
+              { en: "enemy", ru: "враг, неприятель" },
+              { en: "fact", ru: "факт" },
+              { en: "to fight", ru: "бороться, биться" },
+              { en: "fighter", ru: "истребитель" },
+              { en: "to fire at", ru: "стрелять (в, по)" },
+              { en: "fought", ru: "боролся, бился (также с have или has)" },
+              { en: "hostile", ru: "вражеский" },
+              { en: "idea", ru: "замысел, идея" },
+              { en: "incident", ru: "случай, инцидент" },
+              { en: "jet", ru: "реактивный" },
+              { en: "to join", ru: "(при), (вос)соединяться" },
+              { en: "live", ru: "боевой, заряженный (о патроне)" },
+              { en: "luggage", ru: "багаж" },
+              { en: "matter", ru: "дело, материя" },
+              { en: "to matter", ru: "иметь значение" },
+              { en: "measures", ru: "средства, меры" },
+              { en: "military", ru: "военный, войсковой" },
+              { en: "missing", ru: "недостающий, пропавший (без вести)" },
+              { en: "mistake", ru: "ошибка" },
+              { en: "naval", ru: "морской" },
+              { en: "navy", ru: "военно-морской флот (силы)" },
+              { en: "to notice", ru: "замечать" },
+              { en: "nuclear", ru: "ядерный" },
+              { en: "object", ru: "предмет, объект, цель" },
+              { en: "objective", ru: "объективный" },
+              { en: "peace", ru: "мир" },
+              { en: "peaceful", ru: "спокойный, мирный" },
+              { en: "rifle", ru: "винтовка" },
+              { en: "sank", ru: "потопил, затонул" },
+              { en: "to sink", ru: "топить, тонуть" },
+              { en: "space", ru: "пространство, космос" },
+              { en: "space travel", ru: "космический полет" },
+              { en: "submarine", ru: "подводная лодка" },
+              { en: "sunk", ru: "потопленный; (с have или has) утонул, потопил" },
+              { en: "to surrender", ru: "сдаться, капитулировать" },
+              { en: "tactical", ru: "тактический" },
+              { en: "to take off", ru: "взлетать, стартовать" },
+              { en: "taken off", ru: "(с have или has) взлетел, стартовал" },
+              { en: "tank", ru: "танк" },
+              { en: "target", ru: "цель" },
+              { en: "took off", ru: "взлетел, стартовал" },
+              { en: "trench", ru: "окоп" },
+              { en: "urgent", ru: "безотлагательный, срочный" },
+              { en: "vulnerable", ru: "слабый, уязвимый" },
+              { en: "war", ru: "война" },
+              { en: "weapon", ru: "оружие" },
+            ]}
+          />
+        </div>
+      </Group>
+    </>
+  );
+}
