@@ -529,14 +529,14 @@ export function BeginnerLesson31Part2() {
           </em>
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "the books of the boys", ru: "вместо: the boys’ (boy’s) books" },
+            { en: "the books of the boys", en2: "вместо: the boys’ (boy’s) books" },
             {
               en: "the tools of the labourers",
-              ru: "вместо: the labourers’ (labourer’s) tools",
+              en2: "вместо: the labourers’ (labourer’s) tools",
             },
-            { en: "the pens of the girls", ru: "вместо: the girls’ (girl’s) pens" },
+            { en: "the pens of the girls", en2: "вместо: the girls’ (girl’s) pens" },
           ]}
         />
       </Group>

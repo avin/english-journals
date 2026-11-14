@@ -663,39 +663,39 @@ export function IntermediateLesson18Part1() {
           страдательном залоге.
         </p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "We soon lost sight of the ship. Вскоре мы потеряли корабль из виду.",
-              en: "{{The ship was soon lost sight of.}}",
+              en: "We soon lost sight of the ship. Вскоре мы потеряли корабль из виду.",
+              en2: "{{The ship was soon lost sight of.}}",
             },
             {
-              ru: "They will take good care of the children. Они будут хорошо заботиться о детях.",
-              en: "{{The children will be taken good care of.}} {{Good care will be taken of the children.}}",
+              en: "They will take good care of the children. Они будут хорошо заботиться о детях.",
+              en2: "{{The children will be taken good care of.}} {{Good care will be taken of the children.}}",
             },
             {
-              ru: "She has laid claim to the furniture. Она предъявила права на (эту) мебель.",
-              en: "{{The furniture has been laid claim to.}}",
+              en: "She has laid claim to the furniture. Она предъявила права на (эту) мебель.",
+              en2: "{{The furniture has been laid claim to.}}",
             },
             {
-              ru: "They take no notice of his letters. Они не обращают (никакого) внимания на его письма.",
-              en: "{{His letters are taken no notice of.}} {{No notice is taken of his letters.}}",
+              en: "They take no notice of his letters. Они не обращают (никакого) внимания на его письма.",
+              en2: "{{His letters are taken no notice of.}} {{No notice is taken of his letters.}}",
             },
             {
-              ru: "The soldiers set fire to the farm. (Эти) Солдаты подожгли ферму.",
-              en: "{{The farm was set fire to (by the soldiers).}}",
+              en: "The soldiers set fire to the farm. (Эти) Солдаты подожгли ферму.",
+              en2: "{{The farm was set fire to (by the soldiers).}}",
             },
             {
-              ru: "They paid no attention to the news. Они (вообще) не обратили внимания на (эти) новости.",
-              en: "{{The news was paid no attention to.}} {{No attention was paid to the news.}}",
+              en: "They paid no attention to the news. Они (вообще) не обратили внимания на (эти) новости.",
+              en2: "{{The news was paid no attention to.}} {{No attention was paid to the news.}}",
             },
             {
-              ru: "We have found fault with their translation. Мы раскритиковали их перевод.",
-              en: "{{Their translation has been found fault with.}}",
+              en: "We have found fault with their translation. Мы раскритиковали их перевод.",
+              en2: "{{Their translation has been found fault with.}}",
             },
             {
-              ru: "They made fun of his singing. Они посмеялись над его пением.",
-              en: "{{His singing was made fun of.}} {{Fun was made of his singing.}}",
+              en: "They made fun of his singing. Они посмеялись над его пением.",
+              en2: "{{His singing was made fun of.}} {{Fun was made of his singing.}}",
             },
           ]}
         />

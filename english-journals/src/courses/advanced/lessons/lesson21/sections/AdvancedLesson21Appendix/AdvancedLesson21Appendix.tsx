@@ -287,16 +287,16 @@ export function AdvancedLesson21Appendix() {
           можем воспользоваться следующими формами:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "A", ru: "B" },
-            { en: "It was I", ru: "It was me" },
-            { en: "It was you", ru: "It was you (не меняется)" },
-            { en: "It was he", ru: "It was him" },
-            { en: "It was she", ru: "It was her" },
-            { en: "It was we", ru: "It was us" },
-            { en: "It was you", ru: "It was you (не меняется)" },
-            { en: "It was they", ru: "It was them" },
+            { en: "A", en2: "B" },
+            { en: "It was I", en2: "It was me" },
+            { en: "It was you", en2: "It was you (не меняется)" },
+            { en: "It was he", en2: "It was him" },
+            { en: "It was she", en2: "It was her" },
+            { en: "It was we", en2: "It was us" },
+            { en: "It was you", en2: "It was you (не меняется)" },
+            { en: "It was they", en2: "It was them" },
           ]}
         />
         <p>

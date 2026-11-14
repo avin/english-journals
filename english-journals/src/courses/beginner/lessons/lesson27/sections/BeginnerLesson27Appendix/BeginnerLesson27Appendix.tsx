@@ -115,16 +115,16 @@ export function BeginnerLesson27Appendix() {
           согласования времён, например:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "прямая речь", ru: "косвенная речь" },
+            { en: "прямая речь", en2: "косвенная речь" },
             {
               en: "She told us, “I cannot come.”",
-              ru: "She told us she **could** not come.",
+              en2: "She told us she **could** not come.",
             },
             {
               en: "You said, “He has not committed that crime.”",
-              ru: "You said he **had** not **committed** that crime.",
+              en2: "You said he **had** not **committed** that crime.",
             },
           ]}
         />
@@ -134,16 +134,16 @@ export function BeginnerLesson27Appendix() {
           <strong>27.7.</strong> Косвенный вопрос имеет форму утвердительного предложения, например:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "прямая речь", ru: "косвенная речь" },
+            { en: "прямая речь", en2: "косвенная речь" },
             {
               en: "He asked me, “Do you want something to drink?”",
-              ru: "He asked me if I wanted something to drink.",
+              en2: "He asked me if I wanted something to drink.",
             },
             {
               en: "We wonder, “Are you going with us?”",
-              ru: "We want to know if you are going with us.",
+              en2: "We want to know if you are going with us.",
             },
           ]}
         />

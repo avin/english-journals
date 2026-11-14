@@ -443,45 +443,45 @@ export function AdvancedLesson21Part1() {
       <Group>
         <p>Прочтите диалог еще раз, чтобы правильно ответить на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "When did Tom buy the car?",
-              ru: "{{Tom bought the car two weeks ago.}}",
+              en2: "{{Tom bought the car two weeks ago.}}",
             },
             {
               en: "What did he think about the car?",
-              ru: "{{He thought it was a great bargain.}}",
+              en2: "{{He thought it was a great bargain.}}",
             },
             {
               en: "What does he think about the car now?",
-              ru: "{{He thinks it's an old banger.}}",
+              en2: "{{He thinks it's an old banger.}}",
             },
             {
               en: "When did he have to have it serviced?",
-              ru: "{{He had to have it serviced yesterday.}}",
+              en2: "{{He had to have it serviced yesterday.}}",
             },
             {
               en: "What happened two days ago?",
-              ru: "{{Two days ago he bumped into the back of a brand-new Mercedes.}}",
+              en2: "{{Two days ago he bumped into the back of a brand-new Mercedes.}}",
             },
-            { en: "Why did it happen?", ru: "{{Because the brakes failed.}}" },
+            { en: "Why did it happen?", en2: "{{Because the brakes failed.}}" },
             {
               en: "Where was the Mercedes stationary?",
-              ru: "{{It was stationary near the school.}}",
+              en2: "{{It was stationary near the school.}}",
             },
-            { en: "Was Tom injured?", ru: "{{Yes, he was, but only superficially.}}" },
+            { en: "Was Tom injured?", en2: "{{Yes, he was, but only superficially.}}" },
             {
               en: "And what about the driver of the Mercedes?",
-              ru: "{{He wrenched his arm and fractured his skull.}}",
+              en2: "{{He wrenched his arm and fractured his skull.}}",
             },
             {
               en: "What did the garage people say about Tom's car?",
-              ru: "{{They advised him to sell it for scrap.}}",
+              en2: "{{They advised him to sell it for scrap.}}",
             },
             {
               en: "Was the Mercedes damaged?",
-              ru: "{{Yes, it was. Only the bumper and indicators were damaged.}}",
+              en2: "{{Yes, it was. Only the bumper and indicators were damaged.}}",
             },
           ]}
         />

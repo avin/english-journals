@@ -362,40 +362,40 @@ export function AdvancedLesson23Part2() {
       <Group>
         <p>Еще раз прочтите текст, чтобы правильно ответить на следующие вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "How long has Broland's President been in office?",
-              ru: "{{Broland's President has been in office for three years.}}",
+              en2: "{{Broland's President has been in office for three years.}}",
             },
             {
               en: "What was his major achievement?",
-              ru: "{{His major achievement was to hold Broland's diverse parts together.}}",
+              en2: "{{His major achievement was to hold Broland's diverse parts together.}}",
             },
             {
               en: "What happened two weeks ago?",
-              ru: "{{Two weeks ago an unidentified terrorist attempted to assassinate the President.}}",
+              en2: "{{Two weeks ago an unidentified terrorist attempted to assassinate the President.}}",
             },
             {
               en: "What happened a few days later?",
-              ru: "{{A few days later there was a coup.}}",
+              en2: "{{A few days later there was a coup.}}",
             },
             {
               en: "What did the President suffer due to the uprise?",
-              ru: "{{Due to the uprise the President suffered a heart attack.}}",
+              en2: "{{Due to the uprise the President suffered a heart attack.}}",
             },
             {
               en: "Where is he recovering now?",
-              ru: "{{He is now recovering in his own private clinic.}}",
+              en2: "{{He is now recovering in his own private clinic.}}",
             },
-            { en: "Does he intend to stay in office?", ru: "{{Yes, he does.}}" },
+            { en: "Does he intend to stay in office?", en2: "{{Yes, he does.}}" },
             {
               en: "What speculation does his illness raise?",
-              ru: "{{His illness raises speculation concerning who should succeed him if he dies or decides to quit politics.}}",
+              en2: "{{His illness raises speculation concerning who should succeed him if he dies or decides to quit politics.}}",
             },
             {
               en: "Will the leaders meeting in Broland be discussing these speculating issues?",
-              ru: "{{No, they won't.}}",
+              en2: "{{No, they won't.}}",
             },
           ]}
         />

@@ -371,27 +371,27 @@ export function AdvancedLesson26Part1() {
       <Group>
         <p>Прочтите текст еще раз, чтобы безошибочно ответить на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What is one of inevitable rigours of the road?",
-              ru: "{{Stomach upsets are one of inevitable rigours of the road.}}",
+              en2: "{{Stomach upsets are one of inevitable rigours of the road.}}",
             },
             {
               en: "What are they like in a strange country?",
-              ru: "{{In a strange country they can pose a significant threat and sometimes even prove debilitating.}}",
+              en2: "{{In a strange country they can pose a significant threat and sometimes even prove debilitating.}}",
             },
             {
               en: "Why are travellers advised to avoid buying medicines overseas?",
-              ru: "{{Because the standards and brands differ from country to country.}}",
+              en2: "{{Because the standards and brands differ from country to country.}}",
             },
             {
               en: "What is the best advice for travellers?",
-              ru: "{{The best advice for travellers is to let the organism rest for a few days and drink alternately non-carbonated water and weak tea.}}",
+              en2: "{{The best advice for travellers is to let the organism rest for a few days and drink alternately non-carbonated water and weak tea.}}",
             },
             {
               en: "What does a prolonged illness or fever mean?",
-              ru: "{{A prolonged illness or fever means you need medical treatment and, if the worst comes to the worst, hospitalization.}}",
+              en2: "{{A prolonged illness or fever means you need medical treatment and, if the worst comes to the worst, hospitalization.}}",
             },
           ]}
         />

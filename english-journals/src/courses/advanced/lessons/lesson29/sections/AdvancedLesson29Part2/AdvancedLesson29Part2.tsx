@@ -388,36 +388,36 @@ export function AdvancedLesson29Part2() {
       <Group>
         <p>Если это необходимо, прочтите диалог еще раз, чтобы безошибочно ответить на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "Why is Jack drilling in the pantry again?",
-              ru: "{{Because he is fixing the shelves.}}",
+              en2: "{{Because he is fixing the shelves.}}",
             },
-            { en: "What is Jack good at?", ru: "{{He is good at odd jobs.}}" },
+            { en: "What is Jack good at?", en2: "{{He is good at odd jobs.}}" },
             {
               en: "What doesn't Jack like?",
-              ru: "{{He doesn't like leaving things unfinished or unrepaired. }}",
+              en2: "{{He doesn't like leaving things unfinished or unrepaired. }}",
             },
             {
               en: "What sort of wine did Jack's father bring them the other day?",
-              ru: "{{He brought home-made wine.}}",
+              en2: "{{He brought home-made wine.}}",
             },
             {
               en: "What happened to Ann's coffee?",
-              ru: "{{Ann's coffee shook off the table and spilt on her jumper.}}",
+              en2: "{{Ann's coffee shook off the table and spilt on her jumper.}}",
             },
             {
               en: "What does Jack want to use to remove the stain?",
-              ru: "{{He wants to use a fantastic stain remover.}}",
+              en2: "{{He wants to use a fantastic stain remover.}}",
             },
             {
               en: "What does Mary want him to do?",
-              ru: "{{She wants him to buy Ann a new jumper.}}",
+              en2: "{{She wants him to buy Ann a new jumper.}}",
             },
             {
               en: "What is he supposed to do now?",
-              ru: "{{He is supposed to take off his overalls and come upstairs this instant.}}",
+              en2: "{{He is supposed to take off his overalls and come upstairs this instant.}}",
             },
           ]}
         />

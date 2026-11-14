@@ -361,32 +361,32 @@ export function AdvancedLesson18Part1() {
       <Group>
         <p>Ответьте на вопросы, относящиеся к содержанию диалога:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What is the living-room like?",
-              en: "{{It's quite a spacious room with the windows overlooking a park and a pond.}}",
+              en: "What is the living-room like?",
+              en2: "{{It's quite a spacious room with the windows overlooking a park and a pond.}}",
             },
             {
-              ru: "What does it get in spring and summer?",
-              en: "{{In spring and summer the room gets a lot of sunshine.}}",
+              en: "What does it get in spring and summer?",
+              en2: "{{In spring and summer the room gets a lot of sunshine.}}",
             },
             {
-              ru: "What's there in the bedroom?",
-              en: "{{There's only a futon and built-in wardrobes.}}",
+              en: "What's there in the bedroom?",
+              en2: "{{There's only a futon and built-in wardrobes.}}",
             },
-            { ru: "Is the fridge old?", en: "{{No, it's brand-new.}}" },
+            { en: "Is the fridge old?", en2: "{{No, it's brand-new.}}" },
             {
-              ru: "Does John have to buy any furniture or equipment?",
-              en: "{{No, he doesn't.}}",
-            },
-            {
-              ru: "When do the heating and electricity bills have to be paid?",
-              en: "{{They must be paid every month.}}",
+              en: "Does John have to buy any furniture or equipment?",
+              en2: "{{No, he doesn't.}}",
             },
             {
-              ru: "What do all the tenants have to give the landlord?",
-              en: "{{They have to give him a £100 deposit in case of damage.}}",
+              en: "When do the heating and electricity bills have to be paid?",
+              en2: "{{They must be paid every month.}}",
+            },
+            {
+              en: "What do all the tenants have to give the landlord?",
+              en2: "{{They have to give him a £100 deposit in case of damage.}}",
             },
           ]}
         />

@@ -429,36 +429,36 @@ export function AdvancedLesson19Part1() {
       <Group>
         <p>Ответьте на несколько вопросов, используя лексику диалога:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
-            { ru: "What does Tom look like?", en: "{{He looks distracted.}}" },
+            { en: "What does Tom look like?", en2: "{{He looks distracted.}}" },
             {
-              ru: "When does Chappy sneak in the neighbours' garden?",
-              en: "{{He always sneaks in when the neighbours leave the gate unlocked.}}",
+              en: "When does Chappy sneak in the neighbours' garden?",
+              en2: "{{He always sneaks in when the neighbours leave the gate unlocked.}}",
             },
             {
-              ru: "What does he do when he is driven by his natural instinct?",
-              en: "{{Driven by his natural instinct, he runs after the neighbours' cat.}}",
+              en: "What does he do when he is driven by his natural instinct?",
+              en2: "{{Driven by his natural instinct, he runs after the neighbours' cat.}}",
             },
             {
-              ru: "What did the neighbour do and say today?",
-              en: "{{Today he waved his walking stick, yelling he would sue Tom and his wife.}}",
+              en: "What did the neighbour do and say today?",
+              en2: "{{Today he waved his walking stick, yelling he would sue Tom and his wife.}}",
             },
             {
-              ru: "What does the neighbour claim?",
-              en: "{{He claims that since they moved in here last year, Chappy has caused havoc in his garden, and now it looks like a heap of weeds.}}",
+              en: "What does the neighbour claim?",
+              en2: "{{He claims that since they moved in here last year, Chappy has caused havoc in his garden, and now it looks like a heap of weeds.}}",
             },
             {
-              ru: "Has any grass ever grown there?",
-              en: "{{No grass has ever grown there.}}",
+              en: "Has any grass ever grown there?",
+              en2: "{{No grass has ever grown there.}}",
             },
             {
-              ru: "What is the neighbours' wife like?",
-              en: "{{She seems to be quite a sensible person.}}",
+              en: "What is the neighbours' wife like?",
+              en2: "{{She seems to be quite a sensible person.}}",
             },
             {
-              ru: "What did she do today?",
-              en: "{{She sorted out the squabble between him and Tom.}}",
+              en: "What did she do today?",
+              en2: "{{She sorted out the squabble between him and Tom.}}",
             },
           ]}
         />

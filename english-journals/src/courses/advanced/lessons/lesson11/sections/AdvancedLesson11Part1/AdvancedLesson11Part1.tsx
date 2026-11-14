@@ -412,23 +412,23 @@ export function AdvancedLesson11Part1() {
         />
         <p>Прочтите текст еще раз, чтобы правильно ответить на следующие вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What does a growing body of research suggest?",
-              en: "{{A growing body of research suggests that animals may be more than good companions; they may be good for our health too.}}",
+              en: "What does a growing body of research suggest?",
+              en2: "{{A growing body of research suggests that animals may be more than good companions; they may be good for our health too.}}",
             },
             {
-              ru: "How long has pet owning been common?",
-              en: "{{Pet owning has been common for thousands of years.}}",
+              en: "How long has pet owning been common?",
+              en2: "{{Pet owning has been common for thousands of years.}}",
             },
             {
-              ru: "What have scientists begun studying recently?",
-              en: "{{Recently scientists have begun studying the human-animal bond and the effect it can have on our mental and physical health.}}",
+              en: "What have scientists begun studying recently?",
+              en2: "{{Recently scientists have begun studying the human-animal bond and the effect it can have on our mental and physical health.}}",
             },
             {
-              ru: "What can therapeutic involvment with pets be effective in?",
-              en: "{{Therapeutic involvement with pets can be effective in treating heart diseases, neurological disorders, child abuse, family stress, learning impairment and physical disabilities.}}",
+              en: "What can therapeutic involvment with pets be effective in?",
+              en2: "{{Therapeutic involvement with pets can be effective in treating heart diseases, neurological disorders, child abuse, family stress, learning impairment and physical disabilities.}}",
             },
           ]}
         />

@@ -413,46 +413,46 @@ export function AdvancedLesson27Part1() {
           на вопросы:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What isn't Tom up to tonight?",
-              ru: "{{He isn't up to a party tonight.}}",
+              en2: "{{He isn't up to a party tonight.}}",
             },
             {
               en: "What is John saying to that?",
-              ru: "{{He is saying they're going to have a good time.}}",
+              en2: "{{He is saying they're going to have a good time.}}",
             },
-            { en: "What does Tom need?", ru: "{{He needs to be by himself.}}" },
+            { en: "What does Tom need?", en2: "{{He needs to be by himself.}}" },
             {
               en: "Why is Tom fed up with those people?",
-              ru: "{{Because they always talk about the same things.}}",
+              en2: "{{Because they always talk about the same things.}}",
             },
             {
               en: "Can they any longer come up with new ideas?",
-              ru: "{{No, they can't.}}",
+              en2: "{{No, they can't.}}",
             },
             {
               en: "What does John think about Tom's behaviour?",
-              ru: "{{John thinks Tom's behaviour is getting a little bizarre.}}",
+              en2: "{{John thinks Tom's behaviour is getting a little bizarre.}}",
             },
             {
               en: "What does Tom want to do?",
-              ru: "{{He wants to change and start a new life.}}",
+              en2: "{{He wants to change and start a new life.}}",
             },
             {
               en: "What does Tom's ex-wife say?",
-              ru: "{{She says she doesn't want the children to spend time with Tom the way he is.}}",
+              en2: "{{She says she doesn't want the children to spend time with Tom the way he is.}}",
             },
             {
               en: "Why did Tom go to prison?",
-              ru: "{{He went to prison for embezzlement.}}",
+              en2: "{{He went to prison for embezzlement.}}",
             },
             {
               en: "What does John advise Tom to do?",
-              ru: "{{He advises him to pull himself together.}}",
+              en2: "{{He advises him to pull himself together.}}",
             },
-            { en: "Will John give Tom a call later on?", ru: "{{Yes, he will.}}" },
+            { en: "Will John give Tom a call later on?", en2: "{{Yes, he will.}}" },
           ]}
         />
       </Group>

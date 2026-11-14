@@ -426,32 +426,32 @@ export function AdvancedLesson28Part1() {
       <Group>
         <p>Прочтите интервью еще раз, а затем ответьте на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "How much time will have passed as of tomorrow since last election?",
-              ru: "{{As of tomorrow two years will have passed since the last election.}}",
+              en2: "{{As of tomorrow two years will have passed since the last election.}}",
             },
             {
               en: "What is the major success of the President's party?",
-              ru: "{{Its major success is the revitalization of the economy.}}",
+              en2: "{{Its major success is the revitalization of the economy.}}",
             },
             {
               en: "What has boosted production?",
-              ru: "{{Newly introduced technology has boosted production.}}",
+              en2: "{{Newly introduced technology has boosted production.}}",
             },
-            { en: "Is extortion a regular practice?", ru: "{{Yes, it is.}}" },
+            { en: "Is extortion a regular practice?", en2: "{{Yes, it is.}}" },
             {
               en: "What did the President's party realize?",
-              ru: "{{The President's party realized they would have many problems to contend with, including crime and violence they promised to deal with.}}",
+              en2: "{{The President's party realized they would have many problems to contend with, including crime and violence they promised to deal with.}}",
             },
             {
               en: "What are many criminals and gangs who specialized in extortion currently facing?",
-              ru: "{{Many criminals and gangs who specialized in extortion are currently facing charges.}}",
+              en2: "{{Many criminals and gangs who specialized in extortion are currently facing charges.}}",
             },
             {
               en: "Who can bail the criminals out?",
-              ru: "{{No one can bail them out.}}",
+              en2: "{{No one can bail them out.}}",
             },
           ]}
         />

@@ -402,27 +402,27 @@ export function AdvancedLesson24Part1() {
       <Group>
         <p>Попробуем ответить на вопросы по содержанию текста:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What is the most important economic challenge facing industrial nations today?",
-              ru: "{{The most important economic challenge facing industrial nations today is to create more jobs.}}",
+              en2: "{{The most important economic challenge facing industrial nations today is to create more jobs.}}",
             },
             {
               en: "What do many international organizations for economic cooperation and development say about the problem?",
-              ru: "{{Many international organizations for economic cooperation and development paint a stark picture of how serious the problem has become.}}",
+              en2: "{{Many international organizations for economic cooperation and development paint a stark picture of how serious the problem has become.}}",
             },
             {
               en: "What does one report say about joblessness averaging twenty percent among some age groups?",
-              ru: "{{All industrial economies are shedding old jobs far faster than new industries can replace them.}}",
+              en2: "{{All industrial economies are shedding old jobs far faster than new industries can replace them.}}",
             },
             {
               en: "What are all countries with high unemployment levels advised to do?",
-              ru: "{{All countries with high unemployment levels are advised to restore their ability to adapt to changes in technology.}}",
+              en2: "{{All countries with high unemployment levels are advised to restore their ability to adapt to changes in technology.}}",
             },
             {
               en: "What else do they have to do?",
-              ru: "{{They have to reform unemployment and welfare benefits that act as disincentives to work and help entrepreneurs by cutting red tape for start-ups.}}",
+              en2: "{{They have to reform unemployment and welfare benefits that act as disincentives to work and help entrepreneurs by cutting red tape for start-ups.}}",
             },
           ]}
         />

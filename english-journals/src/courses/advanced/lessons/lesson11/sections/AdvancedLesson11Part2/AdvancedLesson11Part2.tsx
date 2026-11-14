@@ -305,27 +305,27 @@ export function AdvancedLesson11Part2() {
         />
         <p>Прочтите текст еще раз и ответьте на вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What did ancient civilizations first discover?",
-              en: "{{Ancient civilizations first discovered that some animals could be suitable for companionship as well as for food and clothing.}}",
+              en: "What did ancient civilizations first discover?",
+              en2: "{{Ancient civilizations first discovered that some animals could be suitable for companionship as well as for food and clothing.}}",
             },
             {
-              ru: "Is animal therapy a relatively new development?",
-              en: "{{Yes, it is.}}",
+              en: "Is animal therapy a relatively new development?",
+              en2: "{{Yes, it is.}}",
             },
             {
-              ru: "What are the most familiar images of helpful dogs?",
-              en: "{{Guide dogs for blind people are the most familiar images of helpful pets.}}",
+              en: "What are the most familiar images of helpful dogs?",
+              en2: "{{Guide dogs for blind people are the most familiar images of helpful pets.}}",
             },
             {
-              ru: "Who do companion animals aid?",
-              en: "{{Companion animals aid those with impaired hearing, wheel-chair bound and those undergoing physical rehabilitation.}}",
+              en: "Who do companion animals aid?",
+              en2: "{{Companion animals aid those with impaired hearing, wheel-chair bound and those undergoing physical rehabilitation.}}",
             },
             {
-              ru: "Why do physicians prescribe horseback riding for disabled people?",
-              en: "{{Physicians prescribe horseback riding for disabled people to improve their coordination and strength.}}",
+              en: "Why do physicians prescribe horseback riding for disabled people?",
+              en2: "{{Physicians prescribe horseback riding for disabled people to improve their coordination and strength.}}",
             },
           ]}
         />

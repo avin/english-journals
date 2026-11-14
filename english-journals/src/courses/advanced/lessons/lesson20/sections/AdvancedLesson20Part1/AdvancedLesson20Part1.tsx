@@ -385,24 +385,24 @@ export function AdvancedLesson20Part1() {
       <Group>
         <p>Ответьте на несколько вопросов, относящихся к содержанию диалога:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What does Jane suggest?",
-              en: "{{Jane suggests hiking in the mountains this weekend.}}",
+              en: "What does Jane suggest?",
+              en2: "{{Jane suggests hiking in the mountains this weekend.}}",
             },
             {
-              ru: "What does Tom say about the list?",
-              en: "{{He says it needs to be trimmed.}}",
+              en: "What does Tom say about the list?",
+              en2: "{{He says it needs to be trimmed.}}",
             },
-            { ru: "Will he hump great weights?", en: "{{No, he won't.}}" },
+            { en: "Will he hump great weights?", en2: "{{No, he won't.}}" },
             {
-              ru: "Why does he say they can go without rubber boots and thermal underwear?",
-              en: "{{He says they can go without rubber boots and thermal underwear because it's been sunny for over two weeks.}}",
+              en: "Why does he say they can go without rubber boots and thermal underwear?",
+              en2: "{{He says they can go without rubber boots and thermal underwear because it's been sunny for over two weeks.}}",
             },
             {
-              ru: "What does Tom suggest doing if the worst comes to the worst?",
-              en: "{{If the worst comes to the worst, he suggests they stay indoors.}}",
+              en: "What does Tom suggest doing if the worst comes to the worst?",
+              en2: "{{If the worst comes to the worst, he suggests they stay indoors.}}",
             },
           ]}
         />

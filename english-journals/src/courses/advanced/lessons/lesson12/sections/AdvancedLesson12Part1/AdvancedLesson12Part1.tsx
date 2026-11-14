@@ -322,23 +322,23 @@ export function AdvancedLesson12Part1() {
       <Group>
         <p>Еще раз прочтите предыдущий текст, чтобы ответить на следующие вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What did people go to cardiologist for?",
-              en: "{{People went to cardiologists for preventive heart check-ups.}}",
+              en: "What did people go to cardiologist for?",
+              en2: "{{People went to cardiologists for preventive heart check-ups.}}",
             },
             {
-              ru: "What were the people queried about in addition to questions about their lifestyle and medical history?",
-              en: "{{In addition to questions about their lifestyle and medical history, people were also queried about pet ownership.}}",
+              en: "What were the people queried about in addition to questions about their lifestyle and medical history?",
+              en2: "{{In addition to questions about their lifestyle and medical history, people were also queried about pet ownership.}}",
             },
             {
-              ru: "How many people were studied?",
-              en: "{{Eight thousand people were studied.}}",
+              en: "How many people were studied?",
+              en2: "{{Eight thousand people were studied.}}",
             },
             {
-              ru: "What were pet owners less prone to?",
-              en: "{{Pet owners were less prone to heart diseases.}}",
+              en: "What were pet owners less prone to?",
+              en2: "{{Pet owners were less prone to heart diseases.}}",
             },
           ]}
         />

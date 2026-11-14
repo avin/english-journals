@@ -353,40 +353,40 @@ export function AdvancedLesson27Part2() {
           вопросы:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What has happened to George?",
-              ru: "{{He's vanished into thin air.}}",
+              en2: "{{He's vanished into thin air.}}",
             },
-            { en: "Is John broke?", ru: "{{Yes, he is.}}" },
+            { en: "Is John broke?", en2: "{{Yes, he is.}}" },
             {
               en: "What type of man is George?",
-              ru: "{{He's a happy-go-lucky type.}}",
+              en2: "{{He's a happy-go-lucky type.}}",
             },
             {
               en: "Where has he gone with his girlfriend?",
-              ru: "{{They've gone to South America to study the customs of local tribes.}}",
+              en2: "{{They've gone to South America to study the customs of local tribes.}}",
             },
             {
               en: "What happened when he was fifteen?",
-              ru: "{{When he was fifteen, he dropped out of school and became a labourer.}}",
+              en2: "{{When he was fifteen, he dropped out of school and became a labourer.}}",
             },
             {
               en: "What did he claim?",
-              ru: "{{He claimed he had a practical mind and didn't need to sit long hours in libraries.}}",
+              en2: "{{He claimed he had a practical mind and didn't need to sit long hours in libraries.}}",
             },
             {
               en: "Was his girlfriend an industrious college student?",
-              ru: "{{No, she wasn't.}}",
+              en2: "{{No, she wasn't.}}",
             },
             {
               en: "What does George's girlfriend keep telling him?",
-              ru: "{{She keeps telling him what a cute guy he is.}}",
+              en2: "{{She keeps telling him what a cute guy he is.}}",
             },
             {
               en: "What does he say about her?",
-              ru: "{{He says he's never met a more charming girl.}}",
+              en2: "{{He says he's never met a more charming girl.}}",
             },
           ]}
         />

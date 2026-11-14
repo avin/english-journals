@@ -375,31 +375,31 @@ export function AdvancedLesson25Part2() {
       <Group>
         <p>Сможете ли Вы ответить на вопросы? Попробуйте:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What does in-flight inactivity lead to?",
-              ru: "{{In-flight inactivity leads to fluid retention.}}",
+              en2: "{{In-flight inactivity leads to fluid retention.}}",
             },
             {
               en: "What happens as a result of fluid retention?",
-              ru: "{{As a result of fluid retention feet swell.}}",
+              en2: "{{As a result of fluid retention feet swell.}}",
             },
             {
               en: "What are travellers advised to do at stopovers?",
-              ru: "{{At stopovers they are advised to disembark and to walk around the terminal.}}",
+              en2: "{{At stopovers they are advised to disembark and to walk around the terminal.}}",
             },
             {
               en: "Why are they advised to exercise often even in flight?",
-              ru: "{{Even in flight they are advised to exercise often in order to stimulate circulation.}}",
+              en2: "{{Even in flight they are advised to exercise often in order to stimulate circulation.}}",
             },
             {
               en: "What are they supposed to do to avoid dehydration in the dry air of the cabin?",
-              ru: "{{To avoid dehydration in the dry air of the cabin, they are supposed to drink water or juice and use a moisturizer on exposed skin and a balm on their lips.}}",
+              en2: "{{To avoid dehydration in the dry air of the cabin, they are supposed to drink water or juice and use a moisturizer on exposed skin and a balm on their lips.}}",
             },
             {
               en: "What should they do to reduce dry-eye irritation?",
-              ru: "{{They should remove contact lenses to reduce dry-eye irritation.}}",
+              en2: "{{They should remove contact lenses to reduce dry-eye irritation.}}",
             },
           ]}
         />

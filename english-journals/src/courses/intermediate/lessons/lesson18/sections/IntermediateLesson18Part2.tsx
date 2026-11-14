@@ -83,75 +83,75 @@ export function IntermediateLesson18Part2() {
           приводим одно предложение в действительном залоге:
         </p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "They will address the letter to their uncle.",
-              en: "{{The letter will be addressed to their uncle.}}",
+              en: "They will address the letter to their uncle.",
+              en2: "{{The letter will be addressed to their uncle.}}",
             },
             {
-              ru: "I have entrusted the furniture to a friend.",
-              en: "{{The furniture has been entrusted to a friend.}}",
+              en: "I have entrusted the furniture to a friend.",
+              en2: "{{The furniture has been entrusted to a friend.}}",
             },
             {
-              ru: "Did they report it to the police?",
-              en: "{{Was it reported to the police?}}",
+              en: "Did they report it to the police?",
+              en2: "{{Was it reported to the police?}}",
             },
             {
-              ru: "They look upon it as good poetry.",
-              en: "{{It is looked upon as good poetry.}}",
+              en: "They look upon it as good poetry.",
+              en2: "{{It is looked upon as good poetry.}}",
             },
-            { ru: "Whom have you sent for?", en: "{{Who has been sent for?}}" },
-            { ru: "What did you talk about?", en: "{{What was it talked about?}}" },
+            { en: "Whom have you sent for?", en2: "{{Who has been sent for?}}" },
+            { en: "What did you talk about?", en2: "{{What was it talked about?}}" },
             {
-              ru: "We soon lost sight of our friends.",
-              en: "{{Our friends were soon lost sight of.}}",
-            },
-            {
-              ru: "Have they taken any notice of your words?",
-              en: "{{Has any notice been taken of your words?}}",
-            },
-            { ru: "We shall set fire to it.", en: "{{It will be set fire to.}}" },
-            {
-              ru: "I shall take good care of it.",
-              en: "{{It will be taken good care of.}}",
+              en: "We soon lost sight of our friends.",
+              en2: "{{Our friends were soon lost sight of.}}",
             },
             {
-              ru: "Nobody will lay claim to it.",
-              en: "{{It will not be laid claim to (by anybody).}}",
+              en: "Have they taken any notice of your words?",
+              en2: "{{Has any notice been taken of your words?}}",
+            },
+            { en: "We shall set fire to it.", en2: "{{It will be set fire to.}}" },
+            {
+              en: "I shall take good care of it.",
+              en2: "{{It will be taken good care of.}}",
             },
             {
-              ru: "They will propose it to you.",
-              en: "{{It will be proposed to you.}}",
+              en: "Nobody will lay claim to it.",
+              en2: "{{It will not be laid claim to (by anybody).}}",
             },
             {
-              ru: "Can they explain the poem to us?",
-              en: "{{Can the poem be explained to us?}}",
-            },
-            { ru: "They read it to all of us.", en: "{{It was read to all of us.}}" },
-            {
-              ru: "What shall we say to the others?",
-              en: "{{What will be said to the others?}}",
+              en: "They will propose it to you.",
+              en2: "{{It will be proposed to you.}}",
             },
             {
-              ru: "Who communicated this to you?",
-              en: "{{By whom was this communicated to you?}}",
+              en: "Can they explain the poem to us?",
+              en2: "{{Can the poem be explained to us?}}",
+            },
+            { en: "They read it to all of us.", en2: "{{It was read to all of us.}}" },
+            {
+              en: "What shall we say to the others?",
+              en2: "{{What will be said to the others?}}",
             },
             {
-              ru: "They will introduce you to her.",
-              en: "{{You will be introduced to her.}}",
+              en: "Who communicated this to you?",
+              en2: "{{By whom was this communicated to you?}}",
             },
             {
-              ru: "We have looked for it in vain.",
-              en: "{{It has been looked for in vain.}}",
+              en: "They will introduce you to her.",
+              en2: "{{You will be introduced to her.}}",
             },
             {
-              ru: "They arrived at an agreement.",
-              en: "{{An agreement was arrived at.}}",
+              en: "We have looked for it in vain.",
+              en2: "{{It has been looked for in vain.}}",
             },
             {
-              ru: "We made great fun of his hair.",
-              en: "{{His hair was made great fun of.}}",
+              en: "They arrived at an agreement.",
+              en2: "{{An agreement was arrived at.}}",
+            },
+            {
+              en: "We made great fun of his hair.",
+              en2: "{{His hair was made great fun of.}}",
             },
           ]}
         />

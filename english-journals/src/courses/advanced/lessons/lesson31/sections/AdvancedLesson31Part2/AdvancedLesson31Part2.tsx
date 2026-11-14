@@ -381,32 +381,32 @@ export function AdvancedLesson31Part2() {
           язык:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "When was Robert made redundant?",
-              ru: "{{He was made redundant about six months ago.}}",
+              en2: "{{He was made redundant about six months ago.}}",
             },
             {
               en: "Why was Robert made redundant?",
-              ru: "{{Because the company he was working for decided to slim down the company’s personnel.}}",
+              en2: "{{Because the company he was working for decided to slim down the company’s personnel.}}",
             },
             {
               en: "Why has he been turned down every time he applied for a job?",
-              ru: "{{Because most of the employers he has talked to claimed they weren’t seeking top specialists. They didn’t know how to live up to his financial expectations.}}",
+              en2: "{{Because most of the employers he has talked to claimed they weren’t seeking top specialists. They didn’t know how to live up to his financial expectations.}}",
             },
-            { en: "Did Robert go for an interview yesterday?", ru: "{{Yes, he did.}}" },
+            { en: "Did Robert go for an interview yesterday?", en2: "{{Yes, he did.}}" },
             {
               en: "What questions did they ask him?",
-              ru: "{{They asked him many searching questions about his background.}}",
+              en2: "{{They asked him many searching questions about his background.}}",
             },
             {
               en: "Who is the company seeking?",
-              ru: "{{They are seeking trustworthy and responsible employees to send to their offices dotted about the country.}}",
+              en2: "{{They are seeking trustworthy and responsible employees to send to their offices dotted about the country.}}",
             },
             {
               en: "Why was the position they were talking about interesting?",
-              ru: "{{The position was interesting because of the high salary.}}",
+              en2: "{{The position was interesting because of the high salary.}}",
             },
           ]}
         />
@@ -498,64 +498,64 @@ export function AdvancedLesson31Part2() {
 
         <p>В первом упражнении переделайте прямую речь в косвенную:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "“What time is it?”", ru: "He asked me {{what time it was.}}" },
+            { en: "“What time is it?”", en2: "He asked me {{what time it was.}}" },
             {
               en: "“Was he ill yesterday?”",
-              ru: "They wanted to know if {{he had been ill the day before.}}",
+              en2: "They wanted to know if {{he had been ill the day before.}}",
             },
             {
               en: "“Have you ever travelled by air?”",
-              ru: "We wondered whether {{you had ever travelled by air.}}",
+              en2: "We wondered whether {{you had ever travelled by air.}}",
             },
             {
               en: "“Whose play did we watch last night?”",
-              ru: "He wanted to find out whose play {{we had watched the previous night.}}",
+              en2: "He wanted to find out whose play {{we had watched the previous night.}}",
             },
             {
               en: "“All the tickets are sold out.”",
-              ru: "We were told that {{all the tickets were sold out.}}",
+              en2: "We were told that {{all the tickets were sold out.}}",
             },
             {
               en: "“I have changed my mind.”",
-              ru: "He answered that {{he had changed his mind.}}",
+              en2: "He answered that {{he had changed his mind.}}",
             },
             {
               en: "“Will he come soon?”",
-              ru: "We were asked whether {{he would come soon.}}",
+              en2: "We were asked whether {{he would come soon.}}",
             },
             {
               en: "“I will win the match if I try hard.”",
-              ru: "He announced {{he would win the match if he tried hard.}}",
+              en2: "He announced {{he would win the match if he tried hard.}}",
             },
             {
               en: "“The lecture is cancelled today.”",
-              ru: "They informed us {{that the lecture was cancelled that day.}}",
+              en2: "They informed us {{that the lecture was cancelled that day.}}",
             },
             {
               en: "“I understand you perfectly.”",
-              ru: "He said {{he understood me perfectly.}}",
+              en2: "He said {{he understood me perfectly.}}",
             },
             {
               en: "“I have known him for many years.”",
-              ru: "She admitted {{she had known him for many years.}}",
+              en2: "She admitted {{she had known him for many years.}}",
             },
             {
               en: "“I would quit smoking if I knew how.”",
-              ru: "He said {{he would quit smoking if he knew how.}}",
+              en2: "He said {{he would quit smoking if he knew how.}}",
             },
             {
               en: "“What was the weather like a few days ago?”",
-              ru: "We asked {{what the weather had been like a few days before.}}",
+              en2: "We asked {{what the weather had been like a few days before.}}",
             },
             {
               en: "“There must be a dog inside the building because I hear barking.”",
-              ru: "He said {{there must be a dog inside the building because he heard barking.}}",
+              en2: "He said {{there must be a dog inside the building because he heard barking.}}",
             },
             {
               en: "“You needn’t say how you feel.”",
-              ru: "She said {{I needn’t say how I felt.}}",
+              en2: "She said {{I needn’t say how I felt.}}",
             },
           ]}
         />

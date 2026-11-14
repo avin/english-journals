@@ -444,31 +444,31 @@ export function AdvancedLesson22Part1() {
       <Group>
         <p>Вы уже сможете ответить на вопросы? Попробуйте:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What is the review of the writer's novel like?",
-              ru: "{{The review is favourable and the novel has received considerable critical acclaim.}}",
+              en2: "{{The review is favourable and the novel has received considerable critical acclaim.}}",
             },
             {
               en: "What does Tom think about the writer?",
-              ru: "{{He doesn't think he likes the writer because his books are too allusive and inaccessible to the average reader.}}",
+              en2: "{{He doesn't think he likes the writer because his books are too allusive and inaccessible to the average reader.}}",
             },
             {
               en: "What is the novelist renowned for?",
-              ru: "{{He is renowned for his enormous contribution to the development of literature in the world.}}",
+              en2: "{{He is renowned for his enormous contribution to the development of literature in the world.}}",
             },
             {
               en: "What does Tom think about most of his readers?",
-              ru: "{{He thinks that most of his readers can't fathom his novels.}}",
+              en2: "{{He thinks that most of his readers can't fathom his novels.}}",
             },
             {
               en: "What does Jane reply?",
-              ru: "{{She replies that discerning readers have been praising him for years.}}",
+              en2: "{{She replies that discerning readers have been praising him for years.}}",
             },
             {
               en: "What does the new novel capture in Jane's opinion?",
-              ru: "{{It captures that sense of existential anxiety which characterizes the contemporary world.}}",
+              en2: "{{It captures that sense of existential anxiety which characterizes the contemporary world.}}",
             },
           ]}
         />

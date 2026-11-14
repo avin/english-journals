@@ -32,14 +32,14 @@ export function TranslationPracticeProvider({ children }: Props) {
   );
 }
 
-export function useRegisterPracticePairs(pairs: PracticePair[], vocabulary: boolean) {
+export function useRegisterPracticePairs(pairs: PracticePair[] | null) {
   const register = useContext(RegistrationContext);
   const id = useId();
   useEffect(() => {
-    if (!vocabulary) {
+    if (pairs) {
       return register?.(id, pairs);
     }
-  }, [register, id, pairs, vocabulary]);
+  }, [register, id, pairs]);
 }
 
 export function usePracticePairs() {

@@ -432,45 +432,45 @@ export function AdvancedLesson17Part1() {
       <Group>
         <p>После повторного прочтения диалога ответьте на вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "When did Jane see the soccer match?",
-              en: "{{She saw the soccer match yesterday.}}",
+              en: "When did Jane see the soccer match?",
+              en2: "{{She saw the soccer match yesterday.}}",
             },
             {
-              ru: "What had her husband procured?",
-              en: "{{Her husband procured two tickets.}}",
+              en: "What had her husband procured?",
+              en2: "{{Her husband procured two tickets.}}",
             },
             {
-              ru: "What did she see at first?",
-              en: "{{At first, she saw thousands of people flocking to the stadium.}}",
+              en: "What did she see at first?",
+              en2: "{{At first, she saw thousands of people flocking to the stadium.}}",
             },
             {
-              ru: "What did she have to do to get into the stadium?",
-              en: "{{She had to push her way through the crowd.}}",
+              en: "What did she have to do to get into the stadium?",
+              en2: "{{She had to push her way through the crowd.}}",
             },
             {
-              ru: "How did the first half end?",
-              en: "{{The first half ended in a draw.}}",
+              en: "How did the first half end?",
+              en2: "{{The first half ended in a draw.}}",
             },
             {
-              ru: "What did the referee award for the opposing team?",
-              en: "{{The referee awarded a penalty kick.}}",
+              en: "What did the referee award for the opposing team?",
+              en2: "{{The referee awarded a penalty kick.}}",
             },
-            { ru: "Did the opposing team score a goal?", en: "{{Yes, they did.}}" },
+            { en: "Did the opposing team score a goal?", en2: "{{Yes, they did.}}" },
             {
-              ru: "How did the spectators react?",
-              en: "{{Many of them surged forward, the barriers collapsed and many people were trampled.}}",
+              en: "How did the spectators react?",
+              en2: "{{Many of them surged forward, the barriers collapsed and many people were trampled.}}",
             },
             {
-              ru: "What happened then?",
-              en: "{{Several ambulances and police vehicles arrived and some troublemakers were detained.}}",
+              en: "What happened then?",
+              en2: "{{Several ambulances and police vehicles arrived and some troublemakers were detained.}}",
             },
-            { ru: "Was Jane injured?", en: "{{No, she wasn't.}}" },
+            { en: "Was Jane injured?", en2: "{{No, she wasn't.}}" },
             {
-              ru: "What did she promise herself yesterday?",
-              en: "{{Yesterday she promised herself she'd never go to another soccer match again.}}",
+              en: "What did she promise herself yesterday?",
+              en2: "{{Yesterday she promised herself she'd never go to another soccer match again.}}",
             },
           ]}
         />

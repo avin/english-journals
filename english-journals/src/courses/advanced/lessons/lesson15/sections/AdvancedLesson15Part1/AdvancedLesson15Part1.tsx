@@ -396,43 +396,43 @@ export function AdvancedLesson15Part1() {
       <Group>
         <p>Еще раз прочтите текст, чтобы правильно ответить на вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What's wrong with Mary Brown?",
-              en: "{{She has a runny nose and feels shivery.}}",
+              en: "What's wrong with Mary Brown?",
+              en2: "{{She has a runny nose and feels shivery.}}",
             },
             {
-              ru: "How long has this been going on for?",
-              en: "{{It has been going on for about two days.}}",
+              en: "How long has this been going on for?",
+              en2: "{{It has been going on for about two days.}}",
             },
             {
-              ru: "How did she feel two days ago?",
-              en: "{{She had a sore throat and her chest hurt.}}",
+              en: "How did she feel two days ago?",
+              en2: "{{She had a sore throat and her chest hurt.}}",
             },
             {
-              ru: "What does it seem to her now?",
-              en: "{{It now seems to her that she must have picked up a virus infection.}}",
+              en: "What does it seem to her now?",
+              en2: "{{It now seems to her that she must have picked up a virus infection.}}",
             },
             {
-              ru: "Is there anything to worry about?",
-              en: "{{There is nothing to worry about.}}",
+              en: "Is there anything to worry about?",
+              en2: "{{There is nothing to worry about.}}",
             },
             {
-              ru: "What does Mary's husband keep saying?",
-              en: "{{Mary's husband keeps saying that she is run down.}}",
+              en: "What does Mary's husband keep saying?",
+              en2: "{{Mary's husband keeps saying that she is run down.}}",
             },
             {
-              ru: "What does Doctor Johnson suggest Mary should do?",
-              en: "{{He suggests she should stay away from work till the end of next week.}}",
+              en: "What does Doctor Johnson suggest Mary should do?",
+              en2: "{{He suggests she should stay away from work till the end of next week.}}",
             },
             {
-              ru: "What will he prescribe her?",
-              en: "{{He'll prescribe her some medicine for her cold.}}",
+              en: "What will he prescribe her?",
+              en2: "{{He'll prescribe her some medicine for her cold.}}",
             },
             {
-              ru: "What shouldn't Mary forget to do next Friday?",
-              en: "{{She shouldn't forget to go and see Doctor Johnson in order to have another checkup.}}",
+              en: "What shouldn't Mary forget to do next Friday?",
+              en2: "{{She shouldn't forget to go and see Doctor Johnson in order to have another checkup.}}",
             },
           ]}
         />

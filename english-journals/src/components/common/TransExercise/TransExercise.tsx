@@ -11,20 +11,28 @@ export interface TransExerciseItem {
   ru: string;
 }
 
-interface Props {
-  items: TransExerciseItem[];
-  direction: "en-ru" | "ru-en";
-  vocabulary?: boolean;
-}
+type Props =
+  | {
+      items: TransExerciseItem[];
+      direction: "en-ru" | "ru-en";
+      vocabulary?: boolean;
+    }
+  | {
+      items: { en: string; en2: string }[];
+      direction: "en-en2";
+      vocabulary?: never;
+    };
 
-export function TransExercise({ items, direction, vocabulary = false }: Props) {
-  useRegisterPracticePairs(items, vocabulary);
-  const pairs = items.map(({ en, ru }) => {
-    const english = vocabulary ? [fmt(en, { bold: true })] : text(en);
-    const russian = vocabulary ? [ru] : text(ru);
-    return direction === "en-ru"
-      ? { left: english, right: russian }
-      : { left: russian, right: english };
+export function TransExercise(props: Props) {
+  useRegisterPracticePairs(props.direction !== "en-en2" && !props.vocabulary ? props.items : null);
+  const { items, direction, vocabulary = false } = props;
+  const pairs = items.map((item) => {
+    const english = vocabulary ? [fmt(item.en, { bold: true })] : text(item.en);
+    const secondSource = "en2" in item ? item.en2 : item.ru;
+    const second = vocabulary ? [secondSource] : text(secondSource);
+    return direction === "ru-en"
+      ? { left: second, right: english }
+      : { left: english, right: second };
   });
   const [order, setOrder] = useState<number[] | null>(null);
   const [swapped, setSwapped] = useState(false);

@@ -404,23 +404,23 @@ export function AdvancedLesson14Part1() {
       <Group>
         <p>Прочтите текст ещё раз, чтобы правильно ответить на вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What kind of combination is the ideogram for a man in China who has attained wisdom and serenity?",
-              en: '{{In China the ideogram for a man who has attained wisdom and serenity is a combination of the word for "man" and "mountain".}}',
+              en: "What kind of combination is the ideogram for a man in China who has attained wisdom and serenity?",
+              en2: '{{In China the ideogram for a man who has attained wisdom and serenity is a combination of the word for "man" and "mountain".}}',
             },
             {
-              ru: "What is inner tranquility and the knowledge of self linked to?",
-              en: "{{Inner tranquility and the knowledge of self is linked to the concept of a mountain.}}",
+              en: "What is inner tranquility and the knowledge of self linked to?",
+              en2: "{{Inner tranquility and the knowledge of self is linked to the concept of a mountain.}}",
             },
             {
-              ru: "What does ascending a mountain mean?",
-              en: "{{Ascending a mountain is not only a physical feat; it is, above all, a spiritual attainment as man spiritually unites with nature.}}",
+              en: "What does ascending a mountain mean?",
+              en2: "{{Ascending a mountain is not only a physical feat; it is, above all, a spiritual attainment as man spiritually unites with nature.}}",
             },
             {
-              ru: "What must humans learn?",
-              en: '{{Humans must learn that they should not "conquer" all things around them. They must learn to be with all things because they are a part of all things around them.}}',
+              en: "What must humans learn?",
+              en2: '{{Humans must learn that they should not "conquer" all things around them. They must learn to be with all things because they are a part of all things around them.}}',
             },
           ]}
         />

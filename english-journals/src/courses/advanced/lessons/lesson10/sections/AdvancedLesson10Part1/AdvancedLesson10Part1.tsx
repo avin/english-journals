@@ -373,40 +373,40 @@ export function AdvancedLesson10Part1() {
 
         <p>Ответьте на вопросы, относящиеся к содержанию диалога:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "Why did Tom oversleep last Friday?",
-              en: "{{Tom overslept last Friday because his alarm clock hadn't gone off.}}",
+              en: "Why did Tom oversleep last Friday?",
+              en2: "{{Tom overslept last Friday because his alarm clock hadn't gone off.}}",
             },
             {
-              ru: "Who did he have an argument with?",
-              en: "{{He had an argument with the secretary.}}",
+              en: "Who did he have an argument with?",
+              en2: "{{He had an argument with the secretary.}}",
             },
             {
-              ru: "What happened at the junction of Church Road and Park Street?",
-              en: "{{Tom rammed into the back of a car waiting at the junction of Church Road and Park Street.}}",
+              en: "What happened at the junction of Church Road and Park Street?",
+              en2: "{{Tom rammed into the back of a car waiting at the junction of Church Road and Park Street.}}",
             },
             {
-              ru: "Were Tom and the other driver wounded?",
-              en: "{{No, they weren't.}}",
+              en: "Were Tom and the other driver wounded?",
+              en2: "{{No, they weren't.}}",
             },
             {
-              ru: "What happened at the next crossroads?",
-              en: "{{At the next crossroads Tom nearly crashed head-on into a van.}}",
+              en: "What happened at the next crossroads?",
+              en2: "{{At the next crossroads Tom nearly crashed head-on into a van.}}",
             },
             {
-              ru: "Did he swerve?",
-              en: "{{Yes, he did. He swerved and came to rest on the petrol station forecourt.}}",
+              en: "Did he swerve?",
+              en2: "{{Yes, he did. He swerved and came to rest on the petrol station forecourt.}}",
             },
             {
-              ru: "Why was Tom taken to hospital?",
-              en: "{{Tom was taken to hospital because he lost consciousness.}}",
+              en: "Why was Tom taken to hospital?",
+              en2: "{{Tom was taken to hospital because he lost consciousness.}}",
             },
-            { ru: "Did he regain consciousness?", en: "{{Yes, he did.}}" },
+            { en: "Did he regain consciousness?", en2: "{{Yes, he did.}}" },
             {
-              ru: "What was he fined for?",
-              en: "{{He was fined for reckless driving.}}",
+              en: "What was he fined for?",
+              en2: "{{He was fined for reckless driving.}}",
             },
           ]}
         />

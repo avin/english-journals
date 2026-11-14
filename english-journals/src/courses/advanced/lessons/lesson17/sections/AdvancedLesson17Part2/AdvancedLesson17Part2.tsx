@@ -462,40 +462,40 @@ export function AdvancedLesson17Part2() {
       <Group>
         <p>После повторного прочтения диалога дайте ответы на следующие вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What does Robert need desperately?",
-              en: "{{He desperately needs accomodation.}}",
+              en: "What does Robert need desperately?",
+              en2: "{{He desperately needs accomodation.}}",
             },
             {
-              ru: "What has Jane heard about?",
-              en: "{{She has heard about two vacant rooms in a luxury flat on the outskirts of London.}}",
+              en: "What has Jane heard about?",
+              en2: "{{She has heard about two vacant rooms in a luxury flat on the outskirts of London.}}",
             },
             {
-              ru: "What does the flat overlook?",
-              en: "{{It overlooks a pond and a park.}}",
+              en: "What does the flat overlook?",
+              en2: "{{It overlooks a pond and a park.}}",
             },
             {
-              ru: "How far is the flat from the station?",
-              en: "{{It's in the vicinity of the station.}}",
+              en: "How far is the flat from the station?",
+              en2: "{{It's in the vicinity of the station.}}",
             },
             {
-              ru: "What kind of person is the landlord?",
-              en: "{{The landlord's a very nice bloke.}}",
+              en: "What kind of person is the landlord?",
+              en2: "{{The landlord's a very nice bloke.}}",
             },
             {
-              ru: "Does the landlord mind foreign students?",
-              en: "{{The landlord doesn't mind them as long as they don't make any trouble.}}",
+              en: "Does the landlord mind foreign students?",
+              en2: "{{The landlord doesn't mind them as long as they don't make any trouble.}}",
             },
             {
-              ru: "What is the rent expected to be?",
-              en: "{{The rent shouldn't exceed £80 pounds per week including laundry.}}",
+              en: "What is the rent expected to be?",
+              en2: "{{The rent shouldn't exceed £80 pounds per week including laundry.}}",
             },
-            { ru: "Where's the garage?", en: "{{It's in the basement.}}" },
+            { en: "Where's the garage?", en2: "{{It's in the basement.}}" },
             {
-              ru: "What does Jane suggest Robert do?",
-              en: "{{She suggests Robert phone the landlord to find out more about that flat.}}",
+              en: "What does Jane suggest Robert do?",
+              en2: "{{She suggests Robert phone the landlord to find out more about that flat.}}",
             },
           ]}
         />

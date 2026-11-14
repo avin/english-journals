@@ -401,23 +401,23 @@ export function AdvancedLesson13Part1() {
       <Group>
         <p>Прочтите текст ещё раз, чтобы безошибочно ответить на вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What threatens our future?",
-              en: "{{The danger of irreversible destruction due to human activity threatens our future.}}",
+              en: "What threatens our future?",
+              en2: "{{The danger of irreversible destruction due to human activity threatens our future.}}",
             },
             {
-              ru: "What is in peril aside from the seas?",
-              en: "{{The mountains are in peril aside from the seas.}}",
+              en: "What is in peril aside from the seas?",
+              en2: "{{The mountains are in peril aside from the seas.}}",
             },
             {
-              ru: "What personal memories do many old people have?",
-              en: "{{Many old people have personal memories of the harm done in their countries by unchecked and heedless deforestation.}}",
+              en: "What personal memories do many old people have?",
+              en2: "{{Many old people have personal memories of the harm done in their countries by unchecked and heedless deforestation.}}",
             },
             {
-              ru: "What did mankind become alarmed by a few years ago?",
-              en: "{{A few years ago mankind became alarmed by the interlinked problems of deforestation and soil erosion.}}",
+              en: "What did mankind become alarmed by a few years ago?",
+              en2: "{{A few years ago mankind became alarmed by the interlinked problems of deforestation and soil erosion.}}",
             },
           ]}
         />

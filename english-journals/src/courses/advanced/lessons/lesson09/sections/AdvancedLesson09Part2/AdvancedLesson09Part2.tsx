@@ -394,30 +394,30 @@ export function AdvancedLesson09Part2() {
 
         <p>Ответьте на вопросы, касающиеся содержания диалога:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "Who was Ann awakened by?",
-              en: "{{Ann was awakened by an unknown man approaching her bed.}}",
+              en: "Who was Ann awakened by?",
+              en2: "{{Ann was awakened by an unknown man approaching her bed.}}",
             },
             {
-              ru: "What did the man look like?",
-              en: "{{The man was partially dressed. He only had trousers on.}}",
+              en: "What did the man look like?",
+              en2: "{{The man was partially dressed. He only had trousers on.}}",
             },
             {
-              ru: "What did Ann do when she saw him?",
-              en: "{{Ann grabbed her pistol from her nightstand.}}",
+              en: "What did Ann do when she saw him?",
+              en2: "{{Ann grabbed her pistol from her nightstand.}}",
             },
-            { ru: "Did she force him out of her home?", en: "{{Yes, she did.}}" },
-            { ru: "Did the assailant return?", en: "{{Yes, he did.}}" },
+            { en: "Did she force him out of her home?", en2: "{{Yes, she did.}}" },
+            { en: "Did the assailant return?", en2: "{{Yes, he did.}}" },
             {
-              ru: "What did he ask Ann?",
-              en: "{{He asked her to tell him the time.}}",
+              en: "What did he ask Ann?",
+              en2: "{{He asked her to tell him the time.}}",
             },
-            { ru: "Did he want to take Ann's jewels?", en: "{{No, he didn't.}}" },
+            { en: "Did he want to take Ann's jewels?", en2: "{{No, he didn't.}}" },
             {
-              ru: "What did Tom hear about that man?",
-              en: "{{Tom heard that a mystery man burgled houses or flats and asked people for favours.}}",
+              en: "What did Tom hear about that man?",
+              en2: "{{Tom heard that a mystery man burgled houses or flats and asked people for favours.}}",
             },
           ]}
         />

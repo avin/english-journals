@@ -431,39 +431,39 @@ export function AdvancedLesson21Part2() {
       <Group>
         <p>Прочтите диалог еще раз и попробуйте правильно ответить на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What did Jim decide to see?",
-              ru: "{{He decided to see some paintings on canvas.}}",
+              en2: "{{He decided to see some paintings on canvas.}}",
             },
             {
               en: "What was he told?",
-              ru: "{{He was told they'd only be displayed for a few days.}}",
+              en2: "{{He was told they'd only be displayed for a few days.}}",
             },
             {
               en: "Why was Jim happy?",
-              ru: "{{He was happy because the exhibition was very interesting.}}",
+              en2: "{{He was happy because the exhibition was very interesting.}}",
             },
             {
               en: "What did loudspeakers announce?",
-              ru: "{{Loudspeakers announced that a fire had broken out and that all the visitors were requested to leave the building immediately.}}",
+              en2: "{{Loudspeakers announced that a fire had broken out and that all the visitors were requested to leave the building immediately.}}",
             },
             {
               en: "Why didn't he leave the museum?",
-              ru: "{{Because panic-stricken people were pushing each other and he couldn't move in any direction.}}",
+              en2: "{{Because panic-stricken people were pushing each other and he couldn't move in any direction.}}",
             },
             {
               en: "What did he realize then?",
-              ru: "{{He realized that he was surrounded by flames.}}",
+              en2: "{{He realized that he was surrounded by flames.}}",
             },
             {
               en: "What appeared in the smoke?",
-              ru: "{{The silhouettes of two firemen appeared in the smoke.}}",
+              en2: "{{The silhouettes of two firemen appeared in the smoke.}}",
             },
             {
               en: "What happened in other parts of the museum?",
-              ru: "{{In other parts of the museum the fire raged for over two hours and a couple of magnificent pictures were totally destroyed by the blaze.}}",
+              en2: "{{In other parts of the museum the fire raged for over two hours and a couple of magnificent pictures were totally destroyed by the blaze.}}",
             },
           ]}
         />
@@ -543,16 +543,16 @@ export function AdvancedLesson21Part2() {
           можем использовать следующие формы:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "A", ru: "B" },
-            { en: "It was I", ru: "It was me" },
-            { en: "It was you", ru: "It was you (не меняется)" },
-            { en: "It was he", ru: "It was him" },
-            { en: "It was she", ru: "It was her" },
-            { en: "It was we", ru: "It was us" },
-            { en: "It was you", ru: "It was you (не меняется)" },
-            { en: "It was they", ru: "It was them" },
+            { en: "A", en2: "B" },
+            { en: "It was I", en2: "It was me" },
+            { en: "It was you", en2: "It was you (не меняется)" },
+            { en: "It was he", en2: "It was him" },
+            { en: "It was she", en2: "It was her" },
+            { en: "It was we", en2: "It was us" },
+            { en: "It was you", en2: "It was you (не меняется)" },
+            { en: "It was they", en2: "It was them" },
           ]}
         />
         <p>

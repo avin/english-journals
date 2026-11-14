@@ -344,23 +344,23 @@ export function AdvancedLesson15Part2() {
       <Group>
         <p>Попробуйте ответить на вопросы, относящиеся к содержанию диалога:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What is Mary's institute about to do?",
-              en: "{{Her institute is about to embark on a new huge translation programme.}}",
+              en: "What is Mary's institute about to do?",
+              en2: "{{Her institute is about to embark on a new huge translation programme.}}",
             },
             {
-              ru: "How long has she been off work?",
-              en: "{{She's been off work for two days or so.}}",
+              en: "How long has she been off work?",
+              en2: "{{She's been off work for two days or so.}}",
             },
             {
-              ru: "What has happened to Mary?",
-              en: "{{She has been overworking recently.}}",
+              en: "What has happened to Mary?",
+              en2: "{{She has been overworking recently.}}",
             },
             {
-              ru: "What does John promise to do?",
-              en: "{{John promises to tell his wife that Rebecca asked about her.}}",
+              en: "What does John promise to do?",
+              en2: "{{John promises to tell his wife that Rebecca asked about her.}}",
             },
           ]}
         />

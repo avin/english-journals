@@ -56,13 +56,13 @@ export function BeginnerLesson22Appendix() {
           имя существительное, и является:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "а) подлежащим:", ru: "**Walking** in the woods is nice." },
-            { en: "б) прямым дополнением:", ru: "I like **reading**." },
+            { en: "а) подлежащим:", en2: "**Walking** in the woods is nice." },
+            { en: "б) прямым дополнением:", en2: "I like **reading**." },
             {
               en: "с) именной частью составного сказуемого:",
-              ru: "Reading is **knowing**.",
+              en2: "Reading is **knowing**.",
             },
           ]}
         />
@@ -73,14 +73,14 @@ export function BeginnerLesson22Appendix() {
           употребляться:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "а) с наречием:", ru: "He likes **driving** __fast__." },
+            { en: "а) с наречием:", en2: "He likes **driving** __fast__." },
             {
               en: "б) с обстоятельством:",
-              ru: "She likes **reading** __in the evening__.",
+              en2: "She likes **reading** __in the evening__.",
             },
-            { en: "с) с прямым дополнением:", ru: "**Spending** __money__ is easy." },
+            { en: "с) с прямым дополнением:", en2: "**Spending** __money__ is easy." },
           ]}
         />
       </Group>

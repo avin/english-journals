@@ -7,17 +7,17 @@ export function AdvancedLesson31Appendix() {
       <Group>
         <p>31.1 Повторение некоторых аспектов страдательного залога:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "They gave him a computer.", ru: "He was given a computer." },
-            { en: "His parent promised him a bike.", ru: "He was promised a bike." },
+            { en: "They gave him a computer.", en2: "He was given a computer." },
+            { en: "His parent promised him a bike.", en2: "He was promised a bike." },
             {
               en: "It is expected he’ll pass the exam.",
-              ru: "He is expected to pass the exam.",
+              en2: "He is expected to pass the exam.",
             },
             {
               en: "It is believed he’ll remain in power.",
-              ru: "He is believed to remain in power.",
+              en2: "He is believed to remain in power.",
             },
           ]}
         />

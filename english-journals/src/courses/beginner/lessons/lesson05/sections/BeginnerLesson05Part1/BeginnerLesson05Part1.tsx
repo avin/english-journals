@@ -499,28 +499,28 @@ export function BeginnerLesson05Part1() {
         </p>
         <p>Теперь попробуйте сами:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "There’s a big town in this country.",
-              ru: "{{Is there a big town in this country?}}",
+              en2: "{{Is there a big town in this country?}}",
             },
-            { en: "You are all right.", ru: "{{Are you all right?}}" },
+            { en: "You are all right.", en2: "{{Are you all right?}}" },
             {
               en: "I give this pen to your son.",
-              ru: "{{Do I give this pen to your son?}}",
+              en2: "{{Do I give this pen to your son?}}",
             },
             {
               en: "She asks their father today.",
-              ru: "{{Does she ask their father today?}}",
+              en2: "{{Does she ask their father today?}}",
             },
             {
               en: "In half an hour she comes home.",
-              ru: "{{Does she come home in half an hour?}}",
+              en2: "{{Does she come home in half an hour?}}",
             },
             {
               en: "I understand that English book.",
-              ru: "{{Do I understand that English book?}}",
+              en2: "{{Do I understand that English book?}}",
             },
           ]}
         />

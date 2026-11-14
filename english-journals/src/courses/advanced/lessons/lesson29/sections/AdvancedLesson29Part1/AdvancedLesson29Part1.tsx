@@ -400,44 +400,44 @@ export function AdvancedLesson29Part1() {
           Этот диалог был не слишком трудным, попробуйте ответить на вопросы, относящиеся к нему:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "Is it true that Tom's wife gave birth to a baby boy a fortnight ago?",
-              ru: "{{Yes, it is.}}",
+              en2: "{{Yes, it is.}}",
             },
             {
               en: "Why was Tom busy a month ago?",
-              ru: "{{Because he had to buy the crib, the pram and the bathtub.}}",
+              en2: "{{Because he had to buy the crib, the pram and the bathtub.}}",
             },
             {
               en: "How does Tom help Kate?",
-              ru: "{{He helps her wash and iron nappies and bibs.}}",
+              en2: "{{He helps her wash and iron nappies and bibs.}}",
             },
-            { en: "Why is Kate busy?", ru: "{{She is busy breast feeding.}}" },
+            { en: "Why is Kate busy?", en2: "{{She is busy breast feeding.}}" },
             {
               en: "What are the properties of breast milk?",
-              ru: "{{Breast milk is the most nutritious food for an infant and it provides immunity to many diseases.}}",
+              en2: "{{Breast milk is the most nutritious food for an infant and it provides immunity to many diseases.}}",
             },
             {
               en: "Where have Tom and Kate read a lot about that?",
-              ru: "{{They've read a lot about that in medical guides for would-be parents.}}",
+              en2: "{{They've read a lot about that in medical guides for would-be parents.}}",
             },
             {
               en: "Who was Kate given advice by in hospital?",
-              ru: "{{She was given advice by a midwife.}}",
+              en2: "{{She was given advice by a midwife.}}",
             },
             {
               en: "What does she give her son between his main meals?",
-              ru: "{{She gives him weak tea to drink.}}",
+              en2: "{{She gives him weak tea to drink.}}",
             },
             {
               en: "What must Tom and Kate remember?",
-              ru: "{{They must remember to sterilize all the bottles and teats.}}",
+              en2: "{{They must remember to sterilize all the bottles and teats.}}",
             },
             {
               en: "Will Robert and Betty come to see the baby?",
-              ru: "{{Yes, they will.}}",
+              en2: "{{Yes, they will.}}",
             },
           ]}
         />

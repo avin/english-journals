@@ -502,60 +502,60 @@ export function AdvancedLesson31Part1() {
       <Group>
         <p>Прочтите текст еще раз, чтобы безошибочно ответить на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "How long did it take Jack to build his empire?",
-              ru: "{{It took Jack nearly two decades to build his empire.}}",
+              en2: "{{It took Jack nearly two decades to build his empire.}}",
             },
             {
               en: "What are his restaurants famous for?",
-              ru: "{{His restaurants are famous for some of the most delicious dishes in the world.}}",
+              en2: "{{His restaurants are famous for some of the most delicious dishes in the world.}}",
             },
             {
               en: "What would the viewers like to find out?",
-              ru: "{{The viewers would like to find out about how his career began and what his road to wealth looked like.}}",
+              en2: "{{The viewers would like to find out about how his career began and what his road to wealth looked like.}}",
             },
             {
               en: "What kind of family was he born into?",
-              ru: "{{He was born into a very poor family.}}",
+              en2: "{{He was born into a very poor family.}}",
             },
             {
               en: "How many hours a day did his parents have to work?",
-              ru: "{{His parents had to work very hard from ten to twelve hours a day just to make ends meet.}}",
+              en2: "{{His parents had to work very hard from ten to twelve hours a day just to make ends meet.}}",
             },
             {
               en: "Did he like it?",
-              ru: "{{No, he didn’t. He could never come to terms the way they had to live.}}",
+              en2: "{{No, he didn’t. He could never come to terms the way they had to live.}}",
             },
             {
               en: "What impression couldn’t he resist?",
-              ru: "{{He couldn’t resist the overwhelming impression that he deserved a better life.}}",
+              en2: "{{He couldn’t resist the overwhelming impression that he deserved a better life.}}",
             },
             {
               en: "Where was his first restaurant?",
-              ru: "{{It was on the outskirts of Hollywood.}}",
+              en2: "{{It was on the outskirts of Hollywood.}}",
             },
             {
               en: "How many employees did he have?",
-              ru: "{{He had just one employee who was a close friend of his.}}",
+              en2: "{{He had just one employee who was a close friend of his.}}",
             },
             {
               en: "What did his friend agree to?",
-              ru: "{{He agreed to work without pay for one month.}}",
+              en2: "{{He agreed to work without pay for one month.}}",
             },
             {
               en: "Why couldn’t he afford to hire any more people?",
-              ru: "{{Because the income was small and the threat of bankruptcy was becoming more and more realistic.}}",
+              en2: "{{Because the income was small and the threat of bankruptcy was becoming more and more realistic.}}",
             },
-            { en: "How did he feel?", ru: "{{He felt lonely and helpless.}}" },
+            { en: "How did he feel?", en2: "{{He felt lonely and helpless.}}" },
             {
               en: "What did he decide to do as a last resort?",
-              ru: "{{He sold the restaurant and as a last resort he decided to borrow some more money to buy another restaurant which was better situated.}}",
+              en2: "{{He sold the restaurant and as a last resort he decided to borrow some more money to buy another restaurant which was better situated.}}",
             },
             {
               en: "What is his final advice to businessmen?",
-              ru: "{{His final advice is to keep trying to succeed and remember that life has its ups and downs.}}",
+              en2: "{{His final advice is to keep trying to succeed and remember that life has its ups and downs.}}",
             },
           ]}
         />
@@ -609,71 +609,71 @@ export function AdvancedLesson31Part1() {
           <strong>They gave her a book. — She was given a book.</strong>
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "They have promised Ann a new dress.",
-              ru: "{{Ann has been promised a new dress.}}",
+              en2: "{{Ann has been promised a new dress.}}",
             },
             {
               en: "They are showing the officer their passports.",
-              ru: "{{The officer is being shown their passports.}}",
+              en2: "{{The officer is being shown their passports.}}",
             },
             {
               en: "The government will grant the organization a large sum of money.",
-              ru: "{{The organization will be granted a large sum of money.}}",
+              en2: "{{The organization will be granted a large sum of money.}}",
             },
             {
               en: "Someone warned him against entering the building.",
-              ru: "{{He was warned against entering the building.}}",
+              en2: "{{He was warned against entering the building.}}",
             },
             {
               en: "Nobody has ever told him the truth.",
-              ru: "{{He has never been told the truth.}}",
+              en2: "{{He has never been told the truth.}}",
             },
             {
               en: "Someone must show them how to operate the machine.",
-              ru: "{{They must be shown how to operate the machine.}}",
+              en2: "{{They must be shown how to operate the machine.}}",
             },
             {
               en: "When will they offer you the job?",
-              ru: "{{When will you be offered the job?}}",
+              en2: "{{When will you be offered the job?}}",
             },
             {
               en: "They provided him with false information.",
-              ru: "{{He was provided with false information.}}",
+              en2: "{{He was provided with false information.}}",
             },
             {
               en: "The doctor advised him to quit smoking.",
-              ru: "{{He was advised to quit smoking.}}",
+              en2: "{{He was advised to quit smoking.}}",
             },
             {
               en: "What foreign languages did they teach you at school?",
-              ru: "{{What foreign languages were you taught at school?}}",
+              en2: "{{What foreign languages were you taught at school?}}",
             },
             {
               en: "The shop-assistant recommended him to buy more expensive boots.",
-              ru: "{{He was recommended to buy more expensive boots.}}",
+              en2: "{{He was recommended to buy more expensive boots.}}",
             },
             {
               en: "Someone told him that doctors had given his mother three months to live.",
-              ru: "{{He was told that his mother had been given three months to live.}}",
+              en2: "{{He was told that his mother had been given three months to live.}}",
             },
             {
               en: "They pay the workers a lot.",
-              ru: "{{The workers are paid a lot.}}",
+              en2: "{{The workers are paid a lot.}}",
             },
             {
               en: "They may misinform you about that if you turn to them.",
-              ru: "{{You may be misinformed if you turn to them.}}",
+              en2: "{{You may be misinformed if you turn to them.}}",
             },
             {
               en: "How did they reward the finder?",
-              ru: "{{How was the finder rewarded?}}",
+              en2: "{{How was the finder rewarded?}}",
             },
             {
               en: "We should give him some herbs to heal his wounds.",
-              ru: "{{He should be given some herbs to heal his wounds.}}",
+              en2: "{{He should be given some herbs to heal his wounds.}}",
             },
           ]}
         />
@@ -688,47 +688,47 @@ export function AdvancedLesson31Part1() {
           <strong>It is expected he’ll arrive soon. — He is expected to arrive soon.</strong>
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "They expected he would sign the document as quickly as possible.",
-              ru: "{{He was expected to sign the document as quickly as possible.}}",
+              en2: "{{He was expected to sign the document as quickly as possible.}}",
             },
             {
               en: "It was believed he had never met her before.",
-              ru: "{{He was believed not to have met her before.}}",
+              en2: "{{He was believed not to have met her before.}}",
             },
             {
               en: "They say she is a millionaire.",
-              ru: "{{She is said to be a millionaire.}}",
+              en2: "{{She is said to be a millionaire.}}",
             },
             {
               en: "It is reported they’re in prison again.",
-              ru: "{{They’re reported to be in prison again.}}",
+              en2: "{{They’re reported to be in prison again.}}",
             },
             {
               en: "It is proved that the committee didn’t reveal some facts intentionally.",
-              ru: "{{The committee is proved not to have revealed some facts intentionally.}}",
+              en2: "{{The committee is proved not to have revealed some facts intentionally.}}",
             },
             {
               en: "The experts say inflation is decreasing.",
-              ru: "{{Inflation is said to be decreasing.}}",
+              en2: "{{Inflation is said to be decreasing.}}",
             },
             {
               en: "It was supposed he wouldn’t enter the competition.",
-              ru: "{{He was supposed not to enter the competition.}}",
+              en2: "{{He was supposed not to enter the competition.}}",
             },
             {
               en: "It was alleged he had stolen the vase.",
-              ru: "{{He was alleged to have stolen the vase.}}",
+              en2: "{{He was alleged to have stolen the vase.}}",
             },
             {
               en: "It is said the medicine is no good.",
-              ru: "{{The medicine is said to be no good.}}",
+              en2: "{{The medicine is said to be no good.}}",
             },
             {
               en: "It was felt they were telling lies.",
-              ru: "{{They were felt to be telling lies.}}",
+              en2: "{{They were felt to be telling lies.}}",
             },
           ]}
         />
@@ -743,43 +743,43 @@ export function AdvancedLesson31Part1() {
           <strong>They will take care of him. — He will be taken care of.</strong>
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "They will have to see to the matter.",
-              ru: "{{The matter will have to be seen to.}}",
+              en2: "{{The matter will have to be seen to.}}",
             },
             {
               en: "They make fun of her at work.",
-              ru: "{{She is made fun of at work.}}",
+              en2: "{{She is made fun of at work.}}",
             },
             {
               en: "We look after the child well.",
-              ru: "{{The child is looked after well.}}",
+              en2: "{{The child is looked after well.}}",
             },
             {
               en: "They turned to him for assistance.",
-              ru: "{{He was turned to for assistance.}}",
+              en2: "{{He was turned to for assistance.}}",
             },
             {
               en: "They have talked about the book many times.",
-              ru: "{{The book has been talked about many times.}}",
+              en2: "{{The book has been talked about many times.}}",
             },
             {
               en: "We don’t know why we didn’t take the least notice of the problem.",
-              ru: "{{We don’t know why the problem wasn’t taken the least notice of.}}",
+              en2: "{{We don’t know why the problem wasn’t taken the least notice of.}}",
             },
             {
               en: "We will deal with the matter soon.",
-              ru: "{{The matter will be dealt with soon.}}",
+              en2: "{{The matter will be dealt with soon.}}",
             },
             {
               en: "They hinted at the problem at the beginning of the discussion.",
-              ru: "{{The problem was hinted at at the beginning of the discussion.}}",
+              en2: "{{The problem was hinted at at the beginning of the discussion.}}",
             },
             {
               en: "Everybody looks upon him as a remarkable poet.",
-              ru: "{{He is looked upon as a remarkable poet.}}",
+              en2: "{{He is looked upon as a remarkable poet.}}",
             },
           ]}
         />

@@ -373,43 +373,43 @@ export function AdvancedLesson19Part2() {
       <Group>
         <p>Ответьте на несколько вопросов, относящихся к содержанию диалога:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "What does Tom suggest buying?",
-              en: "{{Tom suggests buying a big house.}}",
+              en: "What does Tom suggest buying?",
+              en2: "{{Tom suggests buying a big house.}}",
             },
             {
-              ru: "What doesn't Jane fancy doing any longer?",
-              en: "{{Jane doesn't fancy living in their dreary flat any longer.}}",
+              en: "What doesn't Jane fancy doing any longer?",
+              en2: "{{Jane doesn't fancy living in their dreary flat any longer.}}",
             },
             {
-              ru: "What house would Tom like to move to?",
-              en: "{{Tom would like to move to a semi-detached house.}}",
+              en: "What house would Tom like to move to?",
+              en2: "{{Tom would like to move to a semi-detached house.}}",
             },
             {
-              ru: "What can't they even afford to buy?",
-              en: "{{They can't even afford to buy a cottage.}}",
+              en: "What can't they even afford to buy?",
+              en2: "{{They can't even afford to buy a cottage.}}",
             },
             {
-              ru: "What don't they need to do?",
-              en: "{{They don't need to pay up front.}}",
+              en: "What don't they need to do?",
+              en2: "{{They don't need to pay up front.}}",
             },
             {
-              ru: "What could they arrange from their bank?",
-              en: "{{They could arrange a mortgage from their bank.}}",
+              en: "What could they arrange from their bank?",
+              en2: "{{They could arrange a mortgage from their bank.}}",
             },
             {
-              ru: "What wouldn't Jane be able to stand?",
-              en: "{{Jane wouldn't be able to stand it if they couldn't pay it off and the bank foreclosed on them.}}",
+              en: "What wouldn't Jane be able to stand?",
+              en2: "{{Jane wouldn't be able to stand it if they couldn't pay it off and the bank foreclosed on them.}}",
             },
             {
-              ru: "What doesn't she want them to become?",
-              en: "{{She doesn't want them to become homeless.}}",
+              en: "What doesn't she want them to become?",
+              en2: "{{She doesn't want them to become homeless.}}",
             },
             {
-              ru: "How could they pay off the mortgage?",
-              en: "{{They could pay off the mortgage in instalments in five or ten years.}}",
+              en: "How could they pay off the mortgage?",
+              en2: "{{They could pay off the mortgage in instalments in five or ten years.}}",
             },
           ]}
         />

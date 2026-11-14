@@ -647,11 +647,11 @@ export function BeginnerLesson28Part1() {
           </em>
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "He is the man for **whom** I have looked everywhere.",
-              ru: "He is the man I have looked **for** everywhere.",
+              en2: "He is the man I have looked **for** everywhere.",
             },
           ]}
         />

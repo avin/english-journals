@@ -371,34 +371,34 @@ export function AdvancedLesson30Part1() {
       <Group>
         <p>Прочтите диалог еще раз и ответьте на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "When did Robert and Tom leave school?",
-              ru: "{{They left school thirty years ago.}}",
+              en2: "{{They left school thirty years ago.}}",
             },
             {
               en: "Does Tom still remember the strict teachers?",
-              ru: "{{Yes, he does.}}",
+              en2: "{{Yes, he does.}}",
             },
             {
               en: "Why was the literature teacher made redundant?",
-              ru: "{{Because he had an affair with the headmaster’s eldest daughter.}}",
+              en2: "{{Because he had an affair with the headmaster’s eldest daughter.}}",
             },
             {
               en: "What happened to the headmaster’s daughter?",
-              ru: "{{She was sent to a convent school.}}",
+              en2: "{{She was sent to a convent school.}}",
             },
             {
               en: "Is Robert in touch with any of his classmates?",
-              ru: "{{Yes, he is.}}",
+              en2: "{{Yes, he is.}}",
             },
             {
               en: "Who is he even in touch with?",
-              ru: "{{He’s even in touch with Jim who always kept to himself.}}",
+              en2: "{{He’s even in touch with Jim who always kept to himself.}}",
             },
-            { en: "Did he overcome his shyness?", ru: "{{Yes, he did.}}" },
-            { en: "Does he stammer or blush any longer?", ru: "{{No, he doesn’t.}}" },
+            { en: "Did he overcome his shyness?", en2: "{{Yes, he did.}}" },
+            { en: "Does he stammer or blush any longer?", en2: "{{No, he doesn’t.}}" },
           ]}
         />
       </Group>
@@ -590,12 +590,12 @@ export function AdvancedLesson30Part1() {
         </p>
         <p>BE — AE</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "can’t", ru: "[ka:nt] — [kænt]" },
-            { en: "grass", ru: "[gra:s] — [græs]" },
-            { en: "after", ru: "[ˈa:ftə] — [ˈæftə]" },
-            { en: "castle", ru: "[ka:sl] — [kæsl]" },
+            { en: "can’t", en2: "[ka:nt] — [kænt]" },
+            { en: "grass", en2: "[gra:s] — [græs]" },
+            { en: "after", en2: "[ˈa:ftə] — [ˈæftə]" },
+            { en: "castle", en2: "[ka:sl] — [kæsl]" },
           ]}
         />
       </Group>
@@ -608,12 +608,12 @@ export function AdvancedLesson30Part1() {
           />
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "pot", ru: "[pɔt] — [pat]" },
-            { en: "not", ru: "[nɔt] — [nat]" },
-            { en: "cod", ru: "[kɔd] — [ka:d]" },
-            { en: "rotten", ru: "[rɔtn] — [ratn]" },
+            { en: "pot", en2: "[pɔt] — [pat]" },
+            { en: "not", en2: "[nɔt] — [nat]" },
+            { en: "cod", en2: "[kɔd] — [ka:d]" },
+            { en: "rotten", en2: "[rɔtn] — [ratn]" },
           ]}
         />
       </Group>
@@ -626,11 +626,11 @@ export function AdvancedLesson30Part1() {
           />
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "no", ru: "[nəu] — [nɔu]" },
-            { en: "go", ru: "[gəu] — [gɔu]" },
-            { en: "home", ru: "[həum] — [hɔum]" },
+            { en: "no", en2: "[nəu] — [nɔu]" },
+            { en: "go", en2: "[gəu] — [gɔu]" },
+            { en: "home", en2: "[həum] — [hɔum]" },
           ]}
         />
       </Group>
@@ -640,11 +640,11 @@ export function AdvancedLesson30Part1() {
           перед гласной. В AE r произносится в любом месте в слове, например:
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "work", ru: "[wə:k] — [wə:rk]" },
-            { en: "part", ru: "[pa:t] — [pa:rt]" },
-            { en: "car", ru: "[ka:] — [ka:r]" },
+            { en: "work", en2: "[wə:k] — [wə:rk]" },
+            { en: "part", en2: "[pa:t] — [pa:rt]" },
+            { en: "car", en2: "[ka:] — [ka:r]" },
           ]}
         />
       </Group>
@@ -657,10 +657,10 @@ export function AdvancedLesson30Part1() {
           />
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "water", ru: "[ˈwɔ:tə] — [ˈwɔ:dər]" },
-            { en: "writer", ru: "[ˈraitə] — [ˈraidər]" },
+            { en: "water", en2: "[ˈwɔ:tə] — [ˈwɔ:dər]" },
+            { en: "writer", en2: "[ˈraitə] — [ˈraidər]" },
           ]}
         />
       </Group>
@@ -673,10 +673,10 @@ export function AdvancedLesson30Part1() {
           />
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "director", ru: "[ˌdaiˈrəktə] — [ˌdiˈrektər]" },
-            { en: "fertile", ru: "[ˈfə:tail] — [ˈfə:til]" },
+            { en: "director", en2: "[ˌdaiˈrəktə] — [ˌdiˈrektər]" },
+            { en: "fertile", en2: "[ˈfə:tail] — [ˈfə:til]" },
           ]}
         />
       </Group>
@@ -687,12 +687,12 @@ export function AdvancedLesson30Part1() {
           />
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "new", ru: "[nju:] — [nu:]" },
-            { en: "duke", ru: "[dju:k] — [du:k]" },
-            { en: "dew", ru: "[dju:] — [du:]" },
-            { en: "reduce", ru: "[riˈdju:s] — [riˈdu:s]" },
+            { en: "new", en2: "[nju:] — [nu:]" },
+            { en: "duke", en2: "[dju:k] — [du:k]" },
+            { en: "dew", en2: "[dju:] — [du:]" },
+            { en: "reduce", en2: "[riˈdju:s] — [riˈdu:s]" },
           ]}
         />
       </Group>

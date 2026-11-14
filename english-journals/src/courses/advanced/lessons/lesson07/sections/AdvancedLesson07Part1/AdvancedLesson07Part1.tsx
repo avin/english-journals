@@ -486,35 +486,35 @@ export function AdvancedLesson07Part1() {
       <Group>
         <p>Ответьте на несколько вопросов, которые помогут Вам оценить свое понимание диалога:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "Who did Mary visit last Saturday?",
-              en: "{{Mary visited her uncle George last Saturday.}}",
+              en: "Who did Mary visit last Saturday?",
+              en2: "{{Mary visited her uncle George last Saturday.}}",
             },
             {
-              ru: "Why was Mary in a hurry?",
-              en: "{{She was in a hurry because she had overslept.}}",
+              en: "Why was Mary in a hurry?",
+              en2: "{{She was in a hurry because she had overslept.}}",
             },
             {
-              ru: "Where did she put the puppy?",
-              en: "{{She put it in her shopping bag.}}",
+              en: "Where did she put the puppy?",
+              en2: "{{She put it in her shopping bag.}}",
             },
             {
-              ru: "Where did she stop on her way to her uncle's place?",
-              en: "{{She stopped at a petrol station.}}",
+              en: "Where did she stop on her way to her uncle's place?",
+              en2: "{{She stopped at a petrol station.}}",
             },
             {
-              ru: "Was the puppy gone when Mary got back to the car?",
-              en: "{{Yes, it was.}}",
+              en: "Was the puppy gone when Mary got back to the car?",
+              en2: "{{Yes, it was.}}",
             },
             {
-              ru: "Did Mary find the puppy at the petrol station?",
-              en: "{{No, she didn't.}}",
+              en: "Did Mary find the puppy at the petrol station?",
+              en2: "{{No, she didn't.}}",
             },
-            { ru: "Did she eventually find the puppy?", en: "{{Yes, she did.}}" },
-            { ru: "Where was the puppy?", en: "{{It was in the car.}}" },
-            { ru: "How did Mary feel?", en: "{{She was overcome with joy.}}" },
+            { en: "Did she eventually find the puppy?", en2: "{{Yes, she did.}}" },
+            { en: "Where was the puppy?", en2: "{{It was in the car.}}" },
+            { en: "How did Mary feel?", en2: "{{She was overcome with joy.}}" },
           ]}
         />
       </Group>

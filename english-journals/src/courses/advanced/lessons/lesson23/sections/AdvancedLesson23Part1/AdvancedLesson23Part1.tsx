@@ -381,31 +381,31 @@ export function AdvancedLesson23Part1() {
       <Group>
         <p>Еще раз прочтите текст, чтобы правильно ответить на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What are leaders from several countries due to do?",
-              ru: "{{Leaders from several countries are due to meet in a small picturesque village for an economic summit conference in Broland.}}",
+              en2: "{{Leaders from several countries are due to meet in a small picturesque village for an economic summit conference in Broland.}}",
             },
             {
               en: "When will the conference be held?",
-              ru: "{{The conference will be held next week.}}",
+              en2: "{{The conference will be held next week.}}",
             },
             {
               en: "Who will be the host of the conference?",
-              ru: "{{The host of the conference will be Broland's President.}}",
+              en2: "{{The host of the conference will be Broland's President.}}",
             },
             {
               en: "Why does Broland feel obliged to take a more active role in nurturing the regional stability?",
-              ru: "{{Because all the old alliances have broken down throughout the region.}}",
+              en2: "{{Because all the old alliances have broken down throughout the region.}}",
             },
             {
               en: "What relations has the country established with its former political adversaries?",
-              ru: "{{The country has established diplomatic relations with its former political adversaries.}}",
+              en2: "{{The country has established diplomatic relations with its former political adversaries.}}",
             },
             {
               en: "What do the leaders meeting in Broland next week hope to solve?",
-              ru: "{{The leaders meeting in Broland next week hope to solve all the problems besetting the region.}}",
+              en2: "{{The leaders meeting in Broland next week hope to solve all the problems besetting the region.}}",
             },
           ]}
         />

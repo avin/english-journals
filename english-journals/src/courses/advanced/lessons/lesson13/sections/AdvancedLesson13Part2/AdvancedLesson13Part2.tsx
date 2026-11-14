@@ -450,31 +450,31 @@ export function AdvancedLesson13Part2() {
       <Group>
         <p>Прочтите текст ещё раз, чтобы правильно ответить на вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "Why are gruelling efforts made by governments?",
-              en: "{{Gruelling efforts are made by governments to check the cancerous growth of deserts.}}",
+              en: "Why are gruelling efforts made by governments?",
+              en2: "{{Gruelling efforts are made by governments to check the cancerous growth of deserts.}}",
             },
             {
-              ru: "What has been discovered?",
-              en: "{{It has been discovered that the global deserts are growing by thousands of square kilometers every year.}}",
+              en: "What has been discovered?",
+              en2: "{{It has been discovered that the global deserts are growing by thousands of square kilometers every year.}}",
             },
             {
-              ru: "What is done to check the advance of desert sands?",
-              en: "{{To check the advance of desert sands, special plants that hold the soil together are planted on many slopes of foothills.}}",
+              en: "What is done to check the advance of desert sands?",
+              en2: "{{To check the advance of desert sands, special plants that hold the soil together are planted on many slopes of foothills.}}",
             },
             {
-              ru: "What do peasants do in some areas?",
-              en: "{{In some areas peasants send their children at night to cut down young trees for timber or fuel.}}",
+              en: "What do peasants do in some areas?",
+              en2: "{{In some areas peasants send their children at night to cut down young trees for timber or fuel.}}",
             },
             {
-              ru: "Why have several kinds of trees disappeared in the last decade?",
-              en: "{{In the last decade due to industrialization and the demand for wood for construction, several kinds of trees have totally disappeared.}}",
+              en: "Why have several kinds of trees disappeared in the last decade?",
+              en2: "{{In the last decade due to industrialization and the demand for wood for construction, several kinds of trees have totally disappeared.}}",
             },
             {
-              ru: "What has it brought about?",
-              en: "{{It has brought about deforestation and soil erosion.}}",
+              en: "What has it brought about?",
+              en2: "{{It has brought about deforestation and soil erosion.}}",
             },
           ]}
         />

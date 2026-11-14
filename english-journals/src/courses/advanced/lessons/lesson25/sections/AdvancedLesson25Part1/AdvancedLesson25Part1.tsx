@@ -449,31 +449,31 @@ export function AdvancedLesson25Part1() {
       <Group>
         <p>Прочтите текст еще раз, а затем ответьте на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What can we still experience despite all the modern conveniences?",
-              ru: "{{Despite all the modern conveniences, we can still experience the disastrous effects a small ailment can wreak on an air trip.}}",
+              en2: "{{Despite all the modern conveniences, we can still experience the disastrous effects a small ailment can wreak on an air trip.}}",
             },
             {
               en: "What happens after dropping suddenly into a different time zone?",
-              ru: "{{Dropping suddenly into a different time zone throws many internal body functions out of rhythm.}}",
+              en2: "{{Dropping suddenly into a different time zone throws many internal body functions out of rhythm.}}",
             },
             {
               en: "What happens as a result of it?",
-              ru: "{{As a result, one third of all long-haul travellers suffer jet lag.}}",
+              en2: "{{As a result, one third of all long-haul travellers suffer jet lag.}}",
             },
             {
               en: "What do physicians recommend to shrug off jet lag?",
-              ru: "{{To shrug off jet lag, physicians recommend protein-rich breakfasts and lunches and heavy evening meals.}}",
+              en2: "{{To shrug off jet lag, physicians recommend protein-rich breakfasts and lunches and heavy evening meals.}}",
             },
             {
               en: "What can flyers do to avoid travel fatigue?",
-              ru: "{{En route they should avoid pre-dinner drinks, heavy meals and cigarettes.}}",
+              en2: "{{En route they should avoid pre-dinner drinks, heavy meals and cigarettes.}}",
             },
             {
               en: "What are they advised to eat?",
-              ru: "{{They are advised to eat light, balanced food low in salt and dairy products with top-quality organic ingredients.}}",
+              en2: "{{They are advised to eat light, balanced food low in salt and dairy products with top-quality organic ingredients.}}",
             },
           ]}
         />

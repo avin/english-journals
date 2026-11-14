@@ -738,71 +738,71 @@ export function IntermediateLesson17Part1() {
           <strong>to</strong> с последующим косвенным дополнением:
         </p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "Я направила (это) письмо своей сестре. I addressed the letter to my sister. (Это) Письмо направлено моей сестре.",
-              en: "{{The letter was addressed to my sister (by me).}}",
+              en: "Я направила (это) письмо своей сестре. I addressed the letter to my sister. (Это) Письмо направлено моей сестре.",
+              en2: "{{The letter was addressed to my sister (by me).}}",
             },
             {
-              ru: "Они нам это объявили. They have announced it to us. Нам об этом объявлено.",
-              en: "{{It has been announced to us.}}",
+              en: "Они нам это объявили. They have announced it to us. Нам об этом объявлено.",
+              en2: "{{It has been announced to us.}}",
             },
             {
-              ru: "Он приписывает это происшествие погоде. He ascribes the accident to the weather. Это происшествие приписывается погоде.",
-              en: "{{The accident is ascribed to the weather.}}",
+              en: "Он приписывает это происшествие погоде. He ascribes the accident to the weather. Это происшествие приписывается погоде.",
+              en2: "{{The accident is ascribed to the weather.}}",
             },
             {
-              ru: "Они передадут ей (эти) новости. They will communicate the news to her. Новости будут ей переданы.",
-              en: "{{The news will be communicated to her.}}",
+              en: "Они передадут ей (эти) новости. They will communicate the news to her. Новости будут ей переданы.",
+              en2: "{{The news will be communicated to her.}}",
             },
             {
-              ru: "Вы можете это мне доверить. You can confide it to me. Мне это можно доверить.",
-              en: "{{It can be confided to me.}}",
+              en: "Вы можете это мне доверить. You can confide it to me. Мне это можно доверить.",
+              en2: "{{It can be confided to me.}}",
             },
             {
-              ru: "Он посвятил роман своему отцу. He dedicated his novel to his father. Его роман посвящен его отцу.",
-              en: "{{His novel was dedicated to his father.}}",
+              en: "Он посвятил роман своему отцу. He dedicated his novel to his father. Его роман посвящен его отцу.",
+              en2: "{{His novel was dedicated to his father.}}",
             },
             {
-              ru: "Они уже описали мне это. They have already described it to me. Мне уже это описано.",
-              en: "{{It has already been described to me.}}",
+              en: "Они уже описали мне это. They have already described it to me. Мне уже это описано.",
+              en2: "{{It has already been described to me.}}",
             },
             {
-              ru: "Он не поручит им это. He will not entrust it to them. Им это не поручат.",
-              en: "{{It will not be entrusted to them.}}",
+              en: "Он не поручит им это. He will not entrust it to them. Им это не поручат.",
+              en2: "{{It will not be entrusted to them.}}",
             },
             {
-              ru: "Мы объясним это тебе. We will explain it to you. Тебе это объяснят.",
-              en: "{{It will be explained to you.}}",
+              en: "Мы объясним это тебе. We will explain it to you. Тебе это объяснят.",
+              en2: "{{It will be explained to you.}}",
             },
             {
-              ru: "Я Вас ещё не представил им. I have not yet introduced you to them. Вы им ещё не представлены.",
-              en: "{{You have not yet been introduced to them.}}",
+              en: "Я Вас ещё не представил им. I have not yet introduced you to them. Вы им ещё не представлены.",
+              en2: "{{You have not yet been introduced to them.}}",
             },
             {
-              ru: "Они уже напоминали Вам об этом? Did they mentioned it to you? Вам уже напоминали об этом?",
-              en: "{{Was it mentioned to you?}}",
+              en: "Они уже напоминали Вам об этом? Did they mentioned it to you? Вам уже напоминали об этом?",
+              en2: "{{Was it mentioned to you?}}",
             },
             {
-              ru: "Он предложит это своим служащим. He will propose it to his employees. Это будет предложено его служащим.",
-              en: "{{It will be proposed to his employees.}}",
+              en: "Он предложит это своим служащим. He will propose it to his employees. Это будет предложено его служащим.",
+              en2: "{{It will be proposed to his employees.}}",
             },
             {
-              ru: "За очередными новостями обращайтесь в наше бюро в Киеве. For futher news we refer you to our Kiev office. За очередными новостями вас направляют (Вы направляетесь) в наше бюро в Киеве.",
-              en: "{{For futher news you are referred to our Kiev office.}}",
+              en: "За очередными новостями обращайтесь в наше бюро в Киеве. For futher news we refer you to our Kiev office. За очередными новостями вас направляют (Вы направляетесь) в наше бюро в Киеве.",
+              en2: "{{For futher news you are referred to our Kiev office.}}",
             },
             {
-              ru: "Кому он доложил об этом? To whom did he report it? Кому об этом доложено?",
-              en: "{{To whom was it reported?}}",
+              en: "Кому он доложил об этом? To whom did he report it? Кому об этом доложено?",
+              en2: "{{To whom was it reported?}}",
             },
             {
-              ru: "Они этот секрет никому не открыли. They haven’t revealed it to anybody. Этот секрет никому не был открыт.",
-              en: "{{It hasn’t been revealed to anybody.}}",
+              en: "Они этот секрет никому не открыли. They haven’t revealed it to anybody. Этот секрет никому не был открыт.",
+              en2: "{{It hasn’t been revealed to anybody.}}",
             },
             {
-              ru: "Они что-нибудь говорили об этом? Did they say anything about it? Об этом что-нибудь говорили?",
-              en: "{{Was anything said about it?}}",
+              en: "Они что-нибудь говорили об этом? Did they say anything about it? Об этом что-нибудь говорили?",
+              en2: "{{Was anything said about it?}}",
             },
           ]}
         />

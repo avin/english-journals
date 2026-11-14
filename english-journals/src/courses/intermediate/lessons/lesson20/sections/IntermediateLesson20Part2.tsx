@@ -85,67 +85,67 @@ export function IntermediateLesson20Part2() {
         />
         <p>Теперь переведите с английского на русский:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-ru"
           items={[
             {
-              ru: "She judged him to be about 40 years old.",
-              en: "{{Она решила, что ему около 40 лет.}}",
+              en: "She judged him to be about 40 years old.",
+              ru: "{{Она решила, что ему около 40 лет.}}",
             },
             {
-              ru: "I supposed their business to be a sound one.",
-              en: "{{Я предполагал, что их бизнес надежен.}}",
+              en: "I supposed their business to be a sound one.",
+              ru: "{{Я предполагал, что их бизнес надежен.}}",
             },
             {
-              ru: "He considered the coat to be too expensive.",
-              en: "{{Он считал, что это пальто очень дорогое.}}",
+              en: "He considered the coat to be too expensive.",
+              ru: "{{Он считал, что это пальто очень дорогое.}}",
             },
             {
-              ru: "I understand that a complete recovery will take months.",
-              en: "{{Я понимаю, что полное выздоровление займет много месяцев.}}",
+              en: "I understand that a complete recovery will take months.",
+              ru: "{{Я понимаю, что полное выздоровление займет много месяцев.}}",
             },
             {
-              ru: "They imagined we knew hardly anything about it.",
-              en: "{{Им казалось, что мы немного знаем об этом.}}",
+              en: "They imagined we knew hardly anything about it.",
+              ru: "{{Им казалось, что мы немного знаем об этом.}}",
             },
             {
-              ru: "I suppose they are Frenchmen.",
-              en: "{{Я предполагаю, что они французы.}}",
+              en: "I suppose they are Frenchmen.",
+              ru: "{{Я предполагаю, что они французы.}}",
             },
             {
-              ru: "This fuel will cause the engine to work much better.",
-              en: "{{Это топливо заставит двигатель работать намного лучше.}}",
+              en: "This fuel will cause the engine to work much better.",
+              ru: "{{Это топливо заставит двигатель работать намного лучше.}}",
             },
             {
-              ru: "Did you get her to have dinner with you?",
-              en: "{{Удалось ли тебе уговорить ее пообедать вместе?}}",
+              en: "Did you get her to have dinner with you?",
+              ru: "{{Удалось ли тебе уговорить ее пообедать вместе?}}",
             },
             {
-              ru: "We persuaded him to enlarge the photograph.",
-              en: "{{Мы уговорили его увеличить фотографию.}}",
+              en: "We persuaded him to enlarge the photograph.",
+              ru: "{{Мы уговорили его увеличить фотографию.}}",
             },
             {
-              ru: "I can trust my wife to remember all their birthdays.",
-              en: "{{Я могу быть уверенным, что моя жена помнит о всех их днях рождения.}}",
+              en: "I can trust my wife to remember all their birthdays.",
+              ru: "{{Я могу быть уверенным, что моя жена помнит о всех их днях рождения.}}",
             },
             {
-              ru: "They ordered the subject to be taught at our school.",
-              en: "{{Они приказали изучать этот предмет в нашей школе.}}",
+              en: "They ordered the subject to be taught at our school.",
+              ru: "{{Они приказали изучать этот предмет в нашей школе.}}",
             },
             {
-              ru: "I would love that song to be sung tonight.",
-              en: "{{Я бы очень хотел, чтобы эта песня была исполнена сегодня вечером.}}",
+              en: "I would love that song to be sung tonight.",
+              ru: "{{Я бы очень хотел, чтобы эта песня была исполнена сегодня вечером.}}",
             },
             {
-              ru: "He got me to be advised by somebody else.",
-              en: "{{Он уговорил меня, чтобы я консультировался у кого-нибудь другого.}}",
+              en: "He got me to be advised by somebody else.",
+              ru: "{{Он уговорил меня, чтобы я консультировался у кого-нибудь другого.}}",
             },
             {
-              ru: "He ordered the town to be bombed.",
-              en: "{{Он приказал бомбить город.}}",
+              en: "He ordered the town to be bombed.",
+              ru: "{{Он приказал бомбить город.}}",
             },
             {
-              ru: "She wishes the house to be built on a hill.",
-              en: "{{Она хочет, чтобы дом был построен на холме.}}",
+              en: "She wishes the house to be built on a hill.",
+              ru: "{{Она хочет, чтобы дом был построен на холме.}}",
             },
           ]}
         />

@@ -327,19 +327,19 @@ export function BeginnerLesson27Part2() {
           </em>
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "Настоящее завершенное время",
-              ru: "Прошедшее (предпрошедшее) завершенное время",
+              en2: "Прошедшее (предпрошедшее) завершенное время",
             },
             {
               en: "1. She **will write** us as soon as she **has reached** her destination.",
-              ru: "1A. She said she **would write** us as soon as she **had reached** her destination.",
+              en2: "1A. She said she **would write** us as soon as she **had reached** her destination.",
             },
             {
               en: "2. He **will help** us after he **has repaired** his car.",
-              ru: "2A. He said he **would help** us after he **had repaired** his car.",
+              en2: "2A. He said he **would help** us after he **had repaired** his car.",
             },
           ]}
         />
@@ -402,20 +402,20 @@ export function BeginnerLesson27Part2() {
           told us...”, “He said ...” и т. д.
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "прямая речь", ru: "косвенная речь" },
+            { en: "прямая речь", en2: "косвенная речь" },
             {
               en: "John says, “It is a nice evening“.",
-              ru: "He says **it is a nice evening.**",
+              en2: "He says **it is a nice evening.**",
             },
             {
               en: "Ann tells, “I cannot come“.",
-              ru: "She tells us **she cannot come.**",
+              en2: "She tells us **she cannot come.**",
             },
             {
               en: "My parents say, “It will not be possible“.",
-              ru: "They say **it will not be possible.**",
+              en2: "They say **it will not be possible.**",
             },
           ]}
         />
@@ -481,19 +481,19 @@ export function BeginnerLesson27Part2() {
         </p>
         <p>Рассмотрите несколько примеров для упражнения:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "1. I asked you, “Do you like anything to drink?”",
-              ru: "1. I asked **if you liked something to drink.**",
+              en2: "1. I asked **if you liked something to drink.**",
             },
             {
               en: "2. I wonder, “Is John at home?”",
-              ru: "2. I want to know **if John is at home.**",
+              en2: "2. I want to know **if John is at home.**",
             },
             {
               en: "3. I asked them, “How long have you used that room?”",
-              ru: "3. They were asked **how long they had used that room.**",
+              en2: "3. They were asked **how long they had used that room.**",
             },
           ]}
         />

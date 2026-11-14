@@ -450,51 +450,51 @@ export function IntermediateLesson03Part1() {
         </p>
         <p>Проследите это на примерах:</p>
         <TransExercise
-          direction="en-ru"
+          direction="ru-en"
           items={[
             {
-              en: "Вы можете быть уверены, что я *понимаю*.",
-              ru: "You can be sure that I **understand**.",
+              ru: "Вы можете быть уверены, что я *понимаю*.",
+              en: "You can be sure that I **understand**.",
             },
             {
-              en: "Вы достаточно *постарались*?",
-              ru: "Have you **tried** enough?",
+              ru: "Вы достаточно *постарались*?",
+              en: "Have you **tried** enough?",
             },
             {
-              en: "Я не могу *сказать* тебе сейчас.",
-              ru: "I cannot **tell** you now.",
+              ru: "Я не могу *сказать* тебе сейчас.",
+              en: "I cannot **tell** you now.",
             },
             {
-              en: "Разрешите *посмотреть*.",
-              ru: "Let me **see**.",
+              ru: "Разрешите *посмотреть*.",
+              en: "Let me **see**.",
             },
             {
-              en: "Он *помнит* очень хорошо.",
-              ru: "He **remembers** very well.",
+              ru: "Он *помнит* очень хорошо.",
+              en: "He **remembers** very well.",
             },
             {
-              en: "Она пойдет домой, если Вы не *возражаете*.",
-              ru: "She will go home if you don’t **mind**.",
+              ru: "Она пойдет домой, если Вы не *возражаете*.",
+              en: "She will go home if you don’t **mind**.",
             },
             {
-              en: "Ты думаешь, он *знает*?",
-              ru: "Do you think he **knows**?",
+              ru: "Ты думаешь, он *знает*?",
+              en: "Do you think he **knows**?",
             },
             {
-              en: "Если вы хотите это, Вам придется *спросить* их.",
-              ru: "If you want it, you will have to **ask** them.",
+              ru: "Если вы хотите это, Вам придется *спросить* их.",
+              en: "If you want it, you will have to **ask** them.",
             },
             {
-              en: "Я знаю, что это должно быть сделано, но я всегда *забываю*.",
-              ru: "I know it has to be done but I always **forget**.",
+              ru: "Я знаю, что это должно быть сделано, но я всегда *забываю*.",
+              en: "I know it has to be done but I always **forget**.",
             },
             {
-              en: "*Понимаю*; мы ничего не можем сделать.",
-              ru: "I **see**; there is nothing we can do.",
+              ru: "*Понимаю*; мы ничего не можем сделать.",
+              en: "I **see**; there is nothing we can do.",
             },
             {
-              en: "Очевидно, что Вы можете *обойтись* без этого.",
-              ru: "It is clear that you can **do without** it.",
+              ru: "Очевидно, что Вы можете *обойтись* без этого.",
+              en: "It is clear that you can **do without** it.",
             },
           ]}
         />

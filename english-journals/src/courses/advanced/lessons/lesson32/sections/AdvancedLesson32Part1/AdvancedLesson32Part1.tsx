@@ -382,31 +382,31 @@ export function AdvancedLesson32Part1() {
       <Group>
         <p>Прочтите текст еще раз и ответьте на вопросы:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
             {
               en: "What has Adam done this week?",
-              ru: "{{He has cracked his head twice and he had to be taken to casualty.}}",
+              en2: "{{He has cracked his head twice and he had to be taken to casualty.}}",
             },
             {
               en: "What did Richard want to do?",
-              ru: "{{Richard wanted to jump headlong into a pond.}}",
+              en2: "{{Richard wanted to jump headlong into a pond.}}",
             },
             {
               en: "Who stopped him from doing that?",
-              ru: "{{His father stopped him from doing that.}}",
+              en2: "{{His father stopped him from doing that.}}",
             },
             {
               en: "What did he do at his last birthday party?",
-              ru: "{{He sprained his ankle and also tore some leg ligaments.}}",
+              en2: "{{He sprained his ankle and also tore some leg ligaments.}}",
             },
             {
               en: "What does the doctor say?",
-              ru: "{{He says that at a certain age children are accident prone, and that’s why their parents have to keep a watchful eye on them or else one day there could be a tragic accident.}}",
+              en2: "{{He says that at a certain age children are accident prone, and that’s why their parents have to keep a watchful eye on them or else one day there could be a tragic accident.}}",
             },
             {
               en: "What is Barbara afraid her son could do?",
-              ru: "{{She is afraid he could mess around with electrical items in their house.}}",
+              en2: "{{She is afraid he could mess around with electrical items in their house.}}",
             },
           ]}
         />
@@ -620,10 +620,10 @@ export function AdvancedLesson32Part1() {
         </p>
         <p>Поупражняемся с примерами:</p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "the apple", ru: "[ðiˈjæpl]" },
-            { en: "my uncle", ru: "[maiˈjʌŋkl]" },
+            { en: "the apple", en2: "[ðiˈjæpl]" },
+            { en: "my uncle", en2: "[maiˈjʌŋkl]" },
           ]}
         />
       </Group>
@@ -636,10 +636,10 @@ export function AdvancedLesson32Part1() {
           />
         </p>
         <TransExercise
-          direction="en-ru"
+          direction="en-en2"
           items={[
-            { en: "blue eyes", ru: "[blu:ˈwaiz]" },
-            { en: "how easy", ru: "[hauˈwi:zi]" },
+            { en: "blue eyes", en2: "[blu:ˈwaiz]" },
+            { en: "how easy", en2: "[hauˈwi:zi]" },
           ]}
         />
       </Group>

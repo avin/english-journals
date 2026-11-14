@@ -299,29 +299,29 @@ export function AdvancedLesson09Part1() {
         </div>
         <p>Сначала ответьте на несколько вопросов, которые помогут проверить понимание диалога:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
             {
-              ru: "How many theatre tickets did Tom have?",
-              en: "{{Tom had two theatre tickets.}}",
+              en: "How many theatre tickets did Tom have?",
+              en2: "{{Tom had two theatre tickets.}}",
             },
             {
-              ru: "Who did he get them from?",
-              en: "{{He got them from his brother.}}",
+              en: "Who did he get them from?",
+              en2: "{{He got them from his brother.}}",
             },
             {
-              ru: "Did Tom and Ann have to rush to see the performance?",
-              en: "{{Yes, they did.}}",
+              en: "Did Tom and Ann have to rush to see the performance?",
+              en2: "{{Yes, they did.}}",
             },
             {
-              ru: "Did they take a bus to the theatre?",
-              en: "{{No, they didn't. They took a taxi.}}",
+              en: "Did they take a bus to the theatre?",
+              en2: "{{No, they didn't. They took a taxi.}}",
             },
             {
-              ru: "How long was the performance?",
-              en: "{{The performance was nearly four hours long.}}",
+              en: "How long was the performance?",
+              en2: "{{The performance was nearly four hours long.}}",
             },
-            { ru: "Was the plot complicated?", en: "{{Yes, it was.}}" },
+            { en: "Was the plot complicated?", en2: "{{Yes, it was.}}" },
           ]}
         />
         <p>Переведите некоторые предложения диалога на русский язык:</p>

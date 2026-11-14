@@ -50,6 +50,24 @@ test("ru-en puts Russian on the left and masks the formatted English answer", ()
   assert.equal(html.match(/aria-label="Показать скрытый ответ"/g)?.length, 1);
 });
 
+test("en-en2 keeps the English question on the left and masks its English answer", () => {
+  const html = renderToStaticMarkup(
+    createElement(TransExercise, {
+      direction: "en-en2",
+      items: [
+        { en: "**What has Adam done this week?**", en2: "*{{He has cracked his head twice.}}*" },
+      ],
+    }),
+  );
+  assert.ok(
+    html.indexOf("What has Adam done this week?") < html.indexOf("He has cracked his head twice."),
+  );
+  assert.ok(html.includes("<strong>What has Adam done this week?</strong>"));
+  assert.ok(html.includes("<em>He has cracked his head twice.</em>"));
+  assert.equal(html.match(/data-speech-hidden/g)?.length, 1);
+  assert.equal(html.match(/aria-label="Показать скрытый ответ"/g)?.length, 1);
+});
+
 test("VocabList keeps literal dictionary text, bold English and the dash layout", () => {
   const html = renderToStaticMarkup(
     createElement(VocabList, {

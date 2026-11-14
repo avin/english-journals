@@ -341,24 +341,24 @@ export function AdvancedLesson16Part1() {
       <Group>
         <p>Прочтите диалог еще раз, чтобы безошибочно ответить на следующие вопросы:</p>
         <TransExercise
-          direction="ru-en"
+          direction="en-en2"
           items={[
-            { ru: "How much is the ointment?", en: "{{Five pounds.}}" },
+            { en: "How much is the ointment?", en2: "{{Five pounds.}}" },
             {
-              ru: "How often should it be rubbed in?",
-              en: "{{Every five hours, even at night.}}",
+              en: "How often should it be rubbed in?",
+              en2: "{{Every five hours, even at night.}}",
             },
             {
-              ru: "When did Mary's husband come out in a rash?",
-              en: "{{Mary's husband came out in a rash yesterday.}}",
+              en: "When did Mary's husband come out in a rash?",
+              en2: "{{Mary's husband came out in a rash yesterday.}}",
             },
             {
-              ru: "How many lotions and ointments are there in stock?",
-              en: "{{There is a multitude of ointments and lotions in stock.}}",
+              en: "How many lotions and ointments are there in stock?",
+              en2: "{{There is a multitude of ointments and lotions in stock.}}",
             },
             {
-              ru: "What must Mary tell her husband to do?",
-              en: "{{She must tell her husband to go and see the doctor as soon as possible.}}",
+              en: "What must Mary tell her husband to do?",
+              en2: "{{She must tell her husband to go and see the doctor as soon as possible.}}",
             },
           ]}
         />
