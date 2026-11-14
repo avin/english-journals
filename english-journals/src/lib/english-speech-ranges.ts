@@ -26,7 +26,7 @@ export function getEnglishSpeechRanges(root: HTMLElement): SpeechRange[] {
       /[("'“‘]*[A-Za-z0-9](?:[A-Za-z0-9\s'’‘"“”(),.!?:\-–]*[A-Za-z0-9.!?"”')])?/g,
     )) {
       for (const sentence of sentenceSegmenter.segment(match[0])) {
-        const spoken = sentence.segment.trim();
+        const spoken = sentence.segment.replace(/^\s*(?:\d+\.)*\d+[.)]\s+/, "").trim();
         if (!/[A-Za-z]/.test(spoken)) {
           continue;
         }
