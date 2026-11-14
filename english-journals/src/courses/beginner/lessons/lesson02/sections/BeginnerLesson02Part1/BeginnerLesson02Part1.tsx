@@ -557,6 +557,11 @@ export function BeginnerLesson02Part1() {
             { ru: "хороший и плохой", en: "good and bad" },
             { ru: "не вечером", en: "not in the evening" },
             { ru: "работать в бюро", en: "to work in an office" },
+          ]}
+        />
+        <TransExercise
+          direction="ru-en"
+          items={[
             { ru: "Я жду плохую машину.", en: "I wait for a bad car." },
             { ru: "Я должен иметь двух водителей.", en: "I have to have two drivers." },
             { ru: "Она часто ходит на работу.", en: "She often goes to work." },

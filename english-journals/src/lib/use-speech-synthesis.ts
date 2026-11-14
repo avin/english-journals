@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { replaceParentheticals } from "@/lib/replace-parentheticals";
 
 const storageKey = "english-journals-voice";
 const underlineStorageKey = "english-journals-speech-underlines";
@@ -105,7 +106,14 @@ export function useSpeechSynthesis() {
       const synth = window.speechSynthesis;
       synth.cancel();
       setError("");
-      const utterance = new SpeechSynthesisUtterance(text);
+      const spoken = replaceParentheticals(text, () => "")
+        .replace(/\s+/g, " ")
+        .replace(/\s+([,.!?;:])/g, "$1")
+        .trim();
+      if (!spoken) {
+        return;
+      }
+      const utterance = new SpeechSynthesisUtterance(spoken);
       utterance.voice = speechVoice;
       utterance.lang = speechVoice.lang;
       utterance.rate = language === "ru" ? russianRate : rate;

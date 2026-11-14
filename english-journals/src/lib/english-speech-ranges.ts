@@ -1,3 +1,5 @@
+import { replaceParentheticals } from "@/lib/replace-parentheticals";
+
 interface TextRun {
   node: Text;
   start: number;
@@ -21,8 +23,10 @@ export function getEnglishSpeechRanges(root: HTMLElement): SpeechRange[] {
   let runs: TextRun[] = [];
 
   const flush = () => {
+    // Blank parentheticals while keeping offsets into the original DOM text.
+    const sentenceText = replaceParentheticals(text, (part) => " ".repeat(part.length));
     // Script changes and list separators separate English examples from translations.
-    for (const match of text.matchAll(
+    for (const match of sentenceText.matchAll(
       /[("'“‘]*[A-Za-z0-9](?:[A-Za-z0-9\s'’‘"“”(),.!?:\-–]*[A-Za-z0-9.!?"”')])?/g,
     )) {
       for (const sentence of sentenceSegmenter.segment(match[0])) {
@@ -44,7 +48,7 @@ export function getEnglishSpeechRanges(root: HTMLElement): SpeechRange[] {
         const range = new Range();
         range.setStart(first.node, start - first.start);
         range.setEnd(last.node, end - last.start);
-        result.push({ range, text: spoken.replace(/\s+/g, " ") });
+        result.push({ range, text: text.slice(start, end).replace(/\s+/g, " ") });
       }
     }
     text = "";
