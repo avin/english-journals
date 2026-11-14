@@ -158,3 +158,28 @@
 .hiddenAnswer {
   visibility: hidden;
 }
+
+@media (max-width: 768px) {
+  .titleSuffix {
+    display: none;
+  }
+
+  .dialog {
+    inset-inline-start: 0.5rem;
+    width: calc(100% - 1rem);
+    padding: 0.5rem;
+  }
+
+  .exercise {
+    gap: 0.25rem;
+  }
+
+  .card {
+    touch-action: pan-y pinch-zoom;
+  }
+
+  .answer,
+  .mask {
+    padding-inline: 0.25rem;
+  }
+}

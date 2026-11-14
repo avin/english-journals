@@ -1,5 +1,5 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import type { CSSProperties, KeyboardEvent } from "react";
+import type { CSSProperties, KeyboardEvent, TouchEvent } from "react";
 import { usePracticePairs } from "@/components/lesson/TranslationPracticeProvider/TranslationPracticeProvider";
 import { shufflePracticePairs } from "@/lib/translation-practice";
 import type { PracticePair } from "@/lib/translation-practice";
@@ -7,6 +7,8 @@ import type { SpeechLanguage, useSpeechSynthesis } from "@/lib/use-speech-synthe
 import styles from "./TranslationPractice.module.scss";
 
 const soundStorageKey = "english-journals-practice-speech";
+const swipeThreshold = 48;
+const tapThreshold = 10;
 
 interface Props {
   speech: ReturnType<typeof useSpeechSynthesis>;
@@ -19,6 +21,7 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
   const pairs = usePracticePairs();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
   const audioRef = useRef<AudioContext | null>(null);
   const lastSpokenRef = useRef<{ text: string; language: SpeechLanguage } | null>(null);
   const titleId = useId();
@@ -115,6 +118,38 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
     }
     setRevealed(true);
     say(current.en, "en", enabled);
+  };
+
+  const onTouchStart = (event: TouchEvent<HTMLDivElement>) => {
+    const touch = event.touches[0];
+    touchStartRef.current =
+      event.touches.length === 1 && window.matchMedia("(max-width: 768px)").matches
+        ? { x: touch.clientX, y: touch.clientY }
+        : null;
+  };
+
+  const onTouchEnd = (event: TouchEvent<HTMLDivElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start) {
+      return;
+    }
+    const touch = event.changedTouches[0];
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+    if (Math.abs(dx) >= swipeThreshold && Math.abs(dx) > Math.abs(dy)) {
+      event.preventDefault();
+      move(dx < 0 ? 1 : -1);
+    } else if (
+      Math.hypot(dx, dy) <= tapThreshold &&
+      event.target instanceof Element &&
+      event.target
+        .closest("button")
+        ?.contains(document.elementFromPoint(touch.clientX, touch.clientY))
+    ) {
+      event.preventDefault();
+      reveal(revealed || sound);
+    }
   };
 
   const toggleSound = () => {
@@ -214,7 +249,9 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
       >
         <div className={styles.layout}>
           <div className={styles.toolbar}>
-            <h2 id={titleId}>Тренировка перевода</h2>
+            <h2 id={titleId}>
+              Тренировка<span className={styles.titleSuffix}> перевода</span>
+            </h2>
             <span className={styles.progress}>
               Круг {round} · {index + 1} / {deck.length}
             </span>
@@ -259,7 +296,16 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
                 <path d="m24 8-16 24 16 24" />
               </svg>
             </button>
-            <div ref={cardRef} className={styles.card} tabIndex={-1}>
+            <div
+              ref={cardRef}
+              className={styles.card}
+              tabIndex={-1}
+              onTouchStart={onTouchStart}
+              onTouchEnd={onTouchEnd}
+              onTouchCancel={() => {
+                touchStartRef.current = null;
+              }}
+            >
               <p className={styles.russian} lang="ru">
                 {current?.ru}
               </p>

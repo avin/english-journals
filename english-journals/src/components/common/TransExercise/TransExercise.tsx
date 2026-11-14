@@ -61,6 +61,30 @@ export function TransExercise(props: Props) {
 
   return (
     <div className={styles.exercise} data-translation-exercise>
+      <ul
+        className={cn(styles.list, vocabulary && styles.vocabulary)}
+        data-columns={!vocabulary || undefined}
+        data-vocabulary={vocabulary || undefined}
+      >
+        {indices.map((index) => {
+          const item = pairs[index];
+          const left = swapped ? item.right : item.left;
+          const right = swapped ? item.left : item.right;
+          return (
+            <li key={index} className={styles.row}>
+              <span>{renderTextParts(left, true)}</span>
+              {vocabulary && " — "}
+              <span key={maskVersion}>
+                {hideTranslation ? (
+                  <MaskedText>{renderTextParts(right, true)}</MaskedText>
+                ) : (
+                  renderTextParts(right, translationVisibility === "revealed")
+                )}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
       <div className={styles.toolbarTrack}>
         <fieldset className={styles.toolbar} aria-label="Действия с переводом">
           <button
@@ -123,30 +147,6 @@ export function TransExercise(props: Props) {
           </button>
         </fieldset>
       </div>
-      <ul
-        className={cn(styles.list, vocabulary && styles.vocabulary)}
-        data-columns={!vocabulary || undefined}
-        data-vocabulary={vocabulary || undefined}
-      >
-        {indices.map((index) => {
-          const item = pairs[index];
-          const left = swapped ? item.right : item.left;
-          const right = swapped ? item.left : item.right;
-          return (
-            <li key={index} className={styles.row}>
-              <span>{renderTextParts(left, true)}</span>
-              {vocabulary && " — "}
-              <span key={maskVersion}>
-                {hideTranslation ? (
-                  <MaskedText>{renderTextParts(right, true)}</MaskedText>
-                ) : (
-                  renderTextParts(right, translationVisibility === "revealed")
-                )}
-              </span>
-            </li>
-          );
-        })}
-      </ul>
     </div>
   );
 }
