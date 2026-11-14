@@ -259,7 +259,7 @@ export function IntermediateLesson12Part1() {
               ru: "(Этот) Диск проигрывателя вращается с правильной скоростью?",
             },
             {
-              en: "Put you **signature** here, please.",
+              en: "Put your **signature** here, please.",
               ru: "Распишитесь здесь, пожалуйста.",
             },
             {
@@ -528,8 +528,8 @@ export function IntermediateLesson12Part1() {
               ru: "Она зарабатывает *совсем не* много.",
             },
             {
-              en: "My car is **none** __the worse than his__.",
-              ru: "Моя машина *нисколько* не хуже, чем его.",
+              en: "My car is **none** __the worse for the journey__.",
+              ru: "Моя машина *нисколько* не пострадала от поездки.",
             },
           ]}
         />
@@ -664,11 +664,11 @@ export function IntermediateLesson12Part1() {
             },
             {
               ru: "Сначала нужно пройти таможню.",
-              en: "{{One has to go through the customs first.}}",
+              en: "{{One has to go through customs first.}}",
             },
             {
               ru: "Я не из тех, кто легко начинает волноваться.",
-              en: "{{I am not the one to get exited easily.}}",
+              en: "{{I am not the one to get excited easily.}}",
             },
             {
               ru: "Я не думал, что он из тех, кто может бросить так быстро.",
@@ -759,7 +759,7 @@ export function IntermediateLesson12Part1() {
               ru: "Он мне еще *не сказал*, но *скажет* (это).",
             },
             {
-              en: "You think, we haven’t __worked__ hard, but we **have**.",
+              en: "You think we haven’t __worked__ hard, but we **have**.",
               ru: "Ты думаешь, мы не *поработали* как следует, но *это не так* (мы поработали).",
             },
           ]}

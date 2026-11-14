@@ -35,10 +35,10 @@ export function IntermediateLesson16Homework() {
         <Group>
           <p>Исправьте ошибки в каждом из предложений:</p>
           <ol>
-            <li>Shall he shut the door?</li>
-            <li>If he might ask for my, tell him I’m out of town.</li>
+            <li>Shall he shuts the door?</li>
+            <li>If he might ask for me, tell him I’m out of town.</li>
             <li>He shall know, he has children of his own.</li>
-            <li>Hardly we had left when it would started raining.</li>
+            <li>Hardly we had left when it started raining.</li>
             <li>Why should they to ask her?</li>
           </ol>
         </Group>

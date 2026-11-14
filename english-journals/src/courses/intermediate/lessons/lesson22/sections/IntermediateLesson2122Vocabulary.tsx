@@ -53,7 +53,7 @@ export function IntermediateLesson2122Vocabulary() {
               { en: "lively", ru: "живой, подвижный, энергичный" },
               { en: "to lower", ru: "снизиться, опустить, спустить" },
               { en: "medieval", ru: "средневековый" },
-              { en: "middle aged", ru: "средних лет" },
+              { en: "middle-aged", ru: "средних лет" },
               { en: "the Middle Ages", ru: "Средневековье" },
               { en: "minor", ru: "малолетний, несущественный, неважный, меньший" },
               { en: "to mourn", ru: "оплакивать" },

@@ -76,7 +76,7 @@ export function IntermediateLesson30Part1() {
             items={[
               {
                 ru: "Ты можешь мне сказать, который час?",
-                en: "Can you tell me {{what time}} is it?",
+                en: "Can you tell me {{what time}} it is?",
               },
               {
                 ru: "Я подписываюсь на несколько газет.",
@@ -144,7 +144,7 @@ export function IntermediateLesson30Part1() {
             },
             {
               ru: "Много недель мы ничего не слышали о них.",
-              en: "{{We haven’t been hearing from them for weeks.}}",
+              en: "{{We haven’t heard from them for weeks.}}",
             },
             {
               ru: "Сегодня вечером у меня встреча в городе с моим самым старшим братом.",
@@ -565,8 +565,8 @@ export function IntermediateLesson30Part1() {
               ru: "Они были против этого.",
             },
             {
-              en: "We grew more and more excited **against** his coming.",
-              ru: "Мы становились все более и более возбужденными *в ожидании* его прихода.",
+              en: "We bought warm clothes **against** the coming winter.",
+              ru: "Мы купили теплую одежду *на случай* приближающейся зимы.",
             },
             {
               en: "The rain started **towards** evening.",
@@ -690,7 +690,7 @@ export function IntermediateLesson30Part1() {
             },
             {
               ru: "Такой климат делает Вас вялым.",
-              en: "Such a climat makes you {{languid}}.",
+              en: "Such a climate makes you {{languid}}.",
             },
             {
               ru: "Великолепие сцены нас поразило.",

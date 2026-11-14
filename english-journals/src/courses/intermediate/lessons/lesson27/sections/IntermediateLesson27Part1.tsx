@@ -78,7 +78,7 @@ export function IntermediateLesson27Part1() {
               },
               {
                 ru: "Его приговорили к пяти годам.",
-                en: "He was {{sentenced}} to five years.",
+                en: "He was {{sentenced}} to five years in prison.",
               },
               { ru: "Внимание, злая собака.", en: "{{Beware}} of the dog." },
               {
@@ -289,7 +289,7 @@ export function IntermediateLesson27Part1() {
             },
             { en: "**Prospects** are good.", ru: "Перспективы хорошие." },
             {
-              en: "Your **perseverance** has made you succeed.",
+              en: "You succeeded because of your **perseverance**.",
               ru: "Твое упорство привело тебя к успехам.",
             },
           ]}
@@ -306,7 +306,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Расширение в пятьдесят миль будет достаточным.",
-              en: "An {{extension}} by fifty miles will be sufficient.",
+              en: "An {{extension}} of fifty miles will be enough.",
             },
             {
               ru: "Является ли детство самым счастливым периодом жизни?",
@@ -322,7 +322,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Это часы высокой точности.",
-              en: "These are watches of great {{accuracy}}.",
+              en: "These watches are known for their {{accuracy}}.",
             },
             {
               ru: "(Эту) Пружину нужно заменить.",
@@ -346,7 +346,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Будучи столетним, он по-прежнему мог бегать так же быстро, как и в двадцать пять лет.",
-              en: "Being a {{centenarian}} he was still able to run as fast as when he was twenty five.",
+              en: "Although he was a {{centenarian}}, he could still run as fast as when he was twenty-five.",
             },
           ]}
         />
@@ -413,7 +413,7 @@ export function IntermediateLesson27Part1() {
               ru: "Мы устояли, чтобы ничего не сказать.",
             },
             {
-              en: "They are marrying **today week**.",
+              en: "They are getting married **today week**.",
               ru: "Они поженятся через неделю.",
             },
             {
@@ -450,7 +450,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Через неделю мы выезжаем в Швецию.",
-              en: "{{Today week}} we are departing for Sweden.",
+              en: "{{Today week}} we’re leaving for Sweden.",
             },
             {
               ru: "Упорно продолжай, пока не достигнешь цели.",
@@ -511,8 +511,8 @@ export function IntermediateLesson27Part1() {
               ru: "Мы будем обедать в саду, *если* не будет дождя.",
             },
             {
-              en: "They won’t get it too late **provided** you mail it now.",
-              ru: "Они не получат это слишком поздно *при условии, что* ты вышлешь это сейчас.",
+              en: "They’ll get it on time **provided** you post it now.",
+              ru: "Они получат это вовремя, *если* ты отправишь это сейчас.",
             },
             {
               en: "I shall call them **in case** they have forgotten.",
@@ -534,8 +534,9 @@ export function IntermediateLesson27Part1() {
         </p>
         <p>
           <em>
-            В предложениях II и III типа условие невыполнимо или нереально. Главное предложение в
-            этом случае является предположительным.
+            В предложениях II типа описывается воображаемая или маловероятная ситуация в настоящем
+            или будущем. В предложениях III типа речь идёт о ситуации, которая не произошла в
+            прошлом.
           </em>
         </p>
 
@@ -588,7 +589,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "А если они не могут отремонтировать автомобиль, то как мы попадем туда вовремя?",
-              en: "{{Suppose they can’t repair the car, how are we going to be there in time?}}",
+              en: "{{Suppose they can’t repair the car. How are we going to get there on time?}}",
             },
             {
               ru: "Прочти это сначала на случай, если они будут задавать вопросы об этом.",
@@ -707,7 +708,7 @@ export function IntermediateLesson27Part1() {
               ru: "Магазины были закрыты, так что мы должны были ждать полчаса.",
             },
             {
-              en: "This was **such** __a disappointment__ to the child **that** it burst out crying.",
+              en: "It was **such** __a disappointment__ **that** the child burst into tears.",
               ru: "Ребенок был так разочарован (досл.: это было таким разочарованием для ребенка), что он взорвался плачем.",
             },
             {
@@ -767,7 +768,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Я занял ей деньги, чтобы она могла купить новый холодильник.",
-              en: "{{I borrowed her some money so that she could buy a new refrigerator.}}",
+              en: "{{I lent her some money so that she could buy a new fridge.}}",
             },
             {
               ru: "Они были так заняты, что не могли с нами разговаривать.",

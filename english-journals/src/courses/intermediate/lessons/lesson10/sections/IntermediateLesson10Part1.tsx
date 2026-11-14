@@ -19,7 +19,7 @@ export function IntermediateLesson10Part1() {
             items={[
               {
                 ru: "Футбол — одно из моих увлечений.",
-                en: "{{Football}} is one of my favourite subjects.",
+                en: "{{Football}} is one of my favourite pastimes.",
               },
               {
                 ru: "Осень приходит после лета.",
@@ -178,7 +178,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               ru: "*Тот, кто* встаёт слишком поздно, пропустит завтрак.",
-              en: "{{Who}} gets up too late will miss breakfast.",
+              en: "{{Whoever}} gets up too late will miss breakfast.",
             },
             {
               ru: "Ничто из того, *что* он ищет, не является очень важным.",
@@ -278,7 +278,7 @@ export function IntermediateLesson10Part1() {
               ru: "Разрешите мне дать вам один совет.",
             },
             {
-              en: "All our **stock** was done in three days!",
+              en: "All our **stock** sold out in three days!",
               ru: "Весь наш запас разошелся за три дня!",
             },
             {
@@ -460,7 +460,7 @@ export function IntermediateLesson10Part1() {
               en: "Haven’t we {{displayed}} enough patience?",
             },
             {
-              ru: "Билеты были проданы в течение недели.",
+              ru: "Билеты распроданы уже неделю.",
               en: "The tickets have been {{sold out}} for a week.",
             },
             {
@@ -630,7 +630,7 @@ export function IntermediateLesson10Part1() {
               ru: "Ты должен выбрать или то, или это.",
             },
             {
-              en: "**Either** my sister **or** myself will go.",
+              en: "**Either** my sister **or** I will go.",
               ru: "Пойду или я, или моя сестра.",
             },
           ]}
@@ -682,7 +682,7 @@ export function IntermediateLesson10Part1() {
             { en: "Whitsun", ru: "Троица" },
             { en: "Whitsunday", ru: "Первый день Троицы (воскресенье)" },
             { en: "Whitmonday", ru: "Второй день Троицы (понедельник)" },
-            { en: "All Saint’s Day", ru: "Праздник всех Святых" },
+            { en: "All Saints’ Day", ru: "Праздник всех Святых" },
             { en: "Christmas", ru: "Рождество" },
             { en: "Christmas Eve", ru: "канун Рождества" },
             { en: "Christmas Day", ru: "Рождество (первый день)" },
@@ -868,7 +868,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               ru: "Ни почтальоны, ни докеры не получат повышения.",
-              en: "{{Neither the postmen nor the dockers will get a raise.}}",
+              en: "{{Neither the postmen nor the dockers will get a pay rise.}}",
             },
             {
               ru: "Я без работы со Дня Всех Святых.",

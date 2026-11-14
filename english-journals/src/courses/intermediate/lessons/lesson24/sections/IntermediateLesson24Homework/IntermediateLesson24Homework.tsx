@@ -9,7 +9,7 @@ export function IntermediateLesson24Homework() {
         <Group>
           <p>Переведите на русский язык:</p>
           <ol>
-            <li>Fancy running into him and not recognizing him!</li>
+            <li>Fancy running into him and not recognising him!</li>
             <li>They continue to resist everything we propose.</li>
             <li>The meeting takes place tomorrow. Can you manage to be there?</li>
             <li>Many people prefer getting a benefit to earning a living.</li>
@@ -36,9 +36,9 @@ export function IntermediateLesson24Homework() {
           <ol>
             <li>It’s really to bad.</li>
             <li>The sink needs to clean.</li>
-            <li>We forgot turning off the light before leaving.</li>
-            <li>We tried seeing the plan, but we could only hear it.</li>
-            <li>I hate to have to wait.</li>
+            <li>We forgot turn off the light before leaving.</li>
+            <li>We tried see the plane, but we could only hear it.</li>
+            <li>I hate to having to wait.</li>
           </ol>
         </Group>
       </ExerciseSection>

@@ -107,7 +107,7 @@ export function IntermediateLesson22Part1() {
               },
               {
                 ru: "Это достаточно рискованное дело для меня.",
-                en: "That is a too {{risky}} thing for me to do.",
+                en: "That is too {{risky}} a thing for me to do.",
               },
               {
                 ru: "Сколько Вы ему заняли?",
@@ -248,7 +248,7 @@ export function IntermediateLesson22Part1() {
               ru: "Позвольте мне выразить мои соболезнования.",
             },
             {
-              en: "We shall have to send for **undertaker**.",
+              en: "We shall have to send for an **undertaker**.",
               ru: "Нам следует вызвать похоронного агента.",
             },
             {
@@ -688,8 +688,8 @@ export function IntermediateLesson22Part1() {
             { en: "the waiting-room", ru: "комната (зал) ожидания" },
             { en: "living-conditions", ru: "условия жизни" },
             { en: "a warning-light", ru: "предупредительные огни" },
-            { en: "a shopping-center", ru: "торговый центр" },
-            { en: "a moving-van", ru: "мебельный фургон" },
+            { en: "a shopping centre", ru: "торговый центр" },
+            { en: "a removal van", ru: "мебельный фургон" },
             { en: "a booking-office", ru: "бюро заказов" },
             { en: "a drinking-song", ru: "застольная песня" },
             { en: "a parking-space", ru: "место для стоянки" },
@@ -755,7 +755,7 @@ export function IntermediateLesson22Part1() {
           items={[
             {
               ru: "Я всегда хожу за покупками в один и тот же торговый центр.",
-              en: "{{I always go shopping at the same shopping-center.}}",
+              en: "{{I always go shopping at the same shopping centre.}}",
             },
             {
               ru: "Иногда трудно найти место для стоянки.",
@@ -767,7 +767,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               ru: "Вся наша мебель поместилась (досл.: исчезла) в мебельном фургоне.",
-              en: "{{All our furniture disappeared into the moving-van.}}",
+              en: "{{All our furniture disappeared into the removal van.}}",
             },
             {
               ru: "Ему не удалось попасть в движущуюся мишень.",

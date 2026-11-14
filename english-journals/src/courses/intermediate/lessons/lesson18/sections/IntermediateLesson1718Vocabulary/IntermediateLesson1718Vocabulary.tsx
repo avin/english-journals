@@ -10,7 +10,10 @@ export function IntermediateLesson1718Vocabulary() {
           <VocabList
             items={[
               { en: "to address", ru: "обращаться к ..." },
-              { en: "to address to", ru: "адресовать (что-л.) кому-л., направлять (что-л.) кому-л." },
+              {
+                en: "to address to",
+                ru: "адресовать (что-л.) кому-л., направлять (что-л.) кому-л.",
+              },
               { en: "to adorn", ru: "украшать" },
               { en: "to announce to", ru: "сообщить, заявить" },
               { en: "to arrive at", ru: "достичь" },
@@ -31,7 +34,7 @@ export function IntermediateLesson1718Vocabulary() {
               { en: "contemporary", ru: "современный" },
               { en: "on the contrary", ru: "наоборот, напротив" },
               { en: "critic", ru: "критик" },
-              { en: "to critisize", ru: "критиковать" },
+              { en: "to criticise", ru: "критиковать" },
               { en: "criticism", ru: "критика" },
               { en: "to dedicate to", ru: "посвящать (что-л.) кому-л." },
               { en: "to describe to", ru: "описать" },
@@ -62,7 +65,10 @@ export function IntermediateLesson1718Vocabulary() {
               { en: "literature", ru: "литература" },
               { en: "to look forward to", ru: "радоваться, ждать с удовольствием" },
               { en: "to make fun of", ru: "смеяться над кем-л., чем-л." },
-              { en: "to mention to", ru: "упоминать о ком-л., чем-л.; напоминать о ком-л., чем-л." },
+              {
+                en: "to mention to",
+                ru: "упоминать о ком-л., чем-л.; напоминать о ком-л., чем-л.",
+              },
               { en: "negative", ru: "отрицательный, негативный" },
               { en: "novelist", ru: "романист" },
               { en: "obliged", ru: "обязанный" },

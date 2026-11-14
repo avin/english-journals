@@ -573,7 +573,7 @@ export function IntermediateLesson06Part1() {
               ru: "команда из десяти человек",
             },
             {
-              en: "the **eight-hour-working** day",
+              en: "the **eight-hour working** day",
               ru: "восьмичасовой рабочий день",
             },
             {
@@ -618,7 +618,7 @@ export function IntermediateLesson06Part1() {
             },
             {
               ru: "Мы едем в отпуск на три недели (досл: в трехнедельный отпуск).",
-              en: "{{We are going on three weeks’ holidays.}}",
+              en: "{{We are going on a three-week holiday.}}",
             },
             {
               ru: "Свойства этой жидкости еще не известны.",
@@ -663,7 +663,7 @@ export function IntermediateLesson06Part1() {
             { en: "The Carpathian Mountains", ru: "Карпаты (горы)" },
             { en: "The Mediterranean Sea", ru: "Средиземное море" },
             { en: "The Black Sea", ru: "Черное море" },
-            { en: "The Baikal lake", ru: "озеро Байкал" },
+            { en: "Lake Baikal", ru: "озеро Байкал" },
             { en: "The Caspian Sea", ru: "Каспийское море" },
             { en: "The Azov Sea", ru: "Азовское море" },
             { en: "The Crimean Peninsula", ru: "Крымский полуостров" },
@@ -687,10 +687,12 @@ export function IntermediateLesson06Part1() {
         />
         <p>
           <em>
-            Если перед данными словами стоит числительное, то эти слова употребляются в единственном
-            числе. После слов <strong>gross</strong> и <strong>team</strong> употребляется предлог{" "}
-            <strong>of</strong>, а после слов <strong>dozen</strong> и <strong>score</strong>{" "}
-            предлог <strong>of</strong> не употребляется:
+            После числительного слова <strong>gross</strong>, <strong>dozen</strong> и{" "}
+            <strong>score</strong> стоят в единственном числе, а <strong>team</strong> после
+            числительных больше единицы — во множественном. После слов <strong>gross</strong> и{" "}
+            <strong>team</strong> употребляется предлог <strong>of</strong>, а после слов{" "}
+            <strong>dozen</strong> и <strong>score</strong> предлог <strong>of</strong> не
+            употребляется:
           </em>
         </p>
         <TransExercise
@@ -698,9 +700,9 @@ export function IntermediateLesson06Part1() {
           excludeFromPractice
           items={[
             { en: "five gross of pens", ru: "720 ручек (5 гроссов ручек)" },
-            { en: "two team of horses", ru: "две упряжки лошадей" },
+            { en: "two teams of horses", ru: "две упряжки лошадей" },
             { en: "a few gross of pens", ru: "множество ручек" },
-            { en: "several team of horses", ru: "несколько упряжек лошадей" },
+            { en: "several teams of horses", ru: "несколько упряжек лошадей" },
             { en: "three score years", ru: "шестьдесят лет" },
             { en: "six dozen eggs", ru: "шесть дюжин яиц" },
             { en: "a few score years", ru: "несколько двадцатилетий" },
@@ -738,7 +740,7 @@ export function IntermediateLesson06Part1() {
           excludeFromPractice
           items={[
             { en: "two hundred colleagues", ru: "двести коллег" },
-            { en: "five hundred years", ru: "пять тысяч лет" },
+            { en: "five hundred years", ru: "пятьсот лет" },
           ]}
         />
         <p>
@@ -791,8 +793,8 @@ export function IntermediateLesson06Part1() {
           direction="en-ru"
           excludeFromPractice
           items={[
-            { en: "some hundreds of stamps", ru: "несколько тысяч марок" },
-            { en: "some thousands of guests", ru: "несколько сотен гостей" },
+            { en: "some hundreds of stamps", ru: "несколько сотен марок" },
+            { en: "some thousands of guests", ru: "несколько тысяч гостей" },
           ]}
         />
       </Group>
@@ -808,7 +810,7 @@ export function IntermediateLesson06Part1() {
           excludeFromPractice
           items={[
             { en: "millions of birds", ru: "миллионы птиц" },
-            { en: "eight millions of books", ru: "восемь миллионов книг" },
+            { en: "millions of books", ru: "миллионы книг" },
             { en: "some millions of cars", ru: "несколько миллионов машин" },
           ]}
         />
@@ -897,7 +899,7 @@ export function IntermediateLesson06Part1() {
             },
             {
               ru: "В озере Байкал рыба водится в большом количестве.",
-              en: "{{Fish abound in the Baikal Lake.}}",
+              en: "{{Fish abound in Lake Baikal.}}",
             },
             {
               ru: "В Африке все меньше и меньше львов и слонов.",

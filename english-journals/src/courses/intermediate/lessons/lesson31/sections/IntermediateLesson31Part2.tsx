@@ -11,15 +11,15 @@ export function IntermediateLesson31Part2() {
         <Group>
           <p>
             Дополните английские предложения следующими словами: 1. army　2. navy　3. air force　4.
-            civilians　5. trenches　6. weapons　7. enemy　8. allies　9. cartridges　10.
-            atom-bomb　11. battle　12. submarines
+            civilians　5. trenches　6. weapons　7. enemy　8. allies　9. cartridges　10. atom
+            bomb　11. battle　12. submarines
           </p>
           <TransExercise
             direction="ru-en"
             items={[
               {
                 ru: "Атомная бомба привела к концу второй мировой войны.",
-                en: "The {{atom-bomb}} put an end to the World War II.",
+                en: "The {{atom bomb}} put an end to the Second World War.",
               },
               {
                 ru: "Эффективно ли это оружие против танков?",
@@ -353,7 +353,7 @@ export function IntermediateLesson31Part2() {
             { en: "reluctant", ru: "неохотный" },
             { en: "to propose to", ru: "предложить; сделать предложение" },
             { en: "stingy", ru: "скупой, скудный" },
-            { en: "to raise", ru: "подниматься; собирать (деньги)" },
+            { en: "to raise", ru: "поднимать; собирать (деньги)" },
             { en: "idle", ru: "ленивый, праздный, неработающий" },
             { en: "to caution", ru: "предостерегать, предупреждать" },
             { en: "cautious", ru: "осторожный" },
@@ -484,7 +484,7 @@ export function IntermediateLesson31Part2() {
             },
             { en: "to refrain from", ru: "воздерживаться от..." },
             { en: "to judge from", ru: "судить по чему-то" },
-            { en: "to conceal from", ru: "укрываться от..." },
+            { en: "to conceal from", ru: "скрывать от кого-либо" },
             { en: "to distinguish from", ru: "отличать(ся) от..." },
             { en: "to protect from", ru: "защищать(ся) от..." },
             { en: "to escape from", ru: "убегать из..." },
@@ -557,7 +557,7 @@ export function IntermediateLesson31Part2() {
             { en: "to be entitled to", ru: "иметь право на..." },
             { en: "to pay attention to", ru: "обращать внимание на..." },
             { en: "to refer to", ru: "ссылаться на..., относиться к..." },
-            { en: "to occur to", ru: "приходить на ум; случаться" },
+            { en: "to occur to", ru: "приходить на ум кому-либо" },
             { en: "to apply to", ru: "относиться к..." },
             { en: "to attribute to", ru: "приписывать (что-то чему-то)" },
             { en: "to confide to", ru: "поверить (кому-то, чему-то), доверять" },
@@ -598,7 +598,7 @@ export function IntermediateLesson31Part2() {
             },
             {
               ru: "Ему никогда не приходило на ум то, что другие тоже могут быть правы.",
-              en: "It never {{occured}} to him that others might be right too.",
+              en: "It never {{occurred}} to him that others might be right too.",
             },
             {
               ru: "Он сослался на то, что я говорил за день перед этим.",

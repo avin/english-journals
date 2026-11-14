@@ -39,7 +39,7 @@ export function IntermediateLesson09Part1() {
               },
               {
                 ru: "В какой булочной вы покупаете этот хлеб?",
-                en: "At what baker’s do you buy this {{bread}}?",
+                en: "Which baker’s do you buy this {{bread}} from?",
               },
               {
                 ru: "Мой книжный шкаф становится слишком маленьким для всех моих книг.",
@@ -162,7 +162,7 @@ export function IntermediateLesson09Part1() {
             },
             {
               ru: "Моя тётя живет в *этой* деревне.",
-              en: "My aunt lives in {{this}} country.",
+              en: "My aunt lives in {{this}} village.",
             },
             {
               ru: "*То* были её собственные слова.",
@@ -331,7 +331,7 @@ export function IntermediateLesson09Part1() {
           items={[
             {
               ru: "Профессия учителя хорошо оплачивается?",
-              en: "Is the {{profession}} of a teacher well-paid?",
+              en: "Is the teaching {{profession}} well-paid?",
             },
             {
               ru: "(Эти) Докеры работают в (этом) порту.",
@@ -339,7 +339,7 @@ export function IntermediateLesson09Part1() {
             },
             {
               ru: "Пожалуйста, сходи и получи мои ботинки в сапожной мастерской.",
-              en: "Please go and get my boots at the {{shoemaker’s}}.",
+              en: "Please go and get my boots from the {{shoemaker’s}}.",
             },
             {
               ru: "Художники иногда пользуются очень тонкими кисточками.",
@@ -460,7 +460,7 @@ export function IntermediateLesson09Part1() {
             },
             {
               ru: "Мой отец работает на бумажной фабрике.",
-              en: "My father works at a {{paper-mill}}",
+              en: "My father works at a {{paper-mill}}.",
             },
             { ru: "С какой целью они бастуют?", en: "What do they {{strike}} for?" },
             {

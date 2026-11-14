@@ -50,8 +50,8 @@ export function IntermediateLesson13Part2() {
                 en: "She took her baby in her {{arms}}.",
               },
               {
-                ru: "Моя собака любит сидеть у меня на коленях.",
-                en: "My dog likes sittint on my {{knees}}.",
+                ru: "Она положила одеяло себе на колени.",
+                en: "She put a blanket over her {{knees}}.",
               },
               {
                 ru: "На рукаве в районе локтя-дыра.",
@@ -78,7 +78,7 @@ export function IntermediateLesson13Part2() {
               { ru: "Зачем ты это сделал?", en: "{{Why}} have you done that?" },
               {
                 ru: "В тот день выпало всего немного снега.",
-                en: "Only little snow {{fell}} that day.",
+                en: "Only a little snow {{fell}} that day.",
               },
               {
                 ru: "Мы ушли, потому что мы не могли больше ждать.",
@@ -136,7 +136,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               ru: "Они переписали большинство пластинок.",
-              en: "{{They have rerecorded the most records.}}",
+              en: "{{They have rerecorded most of the records.}}",
             },
             {
               ru: "Ты положил в него слишком много соли.",
@@ -169,7 +169,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               ru: "Для этого нужно только немного денег.",
-              en: "{{Only little money is needed for it.}}",
+              en: "{{Only a little money is needed for it.}}",
             },
             {
               ru: "Чем меньше ты об этом слышишь, тем лучше.",
@@ -326,7 +326,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               ru: "Я собираюсь продать все свои старые синглы.",
-              en: "I m going to sell all my old {{singles}}.",
+              en: "I’m going to sell all my old {{singles}}.",
             },
             {
               ru: "Та мелодия была популярна 20 лет назад.",
@@ -446,11 +446,11 @@ export function IntermediateLesson13Part2() {
             },
             {
               ru: "Разве ты не слышишь-это пианино расстроено?",
-              en: "Can’t you hear this piano is {{out of tune}}.",
+              en: "Can’t you hear this piano is {{out of tune}}?",
             },
             {
               ru: "Эта музыка не очень мелодична, не правда ли?",
-              en: "This music is not very {{melodious}}, isn’t it?",
+              en: "This music is not very {{melodious}}, is it?",
             },
             {
               ru: "Ту песню сочинил их гитарист.",

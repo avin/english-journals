@@ -7,9 +7,9 @@ export function IntermediateLesson24Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 24</h2>
       <Group>
         <p>
-          24.1. После глаголов <strong>to forget, to regret, to resemble</strong> инфинитив с
-          частицей to выражает настоящее или будущее время, а отглагольное существительное —
-          прошедшее:
+          24.1. После глаголов <strong>to forget, to regret, to remember</strong> инфинитив с
+          частицей to обычно указывает на действие в момент речи или после него, а герундий — на
+          предшествующее действие:
         </p>
         <TransExercise
           direction="en-ru"
@@ -27,8 +27,8 @@ export function IntermediateLesson24Appendix() {
       </Group>
       <Group>
         <p>
-          24.2. После глагола <strong>to forget</strong> в прошедшем времени можно употреблять
-          только инфинитив:
+          24.2. Когда речь идёт о невыполненном действии, после <strong>to forget</strong>
+          употребляется инфинитив:
         </p>
         <TransExercise
           direction="en-ru"
@@ -47,13 +47,13 @@ export function IntermediateLesson24Appendix() {
       <Group>
         <p>
           24.3. Чтобы выразить то, что кто-то забыл нечто, случившееся перед определенным моментом в
-          прошлом, нужно применять <strong>придаточное</strong> предложение:
+          прошлом, можно употребить <strong>придаточное</strong> предложение:
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "The secretary **forgot** __that__ the letter has already been dictated.",
+              en: "The secretary **forgot** __that__ the letter had already been dictated.",
               ru: "Секретарша забыла, что это письмо уже диктовалось.",
             },
           ]}
@@ -61,7 +61,7 @@ export function IntermediateLesson24Appendix() {
       </Group>
       <Group>
         <p>
-          24.4. <strong>Герундий</strong> в страдательном залоге употребляется:
+          24.4. <strong>Герундий</strong> с пассивным значением употребляется:
         </p>
 
         <p>
@@ -108,7 +108,7 @@ export function IntermediateLesson24Appendix() {
           items={[
             {
               en: "It **takes place** on the sixth.",
-              ru: "Это состоится в шесть.",
+              ru: "Это состоится шестого числа.",
             },
             {
               en: "Wait till they **get** there.",
@@ -139,7 +139,7 @@ export function IntermediateLesson24Appendix() {
           excludeFromPractice
           items={[
             { en: "That’s really too bad.", ru: "Действительно, жаль." },
-            { en: "Let me have a short at it.", ru: "Позволь мне попытаться." },
+            { en: "Let me have a shot at it.", ru: "Позволь мне попытаться." },
           ]}
         />
       </Group>

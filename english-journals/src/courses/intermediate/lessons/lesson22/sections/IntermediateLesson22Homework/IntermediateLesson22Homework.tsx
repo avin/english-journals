@@ -37,9 +37,9 @@ export function IntermediateLesson22Homework() {
           <ol>
             <li>She is hating to get up early.</li>
             <li>I am hearing that he has been disinherited.</li>
-            <li>He controlled his emotions.</li>
+            <li>He is knowing the answer.</li>
             <li>I haven’t heard some further news.</li>
-            <li>On my way home I saw a crashing-plane.</li>
+            <li>On my way home I saw a plane was crashing into a field.</li>
           </ol>
         </Group>
       </ExerciseSection>

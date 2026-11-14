@@ -14,7 +14,7 @@ export function IntermediateLesson08Homework() {
             <li>The harder I try, the more difficult it gets.</li>
             <li>These kittens are more playful than Anna’s.</li>
             <li>My elder son is very keen on parrots.</li>
-            <li>They were most helpful for us.</li>
+            <li>They were most helpful to us.</li>
           </ol>
         </Group>
       </ExerciseSection>
@@ -35,7 +35,7 @@ export function IntermediateLesson08Homework() {
         <Group>
           <p>Исправьте ошибку в каждом из следующих предложений:</p>
           <ol>
-            <li>The poor asked me for some money.</li>
+            <li>The poors asked me for some money.</li>
             <li>Is it much farrer?</li>
             <li>What is the last news?</li>
             <li>I shall take a latter train.</li>

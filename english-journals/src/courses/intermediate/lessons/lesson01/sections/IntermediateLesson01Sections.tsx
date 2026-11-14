@@ -15,20 +15,20 @@ export function IntermediateLesson01Part1() {
           </p>
 
           <p>
-            1. shop　2. railway-station　3. tower　4. door　5. train
+            1. shop　2. railway station　3. tower　4. door　5. train
             <br />
-            6. house　7. street　8. church-tower　9. shopping-street　10. street-door
+            6. house　7. street　8. church tower　9. shopping street　10. front door
           </p>
           <TransExercise
             direction="ru-en"
             items={[
               {
                 ru: "Часы на церковной башне бьют шесть.",
-                en: "The clock of the {{church-tower}} is striking six.",
+                en: "The clock on the {{church tower}} is striking six.",
               },
               {
                 ru: "Поезд покинул железнодорожную станцию.",
-                en: "The train has left the {{railway-station}}.",
+                en: "The train has left the {{railway station}}.",
               },
               {
                 ru: "Что они продают в том магазине?",
@@ -40,7 +40,7 @@ export function IntermediateLesson01Part1() {
               },
               {
                 ru: "Вы входите в дом через парадную дверь.",
-                en: "You enter the house by the {{street-door}}.",
+                en: "You enter the house by the {{front door}}.",
               },
               {
                 ru: "На этой улице интенсивное движение?",
@@ -48,7 +48,7 @@ export function IntermediateLesson01Part1() {
               },
               {
                 ru: "На торговой улице много пешеходов.",
-                en: "There are many pedestrians in the {{shopping-street}}.",
+                en: "There are many pedestrians in the {{shopping street}}.",
               },
               {
                 ru: "Я хочу успеть на пятичасовой поезд.",
@@ -112,7 +112,7 @@ export function IntermediateLesson01Part1() {
           items={[
             {
               ru: "В этом поселке есть железнодорожная станция?",
-              en: "Has this village {{a}} railway-station?",
+              en: "Has this village {{a}} railway station?",
             },
             {
               ru: "Она собирается купить машину.",
@@ -125,7 +125,7 @@ export function IntermediateLesson01Part1() {
             },
             {
               ru: "Скоро мы обнаружили открытую дверь.",
-              en: "We found {{an}} open door soon.",
+              en: "We soon found {{an}} open door.",
             },
             { ru: "Им необходим офис.", en: "They need {{an}} office." },
             {
@@ -176,13 +176,13 @@ export function IntermediateLesson01Part1() {
             },
             {
               ru: "Ты хочешь сесть в мягкое кресло?",
-              en: "Do you want to sit in {{an}} easy-chair?",
+              en: "Do you want to sit in {{an}} easy chair?",
             },
             { ru: "Ну и тяжелый же это стол!", en: "What {{a}} heavy table this is!" },
             { ru: "В этом городе есть аэропорт?", en: "Has this town {{an}} airport?" },
             {
               ru: "На ней был шерстяной свитер.",
-              en: "She was wearing {{a}} woolen jersey.",
+              en: "She was wearing {{a}} woollen jersey.",
             },
           ]}
         />
@@ -197,14 +197,14 @@ export function IntermediateLesson01Part1() {
             { en: "journey", ru: "поездка (поход)" },
             { en: "voyage", ru: "путешествие" },
             { en: "traveller", ru: "путешественник" },
-            { en: "travel-agency", ru: "бюро по туризму" },
+            { en: "travel agency", ru: "бюро по туризму" },
             { en: "guide", ru: "гид, путеводитель" },
             { en: "trip", ru: "поход (поездка)" },
-            { en: "ticket-window", ru: "окошко билетной кассы" },
+            { en: "ticket window", ru: "окошко билетной кассы" },
             { en: "return ticket", ru: "билет в оба конца" },
             { en: "season ticket", ru: "сезонный (постоянный) билет" },
             { en: "guard", ru: "проводник железной дороги, охранник" },
-            { en: "waiting-room", ru: "зал ожидания" },
+            { en: "waiting room", ru: "зал ожидания" },
             { en: "preparations", ru: "приготовления (сборы)" },
           ]}
         />
@@ -213,7 +213,7 @@ export function IntermediateLesson01Part1() {
         <p>А теперь повторите в другом порядке:</p>
         <VocabList
           items={[
-            { en: "waiting-room", ru: "зал ожидания" },
+            { en: "waiting room", ru: "зал ожидания" },
             { en: "guide", ru: "гид, путеводитель" },
             { en: "voyage", ru: "путешествие" },
             { en: "guard", ru: "проводник железной дороги, охранник" },
@@ -221,9 +221,9 @@ export function IntermediateLesson01Part1() {
             { en: "preparations", ru: "приготовления (сборы)" },
             { en: "trip", ru: "поход (поездка)" },
             { en: "journey", ru: "поездка (поход)" },
-            { en: "travel-agency", ru: "бюро по туризму" },
+            { en: "travel agency", ru: "бюро по туризму" },
             { en: "season ticket", ru: "сезонный (постоянный) билет" },
-            { en: "ticket-window", ru: "окошко билетной кассы" },
+            { en: "ticket window", ru: "окошко билетной кассы" },
             { en: "return ticket", ru: "билет в оба конца" },
           ]}
         />
@@ -249,7 +249,7 @@ export function IntermediateLesson01Part1() {
               ru: "Путешественники устали.",
             },
             {
-              en: "Where is the nearest **travel-agency**?",
+              en: "Where is the nearest **travel agency**?",
               ru: "Где ближайшее бюро по туризму?",
             },
             { en: "Who is our **guide**?", ru: "Кто наш гид?" },
@@ -258,7 +258,7 @@ export function IntermediateLesson01Part1() {
               ru: "Он съездил в столицу.",
             },
             {
-              en: "Go to that **ticket-window**.",
+              en: "Go to that **ticket window**.",
               ru: "Иди к тому окошку кассы.",
             },
             {
@@ -274,7 +274,7 @@ export function IntermediateLesson01Part1() {
               ru: "Ты знаешь того проводника?",
             },
             {
-              en: "The **waiting-room** is crowded.",
+              en: "The **waiting room** is crowded.",
               ru: "Зал ожидания полон.",
             },
             {
@@ -319,7 +319,7 @@ export function IntermediateLesson01Part1() {
             },
             {
               ru: "Было открыто лишь одно окошко кассы.",
-              en: "Only one {{ticket-window}} was open.",
+              en: "Only one {{ticket window}} was open.",
             },
             {
               ru: "Проводник попросил их показать билеты.",
@@ -327,7 +327,7 @@ export function IntermediateLesson01Part1() {
             },
             {
               ru: "Здесь есть зал ожидания? Холодно.",
-              en: "Is there any {{waiting-room}} here? It’s cold.",
+              en: "Is there a {{waiting room}} here? It’s cold.",
             },
             {
               ru: "Они заняты приготовлениями (досл.: делая приготовления).",

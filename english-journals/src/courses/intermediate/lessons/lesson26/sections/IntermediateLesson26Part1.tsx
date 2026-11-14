@@ -18,7 +18,7 @@ export function IntermediateLesson26Part1() {
             items={[
               {
                 ru: "От твоего дома до моего недалеко.",
-                en: "It is not a great {{distance}} from your house to mine.",
+                en: "The {{distance}} between our houses is quite short.",
               },
               {
                 ru: "В соседний дом ударила молния.",
@@ -52,10 +52,10 @@ export function IntermediateLesson26Part1() {
                 ru: "Мы проснулись перед рассветом.",
                 en: "We woke up before {{dawn}}.",
               },
-              { ru: "Он был напуган грозой.", en: "He was scared by the {{thunder}}." },
+              { ru: "Он испугался грома.", en: "The {{thunder}} frightened him." },
               {
                 ru: "Периоды сильной жары нечасто бывают в этой стране.",
-                en: "{{Heat-waves}} do not often occur in this country.",
+                en: "We don’t get many {{heatwaves}} in this country.",
               },
               {
                 ru: "В сумерках мне было трудно разглядеть дорогу (досл.: куда я шел).",
@@ -86,23 +86,23 @@ export function IntermediateLesson26Part1() {
               },
               {
                 ru: "Много старых людей умирает в период сильной жары.",
-                en: "Many old people {{die}} in heat-wave.",
+                en: "Many older people {{die}} during heatwaves.",
               },
               {
                 ru: "Хмурая погода удерживалась много недель.",
-                en: "The weather reminded {{gloomy}} for weeks.",
+                en: "The weather stayed {{gloomy}} for weeks.",
               },
               {
                 ru: "Мороз повредил молодое растение.",
                 en: "The frost {{damaged}} the young plant.",
               },
               {
-                ru: "Холодный ветер был очень желанным.",
-                en: "The {{cold}} wind was very welcome.",
+                ru: "Прохладный ветер был очень желанным.",
+                en: "The {{cool}} breeze was very welcome.",
               },
               {
-                ru: "Полные люди еще сильнее страдают от жары.",
-                en: "Fat people {{suffer}} even more from the heat.",
+                ru: "Эти животные страдают от жары.",
+                en: "These animals {{suffer}} in the heat.",
               },
               {
                 ru: "Погода по-прежнему неустойчивая.",
@@ -160,14 +160,14 @@ export function IntermediateLesson26Part1() {
               ru: "Не создавай шума, когда будешь выходить.",
               en: "{{Make no noise when you leave.}}",
             },
-            { ru: "Какая же она рассеянная!", en: "{{How absent-minded she is.}}" },
+            { ru: "Какая же она рассеянная!", en: "{{How absent-minded she is!}}" },
             {
               ru: "Как благородны эти люди!",
-              en: "{{How generous these people are.}}",
+              en: "{{How generous these people are!}}",
             },
             {
               ru: "Ну и сыпал снег, когда мы выехали в Киев!",
-              en: "{{How it snowed when we left for Kiev.}}",
+              en: "{{How hard it snowed when we left for Kiev!}}",
             },
             {
               ru: "Как же мы работали, чтобы исправить это повреждение!",
@@ -178,7 +178,7 @@ export function IntermediateLesson26Part1() {
               ru: "Какая же она назойливая женщина!",
               en: "{{How meddlesome a woman she is!}}",
             },
-            { ru: "Как глуп твой вопрос!", en: "{{How stupid a question yours is!}}" },
+            { ru: "Какой глупый это был вопрос!", en: "{{How foolish a question that was!}}" },
             {
               ru: "Какая это спокойная деревня!",
               en: "{{How peaceful a village this is!}}",
@@ -311,7 +311,7 @@ export function IntermediateLesson26Part1() {
               ru: "Не слушай всех этих сплетен.",
             },
             {
-              en: "A long **march** was before us yet.",
+              en: "We still had a long **march** ahead of us.",
               ru: "Перед нами был еще длинный переход.",
             },
           ]}
@@ -339,8 +339,8 @@ export function IntermediateLesson26Part1() {
               en: "We had a nice long {{chat}} over the telephone.",
             },
             {
-              ru: "Это для меня не является большим облегчением.",
-              en: "That is not much of a {{reassurance}} to me.",
+              ru: "Это меня не очень успокоило.",
+              en: "I didn’t get much {{reassurance}} from that.",
             },
             {
               ru: "В этом нет опечаток.",
@@ -558,8 +558,8 @@ export function IntermediateLesson26Part1() {
               en: "{{Did they have lunch with their relatives?}}",
             },
             {
-              ru: "В котором часу ты получил эти новости?",
-              en: "{{What time did you have the news?}}",
+              ru: "У тебя были от них какие-нибудь новости?",
+              en: "{{Did you have any news from them?}}",
             },
             { ru: "Она не солит яйцо.", en: "{{She doesn’t have salt with her egg.}}" },
             {
@@ -584,15 +584,15 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Ты, как обычно, пошел на прогулку в тот вечер?",
-              en: "{{Did you have a walk as usual that evening?}}",
+              en: "{{Did you have your usual evening walk?}}",
             },
             {
               ru: "Я думаю, что у тебя нет лихорадки.",
-              en: "{{You don’t have a fever, I think.}}",
+              en: "{{I don’t think you have a fever.}}",
             },
             {
-              ru: "Ты получил мое письмо вовремя?",
-              en: "{{Did you have my letter in time?}}",
+              ru: "Ты получил моё письмо до отъезда?",
+              en: "{{Did you have my letter before you left?}}",
             },
             {
               ru: "После того инцидента у них не было (досл.: они не имели) с ним никаких затруднений.",
@@ -636,7 +636,7 @@ export function IntermediateLesson26Part1() {
               ru: "Он и я одинакового возраста.",
             },
             {
-              en: "He **or** you will be chosen.",
+              en: "Either he **or** you will be chosen.",
               ru: "Будет выбран он или ты.",
             },
             {
@@ -644,7 +644,7 @@ export function IntermediateLesson26Part1() {
               ru: "Он пошел домой, а я остался дольше.",
             },
             {
-              en: "I don’t know what it costs **or (nor)** where it can be bought.",
+              en: "I don’t know what it costs **or** where to buy it.",
               ru: "Я не знаю, сколько это стоит и где это можно купить.",
             },
           ]}
@@ -653,7 +653,7 @@ export function IntermediateLesson26Part1() {
       <Group>
         <p>
           <em>
-            Существуют также и подчинительные союзы, в частности союз <strong>for</strong> —{" "}
+            Сочинительный союз <strong>for</strong> может вводить объяснение причины —{" "}
             <strong>так как, поскольку, потому что</strong>. Например:
           </em>
         </p>
@@ -693,7 +693,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Он или ты будете должны за это заплатить.",
-              en: "{{He or you will have to pay for it.}}",
+              en: "{{Either he or you will have to pay for it.}}",
             },
             {
               ru: "Это лежит где-то в другом месте, или ты не искал достаточно хорошо.",
@@ -709,11 +709,11 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Я не могу сказать тебе, когда они ушли и куда пошли.",
-              en: "{{I can’t tell you when they left nor where they went.}}",
+              en: "{{I can’t tell you when they left, nor can I tell you where they went.}}",
             },
             {
               ru: "Это неважно, что он сказал или что он сделал.",
-              en: "{{What he did or what he said is not important.}}",
+              en: "{{It doesn’t matter what he did or what he said.}}",
             },
           ]}
         />
@@ -864,8 +864,8 @@ export function IntermediateLesson26Part1() {
           ]}
         />
         <p>
-          Предложение, начинающееся с <strong>because</strong>, всегда стоит после главного
-          предложения.
+          Придаточное с <strong>because</strong> может стоять как перед главным предложением, так и
+          после него.
         </p>
         <p>
           Предложение, которое начинается с <strong>as</strong>, обычно предшествует главному.
@@ -886,8 +886,8 @@ export function IntermediateLesson26Part1() {
           direction="en-ru"
           items={[
             {
-              en: "**Wherever** you go you make the floor dirty.",
-              ru: "Куда бы ты ни шел, ты пачкаешь полы.",
+              en: "**Wherever** you go, you leave muddy footprints.",
+              ru: "Куда бы ты ни пошёл, ты оставляешь грязные следы.",
             },
             {
               en: "I found an empty space **where** our house used to be.",
@@ -906,8 +906,8 @@ export function IntermediateLesson26Part1() {
               en: "{{He didn’t have lunch with them because he had to return to the office.}}",
             },
             {
-              ru: "Получил ли ты эту информацию от своих коллег?",
-              en: "{{Did you have the information from your colleagues?}}",
+              ru: "Были ли у тебя сообщения от коллег?",
+              en: "{{Did you have any messages from your colleagues?}}",
             },
             {
               ru: "Он никогда не кладет сахар в чай, правда?",
@@ -951,7 +951,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Он нашел деньги там, где вовсе не надеялся их найти.",
-              en: "{{He found the money where he hadn’t expected to find it at all.}}",
+              en: "{{He found the money where he least expected it.}}",
             },
           ]}
         />

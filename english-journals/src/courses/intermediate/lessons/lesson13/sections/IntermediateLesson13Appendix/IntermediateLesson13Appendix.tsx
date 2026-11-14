@@ -40,7 +40,7 @@ export function IntermediateLesson13Appendix() {
           items={[
             {
               en: "She will be allowed to leave an hour earlier.",
-              ru: "Нам позволят уйти на час раньше.",
+              ru: "Ей позволят уйти на час раньше.",
             },
           ]}
         />

@@ -46,7 +46,7 @@ export function IntermediateLesson03Part2() {
               { ru: "В неделе семь дней.", en: "There are {{seven}} days in a week." },
               {
                 ru: "Из окна пробивался слабый свет.",
-                en: "Only little light came {{through}} the window.",
+                en: "Only a little light came {{through}} the window.",
               },
               {
                 ru: "Это пальто очень короткое для высокого человека.",
@@ -54,7 +54,7 @@ export function IntermediateLesson03Part2() {
               },
               {
                 ru: "Твои волосы снова становятся слишком длинными.",
-                en: "You hair is getting too {{long}} again.",
+                en: "Your hair is getting too {{long}} again.",
               },
               {
                 ru: "В часе четыре четверти.",
@@ -313,7 +313,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               ru: "Из поезда у нас был вид на море.",
-              en: "From the train we had the {{view}} of the sea.",
+              en: "From the train we had a {{view}} of the sea.",
             },
             {
               ru: "Очередь становится длиннее и длиннее.",
@@ -341,7 +341,7 @@ export function IntermediateLesson03Part2() {
             { en: "incomplete", ru: "неполный" },
             { en: "to entrust to", ru: "вверять, поручать, доверять" },
             { en: "incorrect", ru: "неправильный, неверный" },
-            { en: "to recognize", ru: "узнавать" },
+            { en: "to recognise", ru: "узнавать" },
             { en: "brief", ru: "краткий, короткий" },
             { en: "to smuggle", ru: "заниматься контрабандой" },
             { en: "timid", ru: "робкий" },
@@ -365,7 +365,7 @@ export function IntermediateLesson03Part2() {
             { en: "to entrust to", ru: "вверять, поручать, доверять" },
             { en: "brief", ru: "краткий, короткий" },
             { en: "talkative", ru: "болтливый, разговорчивый" },
-            { en: "to recognize", ru: "узнавать" },
+            { en: "to recognise", ru: "узнавать" },
             { en: "to smuggle", ru: "заниматься контрабандой" },
             { en: "to act", ru: "вести себя" },
             { en: "incorrect", ru: "неправильный, неверный" },
@@ -421,7 +421,7 @@ export function IntermediateLesson03Part2() {
               ru: "Могу я это доверить носильщику?",
             },
             {
-              en: "He **didn’t recognize** her.",
+              en: "He **didn’t recognise** her.",
               ru: "Он ее не узнал.",
             },
             {
@@ -478,7 +478,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               ru: "Узнаете ли Вы меня после стольких лет?",
-              en: "Will you {{recognize}} me after all these years?",
+              en: "Will you {{recognise}} me after all these years?",
             },
             {
               ru: "Ребенок махал отцу с платформы.",
@@ -618,7 +618,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               ru: "Вы не сможете купить эту корову. *Она* слишком дорогая.",
-              en: "You can’t buy that cow. {{She}} is too much expensive.",
+              en: "You can’t buy that cow. {{She}} is too expensive.",
             },
           ]}
         />
@@ -626,10 +626,9 @@ export function IntermediateLesson03Part2() {
       <Group>
         <p>
           <em>
-            Названия сильных и больших животных в английском языке обычно мужского рода, независимо
-            от пола самого животного. Аналогично названия маленьких и слабых животных обычно
-            женского рода. В соответствии с этим правилом употребляются местоимения{" "}
-            <strong>he, his, him</strong> или <strong>she</strong> и <strong>her.</strong>
+            Если пол животного известен или говорящий относится к нему как к отдельному существу,
+            можно употреблять местоимения <strong>he, his, him</strong> или <strong>she</strong> и{" "}
+            <strong>her</strong>. В остальных случаях обычно используется <strong>it</strong>.
           </em>
         </p>
         <p>Например:</p>
@@ -694,7 +693,7 @@ export function IntermediateLesson03Part2() {
             },
             { ru: "Я уверен, что ты помнишь.", en: "{{I’m sure you remember.}}" },
             {
-              ru: "Не убивай того паука. Это полезное насекомое.",
+              ru: "Не убивай того паука. Это полезное животное.",
               en: "{{Don’t kill that spider. It is a useful animal.}}",
             },
             { ru: "Попробуй еще раз!", en: "{{Try again!}}" },

@@ -75,7 +75,7 @@ export function IntermediateLesson30Part2() {
               ru: "{{Такие вещи будут выполнимы в недалеком будущем.}}",
             },
             {
-              en: "They were looking for something more tangible than only suspicions.",
+              en: "They were looking for something more tangible than mere suspicions.",
               ru: "{{Они искали что-то более ощутимое, чем одни подозрения.}}",
             },
             {

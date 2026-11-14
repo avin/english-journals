@@ -77,7 +77,7 @@ export function IntermediateLesson24Part2() {
               ru: "{{Вам не стоило беспокоиться, не нужно было на это тратить время.}}",
             },
             {
-              en: "The task before us is beyond imaging.",
+              en: "The task before us is beyond imagining.",
               ru: "{{Задача, стоящая перед нами, невообразима.}}",
             },
             {

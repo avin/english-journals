@@ -36,7 +36,7 @@ export function IntermediateLesson26Appendix() {
               en: "He went home, **but** I stayed a little bit longer.",
               ru: "Он пошел домой, а я остался немного дольше.",
             },
-            { en: "He or you will be chosen.", ru: "Будет выбран он или ты." },
+            { en: "Either you or he will be chosen.", ru: "Будет выбран он или ты." },
           ]}
         />
       </Group>
@@ -85,8 +85,8 @@ export function IntermediateLesson26Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "**Wherever** you go you make the floor dirty.",
-              ru: "Куда бы ты ни шел, ты пачкаешь пол.",
+              en: "**Wherever** you go, you leave muddy footprints.",
+              ru: "Куда бы ты ни пошёл, ты оставляешь грязные следы.",
             },
             {
               en: "I found an empty space **where** our house used to be.",

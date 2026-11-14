@@ -11,15 +11,15 @@ export function IntermediateLesson29Part1() {
         <Group>
           <p>
             Дополните английские предложения одним из следующих слов: 1. season　2. moment　3.
-            midnight　4. noon　5. fortnight　6. week-day　7. leap year　8. century　9. the day
-            before yesterday　10. the day after tomorrow　11. past　12. future
+            midnight　4. noon　5. fortnight　6. weekday　7. leap year　8. century　9. the day before
+            yesterday　10. the day after tomorrow　11. past　12. future
           </p>
           <TransExercise
             direction="ru-en"
             items={[
               {
                 ru: "Она никогда не ходит в ресторан в рабочие дни.",
-                en: "She never goes out to a restaurant on a {{week-day}}.",
+                en: "She never goes out to a restaurant on a {{weekday}}.",
               },
               {
                 ru: "Подождите минутку, пожалуйста.",
@@ -63,7 +63,7 @@ export function IntermediateLesson29Part1() {
               },
               {
                 ru: "Мы не знаем, что принесет нам будущее.",
-                en: "We don’t know what the {{future}} will bring to us.",
+                en: "We don’t know what the {{future}} will bring us.",
               },
             ]}
           />
@@ -341,7 +341,7 @@ export function IntermediateLesson29Part1() {
             },
             {
               ru: "Это обычное предложение не нуждается в восклицательном знаке.",
-              en: "This ordinary statement does not need an {{exclamation mark}}",
+              en: "This ordinary statement does not need an {{exclamation mark}}.",
             },
           ]}
         />
@@ -353,7 +353,7 @@ export function IntermediateLesson29Part1() {
         <VocabList
           items={[
             { en: "underlined", ru: "подчеркнутый" },
-            { en: "to cross out", ru: "черкнуть, вычеркнуть" },
+            { en: "to cross out", ru: "зачеркнуть, вычеркнуть" },
             { en: "fit", ru: "годный, подходящий, в хорошей физической форме" },
             { en: "to edit", ru: "редактировать" },
             { en: "in brackets", ru: "в скобках" },
@@ -438,7 +438,7 @@ export function IntermediateLesson29Part1() {
             },
             {
               ru: "Это была умышленная попытка сломать автомобиль.",
-              en: "It was a {{deliberate}} attempt to break the car.",
+              en: "It was a {{deliberate}} attempt to damage the car.",
             },
             {
               ru: "Это хорошо - упражнять вашу память регулярно.",
@@ -462,7 +462,7 @@ export function IntermediateLesson29Part1() {
             },
             {
               ru: "Не доверяй тем людям: то, что они говорят, совершенно неверно.",
-              en: "Don’t trust those people: what they tell is very {{misleading}}.",
+              en: "Don’t trust those people: what they say is very {{misleading}}.",
             },
             {
               ru: "Часть, взятую в скобки, можно опустить.",
@@ -626,11 +626,11 @@ export function IntermediateLesson29Part1() {
           items={[
             {
               ru: "Я ищу вакансию в офисе.",
-              en: "I’m looking for a {{vacant}} office job.",
+              en: "I’m looking for a {{vacant}} position in an office.",
             },
             {
               ru: "Двуличие разъединило много друзей.",
-              en: "{{Hypocrisy}} has divided a lot of friends.",
+              en: "{{Hypocrisy}} has driven many friends apart.",
             },
             {
               ru: "Секретность - важное условие успеха плана.",
@@ -650,7 +650,7 @@ export function IntermediateLesson29Part1() {
             },
             {
               ru: "Высадка на Луну была выполнена с невероятной точностью.",
-              en: "The landing on the Moon was performed with unbelievable {{accuracy}}.",
+              en: "The landing on the Moon was carried out with unbelievable {{accuracy}}.",
             },
             {
               ru: "Этот срочный ремонт откладывался уже очень долго.",

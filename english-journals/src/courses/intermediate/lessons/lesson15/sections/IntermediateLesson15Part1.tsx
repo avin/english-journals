@@ -24,7 +24,7 @@ export function IntermediateLesson15Part1() {
               },
               {
                 ru: "Перед самым заходом солнце было оранжевым.",
-                en: "Shortly before the sunset the sun was {{orange}}.",
+                en: "Shortly before sunset the sun was {{orange}}.",
               },
               {
                 ru: "Мы должны оплатить этот счет до вторника.",
@@ -57,7 +57,7 @@ export function IntermediateLesson15Part1() {
               },
               {
                 ru: "Мы сделали некоторые изменения в наших планах.",
-                en: "We’ve made some {{change}} in our plans.",
+                en: "We’ve made some {{changes}} in our plans.",
               },
               { ru: "Котам нравится эта еда.", en: "Cats like this kind of {{food}}." },
             ]}
@@ -102,7 +102,7 @@ export function IntermediateLesson15Part1() {
                 ru: "Они вернулись очень усталыми.",
                 en: "They {{returned}} very tired.",
               },
-              { ru: "Почему Вы такой грустный?", en: "Why are You so {{sad}}?" },
+              { ru: "Почему Вы такой грустный?", en: "Why are you so {{sad}}?" },
               {
                 ru: "Вам полезно есть свежие фрукты.",
                 en: "{{Fresh}} fruit is good for you.",
@@ -120,7 +120,7 @@ export function IntermediateLesson15Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Напиши мне непременно!", en: "{{Do write me!}}" },
+            { ru: "Напиши мне непременно!", en: "{{Do write to me!}}" },
             {
               ru: "Побывай у нас, когда у тебя будет время!",
               en: "{{Do visit us when you have time!}}",
@@ -134,7 +134,7 @@ export function IntermediateLesson15Part1() {
               ru: "Она сделала прическу своей сестре.",
               en: "{{She has done her sister’s hair.}}",
             },
-            { ru: "Почему Вы этого не сделали?", en: "{{Why did not you do it?}}" },
+            { ru: "Почему Вы этого не сделали?", en: "{{Why didn’t you do it?}}" },
             { ru: "Он сделал всю работу.", en: "{{He did all the work.}}" },
             {
               ru: "Мы смотрим столько же фильмов, сколько и Вы.",
@@ -162,7 +162,7 @@ export function IntermediateLesson15Part1() {
             },
             {
               ru: "Кто видел программу на прошлой неделе? - Я.",
-              en: "{{Who saw the program last week? - I did.}}",
+              en: "{{Who saw the programme last week? - I did.}}",
             },
             {
               ru: "Его попросили вытереть это, и он это сделал.",
@@ -179,7 +179,7 @@ export function IntermediateLesson15Part1() {
             { ru: "Поспеши!", en: "{{Do hurry!}}" },
             {
               ru: "Могу ли я что-нибудь для Вас сделать?",
-              en: "{{Is there anything I can do for You?}}",
+              en: "{{Is there anything I can do for you?}}",
             },
             {
               ru: "Она не сделала домашнего задания.",
@@ -642,7 +642,7 @@ export function IntermediateLesson15Part1() {
               ru: "Я в это поверил только после того, как увидел своими собственными глазами.",
             },
             {
-              en: "**Hardly did** the boy see me when he ran away.",
+              en: "**Hardly had** the boy seen me when he ran away.",
               ru: "Едва ли мальчик видел меня, когда убегал.",
             },
             {
@@ -708,7 +708,7 @@ export function IntermediateLesson15Part1() {
             },
             {
               ru: "Едва он вошел в комнату, как тут же стал задавать вопросы.",
-              en: "{{Hardly did he enter the room he started asking questions.}}",
+              en: "{{Hardly had he entered the room when he started asking questions.}}",
             },
             {
               ru: "Лишь через два дня я вспомнил, куда я положил это.",

@@ -333,7 +333,7 @@ export function IntermediateLesson05Part1() {
             },
             {
               ru: "Юпитер - крупнейшая планета.",
-              en: "The Jupiter is the largest {{planet}}.",
+              en: "Jupiter is the largest {{planet}}.",
             },
             {
               ru: "Гравитация удерживает Луну на орбите.",
@@ -369,7 +369,7 @@ export function IntermediateLesson05Part1() {
         <VocabList
           items={[
             { en: "solid", ru: "твердый, крепкий, прочный, целый, основательный" },
-            { en: "to accomodate", ru: "поселять, вмещать" },
+            { en: "to accommodate", ru: "поселять, вмещать" },
             { en: "liquid", ru: "жидкость, жидкий" },
             { en: "to weigh", ru: "взвешивать, весить" },
             { en: "powerful", ru: "мощный, могущественный" },
@@ -396,7 +396,7 @@ export function IntermediateLesson05Part1() {
             { en: "solid", ru: "твердый" },
             { en: "to put into orbit", ru: "выводить на орбиту" },
             { en: "natural", ru: "естественный" },
-            { en: "to accomodate", ru: "поселять, вмещать" },
+            { en: "to accommodate", ru: "поселять, вмещать" },
             { en: "red-hot", ru: "раскаленный докрасна" },
             { en: "to launch", ru: "запускать (на орбиту)" },
           ]}
@@ -415,7 +415,7 @@ export function IntermediateLesson05Part1() {
               ru: "Некоторые ракеты используют твердое топливо.",
             },
             {
-              en: "The hovercraft **accomodates** a hundred passengers.",
+              en: "The hovercraft **accommodates** a hundred passengers.",
               ru: "Судно на воздушной подушке вмещает сто пассажиров.",
             },
             {
@@ -468,7 +468,7 @@ export function IntermediateLesson05Part1() {
           items={[
             {
               ru: "Сколько людей вмещает эта гостиница?",
-              en: "How many people can this hotel {{accomodate}}?",
+              en: "How many people can this hotel {{accommodate}}?",
             },
             {
               ru: "Я не люблю искусственные цветы.",

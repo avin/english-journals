@@ -537,7 +537,7 @@ export function IntermediateLesson07Part2() {
             },
             {
               ru: "Мы видели, как он тайком входил в дом.",
-              en: "We saw him {{stealthy}} entering the house.",
+              en: "We saw him {{stealthily}} entering the house.",
             },
             {
               ru: "Лающая собака заставила лошадь встать на дыбы.",
@@ -784,7 +784,7 @@ export function IntermediateLesson07Part2() {
             },
             {
               ru: "Кошачьи глаза отражают свет.",
-              en: "{{Eyes of the cat reflect light.}}",
+              en: "{{The cat’s eyes reflect light.}}",
             },
             {
               ru: "Мне нравится гулять в солнечный зимний день.",
@@ -818,7 +818,7 @@ export function IntermediateLesson07Part2() {
               ru: "Львы спали под деревом.",
               en: "{{The lions were asleep under the tree.}}",
             },
-            { ru: "Я этого не осознавал.", en: "{{I was’t aware of it.}}" },
+            { ru: "Я этого не осознавал.", en: "{{I wasn’t aware of it.}}" },
             { ru: "Он был один всю ночь.", en: "{{He was alone all night.}}" },
             {
               ru: "Это - довольные покупатели.",

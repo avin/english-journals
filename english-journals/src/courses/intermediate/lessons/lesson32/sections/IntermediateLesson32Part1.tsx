@@ -10,8 +10,8 @@ export function IntermediateLesson32Part1() {
       <ExerciseSection title="A.">
         <Group>
           <p>
-            Дополните английские предложения следующими словами: 1. rifle　2. tanks　3.
-            aircraft-carriers　4. aircraft　5. anti-aircraft guns　6. ammunition　7. targets　8.
+            Дополните английские предложения следующими словами: 1. rifle　2. tanks　3. aircraft
+            carriers　4. aircraft　5. anti-aircraft guns　6. ammunition　7. targets　8.
             casualties　9. measures　10. bombers　11. fighters　12. attack
           </p>
           <TransExercise
@@ -22,8 +22,8 @@ export function IntermediateLesson32Part1() {
                 en: "When the {{bombers}} finally disappeared the city was on fire.",
               },
               {
-                ru: "Современные авианосцы могут вмещать около ста самолетов.",
-                en: "Modern {{aircraft-carriers}} can accomodate as many as 100 planes.",
+                ru: "Современные авианосцы могут вмещать до ста самолетов.",
+                en: "Modern {{aircraft carriers}} can accommodate as many as 100 planes.",
               },
               {
                 ru: "Каждый солдат должен содержать свою винтовку в чистоте.",
@@ -77,7 +77,7 @@ export function IntermediateLesson32Part1() {
             items={[
               {
                 ru: "Намного труднее сбить бронированный самолет.",
-                en: "It’s more difficult to shoot down {{armoured}} plane.",
+                en: "It’s more difficult to shoot down an {{armoured}} plane.",
               },
               {
                 ru: "Этот город сложно оборонять.",
@@ -367,7 +367,7 @@ export function IntermediateLesson32Part1() {
             { en: "despite", ru: "вопреки, несмотря на" },
             { en: "appropriate", ru: "подходящий, соответствующий" },
             { en: "premature", ru: "преждевременный, поспешный" },
-            { en: "to offend", ru: "обижать(ся)" },
+            { en: "to offend", ru: "обижать, оскорблять" },
             { en: "to ignore", ru: "игнорировать" },
             { en: "to involve", ru: "вовлекать, предполагать, требовать" },
             { en: "to insist on", ru: "настаивать на..." },
@@ -386,8 +386,8 @@ export function IntermediateLesson32Part1() {
               ru: "Они настаивали, чтобы я остался на несколько дней дольше.",
             },
             {
-              en: "Being a teacher **involves** a lot of patience.",
-              ru: "Профессия учителя требует большого (много) терпения.",
+              en: "Being a teacher **involves** dealing with children every day.",
+              ru: "Работа учителя предполагает ежедневное общение с детьми.",
             },
             {
               en: "He couldn’t think of anything **appropriate** to say.",
@@ -402,7 +402,7 @@ export function IntermediateLesson32Part1() {
               ru: "Несмотря на плохую погоду, они отлично провели время.",
             },
             {
-              en: "He didn’t know that those people **deceived** him.",
+              en: "He didn’t know that those people **had deceived** him.",
               ru: "Он не знал, что те люди его обманули.",
             },
             {
@@ -451,7 +451,7 @@ export function IntermediateLesson32Part1() {
             },
             {
               ru: "Я напомню ей об этом в подходящий момент.",
-              en: "I shall remind her it at an {{appropriate}} moment.",
+              en: "I shall remind her of it at an {{appropriate}} moment.",
             },
             {
               ru: "Его выражение лица свидетельствовало о том (говорило мне), что он ушел обиженным.",
@@ -486,7 +486,7 @@ export function IntermediateLesson32Part1() {
         </p>
         <VocabList
           items={[
-            { en: "to approve of", ru: "одобрять, утверждать" },
+            { en: "to approve of", ru: "одобрять" },
             { en: "to dispose of", ru: "распорядиться, отделаться (от чего-либо)" },
             { en: "to be in want of", ru: "нуждаться в ком-либо, чем-либо" },
             { en: "to be innocent of", ru: "быть невиновным" },
@@ -562,7 +562,7 @@ export function IntermediateLesson32Part1() {
           items={[
             { en: "to be surprised at", ru: "быть удивленным чем-либо" },
             { en: "to jump at", ru: "использовать (возможность, шанс, случай)" },
-            { en: "to hint at", ru: "намекать на..., вспоминать о..." },
+            { en: "to hint at", ru: "намекать на..." },
             { en: "to fire at", ru: "стрелять в..." },
             { en: "to be amazed at", ru: "быть удивленным чем-либо" },
             { en: "to be displeased at", ru: "быть недовольным" },
@@ -634,7 +634,7 @@ export function IntermediateLesson32Part1() {
             { en: "to be hard to come by", ru: "быть труднодоступным/ труднодостижимым" },
             { en: "to look upon", ru: "смотреть как на..., считать за..." },
             { en: "to look after", ru: "заботиться о..., присматривать за..." },
-            { en: "to call on", ru: "звонить по телефону, посещать" },
+            { en: "to call on", ru: "навещать, посещать" },
             { en: "to trouble about", ru: "беспокоиться о..., трудиться" },
             { en: "to be rich in", ru: "быть богатым на..." },
             { en: "to profit by", ru: "воспользоваться чем-либо, заработать на чем-либо" },

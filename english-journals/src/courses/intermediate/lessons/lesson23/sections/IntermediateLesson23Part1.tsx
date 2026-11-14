@@ -287,7 +287,7 @@ export function IntermediateLesson23Part1() {
               ru: "Положи (это) письмо в конверт.",
             },
             {
-              en: "The adressee is somebody in London.",
+              en: "The addressee is somebody in London.",
               ru: "Адресатом является кто-то в Лондоне.",
             },
             {
@@ -320,11 +320,11 @@ export function IntermediateLesson23Part1() {
             },
             {
               ru: "Этот почтовый служащий - мой двоюродный брат.",
-              en: "The {{counter clerk}} is a cousine of mine.",
+              en: "The {{counter clerk}} is a cousin of mine.",
             },
             {
               ru: "Мало времени - пошли телеграмму.",
-              en: "There is little time:send a {{telegram}}.",
+              en: "There is little time: send a {{telegram}}.",
             },
             {
               ru: "Почтовая оплата - это деньги, которые Вы платите за марки.",
@@ -344,11 +344,11 @@ export function IntermediateLesson23Part1() {
             },
             {
               ru: "Сможешь ли ты прочесть фамилию адресата?",
-              en: "Can you read the name of the {{adressee}}?",
+              en: "Can you read the name of the {{addressee}}?",
             },
             {
               ru: "(Эта) открытка была доставлена на следующий день.",
-              en: "The {{postcard}} was delivered on the next day.",
+              en: "The {{postcard}} was delivered the next day.",
             },
           ]}
         />
@@ -598,8 +598,9 @@ export function IntermediateLesson23Part1() {
       </Group>
       <Group>
         <p>
-          После многих английских глаголов можно употреблять или <b>инфинитив</b> с частицей{" "}
-          <b>to</b>, или <b>герундий</b>. При этом нет никакой разницы в значении.
+          После некоторых английских глаголов можно употреблять <b>инфинитив</b> с частицей{" "}
+          <b>to</b> или <b>герундий</b> без существенной разницы в значении. Другие глаголы требуют
+          определённой формы.
         </p>
 
         <p>Рассмотрите следующие примеры:</p>
@@ -611,7 +612,7 @@ export function IntermediateLesson23Part1() {
               ru: "Он не собирается оставить своих детей без наследства.",
             },
             {
-              en: "I have omitted __to close/closing__ the door.",
+              en: "I have omitted __to close__ the door.",
               ru: "Я забыл закрыть дверь.",
             },
             {
@@ -639,11 +640,11 @@ export function IntermediateLesson23Part1() {
               ru: "Ты продолжаешь тратить слишком много.",
             },
             {
-              en: "I can no longer **delay** __to send/sending__ that telegram.",
+              en: "I can no longer **delay** __sending__ that telegram.",
               ru: "Я не могу уже дольше задерживать отправку той телеграммы.",
             },
             {
-              en: "He **attempted** __to get in/getting in__ through the window.",
+              en: "He **attempted** __to get in__ through the window.",
               ru: "Он пытался войти через окно.",
             },
           ]}
@@ -695,7 +696,7 @@ export function IntermediateLesson23Part1() {
             },
             {
               ru: "Он отрицал, что сказал это кому-нибудь.",
-              en: "{{He denied having told it anybody.}}",
+              en: "{{He denied having told it to anybody.}}",
             },
             {
               ru: "Вы собираетесь это продиктовать?",
@@ -719,11 +720,11 @@ export function IntermediateLesson23Part1() {
             },
             {
               ru: "Они будут пытаться разрушить взлетные полосы.",
-              en: "{{They will attempt to destroy/destroying the runways.}}",
+              en: "{{They will attempt to destroy the runways.}}",
             },
             {
               ru: "Он забыл дать нам свой адрес.",
-              en: "{{He has omitted to give/giving us his address.}}",
+              en: "{{He has omitted to give us his address.}}",
             },
             {
               ru: "Невероятно, чтобы ты не помнил его имени!",
@@ -731,7 +732,7 @@ export function IntermediateLesson23Part1() {
             },
             {
               ru: "Можем ли мы еще откладывать контакт с ними?",
-              en: "{{Can we delay to contact/contacting them any longer?}}",
+              en: "{{Can we delay contacting them any longer?}}",
             },
           ]}
         />

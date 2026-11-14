@@ -116,7 +116,7 @@ export function IntermediateLesson22Part2() {
               ru: "Некоторые растения требуют немного воды.",
               en: "{{Some plants need little water.}}",
             },
-            { ru: "Он ездит в офис на автобусе.", en: "{{He goes to office by bus.}}" },
+            { ru: "Он ездит в офис на автобусе.", en: "{{He goes to the office by bus.}}" },
             {
               ru: "Молния ударила в дом напротив (нашего дома).",
               en: "{{The lightning struck the house opposite ours.}}",

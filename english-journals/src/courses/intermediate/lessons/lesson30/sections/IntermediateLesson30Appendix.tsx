@@ -73,8 +73,8 @@ export function IntermediateLesson30Appendix() {
               ru: "Они были *против* этого.",
             },
             {
-              en: "We grew more and more excited **against** his coming.",
-              ru: "Мы становились все более и более возбужденными *в ожидании* его прихода.",
+              en: "We bought warm clothes **against** the coming winter.",
+              ru: "Мы купили теплую одежду *на случай* приближающейся зимы.",
             },
             {
               en: "She came walking **towards** me.",

@@ -520,7 +520,7 @@ export function IntermediateLesson19Part1() {
               ru: "Боль заставила девочку плакать.",
             },
             {
-              en: "He **made** __me do__ all work.",
+              en: "He **made** __me do__ all the work.",
               ru: "Он заставил меня выполнить всю работу.",
             },
           ]}
@@ -707,7 +707,7 @@ export function IntermediateLesson19Part1() {
               ru: "Она видела, как ребенок был сбит автомобилем.",
               en: "{{She saw the child run over by a car.}}",
             },
-            { ru: "Я как раз это починил.", en: "{{I have just it repaired.}}" },
+            { ru: "Мне только что это починили.", en: "{{I have just had it repaired.}}" },
             {
               ru: "Мы заставили его признаться во всем.",
               en: "{{We made him confess everything.}}",

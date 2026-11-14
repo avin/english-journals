@@ -9,7 +9,7 @@ export function IntermediateLesson1112Vocabulary() {
         <div>
           <VocabList
             items={[
-              { en: "accesible", ru: "доступный" },
+              { en: "accessible", ru: "доступный" },
               { en: "amplifier", ru: "усилитель" },
               { en: "to amplify", ru: "усиливать" },
               { en: "to announce", ru: "объявлять" },

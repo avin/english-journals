@@ -96,7 +96,7 @@ export function IntermediateLesson1920Vocabulary() {
               { en: "stomach", ru: "желудок" },
               { en: "to suffer from", ru: "страдать от" },
               { en: "to swallow", ru: "глотать" },
-              { en: "to take temperature", ru: "измерять температуру" },
+              { en: "to take someone’s temperature", ru: "измерять температуру" },
               { en: "to treat", ru: "лечить" },
               { en: "treatment", ru: "лечение" },
               { en: "throat", ru: "горло" },
@@ -110,7 +110,7 @@ export function IntermediateLesson1920Vocabulary() {
               { en: "wretched", ru: "мизерный, плохой" },
               { en: "wrinkle", ru: "морщина" },
               { en: "wrinkled", ru: "морщинистый" },
-              { en: "to X - ray", ru: "просвечивать рентгеновскими лучами, делать рентген" },
+              { en: "to X-ray", ru: "просвечивать рентгеновскими лучами, делать рентген" },
             ]}
           />
         </div>

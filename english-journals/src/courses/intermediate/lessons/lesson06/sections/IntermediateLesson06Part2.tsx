@@ -75,7 +75,7 @@ export function IntermediateLesson06Part2() {
               ru: "Весь экипаж (все его члены) утонул.",
               en: "{{The crew were all drowned.}}",
             },
-            { ru: "Полиция использует радар.", en: "{{The police use a radar.}}" },
+            { ru: "Полиция использует радар.", en: "{{The police use radar.}}" },
             {
               ru: "Доход используется правильно (хорошо).",
               en: "{{The proceeds are used well.}}",
@@ -106,7 +106,7 @@ export function IntermediateLesson06Part2() {
             },
             {
               ru: "(Этот) Космический корабль вмещает команду из трех человек.",
-              en: "The spacecraft can accomodate a {{three-man}} crew.",
+              en: "The spacecraft can accommodate a {{three-man}} crew.",
             },
             {
               ru: "Какие коммерческие заведения находятся на этой улице?",
@@ -171,7 +171,7 @@ export function IntermediateLesson06Part2() {
             },
             {
               ru: "Радар может их увидеть на расстоянии в пять сотен миль.",
-              en: "Radar can see them from a {{five hundred}} miles’ distance.",
+              en: "Radar can detect them from {{five hundred}} miles away.",
             },
           ]}
         />

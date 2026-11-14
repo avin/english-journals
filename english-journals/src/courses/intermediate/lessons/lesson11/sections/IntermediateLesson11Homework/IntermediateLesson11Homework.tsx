@@ -35,8 +35,8 @@ export function IntermediateLesson11Homework() {
         <Group>
           <p>Найдите и исправьте ошибку в каждом из следующих предложений:</p>
           <ol>
-            <li>All the people want to be happy.</li>
-            <li>We go there each day.</li>
+            <li>All of people want to be happy.</li>
+            <li>We go there each days.</li>
             <li>This set is no longer for sale. Neither has that one.</li>
             <li>Either of those five persons will be asked to help.</li>
             <li>It weared out soon.</li>

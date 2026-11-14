@@ -113,7 +113,7 @@ export function IntermediateLesson02Part2() {
             },
             {
               ru: "В среднем там бывает сорок пассажиров.",
-              en: "{{On an average}} there are forty passengers there.",
+              en: "{{On average}} there are forty passengers there.",
             },
             {
               ru: "История этой греческой деревни интересна.",

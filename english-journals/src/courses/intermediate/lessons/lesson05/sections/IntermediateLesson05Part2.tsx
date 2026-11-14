@@ -117,7 +117,7 @@ export function IntermediateLesson05Part2() {
               },
               {
                 ru: "Мы можем разместить *двенадцать* человек.",
-                en: "We can accomodate {{twelve}} people.",
+                en: "We can accommodate {{twelve}} people.",
               },
               {
                 ru: "Мы будем *лететь* через океан.",
@@ -150,7 +150,7 @@ export function IntermediateLesson05Part2() {
               en: "{{He can’t find his trousers.}}",
             },
             { ru: "Тебе нужны ножницы.", en: "{{You need a pair of scissors.}}" },
-            { ru: "У нее две пары очков.", en: "{{She has two pair of glasses.}}" },
+            { ru: "У нее две пары очков.", en: "{{She has two pairs of glasses.}}" },
             { ru: "Эти очки дорогие.", en: "{{These spectacles are expensive.}}" },
             {
               ru: "Ты можешь увидеть это лучше с помощью бинокля.",
@@ -236,7 +236,7 @@ export function IntermediateLesson05Part2() {
             { en: "radiation", ru: "радиация, излучение" },
             { en: "oxygen", ru: "кислород" },
             { en: "discovery", ru: "открытие" },
-            { en: "Solar system", ru: "Солнечная система" },
+            { en: "solar system", ru: "Солнечная система" },
           ]}
         />
       </Group>
@@ -250,7 +250,7 @@ export function IntermediateLesson05Part2() {
             { en: "discovery", ru: "открытие" },
             { en: "missile", ru: "ракета, снаряд" },
             { en: "solid", ru: "твердый" },
-            { en: "Solar system", ru: "Солнечная система" },
+            { en: "solar system", ru: "Солнечная система" },
             { en: "silence", ru: "молчание, тишина" },
             { en: "heavenly body", ru: "небесное тело" },
             { en: "radiation", ru: "радиация, излучение" },
@@ -312,7 +312,7 @@ export function IntermediateLesson05Part2() {
               ru: "Вы слышали о последнем открытии?",
             },
             {
-              en: "Is ours the only **Solar system**?",
+              en: "Is ours the only **solar system**?",
               ru: "Единственна ли наша Солнечная система?",
             },
           ]}
@@ -340,8 +340,8 @@ export function IntermediateLesson05Part2() {
               en: "What is the nearest {{heavenly}} body?",
             },
             {
-              ru: "В Солнечной системе девять планет.",
-              en: "There are nine planets in the {{Solar system}}.",
+              ru: "В Солнечной системе восемь планет.",
+              en: "There are eight planets in the {{solar system}}.",
             },
             {
               ru: "Доктор говорит, что я могу принимать только жидкость.",
@@ -349,7 +349,7 @@ export function IntermediateLesson05Part2() {
             },
             {
               ru: "Поверхность Венеры скрыта облаками.",
-              en: "The {{surface}} of the Venus is hidden by clouds.",
+              en: "The {{surface}} of Venus is hidden by clouds.",
             },
             { ru: "Они ели молча.", en: "They were eating in {{silence}}." },
             {

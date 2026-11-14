@@ -20,7 +20,7 @@ export function IntermediateLesson26Part2() {
             },
             {
               ru: "Мне безразлично, что они делают и что они говорят.",
-              en: "{{I don’t care what they do nor what they say.}}",
+              en: "{{I don’t care what they do or what they say.}}",
             },
             {
               ru: "На завтрак ты пьешь кофе или чай?",
@@ -28,15 +28,15 @@ export function IntermediateLesson26Part2() {
             },
             {
               ru: "Я не мог остаться на обед, так как у меня была встреча с друзьями в городе.",
-              en: "{{I couldn’t stay for dinner, for I was meeting friends in a town.}}",
+              en: "{{I couldn’t stay for dinner, for I was meeting friends in town.}}",
             },
             {
               ru: "Мэри и я были приглашены.",
-              en: "{{Mary and myself have been invited.}}",
+              en: "{{Mary and I have been invited.}}",
             },
             {
               ru: "Было уже темно, когда они атаковали?",
-              en: "{{Was it dark yet when they attacked?}}",
+              en: "{{Was it already dark when they attacked?}}",
             },
             {
               ru: "Они не переставали есть до тех пор, пока ничего не осталось.",
@@ -64,7 +64,7 @@ export function IntermediateLesson26Part2() {
             },
             {
               ru: "Везде, где есть толпы, есть также и карманники.",
-              en: "{{Wherever there are crowds there also pickpockets.}}",
+              en: "{{Wherever there are crowds, there are pickpockets.}}",
             },
             {
               ru: "Раз ты сам написал это письмо, то должен знать, что в нем.",
@@ -97,11 +97,11 @@ export function IntermediateLesson26Part2() {
             },
             {
               ru: "Дети и их учителя поехали в Англию.",
-              en: "{{The children and their teachers made a trip to England.}}",
+              en: "{{The children and their teachers went on a trip to England.}}",
             },
             {
               ru: "Я хотел вернуться последним поездом, но он уже отправился.",
-              en: "{{I wanted to return by the last train, but it had already departed.}}",
+              en: "{{I wanted to take the last train home, but it had already left.}}",
             },
             {
               ru: "Они будут путешествовать дальше или останутся на некоторое время?",
@@ -137,7 +137,7 @@ export function IntermediateLesson26Part2() {
             },
             {
               ru: "Когда бы я не набрал номер - он занят.",
-              en: "{{Whenever I dial the number it’s engaged.}}",
+              en: "{{Whenever I dial the number, it’s engaged.}}",
             },
             {
               ru: "Ты ничего не пил на обед?",

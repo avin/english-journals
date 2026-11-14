@@ -179,7 +179,7 @@ export function IntermediateLesson29Part2() {
             },
             {
               ru: "Он долго лежал, размышляя, в своей постели.",
-              en: "{{He lay thinking on his bed for a long time.}}",
+              en: "{{He lay on his bed thinking for a long time.}}",
             },
             {
               ru: "Они прибыли на десять минут позже.",
@@ -195,7 +195,7 @@ export function IntermediateLesson29Part2() {
             },
             {
               ru: "Я отлично понимаю, о чем Вы говорите.",
-              en: "{{I perfectly understand what you are talking about.}}",
+              en: "{{I understand perfectly what you are talking about.}}",
             },
             { ru: "Они пошли искать помощь.", en: "{{They went looking for help.}}" },
             {
@@ -212,7 +212,7 @@ export function IntermediateLesson29Part2() {
             { en: "reporter", ru: "репортер" },
             { en: "circulation", ru: "тираж, обращение" },
             { en: "politics", ru: "политика" },
-            { en: "general editor", ru: "главный редактор" },
+            { en: "editor-in-chief", ru: "главный редактор" },
             {
               en: "advertiser",
               ru: "человек или фирма, которые помещают рекламные объявления; рекламодатель",
@@ -242,7 +242,7 @@ export function IntermediateLesson29Part2() {
               en: "advertiser",
               ru: "человек или фирма, которые помещают рекламные объявления; рекламодатель",
             },
-            { en: "general editor", ru: "главный редактор" },
+            { en: "editor-in-chief", ru: "главный редактор" },
             { en: "politician", ru: "политик" },
             { en: "topic", ru: "тема" },
             { en: "letters to the editor", ru: "письма в редакцию" },
@@ -278,7 +278,7 @@ export function IntermediateLesson29Part2() {
               ru: "Я никогда не читал рекламных объявлений.",
             },
             {
-              en: "He wants to become **general editor** in due course.",
+              en: "He wants to become **editor-in-chief** in due course.",
               ru: "Он хочет стать главным редактором в положенное время.",
             },
             {
@@ -335,7 +335,7 @@ export function IntermediateLesson29Part2() {
             },
             {
               ru: "Главный редактор является руководителем редакционного коллектива.",
-              en: "The {{general editor}} is the head of the editorial team.",
+              en: "The {{editor-in-chief}} is the head of the editorial team.",
             },
 
             {
@@ -459,11 +459,11 @@ export function IntermediateLesson29Part2() {
             },
             {
               ru: "Его характер во многом способствовал его успеху.",
-              en: "His character has {{contributed}} a lot to his success.",
+              en: "His character has {{contributed}} greatly to his success.",
             },
             {
               ru: "Это идиотизм - просить такие большие деньги за старый дом.",
-              en: "It’s {{ridiculous}} to ask so much money for an old house.",
+              en: "It’s {{ridiculous}} to ask for so much money for an old house.",
             },
             {
               ru: "Рекламой в газетах Вы привлекаете внимание (*досл.:* достигаете) миллионов людей.",
@@ -683,7 +683,7 @@ export function IntermediateLesson29Part2() {
             },
             {
               ru: "Всю свою жизнь он жил в уединении в горах (*досл.:* в одиночестве гор).",
-              en: "All his life he had lived in the {{solitude}} of mountains.",
+              en: "All his life he had lived in the {{solitude}} of the mountains.",
             },
             {
               ru: "Она была очень благодарна за помощь, которую ей предложили.",
@@ -734,7 +734,7 @@ export function IntermediateLesson29Part2() {
             },
             {
               ru: "Улицы были пусты во время трансляции матча.",
-              en: "{{The streets were empty during the telecast of the match.}}",
+              en: "{{The streets were empty during the broadcast of the match.}}",
             },
             {
               ru: "Ты не осознаешь срочности этого дела.",

@@ -15,7 +15,7 @@ export function IntermediateLesson12Appendix() {
           <br />
           We noticed it <strong>none too</strong> soon.
           <br />
-          My car is <strong>none the worse</strong> than his.
+          My car is <strong>none the worse</strong> for the journey.
         </p>
       </Group>
       <Group>
@@ -107,7 +107,7 @@ export function IntermediateLesson12Appendix() {
           12.11. В разговорной речи для выражения позволения употребляется <strong>could</strong>:
         </p>
         <p>
-          Mother said that we <strong>could</strong> play outside..
+          Mother said that we <strong>could</strong> play outside.
         </p>
       </Group>
     </>

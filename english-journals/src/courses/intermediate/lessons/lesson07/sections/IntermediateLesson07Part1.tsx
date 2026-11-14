@@ -49,7 +49,7 @@ export function IntermediateLesson07Part1() {
               },
               {
                 ru: "Лошадь — также четвероногое животное.",
-                en: "{{Horse}} is also a quadruped.",
+                en: "A {{horse}} is also a quadruped.",
               },
               {
                 ru: "Я слышал музыку наверху.",

@@ -436,8 +436,8 @@ export function IntermediateLesson08Part1() {
       <Group>
         <p>
           <em>
-            Двусложные прилагательные с ударением на первом слоге образуют степени сравнения при
-            помощи слов <strong>more</strong> и <strong>most</strong>:
+            Многие двусложные прилагательные образуют степени сравнения при помощи слов{" "}
+            <strong>more</strong> и <strong>most</strong>:
           </em>
         </p>
         <TransExercise
@@ -464,8 +464,8 @@ export function IntermediateLesson08Part1() {
         />
         <p>
           <em>
-            Однако, если ударение падает на второй слог, степени сравнения образуются с помощью
-            суффиксов <strong>-er, -est</strong>:
+            Некоторые двусложные прилагательные также образуют степени сравнения с помощью суффиксов{" "}
+            <strong>-er, -est</strong>:
           </em>
         </p>
         <TransExercise
@@ -896,7 +896,7 @@ export function IntermediateLesson08Part1() {
         <p>
           <em>А вот еще два новых слова с тем же значением:</em>
         </p>
-        <VocabList items={[{ en: "the former", ru: "последний (тот, о ком шла речь)" }]} />
+        <VocabList items={[{ en: "the former", ru: "первый (из двух, о ком шла речь)" }]} />
         <p>
           <em>
             Но если упоминались два лица или предмета, то <strong>former</strong> означает первое

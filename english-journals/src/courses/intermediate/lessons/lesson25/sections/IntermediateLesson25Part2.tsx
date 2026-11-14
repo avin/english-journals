@@ -28,7 +28,7 @@ export function IntermediateLesson25Part2() {
               { ru: "Та черная птица — ворона?", en: "Is that black bird a {{crow}}?" },
               {
                 ru: "На этой ферме содержится пятьдесят голов скота.",
-                en: "We have fifty heads of {{cattle}} at this farm.",
+                en: "We have fifty head of {{cattle}} on this farm.",
               },
               {
                 ru: "Пугало должно быть похожим на человека.",
@@ -66,7 +66,7 @@ export function IntermediateLesson25Part2() {
           <TransExercise
             direction="ru-en"
             items={[
-              { ru: "Конечно, я не возражаю.", en: "{{Of course}} I don’t mind." },
+              { ru: "Конечно, я не против.", en: "{{Of course}}, I don’t mind." },
               {
                 ru: "Поторопись: солнце уже зашло.",
                 en: "Hurry up; the sun has already {{set}}.",
@@ -86,7 +86,7 @@ export function IntermediateLesson25Part2() {
               },
               {
                 ru: "Климат в вашей стране еще более влажный.",
-                en: "The climate in your country is even {{wetter}}",
+                en: "The climate in your country is even {{wetter}}.",
               },
               {
                 ru: "Должен ли я стричь эту овцу?",
@@ -97,7 +97,7 @@ export function IntermediateLesson25Part2() {
                 ru: "Эта древесина недостаточно высохла.",
                 en: "The wood hasn’t {{dried}} enough.",
               },
-              { ru: "Держать свиней выгодно.", en: "Keeping pigs is {{profitable}}" },
+              { ru: "Держать свиней выгодно.", en: "Keeping pigs is {{profitable}}." },
               {
                 ru: "Нет ли лучшего способа, чтобы отпугнуть этих птиц?",
                 en: "Isn’t there a better way to {{scare}} the birds away?",
@@ -132,7 +132,7 @@ export function IntermediateLesson25Part2() {
             },
             {
               ru: "Я чувствую, что в этом конверте ничего нет.",
-              en: "{{I feel there is nothing in the envelope.}}",
+              en: "{{I can feel the envelope is empty.}}",
             },
             {
               ru: "Он забыл, что они уже выехали.",
@@ -263,7 +263,7 @@ export function IntermediateLesson25Part2() {
               ru: "Душевнобольные пациенты не могут покидать это здание.",
             },
             {
-              en: "He showed a great **presence of mind** when his house was on fire.",
+              en: "He showed great **presence of mind** when his house was on fire.",
               ru: "Он проявил (досл.: показал) великолепное присутствие духа, когда его дом был в огне.",
             },
             {
@@ -292,7 +292,7 @@ export function IntermediateLesson25Part2() {
             },
             {
               ru: "Этот дом для душевнобольных примет восемьдесят пациентов.",
-              en: "This {{mental home}} will accomodate eighty patients.",
+              en: "This {{mental home}} can accommodate eighty patients.",
             },
             {
               ru: "Украсть те деньги было чистым сумасшествием.",
@@ -350,8 +350,8 @@ export function IntermediateLesson25Part2() {
           direction="en-ru"
           items={[
             {
-              en: "That was not a **conscious** decision of mine.",
-              ru: "Это не было моим сознательным решением.",
+              en: "I didn’t make a **conscious** decision to do it.",
+              ru: "Я не принимал сознательного решения это сделать.",
             },
             {
               en: "They **reasoned** that our plans would fail.",
@@ -366,7 +366,7 @@ export function IntermediateLesson25Part2() {
               ru: "Скажи ему, чтобы он следил за своими делами.",
             },
             {
-              en: "Even if you don’t know these things are present in your **subconscious** mind.",
+              en: "These things can be present in your **subconscious** mind without you knowing it.",
               ru: "Даже если ты об этом не знаешь, эти вещи существуют в твоем подсознании.",
             },
             {
@@ -410,7 +410,7 @@ export function IntermediateLesson25Part2() {
           items={[
             {
               ru: "Это бесполезно — спорить с ним.",
-              en: "It’s no use {{reasoning}} him.",
+              en: "It’s no use {{reasoning}} with him.",
             },
             {
               ru: "Он не понимал, что делает что-то плохое.",
@@ -445,8 +445,8 @@ export function IntermediateLesson25Part2() {
               en: "{{Absent-minded}} people are lost in their own thoughts.",
             },
             {
-              ru: "Проследи, чтобы деньги были уплачены вовремя.",
-              en: "{{Mind}} that the money is paid in time.",
+              ru: "Смотри, заплати деньги вовремя.",
+              en: "{{Mind}} you pay the money on time.",
             },
             {
               ru: "Если ты хорошо помнишь разные вещи, то твоя память долгая.",
@@ -509,7 +509,7 @@ export function IntermediateLesson25Part2() {
             { en: "a brass lamp", ru: "латунная лампа" },
             { en: "brazen lie", ru: "наглая ложь" },
             { en: "a wax candle", ru: "восковая свеча" },
-            { en: "a waxen skin", ru: "восковая (о цвете) кожа" },
+            { en: "waxen skin", ru: "восковая (о цвете) кожа" },
           ]}
         />
       </Group>
@@ -524,7 +524,7 @@ export function IntermediateLesson25Part2() {
         <VocabList
           items={[
             { en: "a silver wedding", ru: "серебряная свадьба" },
-            { en: "a wooden face", ru: "деревянное (по-русски говорят: каменное лицо)" },
+            { en: "a wooden expression", ru: "невыразительное лицо" },
           ]}
         />
       </Group>
@@ -568,7 +568,7 @@ export function IntermediateLesson25Part2() {
             },
             {
               ru: "Как тебе нравятся эти медные пуговицы?",
-              en: "{{How do yo like these brass buttons?}}",
+              en: "{{How do you like these brass buttons?}}",
             },
             {
               ru: "Ее запавшие щеки заставили меня спросить о ее здоровье.",
@@ -584,7 +584,7 @@ export function IntermediateLesson25Part2() {
             },
             {
               ru: "Где изготавливаются эти духовые музыкальные инструменты?",
-              en: "{{Where are these brass musical instruments made?}}",
+              en: "{{Where are these brass instruments made?}}",
             },
             {
               ru: "Не доверяй его сладким (досл.: шелковым) словам.",
@@ -596,7 +596,7 @@ export function IntermediateLesson25Part2() {
             },
             {
               ru: "Эта свинцовая стена предохранит тебя от радиоактивного излучения.",
-              en: "{{This lead wall will protect you from radioactive radiation.}}",
+              en: "{{This lead wall will protect you from radiation.}}",
             },
             {
               ru: "Я с нетерпением жду их золотую свадьбу.",
@@ -608,11 +608,11 @@ export function IntermediateLesson25Part2() {
             },
             {
               ru: "Он прячет свои эмоции за каменным лицом.",
-              en: "{{He hides his emotions behind a wooden face.}}",
+              en: "{{He hides his emotions behind a wooden expression.}}",
             },
             {
-              ru: "Пьяный мужчина не мог заставить себя разобраться в этом.",
-              en: "{{The drunken man could not make himself understand that.}}",
+              ru: "Пьяный мужчина не мог в этом разобраться.",
+              en: "{{The drunken man couldn’t make sense of it.}}",
             },
             {
               ru: "Выбрось те гнилые яблоки прочь.",

@@ -28,19 +28,16 @@ export function IntermediateLesson23Appendix() {
         />
       </Group>
       <Group>
-        <p>
-          23.2. Глаголы, после которых можно употребить и инфинитив без частицы <b>to</b>, и
-          герундий (без особой разницы в значении):
-        </p>
+        <p>23.2. Формы инфинитива и герундия после разных глаголов:</p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "I have **omitted** __to close/closing__ the door.",
+              en: "I have **omitted** __to close__ the door.",
               ru: "Я забыл закрыть дверь.",
             },
             {
-              en: "You can no longer **delay** __to send/sending__ the message.",
+              en: "You can no longer **delay** __sending__ the message.",
               ru: "Ты уже не можешь дольше откладывать с отправкой этого сообщения.",
             },
             {

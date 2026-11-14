@@ -267,7 +267,7 @@ export function IntermediateLesson11Part2() {
               ru: "Есть еженедельная программа на английском.",
             },
             {
-              en: "After the programme **listeners** were invited to telephone the radio.",
+              en: "After the programme **listeners** were invited to telephone the radio station.",
               ru: "После передачи слушателей попросили звонить на радио по телефону.",
             },
             {
@@ -486,7 +486,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               ru: "Какое время вам наиболее удобно?",
-              en: "What time is the most {{convenient}} to you?",
+              en: "What time is the most {{convenient}} for you?",
             },
             {
               ru: "Мы не можем управлять погодой.",
@@ -574,7 +574,7 @@ export function IntermediateLesson11Part2() {
               ru: "Машины были припаркованы по обе стороны дороги.",
             },
             {
-              en: "Of this two television sets, **either** is excellent, but one has a larger screen.",
+              en: "Of these two television sets, **either** is excellent, but one has a larger screen.",
               ru: "Из этих двух телевизоров оба отличные, но у одного больший экран.",
             },
           ]}
@@ -626,7 +626,7 @@ export function IntermediateLesson11Part2() {
           direction="en-ru"
           items={[
             {
-              en: "**Both** my brother **and** myself were fired.",
+              en: "**Both** my brother **and** I were fired.",
               ru: "Уволили как моего брата, так и меня.",
             },
             {
@@ -721,7 +721,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               ru: "Все это было для нас неожиданным.",
-              en: "{{It was all unexpected for us.}}",
+              en: "{{It was all unexpected to us.}}",
             },
             {
               ru: "В каждой из этих машин есть радио.",

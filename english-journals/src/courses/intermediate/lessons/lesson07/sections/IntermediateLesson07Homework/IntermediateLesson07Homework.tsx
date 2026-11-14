@@ -13,7 +13,7 @@ export function IntermediateLesson07Homework() {
             <li>The dog’s nose is dry.</li>
             <li>She wore a blouse of her sister’s.</li>
             <li>The mother did not know what to do with the sick child.</li>
-            <li>She was at her wit’s end when she found the post office closed.</li>
+            <li>She was at her wits’ end when she found the post office closed.</li>
             <li>It is worth trying.</li>
           </ol>
         </Group>
@@ -35,11 +35,11 @@ export function IntermediateLesson07Homework() {
         <Group>
           <p>Исправьте ошибку в каждом из следующих предложений:</p>
           <ol>
-            <li>He is a colleague of my father.</li>
+            <li>He is a colleague of my fathers.</li>
             <li>He enjoyed himself to his heart content.</li>
-            <li>When did the ill man die?</li>
+            <li>When did the asleep man wake up?</li>
             <li>It is a stone throw from here.</li>
-            <li>The voice she heard was her mother’s voice.</li>
+            <li>The voice she heard was her mothers voice.</li>
           </ol>
         </Group>
       </ExerciseSection>

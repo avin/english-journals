@@ -18,8 +18,8 @@ export function IntermediateLesson31Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Не ошибается тот, кто ничего не делает. (*досл.:* Только тот, кто работает, делает ошибки.) (*поговорка*)",
-                en: "He, who works, makes {{mistakes}}.",
+                ru: "Не ошибается тот, кто ничего не делает. (*досл.:* Каждый, кто работает, делает ошибки.) (*поговорка*)",
+                en: "Anyone who works makes {{mistakes}}.",
               },
               {
                 ru: "Много жалоб на шум, который создают эти люди.",
@@ -114,7 +114,7 @@ export function IntermediateLesson31Part1() {
               },
               {
                 ru: "Твои предположения не настолько конкретны, как я надеялся.",
-                en: "Your suggestions are not so {{concrete}} as I have hoped.",
+                en: "Your suggestions are not so {{concrete}} as I had hoped.",
               },
               {
                 ru: "Они согласились еще не бастовать.",
@@ -205,8 +205,8 @@ export function IntermediateLesson31Part1() {
         <p>Выучите следующие существительные, обращая внимание на произношение и перевод:</p>
         <VocabList
           items={[
-            { en: "remark", ru: "внимание, замечание" },
-            { en: "nickname", ru: "псевдоним, прозвище" },
+            { en: "remark", ru: "замечание, реплика" },
+            { en: "nickname", ru: "прозвище" },
             { en: "couple", ru: "пара; супружество" },
             { en: "pride", ru: "гордость" },
             { en: "acquaintance", ru: "знакомство; знакомый" },
@@ -226,12 +226,12 @@ export function IntermediateLesson31Part1() {
           items={[
             { en: "family circle", ru: "семейный круг" },
             { en: "engagement", ru: "обручение, помолвка" },
-            { en: "remark", ru: "внимание, замечание" },
+            { en: "remark", ru: "замечание, реплика" },
             { en: "party", ru: "партия; прием, вечеринка" },
             { en: "couple", ru: "пара; супружество" },
             { en: "lack", ru: "недостаток, отсутствие (чего-либо)" },
             { en: "acquaintance", ru: "знакомство; знакомый" },
-            { en: "nickname", ru: "псевдоним, прозвище" },
+            { en: "nickname", ru: "прозвище" },
             { en: "pride", ru: "гордость" },
             { en: "company", ru: "товарищество, предприятие" },
             { en: "companion", ru: "товарищ, компаньон, коллега" },
@@ -360,7 +360,7 @@ export function IntermediateLesson31Part1() {
             { en: "honest", ru: "честный" },
             { en: "to spoil", ru: "испортить" },
             { en: "cheerful", ru: "веселый, безмятежный" },
-            { en: "to run out of", ru: "закончиться, исчерпаться" },
+            { en: "to run out of", ru: "исчерпать запас чего-либо" },
             { en: "proud", ru: "гордый" },
             { en: "to enable", ru: "позволять, разрешать, делать возможным" },
             { en: "close", ru: "близкий, близко" },

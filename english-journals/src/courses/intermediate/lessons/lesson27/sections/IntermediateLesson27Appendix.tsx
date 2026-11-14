@@ -13,8 +13,8 @@ export function IntermediateLesson27Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "They won’t get it too late, **provided** you mail it now.",
-              ru: "Они не получат это слишком поздно, если ты отошлешь это сейчас.",
+              en: "They’ll get it on time **provided** you post it now.",
+              ru: "Они получат это вовремя, если ты отправишь это сейчас.",
             },
           ]}
         />
@@ -28,16 +28,17 @@ export function IntermediateLesson27Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "He had changed his voice **lest** it should not be recognized.",
-              ru: "Он изменил свой голос, чтобы он не был узнан.",
+              en: "He had changed his voice **lest** it should be recognized.",
+              ru: "Он изменил голос, чтобы его не узнали.",
             },
           ]}
         />
       </Group>
       <Group>
         <p>
-          27.3. Для обстоятельственных предложений следствия характерны союзы{" "}
-          <strong>as, as if</strong> или <strong>as though:</strong>
+          27.3. Для обстоятельственных предложений следствия характерны конструкции{" "}
+          <strong>so ... that</strong>, <strong>such ... that</strong> и союз{" "}
+          <strong>so that:</strong>
         </p>
         <TransExercise
           direction="en-ru"
@@ -67,7 +68,7 @@ export function IntermediateLesson27Appendix() {
       <Group>
         <p>
           27.5. В уступительных придаточных предложениях используются союзы{" "}
-          <strong>although, though, even, if:</strong>
+          <strong>although, though, even if:</strong>
         </p>
         <TransExercise
           direction="en-ru"
@@ -117,7 +118,7 @@ export function IntermediateLesson27Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "**As far as** I’m concerned they can do whatever they like.",
+              en: "**As far as** I’m concerned, they can do whatever they like.",
               ru: "Что касается меня, то они могут делать все, что им нравится.",
             },
           ]}

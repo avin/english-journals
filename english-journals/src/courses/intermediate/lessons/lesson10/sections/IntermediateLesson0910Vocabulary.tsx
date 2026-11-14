@@ -10,9 +10,9 @@ export function IntermediateLesson0910Vocabulary() {
           <VocabList
             items={[
               { en: "advice", ru: "совет" },
-              { en: "to advice", ru: "советовать" },
+              { en: "to advise", ru: "советовать" },
               { en: "agreement", ru: "соглашение, согласие" },
-              { en: "All Saint’s Day", ru: "День Всех Святых" },
+              { en: "All Saints’ Day", ru: "День Всех Святых" },
               { en: "to apply to", ru: "обращаться в..., относиться к..." },
               { en: "article", ru: "предмет, вещь" },
               { en: "Ascension Day", ru: "Вознесение" },

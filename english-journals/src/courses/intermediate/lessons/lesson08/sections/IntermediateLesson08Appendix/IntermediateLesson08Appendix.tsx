@@ -91,7 +91,7 @@ export function IntermediateLesson08Appendix() {
         <p>
           <strong>Last</strong> обозначает порядок следования.
           <br />
-          <strong>Latter</strong> и <strong>former</strong> обозначают <em>первый</em> и{" "}
+          <strong>Former</strong> и <strong>latter</strong> обозначают <em>первый</em> и{" "}
           <em>второй</em> из двух уже упоминавшихся предметов, событий или людей, например:
           <br />
           <strong>John</strong> and <strong>Henry</strong> could do it but{" "}

@@ -9,11 +9,11 @@ export function IntermediateLesson26Homework() {
           <p>Переведите на русский язык:</p>
           <ol>
             <li>Since they have stopped playing, it’s no use staying here.</li>
-            <li>After she had answered the phone it soon rang again.</li>
+            <li>The phone rang again soon after she hung up.</li>
             <li>Be careful when you go swimming in the sea.</li>
             <li>Don’t always go where other people try to lead you.</li>
             <li>Did you have any trouble with the foreign money?</li>
-            <li>As soon as they saw him they stopped laughing.</li>
+            <li>As soon as they saw him, they stopped laughing.</li>
           </ol>
         </Group>
       </ExerciseSection>
@@ -34,11 +34,11 @@ export function IntermediateLesson26Homework() {
         <Group>
           <p>Исправьте ошибки в каждом предложении:</p>
           <ol>
-            <li>Had you dinner alone?</li>
+            <li>Did you had dinner alone?</li>
             <li>He waited untill it had grown dark.</li>
             <li>No sooner we had seen it than we left.</li>
-            <li>We didn’t see since you stayed with us last year.</li>
-            <li>Whereever he goes he makes people happy.</li>
+            <li>We haven’t saw you since you stayed with us last year.</li>
+            <li>Whereever he goes, he makes people happy.</li>
           </ol>
         </Group>
       </ExerciseSection>

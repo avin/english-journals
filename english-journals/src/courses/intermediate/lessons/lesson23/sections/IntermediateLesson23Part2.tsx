@@ -91,7 +91,7 @@ export function IntermediateLesson23Part2() {
               { ru: "Ты накормил кошек?", en: "Have you {{fed}} the cats?" },
               {
                 ru: "Для меня это слишком многолюдное место.",
-                en: "This is a too {{crowded}} place for me.",
+                en: "This is too {{crowded}} a place for me.",
               },
               {
                 ru: "(Этот) ребенок очень хорошо умеет рисовать.",
@@ -432,7 +432,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               ru: "Не говори никому: это конфиденциально.",
-              en: "Don’t tell anybody:it’s {{confidential}}.",
+              en: "Don’t tell anybody: it’s {{confidential}}.",
             },
             {
               ru: "Они без колебаний сели с нами за стол.",
@@ -451,8 +451,8 @@ export function IntermediateLesson23Part2() {
       </Group>
       <Group>
         <p>
-          После некоторых глаголов употребление отглагольного существительного или инфинитива без
-          частицы <b>to</b> несколько изменяет смысл предложения. Герундий употребляется тогда,
+          После некоторых глаголов употребление отглагольного существительного или инфинитива с
+          частицей <b>to</b> несколько изменяет смысл предложения. Герундий употребляется тогда,
           когда речь идет о чем-то вообще, в то время как употребление инфинитива характеризует
           конкретную ситуацию.
         </p>
@@ -498,7 +498,7 @@ export function IntermediateLesson23Part2() {
               ru: "Нет смысла разговаривать с тем, кто не хочет слушать.",
             },
             {
-              en: "It’s **no use** __to read__ the letter again; you know what is in it.",
+              en: "It’s **no use** __reading__ the letter again; you know what is in it.",
               ru: "Нет смысла читать это письмо снова; ты знаешь, что в нем.",
             },
           ]}
@@ -639,7 +639,7 @@ export function IntermediateLesson23Part2() {
             { ru: "Пол нуждается в протирке.", en: "{{The floor wants mopping.}}" },
             {
               ru: "Нет смысла прятаться: они тебя уже видели.",
-              en: "{{It’s no use to hide: they have already seen you.}}",
+              en: "{{It’s no use hiding: they have already seen you.}}",
             },
             {
               ru: "Тот учитель ненавидит повторять что-то дважды.",

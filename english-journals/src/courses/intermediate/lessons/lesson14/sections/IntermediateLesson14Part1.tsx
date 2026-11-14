@@ -331,7 +331,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               ru: "Это оборудование слишком тяжелое для меня.",
-              en: "This {{equipment}} is much heavy for me.",
+              en: "This {{equipment}} is too heavy for me.",
             },
             {
               ru: "Расскажи мне о его достижениях.",
@@ -557,7 +557,7 @@ export function IntermediateLesson14Part1() {
         <p>
           <em>
             <u>«Needn’t have» + причастие прошедшего времени</u> обозначает действие, которое{" "}
-            <u>не следовало</u> выполнять.
+            <u>не было необходимости</u> выполнять, но оно было выполнено.
           </em>
         </p>
         <TransExercise
@@ -565,7 +565,7 @@ export function IntermediateLesson14Part1() {
           items={[
             {
               en: "She **needn’t have written** this letter.",
-              ru: "Ей не следовало писать это письмо.",
+              ru: "Ей не нужно было писать это письмо, но она его написала.",
             },
             {
               en: "You **needn’t have bought** the tickets. I’ve already bought them.",
@@ -662,7 +662,7 @@ export function IntermediateLesson14Part1() {
         </p>
         <TransExercise
           direction="en-ru"
-          items={[{ en: "How dare he sat it?", ru: "Как смеет он это говорить?" }]}
+          items={[{ en: "How dare he say it?", ru: "Как смеет он это говорить?" }]}
         />
       </Group>
       <Group>
@@ -703,7 +703,7 @@ export function IntermediateLesson14Part1() {
               en: "{{Dared he overtake the other car?}}",
             },
             {
-              ru: "Я говорил, что ему не следовало делать это.",
+              ru: "Я говорил, что ему не было необходимости это делать.",
               en: "{{I said he needn’t have done it.}}",
             },
           ]}
@@ -895,7 +895,7 @@ export function IntermediateLesson14Part1() {
             { ru: "Он еще не привык к этому.", en: "He {{isn’t used to}} it yet." },
             {
               ru: "Мы не привыкли работать так поздно.",
-              en: "We {{aren’t used to}} working than late.",
+              en: "We {{aren’t used to}} working that late.",
             },
             {
               ru: "Ей пришлось остаться там дольше.",
@@ -907,7 +907,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               ru: "Мы видели ее не так часто, как раньше.",
-              en: "We didn’t se her so often as we {{used to}}.",
+              en: "We didn’t see her so often as we {{used to}}.",
             },
           ]}
         />

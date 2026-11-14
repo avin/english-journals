@@ -40,7 +40,7 @@ export function IntermediateLesson17Part1() {
               },
               {
                 ru: "Сколько служащих на этом предприятии?",
-                en: "How many {{employees}} has that business?",
+                en: "How many {{employees}} does that business have?",
               },
               {
                 ru: "Все члены организации участвовали в собрании на прошлой неделе.",
@@ -60,7 +60,7 @@ export function IntermediateLesson17Part1() {
               },
               {
                 ru: "Фабрике требуется значительно больше работников.",
-                en: "The factory needs much more {{labourers}}.",
+                en: "The factory needs many more {{labourers}}.",
               },
               {
                 ru: "Вчерашние переговоры не были успешными.",
@@ -137,7 +137,7 @@ export function IntermediateLesson17Part1() {
             { ru: "Куда они ушли?", en: "Where {{have}} they {{gone}}?" },
             {
               ru: "Мы не написали им ещё.",
-              en: "We {{have}} not {{written}} them yet.",
+              en: "We {{have}} not {{written}} to them yet.",
             },
             {
               ru: "Он медленно проехал мимо (того) дома.",
@@ -344,7 +344,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               ru: "Некоторые произведения искусства стоят очень дорого (досл.: огромные деньги).",
-              en: "Some {{works of art}} cost an enormous lot of money.",
+              en: "Some {{works of art}} cost an enormous amount of money.",
             },
             {
               ru: "(Эта) Выставка закроется пятого сентября.",
@@ -360,7 +360,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               ru: "Он делает только чёрно-белые фотографии.",
-              en: "He makes only black-and-white {{photographs}}.",
+              en: "He takes only black-and-white {{photographs}}.",
             },
             {
               ru: "В твоём городе есть художественная галерея?",
@@ -781,7 +781,7 @@ export function IntermediateLesson17Part1() {
               en2: "{{You have not yet been introduced to them.}}",
             },
             {
-              en: "Они уже напоминали Вам об этом? Did they mentioned it to you? Вам уже напоминали об этом?",
+              en: "Они уже напоминали Вам об этом? Did they mention it to you? Вам уже напоминали об этом?",
               en2: "{{Was it mentioned to you?}}",
             },
             {
@@ -789,8 +789,8 @@ export function IntermediateLesson17Part1() {
               en2: "{{It will be proposed to his employees.}}",
             },
             {
-              en: "За очередными новостями обращайтесь в наше бюро в Киеве. For futher news we refer you to our Kiev office. За очередными новостями вас направляют (Вы направляетесь) в наше бюро в Киеве.",
-              en2: "{{For futher news you are referred to our Kiev office.}}",
+              en: "За очередными новостями обращайтесь в наше бюро в Киеве. For further news we refer you to our Kiev office. За очередными новостями вас направляют (Вы направляетесь) в наше бюро в Киеве.",
+              en2: "{{For further news you are referred to our Kiev office.}}",
             },
             {
               en: "Кому он доложил об этом? To whom did he report it? Кому об этом доложено?",

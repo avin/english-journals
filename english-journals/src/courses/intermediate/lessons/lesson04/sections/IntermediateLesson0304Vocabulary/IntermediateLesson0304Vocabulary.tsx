@@ -81,7 +81,7 @@ export function IntermediateLesson0304Vocabulary() {
               { en: "rack", ru: "полка" },
               { en: "rat", ru: "крыса" },
               { en: "refreshment-room", ru: "комната отдыха, буфет" },
-              { en: "to recognize", ru: "узнавать" },
+              { en: "to recognise", ru: "узнавать" },
               { en: "route", ru: "маршрут" },
               { en: "second-class", ru: "второй класс" },
               { en: "to see to", ru: "позаботиться, присмотреть" },

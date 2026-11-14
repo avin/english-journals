@@ -32,8 +32,8 @@ export function IntermediateLesson2728Vocabulary() {
               { en: "to corrupt", ru: "подкупать, портить (морально)" },
               { en: "corruption", ru: "коррупция" },
               { en: "denial", ru: "отрицание, опровержение" },
-              { en: "to deny", ru: "отказываться, отговаривать, отрекаться" },
-              { en: "dexterity", ru: "удобство" },
+              { en: "to deny", ru: "отрицать, отказывать" },
+              { en: "dexterity", ru: "ловкость" },
               { en: "dimension", ru: "измерение, размеры" },
               { en: "endeavours", ru: "усилия, старания" },
               { en: "to endeavour", ru: "стараться, прикладывать усилия" },
@@ -53,7 +53,7 @@ export function IntermediateLesson2728Vocabulary() {
           />
 
           <p>
-            <em>в словосочетании:</em> to bear grudge against - иметь зуб (на кого-то)
+            <em>в словосочетании:</em> to bear a grudge against - иметь зуб (на кого-то)
           </p>
           <VocabList
             items={[
@@ -104,7 +104,7 @@ export function IntermediateLesson2728Vocabulary() {
               { en: "rapid", ru: "скорый" },
               { en: "rapidity", ru: "скорость" },
               { en: "to recede", ru: "отступать, удаляться" },
-              { en: "to recede into background", ru: "терять значение" },
+              { en: "to recede into the background", ru: "терять значение" },
               { en: "sane", ru: "здравый" },
               { en: "sanity", ru: "здравомыслие" },
               { en: "severity", ru: "строгость, жестокость" },

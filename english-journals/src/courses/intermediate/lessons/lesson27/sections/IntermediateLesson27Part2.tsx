@@ -47,11 +47,11 @@ export function IntermediateLesson27Part2() {
               },
               {
                 ru: "Чем была вызвана ее смерть?",
-                en: "By what was her {{death}} caused?",
+                en: "What caused her {{death}}?",
               },
               {
                 ru: "Шантаж сделал его бедняком.",
-                en: "{{Blackmail}} has made him a poor man.",
+                en: "He lost all his money because of {{blackmail}}.",
               },
               {
                 ru: "Многие люди - противники смертной казни.",
@@ -146,8 +146,8 @@ export function IntermediateLesson27Part2() {
               en: "{{The accident was reported to us after midnight.}}",
             },
             {
-              ru: "Мне напомнили, что в ту ночь будет гроза.",
-              en: "{{It has been mentioned to me that there would be the thunderstorms that night.}}",
+              ru: "Мне сказали, что в ту ночь возможны грозы.",
+              en: "{{It was mentioned to me that there might be thunderstorms that night.}}",
             },
             {
               ru: "Тебе это никогда не объясняли?",
@@ -159,7 +159,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               ru: "Те ее секреты доверялись только ее маме.",
-              en: "{{Those secrets of hers were confided to her mother only.}}",
+              en: "{{Her secrets were confided only to her mother.}}",
             },
             {
               ru: "Чем объясняется (досл.: чему приписывается) этот рост безработицы?",
@@ -245,8 +245,8 @@ export function IntermediateLesson27Part2() {
               ru: "Будет расширение нашего бизнеса.",
             },
             {
-              en: "Those noisy neighbours are **a nuisance** for us.",
-              ru: "Те шумные соседи - огорчение для нас.",
+              en: "Those noisy neighbours are **a nuisance**.",
+              ru: "Эти шумные соседи нам надоедают.",
             },
             {
               en: "**Indifference** won’t get you very far.",
@@ -281,7 +281,7 @@ export function IntermediateLesson27Part2() {
               ru: "Это нарушение наших прав.",
             },
             {
-              en: "A **treaty** is not considered probable.",
+              en: "A **treaty** is unlikely.",
               ru: "Договор не представляется возможным.",
             },
             {
@@ -309,7 +309,7 @@ export function IntermediateLesson27Part2() {
               en: "The {{treaty}} was welcomed by everybody.",
             },
             {
-              ru: "Ты создаешь огорчения сам себе.",
+              ru: "Ты всем надоедаешь.",
               en: "You are making a {{nuisance}} of yourself.",
             },
             {
@@ -408,7 +408,7 @@ export function IntermediateLesson27Part2() {
               ru: "Мы настаивали, чтобы они поспешили.",
             },
             {
-              en: "**Meanwhile** I could finish my letter.",
+              en: "**Meanwhile**, I was able to finish my letter.",
               ru: "Тем временем я мог закончить мое письмо.",
             },
             {
@@ -535,15 +535,15 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "He is a nice boy **even if** he is rather clumsy.",
-              ru: "*Даже если* он довольно бестактен, он хороший парень.",
+              ru: "Он хороший парень, *пусть и* довольно неуклюжий.",
             },
             {
               en: "I shall stop at ten o’clock, **though** I may regret it later.",
               ru: "Я остановлюсь в десять часов, *хотя* могу пожалеть об этом позже.",
             },
             {
-              en: "I don’t want it, **though** I should get it for nothing.",
-              ru: "Я не хочу этого, *хотя* и должен получить это даром.",
+              en: "I wouldn’t want it, **even if** I could get it for nothing.",
+              ru: "Я бы этого не захотел, *даже если бы* мог получить даром.",
             },
           ]}
         />
@@ -591,7 +591,7 @@ export function IntermediateLesson27Part2() {
               ru: "*По мере того как* проходил час за часом, он становился все более и более беспокойным.",
             },
             {
-              en: "**As far as** I’m concerned they can do whatever they like.",
+              en: "**As far as** I’m concerned, they can do whatever they like.",
               ru: "*Что касается* меня, то они могут делать все, что им нравится.",
             },
           ]}
@@ -612,7 +612,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               ru: "Насколько мы знаем, встреча была отложена до завтра.",
-              en: "{{As far as we know the meeting was postponed till tomorrow.}}",
+              en: "{{As far as we know, the meeting has been put off until tomorrow.}}",
             },
             {
               ru: "Он перевел это лучше, чем я ожидал.",
@@ -636,7 +636,7 @@ export function IntermediateLesson27Part2() {
           items={[
             {
               ru: "Насколько я знаю, сегодня вечером нет встречи.",
-              en: "{{As far as I know there is no meeting tonight.}}",
+              en: "{{As far as I know, there is no meeting tonight.}}",
             },
             {
               ru: "По мере того, как становилось темно, все сложнее было увидеть, кто входил в дом.",
@@ -663,8 +663,8 @@ export function IntermediateLesson27Part2() {
               en: "{{She would not laugh if she knew the truth.}}",
             },
             {
-              ru: "Я могу приготовить тебе что-нибудь поесть, если ты не завтракал.",
-              en: "{{I may get you something to eat in case you haven’t had breakfast.}}",
+              ru: "Я принесу тебе что-нибудь поесть на случай, если ты не завтракал.",
+              en: "{{I’ll bring you something to eat in case you haven’t had breakfast.}}",
             },
             {
               ru: "Запиши мой номер, чтобы ты мог со мной связаться, если необходимо.",

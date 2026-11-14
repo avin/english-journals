@@ -303,7 +303,7 @@ export function IntermediateLesson02Part1() {
               ru: "Он ещё не капитан.",
             },
             {
-              en: "Why are **seat-belts** necessary?",
+              en: "Why are **seat belts** necessary?",
               ru: "Зачем нужны пристежные ремни?",
             },
             {
@@ -384,7 +384,7 @@ export function IntermediateLesson02Part1() {
             },
             {
               ru: "Этот пристежной ремень плохо работает.",
-              en: "This {{seat-belt}} doesn’t work very well.",
+              en: "This {{seat belt}} doesn’t work very well.",
             },
             {
               ru: "Мы сменим экипаж в Харькове.",
@@ -460,7 +460,7 @@ export function IntermediateLesson02Part1() {
               ru: "Самолеты, совершающие дальние рейсы, могут пересекать океаны.",
             },
             {
-              en: "Air-hostesses are always very **helpful**.",
+              en: "Air hostesses are always very **helpful**.",
               ru: "Стюардессы всегда очень предупредительны.",
             },
             {
@@ -549,7 +549,7 @@ export function IntermediateLesson02Part1() {
         <VocabList
           items={[
             { en: "They sell them by the dozen.", ru: "Их продают по двенадцать штук (дюжинами)." },
-            { en: "It is not the rule.", ru: "Как правило, нет." },
+            { en: "It is not the rule.", ru: "Это не правило." },
             { en: "to join the army", ru: "поступить (пойти) в армию" },
             { en: "to play the piano", ru: "играть на фортепиано" },
             { en: "with the exception of", ru: "за исключением" },
@@ -822,7 +822,7 @@ export function IntermediateLesson02Part1() {
             { en: "a Spaniard", ru: "испанец, испанка" },
             { en: "a German", ru: "немец, немка" },
             { en: "a Swede", ru: "швед, шведка" },
-            { en: "a Fin", ru: "финн, финка" },
+            { en: "a Finn", ru: "финн, финка" },
             { en: "a Greek", ru: "грек, гречанка" },
             { en: "an Italian", ru: "итальянец, итальянка" },
             { en: "a Portuguese", ru: "португалец, португалка" },

@@ -18,7 +18,7 @@ export function IntermediateLesson07Appendix() {
           7.2. Существует много устойчивых выражений с существительными в притяжательном падеже:
         </p>
         <p>
-          Promise me <strong>to keep out of harm’s way</strong>.<br />
+          Promise me you’ll <strong>keep out of harm’s way</strong>.<br />
           I’m afraid she is <strong>at death’s door</strong> now.
           <br />
           We did it <strong>for our mother’s sake</strong>.

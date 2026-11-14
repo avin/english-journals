@@ -158,8 +158,8 @@ export function IntermediateLesson12Part2() {
               en: "{{None}} of these people know how it works.",
             },
             {
-              ru: "(Этот) Старый аппарат ничуть не хуже того.",
-              en: "The old set is {{none}} the worse than that one.",
+              ru: "Старый аппарат ничуть не пострадал от переезда.",
+              en: "The old set is {{none}} the worse for the move.",
             },
             {
               ru: "Не всегда это можно предотвратить.",

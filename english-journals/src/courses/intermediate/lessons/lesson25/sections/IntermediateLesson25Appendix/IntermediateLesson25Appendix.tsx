@@ -94,7 +94,7 @@ export function IntermediateLesson25Appendix() {
         <VocabList
           items={[
             { en: "a silver wedding", ru: "серебряная свадьба" },
-            { en: "a wooden face", ru: "деревянное (по-русски говорят: каменное лицо)" },
+            { en: "a wooden expression", ru: "невыразительное лицо" },
           ]}
         />
       </Group>

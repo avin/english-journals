@@ -53,7 +53,7 @@ export function IntermediateLesson04Appendix() {
         </p>
         <p>
           Who is that <strong>boy</strong>?<br />
-          <strong>It</strong> is Mr.Brown’s son.
+          <strong>It</strong> is Mr. Brown’s son.
         </p>
       </Group>
       <Group>
@@ -63,17 +63,17 @@ export function IntermediateLesson04Appendix() {
         </p>
         <p>
           Who are those <strong>people</strong>?<br />
-          <strong>They</strong> are customs-officers.
+          <strong>They</strong> are customs officers.
         </p>
       </Group>
       <Group>
         <p>
-          4.7. Личное местоимение <strong>it</strong> иногда используется для обозначения нескольких
-          людей, если между ними существует какая-либо особая связь:
+          4.7. <strong>It</strong> может использоваться, когда говорящий узнаёт или называет группу
+          людей:
         </p>
         <p>
           Who are those <strong>people</strong>?<br />
-          <strong>It</strong> is Mr.Black and his sons.
+          <strong>It</strong> is Mr. Black and his sons.
         </p>
       </Group>
       <Group>

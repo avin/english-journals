@@ -22,7 +22,7 @@ export function IntermediateLesson08Part2() {
             },
             {
               ru: "Это - голуби моего отца.",
-              en: "{{These are the pigeons of my father’s.}}",
+              en: "{{These are my father’s pigeons.}}",
             },
             {
               ru: "Какая машина моего отца сломалась?",
@@ -169,11 +169,11 @@ export function IntermediateLesson08Part2() {
             },
             {
               ru: "Самые старые деревья нужно спилить.",
-              en: "The {{eldest}} trees have to be cut down.",
+              en: "The {{oldest}} trees have to be cut down.",
             },
             {
               ru: "Взрослея, он становится беспокойнее.",
-              en: "{{The elder}} he gets, {{the more restless}} he becomes.",
+              en: "{{The older}} he gets, {{the more restless}} he becomes.",
             },
             {
               ru: "Я тем более разочарован, так как он мой родной брат.",

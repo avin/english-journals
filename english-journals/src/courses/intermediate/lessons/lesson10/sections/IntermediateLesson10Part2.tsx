@@ -53,7 +53,7 @@ export function IntermediateLesson10Part2() {
             },
             {
               ru: "Это хорошее качество. Хорошее.",
-              en: "{{This is a good quality. So it is.}}",
+              en: "{{This is good quality. So it is.}}",
             },
             {
               ru: "Он в долгах. И его отец тоже.",
@@ -124,7 +124,7 @@ export function IntermediateLesson10Part2() {
             },
             {
               ru: "Что я бы хотел знать, так это как соревноваться?",
-              en: "{{What}} I would like to know is how to compete?",
+              en: "{{What}} I would like to know is how to compete.",
             },
             {
               ru: "То были годы, когда всё было возможно.",

@@ -39,7 +39,7 @@ export function IntermediateLesson13Part1() {
                 ru: "В тостере есть хлеб?",
                 en: "Is there any bread in the {{toaster}}?",
               },
-              { ru: "Поставь чашку на блюдце.", en: "Put the cup on the {{saucer}}?" },
+              { ru: "Поставь чашку на блюдце.", en: "Put the cup on the {{saucer}}." },
               {
                 ru: "Эти яйца слишком большие для наших подставок.",
                 en: "These eggs are too big for our {{egg-cups}}.",
@@ -308,7 +308,7 @@ export function IntermediateLesson13Part1() {
             },
             {
               ru: "Многие люди учатся играть на инструментах.",
-              en: "Many people learn to play an {{instruments}}.",
+              en: "Many people learn to play an {{instrument}}.",
             },
             {
               ru: "Дирижер был недоволен тем, как играет оркестр.",
@@ -344,7 +344,7 @@ export function IntermediateLesson13Part1() {
             },
             {
               ru: "Только небольшое число музыкантов становится богатыми.",
-              en: "Only few {{musicians}} become very rich.",
+              en: "Only a few {{musicians}} become very rich.",
             },
           ]}
         />
@@ -442,7 +442,7 @@ export function IntermediateLesson13Part1() {
             },
             {
               ru: "Мы исполняем это впервые.",
-              en: "This is the first time we {{perform}} it.",
+              en: "This is the first time we have {{performed}} it.",
             },
             {
               ru: "Все радостно закричали, когда появились музыканты.",

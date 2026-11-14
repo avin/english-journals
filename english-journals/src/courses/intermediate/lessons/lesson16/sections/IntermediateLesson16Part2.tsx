@@ -25,7 +25,7 @@ export function IntermediateLesson16Part2() {
             { ru: "Кто вам это сказал?", en: "Who {{told}} you that?" },
             {
               ru: "Кому не нравятся такие песни?",
-              en: "Who {{doesn’t like}} this kind of songs?",
+              en: "Who {{doesn’t like}} this kind of song?",
             },
             {
               ru: "Пока я не заговорил с ним, он не посмотрел на меня.",

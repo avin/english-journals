@@ -36,10 +36,10 @@ export function IntermediateLesson05Homework() {
           <p>Найдите и исправьте ошибку в каждом из следующих предложений:</p>
           <ol>
             <li>She wants to be a doctress.</li>
-            <li>His fiance is a nice person.</li>
+            <li>Her fiancee is a nice man.</li>
             <li>How many man-servants are there?</li>
             <li>My wages is very low.</li>
-            <li>The revenues are hardly sufficient.</li>
+            <li>The revenue are hardly sufficient.</li>
           </ol>
         </Group>
       </ExerciseSection>

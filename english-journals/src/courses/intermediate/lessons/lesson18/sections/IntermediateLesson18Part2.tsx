@@ -102,7 +102,7 @@ export function IntermediateLesson18Part2() {
               en2: "{{It is looked upon as good poetry.}}",
             },
             { en: "Whom have you sent for?", en2: "{{Who has been sent for?}}" },
-            { en: "What did you talk about?", en2: "{{What was it talked about?}}" },
+            { en: "What did you talk about?", en2: "{{What was talked about?}}" },
             {
               en: "We soon lost sight of our friends.",
               en2: "{{Our friends were soon lost sight of.}}",

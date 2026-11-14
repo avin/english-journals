@@ -103,7 +103,7 @@ export function IntermediateLesson20Part1() {
               },
               {
                 ru: "Она была без сознания много часов.",
-                en: "She has been {{unconcious}} for hours.",
+                en: "She has been {{unconscious}} for hours.",
               },
               {
                 ru: "Этот автомобиль врезался (досл.: ударился) в дом на противоположной стороне улицы.",
@@ -306,7 +306,7 @@ export function IntermediateLesson20Part1() {
           items={[
             {
               ru: "На его лице отразилось облегчение.",
-              en: "His {{relief}} was showed on his face.",
+              en: "His {{relief}} showed on his face.",
             },
             {
               ru: "Иногда антибиотик не помогает.",
@@ -673,7 +673,7 @@ export function IntermediateLesson20Part1() {
           items={[
             { en: "He is overworked.", ru: "Он перетрудился." },
             { en: "The doctor feels her pulse.", ru: "Врач проверяет ее пульс." },
-            { en: "My chest was X - rayed.", ru: "Мне сделали рентген грудной клетки." },
+            { en: "My chest was X-rayed.", ru: "Мне сделали рентген грудной клетки." },
             { en: "He suffers from lung cancer.", ru: "Он страдает раком легких." },
             {
               en: "Our doctor has an extensive practice.",
@@ -681,7 +681,10 @@ export function IntermediateLesson20Part1() {
             },
             { en: "Who is your family doctor?", ru: "Кто ваш семейный врач?" },
             { en: "He will have to be operated on.", ru: "Его нужно будет оперировать." },
-            { en: "He has been taken to operating room.", ru: "Его забрали в операционную." },
+            {
+              en: "He has been taken to the operating theatre.",
+              ru: "Его забрали в операционную.",
+            },
             {
               en: "The operation can no longer be postponed.",
               ru: "Операцию нельзя уже больше откладывать.",
@@ -697,8 +700,9 @@ export function IntermediateLesson20Part1() {
         <p>
           <em>
             Инфинитив в описанных выше конструкциях может выступать в страдательном залоге. Тогда он
-            приобретает форму причастия прошедшего времени. Это справедливо для всех глаголов,
-            приведенных выше, за исключением тех, которые выражают мнение или предположение.
+            имеет форму <strong>to be + причастие прошедшего времени</strong>. Это справедливо для
+            глаголов, приведенных выше, за исключением тех, которые выражают мнение или
+            предположение.
           </em>
         </p>
         <p>Внимательно прочтите примеры предложений:</p>

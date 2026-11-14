@@ -11,7 +11,7 @@ export function IntermediateLesson28Homework() {
           <li>The idea that this may not be the right job for you is not so strange.</li>
           <li>There is some doubt whether our neutrality can be maintained.</li>
           <li>I am afraid that his generosity has come to an end.</li>
-          <li>It is decent of him that he let you know.</li>
+          <li>It is good that he let you know.</li>
           <li>We thought it useful that we should stay a bit longer.</li>
           <li>Is this what you want to do for the rest of your life?</li>
         </ol>
@@ -35,10 +35,10 @@ export function IntermediateLesson28Homework() {
         </p>
         <ol>
           <li>Which you think is not true.</li>
-          <li>His anxity is not necessary.</li>
-          <li>Does he look how he is?</li>
+          <li>His anxity surprised us.</li>
+          <li>He is which he always wanted to be.</li>
           <li>His vainty is beyond words.</li>
-          <li>The news that the plane has crashed was on the radio last night.</li>
+          <li>The news what the plane had crashed was on the radio last night.</li>
         </ol>
       </Group>
       <p>

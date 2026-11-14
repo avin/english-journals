@@ -131,11 +131,11 @@ export function IntermediateLesson28Part1() {
             },
             {
               ru: "Очень смеялись над ребятами, которые не отважились сделать это.",
-              en: "{{Great fun was made of boys that didn’t dare to do it.}}",
+              en: "{{The boys who didn’t dare to do it were laughed at a lot.}}",
             },
             {
               ru: "Новости об атаке было уделено мало внимания.",
-              en: "{{The news of the attack was paid little attention to.}}",
+              en: "{{Little attention was paid to the news of the attack.}}",
             },
             {
               ru: "Перевод снова был признан ошибочным?",
@@ -143,7 +143,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               ru: "Те дети были сильно высмеяны.",
-              en: "{{Those children were made great fun of.}}",
+              en: "{{Those children were laughed at a lot.}}",
             },
             {
               ru: "Мало внимания было уделено хмурому (свинцовому) небу.",
@@ -155,7 +155,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               ru: "Остальные новости остались почти не замеченными.",
-              en: "{{The rest of the news was taken hardly any attention.}}",
+              en: "{{Hardly any attention was paid to the rest of the news.}}",
             },
             {
               ru: "Что еще здесь нужно сделать?",
@@ -163,7 +163,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               ru: "Лед еще слишком тонкий, чтобы по нему ходить.",
-              en: "{{The ice is too thin yet to walk on.}}",
+              en: "{{The ice is still too thin to walk on.}}",
             },
             {
               ru: "Трудно было представить лучшую возможность.",
@@ -198,7 +198,7 @@ export function IntermediateLesson28Part1() {
             { en: "margin", ru: "поле (страницы), прибыль" },
             {
               en: "grudge",
-              ru: "недовольство, зависть; в словосочетании: to bear grudge against - иметь зуб (на кого-то)",
+              ru: "недовольство, зависть; в словосочетании: to bear a grudge against - иметь зуб (на кого-то)",
             },
             { en: "modification", ru: "модификация, видоизменение" },
             { en: "justification", ru: "оправдание, извинение" },
@@ -225,7 +225,7 @@ export function IntermediateLesson28Part1() {
             { en: "modification", ru: "модификация, видоизменение" },
             {
               en: "grudge",
-              ru: "недовольство, зависть; в словосочетании: to bear grudge against - иметь зуб (на кого-то)",
+              ru: "недовольство, зависть; в словосочетании: to bear a grudge against - иметь зуб (на кого-то)",
             },
           ]}
         />
@@ -349,7 +349,7 @@ export function IntermediateLesson28Part1() {
             { en: "at the moment", ru: "в этот момент, сейчас" },
             { en: "to endeavour", ru: "стараться, прикладывать усилия" },
             { en: "momentous", ru: "важный, значительный" },
-            { en: "to deny", ru: "отказываться, отговаривать, отрекаться" },
+            { en: "to deny", ru: "отрицать, отказывать" },
             { en: "instant", ru: "немедленный, мгновенный, растворимый" },
             { en: "to corrupt", ru: "подкупать, портить (морально)" },
             { en: "this instant", ru: "мгновенно, в этот момент, сейчас же" },
@@ -572,7 +572,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               ru: "Не говори никому о том, что ты только что видел. (страдательный залог)",
-              en: "{{What you have just seen should not be told to anybody.}}",
+              en: "{{What you have just seen should not be revealed to anybody.}}",
             },
             {
               ru: "Я боюсь, что не могу тебе помочь.",
@@ -603,9 +603,7 @@ export function IntermediateLesson28Part1() {
       </Group>
       <Group>
         <p>
-          <strong>
-            C1. Придаточные предложения в роли определения (определительные предложения):
-          </strong>
+          <strong>C1. Придаточные предложения в роли именной части сказуемого:</strong>
         </p>
         <TransExercise
           direction="en-ru"
@@ -762,7 +760,7 @@ export function IntermediateLesson28Part1() {
             { en: "timid – timidity", ru: "застенчивый; застенчивость" },
             { en: "neutral – neutrality", ru: "нейтральный; нейтралитет" },
             { en: "brief – brevity", ru: "краткий; краткость" },
-            { en: "dexterous – dexterity", ru: "удобный; удобство" },
+            { en: "dexterous – dexterity", ru: "ловкий; ловкость" },
             { en: "absurd – absurdity", ru: "абсурдный; абсурд" },
             { en: "prosperous – prosperity", ru: "процветающий; процветание" },
             { en: "infirm – infirmity", ru: "слабый; слабость" },

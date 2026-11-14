@@ -57,7 +57,7 @@ export function IntermediateLesson06Appendix() {
           <br />
           <strong>a few hundred</strong> colleagues
           <br />
-          <strong>a few hundreds of</strong> colleagues
+          <strong>hundreds of</strong> colleagues
         </p>
       </Group>
       <Group>

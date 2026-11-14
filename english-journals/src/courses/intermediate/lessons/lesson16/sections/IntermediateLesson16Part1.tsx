@@ -44,7 +44,7 @@ export function IntermediateLesson16Part1() {
               },
               {
                 ru: "Вам не нужно носить свитер летом.",
-                en: "You needn’t wear {{jersey}} in summer.",
+                en: "You needn’t wear a {{jersey}} in summer.",
               },
               {
                 ru: "Вы когда-нибудь видели ее в этой одежде?",
@@ -85,7 +85,7 @@ export function IntermediateLesson16Part1() {
               },
               {
                 ru: "Ей нравится носить эту шерстяную юбку.",
-                en: "She likes to wear this {{woolen}} skirt.",
+                en: "She likes to wear this {{woollen}} skirt.",
               },
               { ru: "Дайте нам время одеться.", en: "Give us time to {{dress}}." },
               {
@@ -109,7 +109,7 @@ export function IntermediateLesson16Part1() {
               { ru: "Застегни свою куртку на молнию.", en: "{{Zip up}} your jacket." },
               {
                 ru: "Он одевается по последней моде.",
-                en: "He dresses after the {{latest}} fashion.",
+                en: "He dresses in the {{latest}} fashion.",
               },
             ]}
           />
@@ -134,7 +134,7 @@ export function IntermediateLesson16Part1() {
             },
             {
               ru: "Они больше не работали в тот день.",
-              en: "They {{did}} work anymore that day.",
+              en: "They {{didn’t}} work any more that day.",
             },
             { ru: "Что он сделал потом?", en: "What {{did}} he do then?" },
             { ru: "Она тебя ждала.", en: "She {{has waited}} for you." },
@@ -160,7 +160,7 @@ export function IntermediateLesson16Part1() {
             { ru: "Мы еще не много выучили.", en: "We {{haven’t learnt}} much yet." },
             {
               ru: "На этой неделе я видел много программ.",
-              en: "I {{have seen}} many programs this week.",
+              en: "I {{have seen}} many programmes this week.",
             },
             {
               ru: "Они объявили это прошлой ночью.",
@@ -302,7 +302,7 @@ export function IntermediateLesson16Part1() {
             },
             {
               ru: "Такие люди-благословение для мира.",
-              en: "Such people are {{blessing}} to the world.",
+              en: "Such people are a {{blessing}} to the world.",
             },
             {
               ru: "Вы регулярно читаете Библию?",
@@ -512,7 +512,7 @@ export function IntermediateLesson16Part1() {
           direction="en-ru"
           items={[
             {
-              en: "**Shall I** pour you another cup of tee?",
+              en: "**Shall I** pour you another cup of tea?",
               ru: "Вам налить еще чашку чая?",
             },
             {
@@ -602,11 +602,11 @@ export function IntermediateLesson16Part1() {
           direction="en-ru"
           items={[
             {
-              en: "**If** he **should** ask you don’t tell him.",
+              en: "**If** he **should** ask, don’t tell him.",
               ru: "Если он Вас спросит, не говорите ему.",
             },
             {
-              en: "**If** that **should** happen it would be better to leave.",
+              en: "**If** that **should** happen, it would be better to leave.",
               ru: "Случись такое, лучше было бы уехать.",
             },
           ]}

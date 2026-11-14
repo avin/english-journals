@@ -181,7 +181,7 @@ export function IntermediateLesson01Part2() {
             { en: "smoker", ru: "вагон для курящих" },
             { en: "railway accident", ru: "железнодорожная катастрофа" },
             { en: "conductor", ru: "кондуктор" },
-            { en: "goods-train", ru: "товарный поезд" },
+            { en: "goods train", ru: "товарный поезд" },
             { en: "fast train", ru: "экспресс (скорый поезд)" },
             { en: "engine", ru: "двигатель, локомотив" },
             { en: "engine driver", ru: "машинист локомотива" },
@@ -194,7 +194,7 @@ export function IntermediateLesson01Part2() {
         <p>А теперь повторим их в другом порядке:</p>
         <VocabList
           items={[
-            { en: "goods-train", ru: "товарный поезд" },
+            { en: "goods train", ru: "товарный поезд" },
             { en: "carriage", ru: "вагон" },
             { en: "passenger", ru: "пассажир" },
             { en: "railway accident", ru: "железнодорожная катастрофа" },
@@ -254,7 +254,7 @@ export function IntermediateLesson01Part2() {
               ru: "В этом трамвае нет кондуктора.",
             },
             {
-              en: "A **goods-train** carries no passengers.",
+              en: "A **goods train** carries no passengers.",
               ru: "Товарный поезд не перевозит пассажиров.",
             },
             {
@@ -295,7 +295,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Товарные поезда перевозят все виды товаров.",
-              en: "{{Goods-trains}} carry all kinds of things.",
+              en: "{{Goods trains}} carry all kinds of things.",
             },
             {
               ru: "В моем купе больше никого не было.",
@@ -372,7 +372,7 @@ export function IntermediateLesson01Part2() {
               ru: "Они прощаются со своими детьми.",
             },
             {
-              en: "We shall **meet** you at the railway-station.",
+              en: "We shall **meet** you at the railway station.",
               ru: "Мы встретим вас на вокзале.",
             },
             {
@@ -437,7 +437,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Товарный поезд перевозит картофель.",
-              en: "The goods-train {{carries}} potatoes.",
+              en: "The goods train {{carries}} potatoes.",
             },
             {
               ru: "Когда они уезжали, мы провожали их в аэропорту.",
@@ -463,7 +463,7 @@ export function IntermediateLesson01Part2() {
               ru: "Она моя дальняя родственница.",
               en: "She is a {{distant}} relative of mine.",
             },
-            { ru: "Он похож на жителя Востока.", en: "He looks like an {{oriental}}." },
+            { ru: "У него восточный ковер.", en: "He has an {{oriental}} carpet." },
           ]}
         />
       </Group>
@@ -487,7 +487,7 @@ export function IntermediateLesson01Part2() {
             { en: "to take an interest in...", ru: "интересоваться..." },
             { en: "as a rule", ru: "как правило" },
             { en: "to go on a journey", ru: "пойти в поход, отправиться в поездку" },
-            { en: "on an average", ru: "в среднем" },
+            { en: "an average of", ru: "в среднем" },
             { en: "to have a mind to", ru: "намереваться" },
             { en: "to earn a living", ru: "зарабатывать на жизнь" },
             { en: "to be at a loss what to say", ru: "быть в замешательстве, что сказать" },
@@ -509,8 +509,8 @@ export function IntermediateLesson01Part2() {
               en: "A plane to New York flies {{once a week}}",
             },
             {
-              ru: "Пожалуйста, дайте мне те три книги сразу.",
-              en: "Please, give me those books {{three at a time}}.",
+              ru: "Пожалуйста, давайте мне те книги по три за раз.",
+              en: "Please give me those books {{three at a time}}.",
             },
             {
               ru: "Я не знаю, что и думать об этом.",
@@ -518,13 +518,13 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Это случается в среднем три раза.",
-              en: "It happens three times {{on an average}}",
+              en: "It happens {{an average of}} three times.",
             },
             {
               ru: "У него еще не было возможности.",
               en: "He hasn’t had {{an opportunity}} yet.",
             },
-            { ru: "Она громко сказала мне.", en: "She told me {{in a loud voice}}" },
+            { ru: "Она громко сказала мне.", en: "She spoke to me {{in a loud voice}}." },
             { ru: "У ребенка жар.", en: "The child has {{a fever}}." },
             {
               ru: "Разве ты не интересуешься фильмами?",
@@ -625,11 +625,11 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Мы можем что-нибудь сделать против преступности?",
-              en: "Is there anything we can do against {{crime}}?",
+              en: "Is there anything we can do about {{crime}}?",
             },
             {
               ru: "Воровство наказывается достаточно строго?",
-              en: "Is {{burglary}} punished hard enough?",
+              en: "Is {{burglary}} punished severely enough?",
             },
             {
               ru: "Каждый может совершать ошибки.",
@@ -641,7 +641,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Вы уверены, что дерево для этого стула шведское?",
-              en: "Are you sure, {{the wood of this chair}} comes from Sweden?",
+              en: "Are you sure {{the wood of this chair}} comes from Sweden?",
             },
             {
               ru: "Ты знаешь, что рыбам нужна вода.",
@@ -686,11 +686,11 @@ export function IntermediateLesson01Part2() {
             { ru: "Они уезжают во Францию.", en: "{{They are leaving for France.}}" },
             {
               ru: "Нам приходится использовать это в качестве приемной.",
-              en: "{{We have to use this as a waiting-room.}}",
+              en: "{{We have to use this as a waiting room.}}",
             },
             {
               ru: "Ну и скучная же это была поездка!",
-              en: "{{Such a boring trip it was!}}",
+              en: "{{What a boring trip it was!}}",
             },
             {
               ru: "Ты можешь поехать туда без гида.",
@@ -699,12 +699,12 @@ export function IntermediateLesson01Part2() {
             { ru: "История многому нас учит.", en: "{{History teaches us a lot.}}" },
             {
               ru: "Ты еще мало знаешь о жизни.",
-              en: "{{You know little about life yet.}}",
+              en: "{{You don’t know much about life yet.}}",
             },
-            { ru: "Шерсть делается в Англии?", en: "{{Is wool made in England?}}" },
+            { ru: "Шерсть делается в Англии?", en: "{{Is wool produced in England?}}" },
             {
               ru: "Шерсть моего джемпера бельгийская.",
-              en: "{{The wool of my jersey is from Belgium.}}",
+              en: "{{The wool in my jersey is from Belgium.}}",
             },
             { ru: "Безработица растет.", en: "{{Unemployment is rising.}}" },
             {
@@ -717,7 +717,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Она намеревается съездить в Грецию.",
-              en: "{{She has a mind to make a voyage to Greece.}}",
+              en: "{{She has a mind to take a trip to Greece.}}",
             },
             {
               ru: "У нас никогда не было возможности посетить Австрию.",

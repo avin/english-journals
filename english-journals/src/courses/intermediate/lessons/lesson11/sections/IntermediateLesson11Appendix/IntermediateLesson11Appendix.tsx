@@ -18,8 +18,8 @@ export function IntermediateLesson11Appendix() {
       </Group>
       <Group>
         <p>
-          11.2. Конструкция <strong>all the + существительное</strong> обозначает людей,
-          составляющих одну группу.
+          11.2. Конструкция <strong>all the + существительное</strong> обозначает людей или
+          предметы, составляющие одну группу.
         </p>
         <p>
           <strong>All the members</strong> of the trade union were there.
@@ -77,7 +77,7 @@ export function IntermediateLesson11Appendix() {
         <p>
           <strong>Both (the) brothers</strong> live in Moscow.
           <br />
-          <strong>Both</strong> of you will get a raise.
+          <strong>Both</strong> of you will get a pay rise.
         </p>
       </Group>
       <Group>

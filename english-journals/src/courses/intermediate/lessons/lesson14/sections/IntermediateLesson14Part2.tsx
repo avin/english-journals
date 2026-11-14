@@ -75,7 +75,7 @@ export function IntermediateLesson14Part2() {
             },
             {
               ru: "Ты не должен тратить столько воды.",
-              en: "{{You need not wast so much water.}}",
+              en: "{{You need not waste so much water.}}",
             },
             { ru: "Он должен им это отдать.", en: "{{He must return it to them.}}" },
             {
@@ -135,7 +135,7 @@ export function IntermediateLesson14Part2() {
             { ru: "Он не осмеливался летать.", en: "He {{didn’t dare}} (to) fly." },
             {
               ru: "Разве они не осмеливаются бастовать?",
-              en: "{{Don’t}} they {{dare}} (to) strike.",
+              en: "{{Don’t}} they {{dare}} (to) strike?",
             },
             {
               ru: "Она осмелилась оставить детей одних.",
@@ -170,7 +170,7 @@ export function IntermediateLesson14Part2() {
             },
             {
               ru: "Ты раньше не забывал такие вещи.",
-              en: "You {{did’t use}} to forget such things.",
+              en: "You {{didn’t use}} to forget such things.",
             },
             {
               ru: "Теперь мы к этому привыкли.",

@@ -37,8 +37,8 @@ export function IntermediateLesson15Homework() {
           <ol>
             <li>Is all the money gone? I don’t hope.</li>
             <li>We don’t can wait for it.</li>
-            <li>Who did tell you that?</li>
-            <li>Hardly we sat down when he rise again.</li>
+            <li>Who did told you that?</li>
+            <li>Hardly we had sat down when he rose again.</li>
             <li>We shall have it destroing.</li>
           </ol>
         </Group>

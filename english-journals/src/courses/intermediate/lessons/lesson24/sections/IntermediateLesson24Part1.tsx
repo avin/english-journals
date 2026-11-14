@@ -164,7 +164,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               ru: "Вырвав третий раз за полчаса, он решил, что уже никогда не будет пить.",
-              en: "{{Vomitting for the third time in half an hour, he decided never to drink again.}}",
+              en: "{{Vomiting for the third time in half an hour, he decided never to drink again.}}",
             },
             {
               ru: "Истекая кровью из множества ран, мужчина упал.",
@@ -470,8 +470,8 @@ export function IntermediateLesson24Part1() {
         <p>
           <em>
             Употребление инфинитива после глаголов{" "}
-            <strong>to forget, to regret, to remember</strong> указывает на то, что предложение
-            относится к настоящему или будущему времени, например:
+            <strong>to forget, to regret, to remember</strong> обычно указывает на действие в
+            момент, о котором говорится, или после него, например:
           </em>
         </p>
         <TransExercise
@@ -492,10 +492,7 @@ export function IntermediateLesson24Part1() {
           ]}
         />
         <p>
-          <em>
-            Употребление отглагольного существительного показывает, что предложение относится к
-            прошедшему времени:
-          </em>
+          <em>Употребление герундия указывает на предшествующее действие:</em>
         </p>
         <TransExercise
           direction="en-ru"
@@ -538,7 +535,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               ru: "Мне жаль забирать у ребенка эту игрушку, но я думаю, что она опасна.",
-              en: "{{I regret to take the toy from the child but I think it’s dangerous.}}",
+              en: "{{I regret having to take the toy from the child, but I think it’s dangerous.}}",
             },
             {
               ru: "Я помню, как каждый день сидел там часами.",
@@ -550,7 +547,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               ru: "Мне жаль отправлять тебя обратно сейчас; ты можешь вернуться завтра.",
-              en: "{{I regret to send you away now; you may come back tomorrow.}}",
+              en: "{{I regret having to send you away now; you may come back tomorrow.}}",
             },
             {
               ru: "Не забудь вернуть эту книгу до пятницы.",
@@ -566,8 +563,8 @@ export function IntermediateLesson24Part1() {
       <Group>
         <p>
           <em>
-            Необходимо помнить, что после глагола <strong>to forget</strong> в прошедшем времени
-            можно употреблять только <strong>инфинитив</strong>, например:
+            Когда речь идёт о невыполненном действии, после глагола <strong>to forget</strong>
+            употребляется <strong>инфинитив</strong>, например:
           </em>
         </p>
         <TransExercise
@@ -627,8 +624,8 @@ export function IntermediateLesson24Part1() {
       <Group>
         <p>
           <em>
-            Отглагольное существительное в страдательном залоге, употребляющееся после глаголов{" "}
-            <strong>to want</strong> и <strong>to need</strong>, появляется также:
+            Герундий с пассивным значением, употребляющийся после глаголов <strong>to want</strong>{" "}
+            и <strong>to need</strong>, появляется также:
           </em>
         </p>
 
@@ -738,7 +735,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               ru: "Я считаю, что это не стоит смотреть.",
-              en: "{{As far as I concerned it isn’t worth watching.}}",
+              en: "{{As far as I am concerned it isn’t worth watching.}}",
             },
             {
               ru: "Кстати, в восемь я должен быть на свидании.",
@@ -882,7 +879,7 @@ export function IntermediateLesson24Part1() {
           items={[
             {
               ru: "В конце 1942 года война начала приобретать нежелательный оборот для немцев.",
-              en: "{{At the end of 1942 the war begins to go wrong for Germans.}}",
+              en: "{{At the end of 1942 the war begins to go wrong for the Germans.}}",
             },
             {
               ru: "Затем человек за стойкой сказал, что сейчас моя очередь.",

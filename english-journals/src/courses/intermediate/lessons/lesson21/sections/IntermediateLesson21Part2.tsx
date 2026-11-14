@@ -643,7 +643,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               ru: "Мы по-прежнему надеемся, что он вскоре выздоровеет.",
-              en: "{{We still hope for him to recover soon.}}",
+              en: "{{We still hope that he will recover soon.}}",
             },
             {
               ru: "Дешевле всего было бы мне доставить это самому.",
@@ -651,7 +651,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               ru: "Чтобы быть экономичным, (этот) самолет должен вмещать сто пассажиров.",
-              en: "{{For the plane to be economical, it would have to accomodate a hundred passengers.}}",
+              en: "{{For the plane to be economical, it would have to accommodate a hundred passengers.}}",
             },
             {
               ru: "Он лежал, размышляя о вещах, которые он мог бы сделать тем летом.",

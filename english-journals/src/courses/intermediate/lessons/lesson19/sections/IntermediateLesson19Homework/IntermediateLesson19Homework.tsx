@@ -38,7 +38,7 @@ export function IntermediateLesson19Homework() {
           <li>We saw them to leave the house.</li>
           <li>He ordered us walk faster.</li>
           <li>They had their car repair.</li>
-          <li>He prefered me join him later that evening.</li>
+          <li>He preferred me join him later that evening.</li>
           <li>I have often heard the song singing.</li>
         </ol>
       </Group>

@@ -34,7 +34,7 @@ export function IntermediateLesson04Part2() {
             },
             {
               ru: "Я не смирюсь с тем, что в доме есть муравьи.",
-              en: "{{I will not resign to having ants in the house.}}",
+              en: "{{I will not resign myself to having ants in the house.}}",
             },
             {
               ru: "Вот Мэри. У нее для тебя письмо.",
@@ -131,7 +131,7 @@ export function IntermediateLesson04Part2() {
             },
             {
               ru: "Я летаю на этом вертолете каждый день. Он очень быстрый.",
-              en: "I fly this helicopter every day. {{He}} is very fast.",
+              en: "I fly this helicopter every day. {{She}} is very fast.",
             },
             {
               ru: "Все, кроме меня, наслаждались видом.",

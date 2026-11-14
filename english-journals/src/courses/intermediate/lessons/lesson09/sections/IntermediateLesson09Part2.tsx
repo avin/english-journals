@@ -329,11 +329,11 @@ export function IntermediateLesson09Part2() {
             },
             {
               ru: "(Эти) Работодатели хотят дать нам повышение.",
-              en: "The {{employers}} are willing to give us a raise.",
+              en: "The {{employers}} are willing to give us a pay rise.",
             },
             {
               ru: "Ты получаешь деньги на содержание семьи, если у тебя есть дети.",
-              en: "You get a {{family}} allowance if you have children.",
+              en: "You get {{family}} allowance if you have children.",
             },
           ]}
         />
@@ -431,7 +431,7 @@ export function IntermediateLesson09Part2() {
             },
             {
               ru: "(Эти) Рабочие, которым недоплачивают, получат повышение.",
-              en: "The {{underpaid}} employees will get a raise.",
+              en: "The {{underpaid}} employees will get a pay rise.",
             },
             {
               ru: "Они обычно берут меньше денег.",
@@ -678,7 +678,7 @@ export function IntermediateLesson09Part2() {
             { ru: "Их друзья-докеры.", en: "Friends {{of theirs}} are dockers." },
             {
               ru: "Ты так устал, что не можешь мне помочь?",
-              en: "Are you {{that}} tired, that you can’t help me?",
+              en: "Are you {{that}} tired? Can’t you help me?",
             },
             {
               ru: "Вы когда-нибудь видели такую устаревшую фабрику?",
@@ -698,7 +698,7 @@ export function IntermediateLesson09Part2() {
             },
             {
               ru: "И что ещё важно, это то, что у них есть постоянная работа.",
-              en: "And {{what}} is more important, it is a regular job they have.",
+              en: "And {{what}} is more important, they have a regular job.",
             },
             {
               ru: "Все они были уволены, что действительно расстроило нас.",

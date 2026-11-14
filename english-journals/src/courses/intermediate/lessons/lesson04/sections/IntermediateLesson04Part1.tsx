@@ -279,7 +279,7 @@ export function IntermediateLesson04Part1() {
               ru: "Управлять вертолетом - трудно.",
             },
             {
-              en: "At the **customs** your luggage will be checked.",
+              en: "At **customs** your luggage will be checked.",
               ru: "На таможне Ваш багаж будет проверен (осмотрен).",
             },
             {
@@ -328,7 +328,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "На таможне я должен был выложить все из своей сумки.",
-              en: "At the {{customs}} I had to empty my bag.",
+              en: "At {{customs}} I had to empty my bag.",
             },
             {
               ru: "Если видимость не улучшится, мы не взлетим.",
@@ -445,7 +445,7 @@ export function IntermediateLesson04Part1() {
               ru: "Вас туда доставит одномоторный самолет.",
             },
             {
-              en: "You have to **pass through** the customs first.",
+              en: "You have to **pass through** customs first.",
               ru: "Сначала Вам придется пройти таможню.",
             },
             {
@@ -502,7 +502,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Они еще не прошли таможню.",
-              en: "They haven’t {{passed}} through the customs yet.",
+              en: "They haven’t {{passed}} through customs yet.",
             },
             {
               ru: "Одномоторный самолет обычно меньше.",
@@ -754,8 +754,8 @@ export function IntermediateLesson04Part1() {
         />
         <p>
           <em>
-            Но, если между людьми или предметами существует какая-либо связь, используется знакомое
-            нам местоимение <strong>it</strong>.
+            Когда говорящий узнаёт или называет группу людей, также может использоваться местоимение{" "}
+            <strong>it</strong>.
           </em>
         </p>
         <TransExercise

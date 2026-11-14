@@ -10,7 +10,7 @@ export function IntermediateLesson0506Vocabulary() {
           <VocabList
             items={[
               { en: "to abound", ru: "быть (иметь) в большом количестве, изобиловать" },
-              { en: "to accomodate", ru: "вмещать" },
+              { en: "to accommodate", ru: "вмещать" },
               { en: "actor", ru: "актер" },
               { en: "actress", ru: "актриса" },
               { en: "Africa", ru: "Африка" },

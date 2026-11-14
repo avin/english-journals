@@ -509,7 +509,7 @@ export function IntermediateLesson11Part1() {
               ru: "Всем людям нужна еда.",
             },
             {
-              en: "**All the students** have passed examination.",
+              en: "**All the students** have passed the examination.",
               ru: "Все студенты выдержали экзамен.",
             },
             {
@@ -669,8 +669,7 @@ export function IntermediateLesson11Part1() {
             Неопределенное местоимение <strong>every каждый, всякий</strong>, в отличие от{" "}
             <strong>each</strong>, употребляется лишь как определение существительного, когда не
             имеется в виду ограниченное количество лиц или предметов. <strong>Every</strong>{" "}
-            употребляется без последующего существительного и исключает после себя употребление
-            артикля:
+            употребляется перед существительным и исключает после себя употребление артикля:
           </em>
         </p>
         <TransExercise
@@ -712,7 +711,7 @@ export function IntermediateLesson11Part1() {
             },
             {
               ru: "Все учителя получат надбавку.",
-              en: "{{All teachers will get a raise.}}",
+              en: "{{All teachers will get a pay rise.}}",
             },
             { ru: "Это не все.", en: "{{That is not all.}}" },
             {

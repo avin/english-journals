@@ -36,7 +36,7 @@ export function IntermediateLesson28Appendix() {
         />
       </Group>
       <Group>
-        <p>28.3.1. Придаточные предложения в роли определения:</p>
+        <p>28.3.1. Придаточные предложения в роли именной части сказуемого:</p>
         <VocabList
           items={[
             {

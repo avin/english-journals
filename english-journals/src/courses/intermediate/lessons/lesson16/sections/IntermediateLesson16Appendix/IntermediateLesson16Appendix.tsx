@@ -30,7 +30,7 @@ export function IntermediateLesson16Appendix() {
         </p>
         <p>3) в условных предложениях:</p>
         <p>
-          If he <strong>should</strong> ask you don’t tell him.
+          If he <strong>should</strong> ask, don’t tell him.
         </p>
         <p>4) в вопросах, выражающих сомнение:</p>
         <p>
@@ -47,7 +47,7 @@ export function IntermediateLesson16Appendix() {
         </p>
         <p>2) вежливой просьбы:</p>
         <p>
-          <strong>Will</strong> you go and ask her, please!
+          <strong>Will</strong> you go and ask her, please?
         </p>
         <p>3) приказания:</p>
         <p>

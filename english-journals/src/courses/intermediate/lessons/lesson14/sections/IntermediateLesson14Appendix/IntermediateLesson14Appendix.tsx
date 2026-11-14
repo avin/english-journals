@@ -14,9 +14,9 @@ export function IntermediateLesson14Appendix() {
           items={[
             {
               en: "She **needn’t** write.",
-              ru: "Ей не следует писать.",
+              ru: "Ей не нужно писать.",
             },
-            { en: "**Need** she write?", ru: "Ей следует писать?" },
+            { en: "**Need** she write?", ru: "Ей нужно писать?" },
           ]}
         />
       </Group>
@@ -36,14 +36,15 @@ export function IntermediateLesson14Appendix() {
       </Group>
       <Group>
         <p>
-          14.3. <u>«Need have» + причастие прошедшего времени</u> имеют значение «не следовало»:
+          14.3. <u>«Needn’t have» + причастие прошедшего времени</u> означает, что выполненное
+          действие было ненужным:
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
               en: "She **needn’t have** written that.",
-              ru: "Ей не следовало писать это.",
+              ru: "Ей не нужно было это писать, но она написала.",
             },
           ]}
         />
@@ -116,7 +117,7 @@ export function IntermediateLesson14Appendix() {
           items={[
             {
               en: "He **dares to** say it.",
-              ru: "Он осмеливается сказать это?",
+              ru: "Он осмеливается сказать это.",
             },
             {
               en: "He **dared to** say it.",
@@ -172,7 +173,7 @@ export function IntermediateLesson14Appendix() {
           items={[
             {
               en: "**Used** he **to** go for a walk every morning?",
-              ru: "Привык ли он ходить пешком каждое утро?",
+              ru: "Ходил ли он раньше гулять каждое утро?",
             },
             {
               en: "or: **Did** he **use to** go for a walk every morning?",
@@ -208,7 +209,7 @@ export function IntermediateLesson14Appendix() {
       </Group>
       <Group>
         <p>
-          <u>«To get used to»</u> значит «<u>быть привычным к чему-либо</u>»:
+          <u>«To get used to»</u> значит «<u>привыкать к чему-либо</u>»:
         </p>
         <TransExercise
           direction="en-ru"

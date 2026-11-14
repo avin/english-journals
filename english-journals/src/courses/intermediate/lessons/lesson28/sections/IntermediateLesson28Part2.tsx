@@ -37,8 +37,8 @@ export function IntermediateLesson28Part2() {
               ru: "{{Вода поднялась так быстро, что мы были вынуждены спешно покинуть дом.}}",
             },
             {
-              en: "It looks as though his sanity is to be doubted.",
-              ru: "{{Он выглядит так, что можно сомневаться в его здравом уме.}}",
+              en: "It looks as though his sanity is in doubt.",
+              ru: "{{Похоже, в его здравом уме можно усомниться.}}",
             },
             {
               en: "We all did as we had been ordered to do.",
@@ -98,7 +98,7 @@ export function IntermediateLesson28Part2() {
             },
             {
               ru: "Она считала необходимым сказать ему, что он был очень несмелым.",
-              en: "{{She thought it necessary to tell him he was too timid.}}",
+              en: "{{She thought it necessary to tell him he was very timid.}}",
             },
             {
               ru: "Конечно, это не было тем, о чем мы договорились раньше.",
@@ -117,8 +117,8 @@ export function IntermediateLesson28Part2() {
               en: "{{The question how we would move the heavy bookcase was not easy to answer.}}",
             },
             {
-              ru: "Их страх, что скоро начнется дождь, был напрасным (*досл.:* не был необходимым).",
-              en: "{{Their fear that it would soon start raining was not necessary.}}",
+              ru: "Их страх, что скоро начнется дождь, был напрасным.",
+              en: "{{Their fear that it would soon start raining was unfounded.}}",
             },
             {
               ru: "Известие, что плотность тумана будет увеличиваться, заставило меня остаться дома.",

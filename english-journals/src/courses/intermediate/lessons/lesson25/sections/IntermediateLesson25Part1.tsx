@@ -123,63 +123,63 @@ export function IntermediateLesson25Part1() {
       </ExerciseSection>
       <Group>
         <p>
-          В очередном упражнении мы возвращаемся к употреблению причастия настоящего времени.
-          Переведите предложения на английский язык:
+          В очередном упражнении мы возвращаемся к причастным оборотам. Переведите предложения на
+          английский язык:
         </p>
         <TransExercise
           direction="ru-en"
           items={[
             {
               ru: "Положив трубку, через минуту он вышел из комнаты.",
-              en: "{{Hanging up after a minute he left the room.}}",
+              en: "{{Hanging up, he left the room a minute later.}}",
             },
             {
               ru: "Закончив письмо, она положила ручку и встала.",
-              en: "{{Finishing her letter she put down her pen and rose from her seat.}}",
+              en: "{{Finishing her letter, she put down her pen and got up.}}",
             },
             {
               ru: "Посмотрев номер в телефонном справочнике, он позвонил.",
-              en: "{{Looking up a number in the directory he made a call.}}",
+              en: "{{Having looked up the number in the directory, he made the call.}}",
             },
             {
               ru: "На другой стороне улицы я увидел мужчину, отсылающего письмо. (который отсылал письмо)",
-              en: "{{Across the street I saw a man mailing a letter.}}",
+              en: "{{Across the street I saw a man posting a letter.}}",
             },
             {
               ru: "Людей, страдающих этой болезнью, уже нельзя вылечить.",
-              en: "{{People suffering from that disease are beyond curing.}}",
+              en: "{{People suffering from that disease cannot be cured.}}",
             },
             {
               ru: "Так как пациент выздоравливал быстро, мы перестали волноваться.",
-              en: "{{The patient recovering rapidly we stopped worrying.}}",
+              en: "{{With the patient recovering rapidly, we stopped worrying.}}",
             },
             {
               ru: "Так как рабочие угрожали забастовкой, работодатели уступили.",
-              en: "{{The labourers threatening to go on strike, the employers yielded.}}",
+              en: "{{With the workers threatening to go on strike, the employers gave in.}}",
             },
             {
-              ru: "Несмотря на то, что много людей осталось дома, чтобы смотреть телепередачу, моя жена и я пошли за покупками.",
-              en: "{{Many people staying at home to watch the telecast, my wife and myself went shopping.}}",
+              ru: "Пока многие сидели дома и смотрели матч, мы с женой пошли за покупками.",
+              en: "{{With many people staying at home to watch the match, my wife and I went shopping.}}",
             },
             {
               ru: "Падали первые капли дождя, а нам предстояло еще пройти какое-то расстояние.",
-              en: "{{The first drops of rain falling, we still had some distance to go.}}",
+              en: "{{With the rain starting to fall, we still had some way to go.}}",
             },
             {
-              ru: "В витринах магазинов было выставлено много прекрасных вещей, а у нее не было денег на покупки (досл.: чтобы тратить).",
-              en: "{{The shop windows displaying all kinds of beautiful things, she had no money to spend.}}",
+              ru: "Проходя мимо красивых витрин, она жалела, что у неё нет денег на покупки.",
+              en: "{{Walking past the beautiful shop windows, she wished she had money to spend.}}",
             },
             {
               ru: "Когда ушли последние гости, осталось только три бутылки.",
-              en: "{{The last guests leaving there were only three bottles left.}}",
+              en: "{{With the last guests gone, there were only three bottles left.}}",
             },
             {
-              ru: "Когда взошло солнце, мы увидели, что пейзаж изменился.",
-              en: "{{The sun rising, we saw that the landscape changed.}}",
+              ru: "С восходом солнца мы видели, как меняется пейзаж.",
+              en: "{{With the sun rising, we could see the landscape changing.}}",
             },
             {
               ru: "Когда водитель пожаловался, что зарабатывает очень мало, я решил заплатить ему вдвое больше (досл.: дать ему двойную плату).",
-              en: "{{The driver complaining that he earned so little I decided to give him double the fare.}}",
+              en: "{{With the driver complaining about how little he earned, I decided to pay him double the fare.}}",
             },
           ]}
         />
@@ -306,7 +306,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               ru: "После сердечного удара он никогда уже не был таким человеком, как раньше.",
-              en: "After his {{heart attack}} he’s never been his old self again.",
+              en: "He hasn’t been his old self since his {{heart attack}}.",
             },
             {
               ru: "У нее вскоре может произойти очередное кровоизлияние в мозг.",
@@ -314,11 +314,11 @@ export function IntermediateLesson25Part1() {
             },
             {
               ru: "Первая помощь пришла к нему слишком поздно.",
-              en: "{{First aid}} came too late for him.",
+              en: "By the time he received {{first aid}}, it was too late.",
             },
             {
               ru: "Не говори это при моем отце (досл.: в пределах слышимости моего отца).",
-              en: "Don’t say that within my father’s {{hearing}}.",
+              en: "Don’t say that within {{hearing}} of my father.",
             },
             {
               ru: "Был ли ты когда-нибудь жертвой кражи?",
@@ -532,11 +532,11 @@ export function IntermediateLesson25Part1() {
             },
             {
               ru: "Он всегда пытался заставить меня говорить неправильные вещи.",
-              en: "{{He was always trying to make me say wrong things.}}",
+              en: "{{He was always trying to make me say the wrong thing.}}",
             },
             {
-              ru: "Так как было близко (досл.: маленькое расстояние), дети всегда ходили в школу пешком.",
-              en: "{{As it was a small distance, the children always went to school on foot.}}",
+              ru: "Дети всегда ходили в школу пешком, потому что она была рядом.",
+              en: "{{The children always walked to school because it was nearby.}}",
             },
             {
               ru: "Тот учитель всегда жаловался, что я ленивый.",
@@ -625,12 +625,12 @@ export function IntermediateLesson25Part1() {
         <VocabList
           items={[
             { en: "I’ve got a splitting headache.", ru: "У меня ужасная головная боль." },
-            { en: "She is down with a flu.", ru: "Она больна гриппом." },
+            { en: "She’s down with the flu.", ru: "Она больна гриппом." },
             { en: "I’ll be down in a minute.", ru: "Я спущусь вниз через минуту." },
             { en: "Let’s hope for the best.", ru: "Будем надеяться на лучшее." },
             { en: "He’s got a slight headache.", ru: "У него немного болит голова." },
             { en: "This is a great improvement.", ru: "Это большое улучшение." },
-            { en: "She was scared out of her wits.", ru: "Она лишилась чувств от страха." },
+            { en: "She was scared out of her wits.", ru: "Она ужасно испугалась." },
             { en: "The situation is rather hopeless.", ru: "Ситуация скорее безнадежная." },
             { en: "They inquired after your health.", ru: "Они интересовались твоим здоровьем." },
           ]}
@@ -687,7 +687,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               ru: "Население Берлина не спало из-за круглосуточной бомбежки.",
-              en: "{{The Berlin population was kept awake by day-and-night bombing.}}",
+              en: "{{The people of Berlin were kept awake by bombing around the clock.}}",
             },
             {
               ru: "Те серебряные тарелки стоили мне целого состояния.",
@@ -700,11 +700,11 @@ export function IntermediateLesson25Part1() {
             },
             {
               ru: "Киевские газеты сегодня не выйдут.",
-              en: "{{The Kiev papers will not appear today.}}",
+              en: "{{The Kiev papers won’t come out today.}}",
             },
             {
               ru: "Такой шелковый галстук слишком дорогой для меня.",
-              en: "{{Such a silk tie is too expensive for me.}}",
+              en: "{{A silk tie like that is too expensive for me.}}",
             },
             {
               ru: "Улицы Лондона заполнены кэбами (такси).",

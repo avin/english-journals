@@ -176,7 +176,7 @@ export function IntermediateLesson15Part2() {
               ru: "Я бы не знал, что делать, если бы они прекратили платить.",
               en: "I shouldn’t know what to do if they {{stopped}} paying.",
             },
-            { ru: "Допустим, он узнал тебя.", en: "Fancy he {{recognized}} you." },
+            { ru: "Допустим, он узнал тебя.", en: "Suppose he {{recognised}} you." },
             {
               ru: "Если б только они его арестовали.",
               en: "If only they {{arrested}} him.",
@@ -311,7 +311,7 @@ export function IntermediateLesson15Part2() {
             { ru: "Моя вера поддерживает меня.", en: "My {{faith}} supports me." },
             {
               ru: "Исповедь приносит Вам облегчение?",
-              en: "Does {{confession}} make You feel better?",
+              en: "Does {{confession}} make you feel better?",
             },
             {
               ru: "Он научил нас молитве Господней.",
@@ -514,7 +514,7 @@ export function IntermediateLesson15Part2() {
           direction="en-ru"
           items={[
             {
-              en: "We **are to meet** in front of hotel.",
+              en: "We **are to meet** in front of the hotel.",
               ru: "Мы *должны встретиться* напротив the гостиницы.",
             },
             {
@@ -650,7 +650,7 @@ export function IntermediateLesson15Part2() {
             },
             {
               ru: "Едва он взлетел, как на него напали.",
-              en: "{{Hardly did he take off when he was attacked.}}",
+              en: "{{Hardly had he taken off when he was attacked.}}",
             },
             {
               ru: "Она находится вместе со своей мамой.",

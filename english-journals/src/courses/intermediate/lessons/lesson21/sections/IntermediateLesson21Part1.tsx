@@ -262,7 +262,7 @@ export function IntermediateLesson21Part1() {
               ru: "Они провели свой медовый месяц, путешествуя.",
             },
             {
-              en: "We have **a cradle** standing ready for baby.",
+              en: "We have **a cradle** standing ready for the baby.",
               ru: "Мы приготовили колыбель для ребенка.",
             },
             {
@@ -351,7 +351,7 @@ export function IntermediateLesson21Part1() {
             { en: "to survive", ru: "пережить, перенести" },
             { en: "minor", ru: "несущественный, неважный, меньший" },
             { en: "to age", ru: "стареть" },
-            { en: "middle aged", ru: "человек средних лет" },
+            { en: "middle-aged", ru: "человек средних лет" },
             { en: "to congratulate", ru: "поздравлять" },
             { en: "to value", ru: "ценить, оценивать" },
             { en: "medieval", ru: "средневековый" },
@@ -398,7 +398,7 @@ export function IntermediateLesson21Part1() {
               ru: "Позволь мне поздравить тебя с успехом в бизнесе.",
             },
             {
-              en: "A **middle aged** gentleman wanted to speak to me for a moment.",
+              en: "A **middle-aged** gentleman wanted to speak to me for a moment.",
               ru: "Какой-то мужчина средних лет хотел со мной минутку поговорить.",
             },
             {

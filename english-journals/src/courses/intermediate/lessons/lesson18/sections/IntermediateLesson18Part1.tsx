@@ -240,7 +240,7 @@ export function IntermediateLesson18Part1() {
             { en: "prose", ru: "проза" },
             { en: "author", ru: "автор" },
             { en: "poetry", ru: "поэзия" },
-            { en: "fiary-tale", ru: "сказка" },
+            { en: "fairy-tale", ru: "сказка" },
             { en: "chapter", ru: "раздел, глава" },
             { en: "poem", ru: "поэма, стихотворение" },
           ]}
@@ -320,7 +320,7 @@ export function IntermediateLesson18Part1() {
             },
             {
               ru: "Романы, как правило, состоят из нескольких глав.",
-              en: "Novels usually consist of number of {{chapters}}.",
+              en: "Novels usually consist of a number of {{chapters}}.",
             },
             {
               ru: "Он писал романы, но он также был поэтом.",
@@ -348,7 +348,7 @@ export function IntermediateLesson18Part1() {
             },
             {
               ru: "Я не могу вспомнить, кто автор той книги.",
-              en: "I can’t remember who is the {{author}} of that book.",
+              en: "I can’t remember who the {{author}} of that book is.",
             },
             {
               ru: "Что особенного в её поэзии?",
@@ -634,7 +634,7 @@ export function IntermediateLesson18Part1() {
               ru: "Они достаточно хорошо подметили это.",
             },
             {
-              en: "1. It was taken sufficient notice of it. 2. Sufficient notice was taken of it.",
+              en: "1. It was taken sufficient notice of. 2. Sufficient notice was taken of it.",
               ru: "Это было достаточно хорошо подмечено.",
             },
             {

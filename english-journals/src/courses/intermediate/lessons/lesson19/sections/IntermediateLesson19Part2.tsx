@@ -210,7 +210,7 @@ export function IntermediateLesson19Part2() {
           items={[
             { en: "indigestion", ru: "несварение" },
             { en: "joint", ru: "сустав, сгиб" },
-            { en: "fewer", ru: "горячка, лихорадка" },
+            { en: "fever", ru: "горячка, лихорадка" },
             { en: "inflammation", ru: "воспаление" },
             { en: "forehead", ru: "лоб" },
             { en: "hypertension", ru: "повышенное давление" },
@@ -232,7 +232,7 @@ export function IntermediateLesson19Part2() {
           direction="en-ru"
           items={[
             {
-              en: "Finishing the job in time cost them a lot of **perspiration**.",
+              en: "Finishing the job in time took a lot of **perspiration**.",
               ru: "Своевременное окончание работы стоило им больших усилий. (досл.: Им пришлось попотеть.)",
             },
             {

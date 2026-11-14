@@ -169,7 +169,7 @@ export function IntermediateLesson17Part2() {
             { ru: "Мы купили это во Франции.", en: "We {{bought}} it in France." },
             {
               ru: "С тех пор они никогда больше это не пели.",
-              en: "They have never {{sung}} it again since then.",
+              en: "They have not {{sung}} it again since then.",
             },
             {
               ru: "Он выпил не больше трех стаканов молока.",
@@ -333,7 +333,7 @@ export function IntermediateLesson17Part2() {
             },
             {
               ru: "Она узнала кого-то в последнем ряду.",
-              en: "She recognized somebody in the last {{row}}.",
+              en: "She recognised somebody in the last {{row}}.",
             },
             {
               ru: "Мы все нуждаемся в похвале время от времени.",
@@ -381,7 +381,7 @@ export function IntermediateLesson17Part2() {
             { en: "famous", ru: "знаменитый" },
             { en: "to propose", ru: "предлагать" },
             { en: "outstanding", ru: "выдающийся, знаменитый" },
-            { en: "to criticize", ru: "критиковать" },
+            { en: "to criticise", ru: "критиковать" },
             { en: "welcome", ru: "желанный, радушно встречать" },
             { en: "to review", ru: "рецензировать, делать обзор" },
           ]}
@@ -424,7 +424,7 @@ export function IntermediateLesson17Part2() {
               ru: "Конструктивная критика может очень помочь.",
             },
             {
-              en: "We **were welcomed** by a delecious smell.",
+              en: "We **were welcomed** by a delicious smell.",
               ru: "Нас встретил (досл.: приветствовал) восхитительный запах.",
             },
             {
