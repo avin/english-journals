@@ -174,6 +174,7 @@ export function AdvancedLesson22Part1() {
           </p>
           <TransExercise
             direction="ru-en"
+            excludeFromPractice
             items={[
               { ru: "снотворная таблетка", en: "{{sleeping-pill}}" },
               { ru: "лампа для чтения", en: "{{reading-lamp}}" },
@@ -477,6 +478,7 @@ export function AdvancedLesson22Part1() {
         <p>Переведите словосочетания и предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "получить огромное признание критиков",

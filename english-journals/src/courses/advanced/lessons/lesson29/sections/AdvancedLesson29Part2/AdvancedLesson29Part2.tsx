@@ -426,6 +426,7 @@ export function AdvancedLesson29Part2() {
         <p>Теперь самостоятельно переведите следующие слова и словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "устанавливать полки", en: "{{to fix the shelves}}" },
             { ru: "хорошо выполнять мелкий ремонт", en: "{{to be good at odd jobs}}" },

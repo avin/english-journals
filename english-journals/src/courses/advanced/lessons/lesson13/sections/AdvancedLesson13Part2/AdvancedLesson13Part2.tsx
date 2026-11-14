@@ -527,6 +527,7 @@ export function AdvancedLesson13Part2() {
         <p>Переведите словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "огромные усилия, предпринимаемые правительствами",

@@ -111,6 +111,7 @@ export function BeginnerLesson17Part2() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "дешёвая покупка, сделка", en: "{{bargain}}" },
             { ru: "сумка для покупок", en: "{{shopping-bag}}" },
@@ -265,6 +266,7 @@ export function BeginnerLesson17Part2() {
         <p>Запомнили ли Вы новые слова? Проверим:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "едва ли", en: "{{hardly any}}" },
             { ru: "полезный, пригодный", en: "{{useful}}" },

@@ -144,6 +144,7 @@ export function BeginnerLesson31Part1() {
         <p>Вам уже не составит труда перевод новых слов с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "случай, инцидент", en: "{{incident}}" },
             { ru: "ошибка", en: "{{mistake}}" },
@@ -320,6 +321,7 @@ export function BeginnerLesson31Part1() {
         <p>И ещё одна попытка перевода на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "конкретный", en: "{{concrete}}" },
             { ru: "решающий", en: "{{decisive}}" },

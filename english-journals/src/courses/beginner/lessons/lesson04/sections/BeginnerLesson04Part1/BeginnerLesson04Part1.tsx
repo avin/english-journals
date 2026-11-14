@@ -83,6 +83,7 @@ export function BeginnerLesson04Part1() {
         <p>Убедитесь, что Вы уже усвоили наши новые слова. Переведите на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "сегодня", en: "{{today}}" },
             { ru: "(та) площадь", en: "{{the square}}" },
@@ -160,6 +161,7 @@ export function BeginnerLesson04Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "2 - 4 - 6 - 8", en: "{{two - four - six - eight}}" },
             { ru: "1 - 3 - 5 - 7", en: "{{one - three - five - seven}}" },
@@ -557,6 +559,7 @@ export function BeginnerLesson04Part1() {
         <p>Повторите и дайте русский перевод:</p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "to take", ru: "{{брать}}" },
             { en: "to give", ru: "{{давать}}" },

@@ -467,6 +467,7 @@ export function AdvancedLesson09Part2() {
         <p>Переведите следующие слова и словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "Я была разбужена (Меня разбудили).", en: "{{I was awakened.}}" },
             {

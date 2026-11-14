@@ -91,6 +91,7 @@ export function BeginnerLesson05Part2() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "завтра", en: "{{tomorrow}}" },
             { ru: "кровать", en: "{{a bed}}" },
@@ -365,6 +366,7 @@ export function BeginnerLesson05Part2() {
         <p>А теперь с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "я ем", en: "{{I eat}}" },
             { ru: "он улыбается", en: "{{he smiles}}" },
@@ -485,6 +487,7 @@ export function BeginnerLesson05Part2() {
         <p>Теперь повторим числительные до 10 и прибавим к ним еще два:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "1.", en: "{{one}}" },
             { ru: "2.", en: "{{two}}" },
@@ -537,6 +540,7 @@ export function BeginnerLesson05Part2() {
         <p>Теперь переведем на английский язык. Знаете ли Вы уже все слова?</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "спальня", en: "{{a bedroom}}" },
             { ru: "двенадцать", en: "{{twelve}}" },

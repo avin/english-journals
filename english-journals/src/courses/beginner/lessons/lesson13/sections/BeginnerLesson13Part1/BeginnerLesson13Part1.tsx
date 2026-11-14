@@ -118,6 +118,7 @@ export function BeginnerLesson13Part1() {
         <p>Конечно, Вам удастся без труда перевести новые слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "масло", en: "{{butter}}" },
             { ru: "ложка", en: "{{spoon}}" },
@@ -286,6 +287,7 @@ export function BeginnerLesson13Part1() {
         <p>Переведите новые выражения с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "в спешке", en: "{{in a hurry}}" },
             { ru: "пустой", en: "{{empty}}" },

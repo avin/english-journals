@@ -148,6 +148,7 @@ export function BeginnerLesson29Part2() {
         <p>Очевидно, Вам теперь удастся перевести с русского на английский новые слова:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "отсутствие", en: "{{absence}}" },
             { ru: "отпуск", en: "{{holidays}}" },
@@ -295,6 +296,7 @@ export function BeginnerLesson29Part2() {
         <p>Попробуем самостоятельно перевести новые слова на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "отставать", en: "{{to be slow}}" },
             { ru: "из вторых рук (бывший в употреблении)", en: "{{second-hand}}" },

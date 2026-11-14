@@ -454,6 +454,7 @@ export function AdvancedLesson07Part2() {
         <p>Переведите на английский язык некоторые выражения, которые встретились в диалоге:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "выжать сцепление", en: "{{to push down on the clutch}}" },
             { ru: "сбросить газ", en: "{{to ease off the accelerator}}" },

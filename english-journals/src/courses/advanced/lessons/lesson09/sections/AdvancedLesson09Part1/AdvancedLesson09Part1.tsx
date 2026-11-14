@@ -413,6 +413,7 @@ export function AdvancedLesson09Part1() {
         <p>Переведите некоторые предложения и выражения диалога на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "Давай поспешим.", en: "{{Let's rush then.}}" },
             {

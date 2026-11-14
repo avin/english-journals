@@ -460,6 +460,7 @@ export function AdvancedLesson28Part1() {
         <p>Переведите следующие словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "прийти к власти", en: "{{to come to power}}" },
             { ru: "оживление экономики", en: "{{the revitalization of the economy}}" },

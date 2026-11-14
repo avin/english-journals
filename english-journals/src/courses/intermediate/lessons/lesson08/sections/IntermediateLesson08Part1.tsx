@@ -393,6 +393,7 @@ export function IntermediateLesson08Part1() {
         <p>1) прилагательные, обозначающие материал, из которого сделан предмет:</p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "a **gold** watch", ru: "золотые часы" },
             { en: "a **silver** plate", ru: "серебряная тарелка" },
@@ -414,6 +415,7 @@ export function IntermediateLesson08Part1() {
         <p>Например:</p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "the **late** Mr. Wright",
@@ -440,6 +442,7 @@ export function IntermediateLesson08Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "stupid　　more stupid　　the most stupid",
@@ -467,6 +470,7 @@ export function IntermediateLesson08Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "polite　　politer　　politest",
@@ -494,6 +498,7 @@ export function IntermediateLesson08Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "unhappy　　unhappier　　unhappiest",
@@ -509,6 +514,7 @@ export function IntermediateLesson08Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "far　　farther　　farthest",

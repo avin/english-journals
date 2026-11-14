@@ -137,6 +137,7 @@ export function BeginnerLesson13Part2() {
         <p>Наверное, Вы уже запомнили новые слова? Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "палец на руке", en: "{{finger}}" },
             { ru: "колено", en: "{{knee}}" },
@@ -242,6 +243,7 @@ export function BeginnerLesson13Part2() {
         <p>Теперь переведите новые слова на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "электрический", en: "{{electric}}" },
             { ru: "усталый, уставший", en: "{{tired}}" },

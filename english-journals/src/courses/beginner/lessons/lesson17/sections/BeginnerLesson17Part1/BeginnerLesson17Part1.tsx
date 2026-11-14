@@ -133,6 +133,7 @@ export function BeginnerLesson17Part1() {
         <p>Запомнили ли Вы новые слова? Переведите их с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "работа", en: "{{job}}" },
             { ru: "коллеги", en: "{{colleagues}}" },

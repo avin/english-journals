@@ -458,6 +458,7 @@ export function AdvancedLesson31Part2() {
         <p>Теперь переведите следующие словосочетания и предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "быть уволенным с работы", en: "{{to be made redundant}}" },
             {

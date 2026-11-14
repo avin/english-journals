@@ -550,6 +550,7 @@ export function AdvancedLesson17Part2() {
         <p>Переведите на английский язык некоторые выражения:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "очень нуждаться в жилье",

@@ -142,6 +142,7 @@ export function BeginnerLesson24Part1() {
         <p>Новые слова Вам уже, конечно, знакомы. Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "луг", en: "{{meadow}}" },
             { ru: "поле", en: "{{field}}" },
@@ -285,6 +286,7 @@ export function BeginnerLesson24Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "деревенский, сельский", en: "{{rural}}" },
             { ru: "убирать сено, проводить сенокос", en: "{{to make hay}}" },

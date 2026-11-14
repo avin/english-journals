@@ -41,6 +41,7 @@ export function BeginnerLesson05Appendix() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "я был", en: "**I was**" },
             { ru: "мы ходили", en: "**we went**" },
@@ -217,6 +218,7 @@ export function BeginnerLesson05Appendix() {
         <p>5.12. Дни недели в английском языке всегда пишутся с большой буквы:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "воскресенье", en: "Sunday" },
             { ru: "пятница", en: "Friday" },

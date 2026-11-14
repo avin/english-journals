@@ -51,6 +51,7 @@ export function BeginnerLesson07Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "the **music** on the **radio**",
@@ -95,6 +96,7 @@ export function BeginnerLesson07Part1() {
         <p>Вы уже запомнили новые слова? Переведите на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "(этот) корабль", en: "{{the ship}}" },
             { ru: "сигарета", en: "{{a cigarette}}" },

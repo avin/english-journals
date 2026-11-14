@@ -56,6 +56,7 @@ export function BeginnerLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "sister", ru: "{{сестра}}" },
             { en: "garden", ru: "{{сад}}" },
@@ -204,6 +205,7 @@ export function BeginnerLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "**__much__** work", ru: "много работы" },
             { en: "**__much__** traffic", ru: "интенсивное уличное движение" },
@@ -524,6 +526,7 @@ export function BeginnerLesson06Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "это было", en: "{{it was}}" },
             { ru: "я есть", en: "{{I am}}" },
@@ -587,6 +590,7 @@ export function BeginnerLesson06Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "мое имя", en: "{{my}} name" },
             { ru: "их кухня", en: "{{their}} kitchen" },

@@ -161,6 +161,7 @@ export function BeginnerLesson32Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "самолет(ы)", en: "{{aircraft}}" },
             { ru: "боеприпасы, снаряды", en: "{{ammunition}}" },
@@ -470,6 +471,7 @@ export function BeginnerLesson32Part1() {
         <p>Теперь для запоминания всех трёх форм глаголов воспроизведите их по памяти:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "нести (на борту), перевозить, переносить",

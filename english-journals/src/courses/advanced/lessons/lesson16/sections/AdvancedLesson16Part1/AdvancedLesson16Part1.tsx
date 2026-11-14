@@ -409,6 +409,7 @@ export function AdvancedLesson16Part1() {
         <p>Переведите выражения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "сделать что-то сразу, быстро",

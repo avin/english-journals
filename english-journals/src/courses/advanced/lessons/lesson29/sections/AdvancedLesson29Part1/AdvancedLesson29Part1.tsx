@@ -446,6 +446,7 @@ export function AdvancedLesson29Part1() {
         <p>Теперь переведите фразы на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "родить ребенка", en: "{{to give birth to a baby}}" },
             { ru: "кормить грудью", en: "{{to breast feed}}" },

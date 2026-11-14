@@ -375,6 +375,7 @@ export function AdvancedLesson11Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "A growing body of research suggests that pets may be more than good companions;",
@@ -438,6 +439,7 @@ export function AdvancedLesson11Part1() {
         <p>Переведите словосочетания и предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "все большее количество исследований",

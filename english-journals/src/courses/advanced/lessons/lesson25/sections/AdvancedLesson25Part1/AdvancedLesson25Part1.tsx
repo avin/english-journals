@@ -173,6 +173,7 @@ export function AdvancedLesson25Part1() {
           </p>
           <TransExercise
             direction="ru-en"
+            excludeFromPractice
             items={[
               {
                 ru: "У меня ужасная головная боль.",
@@ -482,6 +483,7 @@ export function AdvancedLesson25Part1() {
         <p>Теперь переведите следующие выражения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "катастрофические последствия", en: "{{disastrous effects}}" },
             { ru: "небольшое недомогание", en: "{{a small ailment}}" },

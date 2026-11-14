@@ -461,6 +461,7 @@ export function AdvancedLesson14Part1() {
         <p>Переведите выражения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "достичь мудрости и спокойствия духа",

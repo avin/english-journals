@@ -255,6 +255,7 @@ export function AdvancedLesson04Part1() {
         <p>Переведите на английский язык некоторые выражения:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "столкнуться с кем-то, случайно встретить", en: "{{to run into}}" },
             { ru: "уговорить кого-то сделать что-то", en: "{{to talk into}}" },

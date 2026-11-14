@@ -145,6 +145,7 @@ export function BeginnerLesson26Part1() {
         <p>Теперь Вы уже сможете перевести с русского на английский самостоятельно:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "жара", en: "{{heat-wave}}" },
             { ru: "рассвет", en: "{{dawn}}" },
@@ -286,6 +287,7 @@ export function BeginnerLesson26Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "сырой, промозглый", en: "{{raw}}" },
             { ru: "неустойчивый, переменный", en: "{{unsettled}}" },
@@ -499,6 +501,7 @@ export function BeginnerLesson26Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "казаться", en: "{{to seem}} — {{seemed}} — {{seemed}}" },
             {

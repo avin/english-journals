@@ -102,6 +102,7 @@ export function BeginnerLesson05Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "(эта) ручка", en: "{{the pen}}" },
             { ru: "(это) письмо", en: "{{the letter}}" },
@@ -344,6 +345,7 @@ export function BeginnerLesson05Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "третий", en: "{{the third}}" },
             { ru: "приходить", en: "{{to come}}" },
@@ -426,6 +428,7 @@ export function BeginnerLesson05Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "__at eight o’clock__ in the evening", ru: "вечером в восемь часов" },
             { en: "__at six o’clock__ on Monday", ru: "в понедельник в шесть" },

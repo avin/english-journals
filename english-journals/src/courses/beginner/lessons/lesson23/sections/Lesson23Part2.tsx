@@ -165,6 +165,7 @@ export function BeginnerLesson23Part2() {
         <p>Вы уже запомнили новые слова? Проверим:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "ратуша", en: "{{town hall}}" },
             { ru: "предместья", en: "{{suburbs}}" },
@@ -372,6 +373,7 @@ export function BeginnerLesson23Part2() {
         <p>Проверьте с помощью красного фильтра, знаете ли Вы новые слова:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "переполненный, многолюдный", en: "{{crowded}}" },
             { ru: "ужасный, страшный", en: "{{horrible}}" },
@@ -563,6 +565,7 @@ export function BeginnerLesson23Part2() {
         <p>Вы уже запомнили формы новых глаголов? Проверьте себя. Используйте красный фильтр:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "рисовать, чертить, привлекать",

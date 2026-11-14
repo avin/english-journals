@@ -561,6 +561,7 @@ export function IntermediateLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "a **five-year-old** girl",
@@ -593,6 +594,7 @@ export function IntermediateLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "a six miles’ walk", ru: "прогулка на расстояние в шесть миль" },
             { en: "the hundred years’ war", ru: "столетняя война" },
@@ -693,6 +695,7 @@ export function IntermediateLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "five gross of pens", ru: "720 ручек (5 гроссов ручек)" },
             { en: "two team of horses", ru: "две упряжки лошадей" },
@@ -713,6 +716,7 @@ export function IntermediateLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "dozens of ducks", ru: "дюжины уток" },
             { en: "scores of people", ru: "множество (десятки) людей" },
@@ -731,6 +735,7 @@ export function IntermediateLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "two hundred colleagues", ru: "двести коллег" },
             { en: "five hundred years", ru: "пять тысяч лет" },
@@ -764,6 +769,7 @@ export function IntermediateLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "hundreds of people", ru: "сотни людей" },
             { en: "thousands of years", ru: "тысячи лет" },
@@ -783,6 +789,7 @@ export function IntermediateLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "some hundreds of stamps", ru: "несколько тысяч марок" },
             { en: "some thousands of guests", ru: "несколько сотен гостей" },
@@ -798,6 +805,7 @@ export function IntermediateLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "millions of birds", ru: "миллионы птиц" },
             { en: "eight millions of books", ru: "восемь миллионов книг" },
@@ -812,6 +820,7 @@ export function IntermediateLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "ten million buses", ru: "десять миллионов автобусов" },
             { en: "some million children", ru: "несколько миллионов детей" },

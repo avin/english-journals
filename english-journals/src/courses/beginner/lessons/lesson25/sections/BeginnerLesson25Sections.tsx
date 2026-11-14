@@ -150,6 +150,7 @@ export function BeginnerLesson25Part1() {
         <p>Еще раз попробуйте перевести новые слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "плуг", en: "{{plough}}" },
             { ru: "борозда", en: "{{furrow}}" },
@@ -284,6 +285,7 @@ export function BeginnerLesson25Part1() {
         <p>Вы уже запомнили новые слова? Проверьте себя:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "за исключением, кроме", en: "{{except}}" },
             { ru: "плодородный", en: "{{fertile}}" },
@@ -502,6 +504,7 @@ export function BeginnerLesson25Part1() {
         <p>Ещё раз повторите три формы новых глаголов:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "пасти(сь)", en: "{{to graze}} — {{grazed}} — {{grazed}}" },
             {

@@ -475,6 +475,7 @@ export function AdvancedLesson24Part1() {
         <p>Пора перевести некоторые словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "экономическая задача (проблема)", en: "{{economic challenge}}" },
             {
@@ -520,6 +521,7 @@ export function AdvancedLesson24Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "white **with** fear (rage)",
@@ -549,6 +551,7 @@ export function AdvancedLesson24Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "patient **with**", ru: "терпеливый по отношению к" },
             { en: "cross **with**", ru: "злой на" },

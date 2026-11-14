@@ -406,6 +406,7 @@ export function AdvancedLesson30Part1() {
         <p>Переведите словосочетания и предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "строгие учителя", en: "{{strict teachers}}" },
             { ru: "учитель литературы", en: "{{literature teacher}}" },

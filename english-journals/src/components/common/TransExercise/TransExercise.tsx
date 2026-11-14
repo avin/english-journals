@@ -16,15 +16,21 @@ type Props =
       items: TransExerciseItem[];
       direction: "en-ru" | "ru-en";
       vocabulary?: boolean;
+      excludeFromPractice?: boolean;
     }
   | {
       items: { en: string; en2: string }[];
       direction: "en-en2";
       vocabulary?: never;
+      excludeFromPractice?: never;
     };
 
 export function TransExercise(props: Props) {
-  useRegisterPracticePairs(props.direction !== "en-en2" && !props.vocabulary ? props.items : null);
+  useRegisterPracticePairs(
+    props.direction !== "en-en2" && !props.vocabulary && !props.excludeFromPractice
+      ? props.items
+      : null,
+  );
   const { items, direction, vocabulary = false } = props;
   const pairs = items.map((item) => {
     const english = vocabulary ? [fmt(item.en, { bold: true })] : text(item.en);

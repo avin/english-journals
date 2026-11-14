@@ -472,6 +472,7 @@ export function AdvancedLesson21Part2() {
         <p>Теперь переведите словосочетания и предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "произойти неожиданно", en: "{{to happen unexpectedly}}" },
             { ru: "быть выставленным (в музее)", en: "{{to be displayed}}" },

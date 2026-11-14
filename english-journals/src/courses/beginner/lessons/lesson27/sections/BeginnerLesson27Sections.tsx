@@ -152,6 +152,7 @@ export function BeginnerLesson27Part1() {
         <p>Конечно, Вам уже удастся перевести новые слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "штраф", en: "{{fine}}" },
             { ru: "кража", en: "{{theft}}" },
@@ -372,6 +373,7 @@ export function BeginnerLesson27Part1() {
         <p>Чтобы лучше запомнить новые слова, выполните их перевод с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "невиновный", en: "{{innocent}}" },
             { ru: "очевидно", en: "{{obviously}}" },
@@ -525,6 +527,7 @@ export function BeginnerLesson27Part1() {
         <p>Восстановите в памяти все три формы новых глаголов:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "арестовать", en: "{{to arrest}} — {{arrested}} — {{arrested}}" },
             {

@@ -250,6 +250,7 @@ export function BeginnerLesson07Part2() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "*большой* сад", en: "a **large** garden" },
             { ru: "*большой* самолет", en: "a **big** plane" },

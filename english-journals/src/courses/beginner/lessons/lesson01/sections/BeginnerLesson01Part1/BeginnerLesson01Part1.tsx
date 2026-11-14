@@ -257,6 +257,7 @@ export function BeginnerLesson01Part1() {
         <p>Мы столько раз повторяли эти слова, что Вы, наверное, уже знаете их наизусть:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "дверь", en: "{{a door}}" },
             { ru: "станция", en: "{{a station}}" },
@@ -333,6 +334,7 @@ export function BeginnerLesson01Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "**to see** the train", ru: "видеть (этот) поезд" },
             { en: "**to visit** the station", ru: "посещать (эту) станцию" },
@@ -352,6 +354,7 @@ export function BeginnerLesson01Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "to enter a church", ru: "войти в церковь" },
             { en: "to open a door", ru: "открыть дверь" },
@@ -426,6 +429,7 @@ export function BeginnerLesson01Part1() {
         <p>Прочитайте, работая над произношением:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "я вижу", en: "{{I see}}" },
             { ru: "ты открываешь", en: "{{you open}}" },

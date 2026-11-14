@@ -641,6 +641,7 @@ export function IntermediateLesson05Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "a **man**-servant　　three **men**-servants",

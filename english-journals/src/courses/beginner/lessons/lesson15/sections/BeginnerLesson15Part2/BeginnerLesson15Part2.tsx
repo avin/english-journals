@@ -126,6 +126,7 @@ export function BeginnerLesson15Part2() {
         <p>Надеемся, что теперь Вы сможете перевести с русского на английский новые слова:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "мясник", en: "{{butcher}}" },
             { ru: "утрата, потеря", en: "{{loss}}" },
@@ -256,6 +257,7 @@ export function BeginnerLesson15Part2() {
         <p>Проверим теперь, как Вы запомнили все слова. Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "тяжёлый", en: "{{heavy}}" },
             { ru: "легкий", en: "{{light}}" },

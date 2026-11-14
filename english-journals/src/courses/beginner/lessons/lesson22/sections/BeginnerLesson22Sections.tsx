@@ -120,6 +120,7 @@ export function BeginnerLesson22Part1() {
         <p>Проверьте, усвоили ли Вы новые слова. Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "рассрочка", en: "{{instalment}}" },
             { ru: "монета", en: "{{coin}}" },
@@ -345,6 +346,7 @@ export function BeginnerLesson22Part1() {
         <p>Назовите все три формы следующих глаголов:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "изъять, снять",
@@ -540,6 +542,7 @@ export function BeginnerLesson22Part1() {
         <p>Для лучшего усвоения выполните обратный перевод с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "уверенный", en: "{{sure}}" },
             { ru: "готовый, приготовленный", en: "{{prepared}}" },

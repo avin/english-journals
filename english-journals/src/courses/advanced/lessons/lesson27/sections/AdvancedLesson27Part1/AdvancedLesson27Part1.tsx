@@ -460,6 +460,7 @@ export function AdvancedLesson27Part1() {
         <p>В очередном упражнении переведите фразы и предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "Мы хорошо проведем время.",

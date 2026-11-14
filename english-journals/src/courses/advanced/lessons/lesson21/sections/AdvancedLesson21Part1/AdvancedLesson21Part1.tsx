@@ -490,6 +490,7 @@ export function AdvancedLesson21Part1() {
         <p>Переведите словосочетания и предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "поспешно решить", en: "{{to decide rashly}}" },
             {

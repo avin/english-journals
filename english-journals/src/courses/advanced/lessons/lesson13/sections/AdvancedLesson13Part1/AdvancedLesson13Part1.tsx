@@ -445,6 +445,7 @@ export function AdvancedLesson13Part1() {
         <p>Переведите словосочетания и части предложений из текста на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "на всей нашей планете", en: "{{throughout our planet}}" },
             {

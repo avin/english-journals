@@ -127,6 +127,7 @@ export function BeginnerLesson11Part2() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "телефон", en: "{{telephone}}" },
             { ru: "трамвайная остановка", en: "{{tram stop}}" },
@@ -279,6 +280,7 @@ export function BeginnerLesson11Part2() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "входить (в транспорт)", en: "{{to get on}}" },
             { ru: "поздно", en: "{{late}}" },

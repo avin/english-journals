@@ -436,6 +436,7 @@ export function AdvancedLesson18Part1() {
         <p>Переведите некоторые словосочетания или предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "Вы не возражаете, если я загляну внутрь?",

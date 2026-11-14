@@ -139,6 +139,7 @@ export function BeginnerLesson29Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "високосный год", en: "{{leap-year}}" },
             { ru: "минута, момент", en: "{{moment}}" },
@@ -322,6 +323,7 @@ export function BeginnerLesson29Part1() {
         <p>Снова повторим новые слова:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "однажды", en: "{{one day}}" },
             { ru: "с 12 часов дня до 12 часов ночи", en: "{{p.m.}}" },

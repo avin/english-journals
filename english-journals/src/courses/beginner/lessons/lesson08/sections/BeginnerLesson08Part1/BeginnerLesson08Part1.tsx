@@ -104,6 +104,7 @@ export function BeginnerLesson08Part1() {
         <p>Вы, конечно, уже запомнили новые слова. Переведите их на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "туфля", en: "{{shoe}}" },
             { ru: "дата", en: "{{date}}" },
@@ -197,6 +198,7 @@ export function BeginnerLesson08Part1() {
         <p>Теперь попробуйте самостоятельно перевести на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "десять", en: "{{ten}}" },
             { ru: "тридцать", en: "{{thirty}}" },

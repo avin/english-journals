@@ -408,6 +408,7 @@ export function AdvancedLesson25Part2() {
         <p>Переведите следующие словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "отсутствие движений во время полета",

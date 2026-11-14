@@ -528,6 +528,7 @@ export function AdvancedLesson17Part1() {
         <p>Переведите на английский язык несколько выражений:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "футбольный матч", en: "{{a soccer match}}" },
             { ru: "достать два билета", en: "{{to procure two tickets}}" },

@@ -630,6 +630,7 @@ export function IntermediateLesson07Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "John’s house", ru: "дом Джона" },
             { en: "Anna’s bus", ru: "автобус Анны" },
@@ -645,6 +646,7 @@ export function IntermediateLesson07Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "a farmer’s wife", ru: "фермерская жена" },
             { en: "a grocer’s shop", ru: "магазин бакалейщика" },

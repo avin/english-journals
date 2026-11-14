@@ -728,6 +728,7 @@ export function IntermediateLesson22Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "a singing-bird",

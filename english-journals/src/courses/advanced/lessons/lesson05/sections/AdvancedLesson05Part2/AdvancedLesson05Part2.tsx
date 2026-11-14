@@ -300,6 +300,7 @@ export function AdvancedLesson05Part2() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "Телевидение вовлечено в производство ряда программ, ...",
@@ -340,6 +341,7 @@ export function AdvancedLesson05Part2() {
         <p>Переведите словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "нам говорят", en: "{{we are told}}" },
             { ru: "различные вкусы", en: "{{different tastes}}" },
@@ -362,6 +364,7 @@ export function AdvancedLesson05Part2() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "make an accusation", ru: "обвинять" },
             { en: "make an attempt", ru: "пробовать, стараться, делать попытку" },

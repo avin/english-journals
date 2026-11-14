@@ -81,6 +81,7 @@ export function BeginnerLesson02Part1() {
         <p>Следующее упражнение проверит Ваше знание новых слов. Переведите на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "фабрика", en: "{{factory}}" },
             { ru: "школа", en: "{{school}}" },
@@ -544,6 +545,7 @@ export function BeginnerLesson02Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "пять окон", en: "five windows" },
             { ru: "два вечера", en: "two evenings" },

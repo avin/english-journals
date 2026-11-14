@@ -30,6 +30,7 @@ export function BeginnerLesson09Part1() {
         <p>А вот эти слова в различных словосочетаниях:</p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "much **bread**", ru: "много хлеба" },
             { en: "a **quarter**", ru: "четверть" },
@@ -99,6 +100,7 @@ export function BeginnerLesson09Part1() {
         <p>Давайте убедимся, помните ли Вы новые слова. Переведите на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "растение", en: "{{plant}}" },
             { ru: "больница", en: "{{hospital}}" },

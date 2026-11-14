@@ -593,6 +593,7 @@ export function AdvancedLesson07Part1() {
         <p>Переведите на английский язык некоторые выражения из диалога:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "ко всем бедам", en: "{{to make things worse}}" },
             { ru: "дрожать от холода", en: "{{to shiver with cold}}" },

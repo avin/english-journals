@@ -156,6 +156,7 @@ export function BeginnerLesson31Part2() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "военно-воздушные силы", en: "{{air force}}" },
             { ru: "оружие", en: "{{weapon}}" },
@@ -304,6 +305,7 @@ export function BeginnerLesson31Part2() {
         <p>Попробуйте воспроизвести по памяти новые слова:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "морской", en: "{{naval}}" },
             { ru: "гражданский", en: "{{civilian}}" },

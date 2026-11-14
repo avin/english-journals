@@ -154,6 +154,7 @@ export function BeginnerLesson27Part2() {
         <p>Теперь, вероятно, Вы сможете перевести новые слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "убийца", en: "{{murderer}}" },
             { ru: "смертный приговор", en: "{{death sentence}}" },
@@ -305,6 +306,7 @@ export function BeginnerLesson27Part2() {
         <p>Ещё раз поработайте с новыми словами. Переведите на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "приличный, порядочный", en: "{{decent}}" },
             { ru: "завистливый", en: "{{envious}}" },

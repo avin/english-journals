@@ -121,6 +121,7 @@ export function BeginnerLesson18Part1() {
         <p>Вы уже усвоили новые слова? Переведите с русского языка на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "корзина для мусора", en: "{{rubbish-bin}}" },
             { ru: "духовка", en: "{{oven}}" },
@@ -147,6 +148,7 @@ export function BeginnerLesson18Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "a monthly visit", ru: "ежемесячное посещение" },
             {
@@ -238,6 +240,7 @@ export function BeginnerLesson18Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "сдавать внаём", en: "{{to let}}" },
             { ru: "изолированный", en: "{{insulated}}" },
@@ -385,6 +388,7 @@ export function BeginnerLesson18Part1() {
         <p>Переведите по памяти выученные глаголы в их трех формах:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "выключать", en: "{{to turn off}}, {{turned off}}, {{turned off}}" },
             { ru: "вытирать", en: "{{to mop}}, {{mopped}}, {{mopped}}" },

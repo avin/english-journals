@@ -115,6 +115,7 @@ export function BeginnerLesson10Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "медсестра", en: "{{nurse}}" },
             { ru: "молоко", en: "{{milk}}" },
@@ -452,6 +453,7 @@ export function BeginnerLesson10Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "но", en: "{{but}}" },
             { ru: "с", en: "{{with}}" },

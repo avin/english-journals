@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <title>Translation practice registration regression tests</title>
+  <pre id="result">Running…</pre>
+  <div id="fixture"></div>
+  <script type="module">
+    import { act, createElement as h } from "react";
+    import { createRoot } from "react-dom/client";
+    import { TransExercise } from "../src/components/common/TransExercise/TransExercise.tsx";
+    import {
+      TranslationPracticeProvider,
+      usePracticePairs,
+    } from "../src/components/lesson/TranslationPracticeProvider/TranslationPracticeProvider.tsx";
+
+    globalThis.IS_REACT_ACT_ENVIRONMENT = true;
+    const fixture = document.getElementById("fixture");
+    const result = document.getElementById("result");
+    const root = createRoot(fixture);
+    const sentence = [{ en: "I can swim.", ru: "Я умею плавать." }];
+    const phrase = [{ en: "{{to crack one’s head}}", ru: "разбить себе голову" }];
+    let collected;
+
+    function Probe() {
+      collected = usePracticePairs();
+      return null;
+    }
+
+    function check(condition, message) {
+      if (!condition) throw new Error(message);
+    }
+
+    async function render(excludeFromPractice, direction = "ru-en") {
+      await act(async () => {
+        root.render(
+          h(
+            TranslationPracticeProvider,
+            null,
+            h(TransExercise, { direction: "en-ru", items: sentence }),
+            h(TransExercise, { direction, items: phrase, excludeFromPractice }),
+            h(TransExercise, { direction: "en-ru", items: phrase, vocabulary: true }),
+            h(TransExercise, {
+              direction: "en-en2",
+              items: [{ en: "Can you swim?", en2: "Yes, I can." }],
+            }),
+            h(Probe),
+          ),
+        );
+      });
+    }
+
+    try {
+      await render(true);
+      check(JSON.stringify(collected) === JSON.stringify(sentence), "Excluded phrases registered");
+      const excludedHtml = fixture.querySelectorAll("[data-translation-exercise]")[1].outerHTML;
+      check(excludedHtml.includes("to crack one’s head"), "Phrase disappeared from the lesson");
+      check(excludedHtml.includes('aria-label="Показать скрытый ответ"'), "Mask disappeared");
+
+      await render(false);
+      check(collected.length === 2, "Restoring practice did not register the phrase");
+      check(collected[1].en === "to crack one’s head", "Practice did not reveal the mask");
+      check(
+        fixture.querySelectorAll("[data-translation-exercise]")[1].outerHTML === excludedHtml,
+        "Exclusion changed the lesson markup",
+      );
+
+      await render(true);
+      check(
+        JSON.stringify(collected) === JSON.stringify(sentence),
+        "Old phrase registration leaked",
+      );
+      await render(true, "en-ru");
+      check(JSON.stringify(collected) === JSON.stringify(sentence), "en-ru ignored exclusion");
+      result.textContent =
+        "PASS: exclusion, unchanged lesson, re-registration, cleanup, both directions, vocabulary, en-en2";
+    } catch (error) {
+      result.textContent = `FAIL: ${error.stack}`;
+      throw error;
+    } finally {
+      await act(async () => root.unmount());
+    }
+  </script>
+</html>

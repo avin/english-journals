@@ -130,6 +130,7 @@ export function BeginnerLesson19Part2() {
         <p>Слова не были для Вас трудными, правда? Переведите их с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "сон", en: "{{dream}}" },
             { ru: "одеяло", en: "{{blanket}}" },
@@ -371,6 +372,7 @@ export function BeginnerLesson19Part2() {
         <p>Переведите новые слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "спокойный, тихий", en: "{{quiet}}" },
             { ru: "современный", en: "{{modern}}" },
@@ -537,6 +539,7 @@ export function BeginnerLesson19Part2() {
         <p>А теперь переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "храпеть", en: "{{to snore}}" },
             { ru: "раздеваться", en: "{{to undress}}" },

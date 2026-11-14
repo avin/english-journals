@@ -418,6 +418,7 @@ export function AdvancedLesson19Part2() {
         <p>Переведите предложения и словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "Это было бы прекрасно.", en: "{{That'd be great.}}" },
             { ru: "платить вперед", en: "{{to pay up front}}" },

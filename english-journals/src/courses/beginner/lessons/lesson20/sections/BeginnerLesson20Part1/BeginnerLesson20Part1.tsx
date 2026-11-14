@@ -123,6 +123,7 @@ export function BeginnerLesson20Part1() {
         <p>Проверим, как Вы запомнили новые слова. Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "такси", en: "{{cab}}" },
             { ru: "наблюдатель, зритель", en: "{{onlooker}}" },
@@ -249,6 +250,7 @@ export function BeginnerLesson20Part1() {
         <p>Конечно, Вам уже знакомы новые слова. Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "серьёзный, важный", en: "{{serious}}" },
             { ru: "главным образом, преимущественно", en: "{{mainly}}" },

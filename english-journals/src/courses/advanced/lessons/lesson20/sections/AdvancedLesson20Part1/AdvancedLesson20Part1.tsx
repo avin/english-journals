@@ -411,6 +411,7 @@ export function AdvancedLesson20Part1() {
         <p>Переведите следующие словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "ходить по горам", en: "{{to hike in the mountains}}" },
             { ru: "быть сокращенным, укороченным", en: "{{to be trimmed}}" },

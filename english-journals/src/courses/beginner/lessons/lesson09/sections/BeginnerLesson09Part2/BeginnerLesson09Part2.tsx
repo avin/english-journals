@@ -110,6 +110,7 @@ export function BeginnerLesson09Part2() {
         <p>Чтобы закрепить знание новых слов, переведите слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "гараж, сарай", en: "{{shed}}" },
             { ru: "птица", en: "{{bird}}" },
@@ -216,6 +217,7 @@ export function BeginnerLesson09Part2() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "каждый", en: "{{every}}" },
             { ru: "перед, до", en: "{{before}}" },

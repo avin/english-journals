@@ -135,6 +135,7 @@ export function BeginnerLesson23Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "region", ru: "{{регион, область, местность}}" },
             { en: "ocean", ru: "{{океан}}" },
@@ -324,6 +325,7 @@ export function BeginnerLesson23Part1() {
         <p>Работу над новыми словами завершим переводом с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "мелкий", en: "{{shallow}}" },
             { ru: "огромный, громадный", en: "{{vast}}" },
@@ -477,6 +479,7 @@ export function BeginnerLesson23Part1() {
         <p>Еще раз восстановите в памяти все формы наших новых неправильных глаголов:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "стоить", en: "{{to cost}} — {{cost}} — {{cost}}" },
             { ru: "плыть, плавать", en: "{{to swim}} — {{swam}} — {{swum}}" },

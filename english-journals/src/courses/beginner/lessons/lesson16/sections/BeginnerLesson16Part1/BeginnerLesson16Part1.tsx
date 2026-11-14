@@ -124,6 +124,7 @@ export function BeginnerLesson16Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "дамская сумочка", en: "{{handbag}}" },
             { ru: "одежда", en: "{{clothes}}" },
@@ -250,6 +251,7 @@ export function BeginnerLesson16Part1() {
         <p>Теперь Вы без труда сможете перевести новые слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "поношенный", en: "{{worn}}" },
             { ru: "немодный", en: "{{out of fashion}}" },

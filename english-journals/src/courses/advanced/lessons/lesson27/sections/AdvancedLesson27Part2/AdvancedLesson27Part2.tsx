@@ -395,6 +395,7 @@ export function AdvancedLesson27Part2() {
         <p>Переведите следующие фразы и предложения на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "Жаль, что я никогда не встречал этого человека.",

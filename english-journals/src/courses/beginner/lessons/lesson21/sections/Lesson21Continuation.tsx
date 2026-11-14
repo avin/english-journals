@@ -9,6 +9,7 @@ export function Lesson21Continuation() {
         <p>Проверьте, как Вы усвоили новые слова. Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "двигатель", en: "{{engine}}" },
             { ru: "индикатор", en: "{{indicator}}" },
@@ -177,6 +178,7 @@ export function Lesson21Continuation() {
         <p>Теперь переведите новые прилагательные с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "левый", en: "{{left}}" },
             { ru: "запасной", en: "{{spare}}" },

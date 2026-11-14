@@ -116,6 +116,7 @@ export function BeginnerLesson19Part1() {
         <p>Вы уже выучили новые слова? Переведите их с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "ураган", en: "{{hurricane}}" },
             { ru: "солнечный период", en: "{{sunny spells}}" },
@@ -271,6 +272,7 @@ export function BeginnerLesson19Part1() {
         <p>Теперь переведите новые прилагательные с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "изменчивый", en: "{{changeable}}" },
             { ru: "густой", en: "{{dense}}" },

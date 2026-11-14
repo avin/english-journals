@@ -13,6 +13,7 @@ export function AdvancedLesson24Appendix() {
         <p>1. В некоторых выражениях:</p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "white **with** fear (rage)",
@@ -40,6 +41,7 @@ export function AdvancedLesson24Appendix() {
         <p>2. С некоторыми прилагательными:</p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "patient **with**",

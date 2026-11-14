@@ -151,6 +151,7 @@ export function BeginnerLesson25Part2() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "грызун", en: "{{rodent}}" },
             { ru: "сельская дорога", en: "{{country-lane}}" },
@@ -368,6 +369,7 @@ export function BeginnerLesson25Part2() {
         <p>А теперь переведите новые слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "сухой", en: "{{dry}}" },
             { ru: "вдоль", en: "{{along}}" },
@@ -516,6 +518,7 @@ export function BeginnerLesson25Part2() {
         <p>Завершая работу над группой новых глаголов, назовите их три основные формы.</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "(на)пугать", en: "{{to scare}} — {{scared}} — {{scared}}" },
             { ru: "садить, сеять", en: "{{to plant}} — {{planted}} — {{planted}}" },

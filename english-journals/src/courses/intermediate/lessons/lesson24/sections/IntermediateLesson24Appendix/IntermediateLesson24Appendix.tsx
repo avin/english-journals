@@ -136,6 +136,7 @@ export function IntermediateLesson24Appendix() {
         <p>24.7. Выражения, которые пригодятся в разговоре:</p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "That’s really too bad.", ru: "Действительно, жаль." },
             { en: "Let me have a short at it.", ru: "Позволь мне попытаться." },

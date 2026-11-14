@@ -148,6 +148,7 @@ export function BeginnerLesson28Part1() {
         <p>Для запоминания новых слов попробуйте перевести их ещё раз с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "жених", en: "{{bridegroom}}" },
             { ru: "развод", en: "{{divorce}}" },
@@ -336,6 +337,7 @@ export function BeginnerLesson28Part1() {
         <p>Переведите новые слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "невероятный", en: "{{incredible}}" },
             { ru: "обручённый", en: "{{engaged}}" },
@@ -596,6 +598,7 @@ export function BeginnerLesson28Part1() {
         <p>Ещё раз повторите все три формы новых глаголов:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "выглядеть", en: "{{to look}} — {{looked}} — {{looked}}" },
             {

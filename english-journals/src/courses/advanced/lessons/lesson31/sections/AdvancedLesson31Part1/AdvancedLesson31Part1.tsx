@@ -564,6 +564,7 @@ export function AdvancedLesson31Part1() {
         <p>Переведите словосочетания и предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "рожденный в бедной семье", en: "{{born into a poor family}}" },
             {

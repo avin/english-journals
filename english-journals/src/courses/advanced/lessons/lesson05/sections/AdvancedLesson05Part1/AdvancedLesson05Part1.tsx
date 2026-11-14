@@ -225,6 +225,7 @@ export function AdvancedLesson05Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "Считается, что телевизионное насилие...",
@@ -282,6 +283,7 @@ export function AdvancedLesson05Part1() {
         <p>Переведите слова и словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "общепринято", en: "{{generally accepted}}" },
             { ru: "телевизионное насилие", en: "{{violence on television}}" },
@@ -320,6 +322,7 @@ export function AdvancedLesson05Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "do one's best", ru: "делать все, что в чьих-то силах" },
             { en: "do business", ru: "заниматься бизнесом" },

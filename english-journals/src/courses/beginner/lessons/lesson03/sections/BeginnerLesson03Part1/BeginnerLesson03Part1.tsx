@@ -106,6 +106,7 @@ export function BeginnerLesson03Part1() {
         <p>Проверим, знаете ли Вы новые слова. Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "время после полудня", en: "{{the afternoon}}" },
             { ru: "время", en: "{{time}}" },
@@ -231,6 +232,7 @@ export function BeginnerLesson03Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "несколько больших часов", en: "some big clocks" },
             { ru: "милая страна", en: "a nice country" },
@@ -416,6 +418,7 @@ export function BeginnerLesson03Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "он (есть)", en: "he is" },
             { ru: "я хочу", en: "I want" },

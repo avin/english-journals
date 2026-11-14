@@ -370,6 +370,7 @@ export function AdvancedLesson03Part1() {
         <p>Переведите на английский язык выражения:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "бояться высоты", en: "{{to be afraid of heights}}" },
             { ru: "четырехзвездочная гостиница", en: "{{a four-star hotel}}" },

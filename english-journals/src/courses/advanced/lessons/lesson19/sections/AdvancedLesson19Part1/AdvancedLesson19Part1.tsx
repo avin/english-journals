@@ -470,6 +470,7 @@ export function AdvancedLesson19Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "выглядеть расстроенным", en: "{{to look distracted}}" },
             { ru: "гонять кота", en: "{{to chase a cat}}" },

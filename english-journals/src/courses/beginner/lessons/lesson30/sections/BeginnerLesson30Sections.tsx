@@ -137,6 +137,7 @@ export function BeginnerLesson30Part1() {
         <p>Вы уже запомнили новые слова? Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "утренняя газета", en: "{{morning-paper}}" },
             { ru: "проба, попытка", en: "{{attempt}}" },
@@ -235,6 +236,7 @@ export function BeginnerLesson30Part1() {
         <p>И снова переводим с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "Минутку!", en: "{{Wait a minute!}}" },
             { ru: "тем временем, между тем", en: "{{in the meantime}}" },
@@ -403,6 +405,7 @@ export function BeginnerLesson30Part1() {
         <p>Попробуйте ещё раз назвать все три основные формы новых глаголов:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "подписаться на что-либо",

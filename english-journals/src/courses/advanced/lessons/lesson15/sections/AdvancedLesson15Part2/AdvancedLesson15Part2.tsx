@@ -592,6 +592,7 @@ export function AdvancedLesson15Part2() {
         <p>low — низкий, низко; тихий, тихо, негромкий</p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             {
               en: "to have a low opinion of",

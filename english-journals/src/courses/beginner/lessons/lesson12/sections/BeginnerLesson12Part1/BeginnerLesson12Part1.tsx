@@ -108,6 +108,7 @@ export function BeginnerLesson12Part1() {
         <p>Теперь Вы уже можете перевести новые слова с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "диван, софа", en: "{{settee}}" },
             { ru: "настольная лампа", en: "{{table-lamp}}" },
@@ -245,6 +246,7 @@ export function BeginnerLesson12Part1() {
         <p>Теперь переведем наши предлоги в их разных значениях с русского языка на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "под", en: "{{under}}" },
             { ru: "от", en: "{{from}}" },

@@ -400,6 +400,7 @@ export function AdvancedLesson26Part1() {
         <p>Теперь переведите следующие фразы и предложения на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "желудочные проблемы", en: "{{stomach upsets}}" },
             {

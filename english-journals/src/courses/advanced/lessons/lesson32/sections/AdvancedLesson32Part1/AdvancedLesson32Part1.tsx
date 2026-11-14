@@ -415,6 +415,7 @@ export function AdvancedLesson32Part1() {
         <p>Переведите следующие словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "разбить себе голову", en: "{{to crack one’s head}}" },
             {

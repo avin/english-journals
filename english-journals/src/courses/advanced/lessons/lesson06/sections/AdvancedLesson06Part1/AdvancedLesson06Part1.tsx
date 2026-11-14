@@ -360,6 +360,7 @@ export function AdvancedLesson06Part1() {
         <p>Переведите на английский язык словосочетания, встречающиеся в тексте:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "одно из средств массовой информации",
@@ -391,6 +392,7 @@ export function AdvancedLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "have an accident", ru: "попасть в аварию, неприятности" },
             { en: "have a baby", ru: "родить ребенка" },
@@ -466,6 +468,7 @@ export function AdvancedLesson06Part1() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "crisis", ru: "кризис" },
             { en: "crises", ru: "кризисы" },

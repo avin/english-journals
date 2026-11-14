@@ -201,6 +201,7 @@ export function AdvancedLesson23Part1() {
           <p>Переведите несколько выражений, которые часто используются в повседневной речи:</p>
           <TransExercise
             direction="ru-en"
+            excludeFromPractice
             items={[
               { ru: "Мне все равно.", en: "{{It's all the same to me.}}" },
               { ru: "Я сейчас вернусь.", en: "{{I shan't be a minute.}}" },
@@ -450,6 +451,7 @@ export function AdvancedLesson23Part1() {
         <p>Переведите некоторые предложения и словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "Конференция состоится на следующей неделе.",

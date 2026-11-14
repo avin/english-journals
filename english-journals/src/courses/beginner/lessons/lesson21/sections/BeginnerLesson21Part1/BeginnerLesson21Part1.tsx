@@ -117,6 +117,7 @@ export function BeginnerLesson21Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "борьба", en: "{{struggle}}" },
             { ru: "личность, человек", en: "{{person}}" },
@@ -269,6 +270,7 @@ export function BeginnerLesson21Part1() {
         <p>Вы уже знаете новые слова? Проверьте себя, переведя на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "заграничный, иностранный", en: "{{foreign}}" },
             { ru: "бесполезный, бесцельный", en: "{{useless}}" },

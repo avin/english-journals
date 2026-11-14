@@ -335,6 +335,7 @@ export function AdvancedLesson11Part2() {
         <p>Переведите следующие слова и словосочетания на английский язык:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "античные цивилизации", en: "{{ancient civilizations}}" },
             { ru: "подходящие для товарищества", en: "{{suitable for companionship}}" },

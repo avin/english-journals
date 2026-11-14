@@ -350,6 +350,7 @@ export function AdvancedLesson12Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             {
               ru: "закончить трехлетние исследования",

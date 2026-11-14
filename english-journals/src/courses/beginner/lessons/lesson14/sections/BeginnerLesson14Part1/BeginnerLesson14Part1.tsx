@@ -131,6 +131,7 @@ export function BeginnerLesson14Part1() {
         <p>Переведите с русского на английский:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "стекло", en: "{{glass}}" },
             { ru: "случай", en: "{{accident}}" },
@@ -401,6 +402,7 @@ export function BeginnerLesson14Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "продавать", en: "{{to sell}}, {{sold}}, {{sold}}" },
             { ru: "ранить, болеть", en: "{{to hurt}}, {{hurt}}, {{hurt}}" },

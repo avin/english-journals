@@ -87,6 +87,7 @@ export function BeginnerLesson15Appendix() {
         </p>
         <TransExercise
           direction="en-ru"
+          excludeFromPractice
           items={[
             { en: "girls’ books", ru: "книги девочек" },
             { en: "my parents’ house", ru: "дом моих родителей" },

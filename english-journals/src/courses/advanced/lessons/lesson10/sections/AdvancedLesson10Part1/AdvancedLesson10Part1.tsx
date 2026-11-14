@@ -105,6 +105,7 @@ export function AdvancedLesson10Part1() {
         </p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "Новый Год", en: "{{New Year's Day}}" },
             { ru: "Канун Крещения", en: "{{Twelfth Night}}" },
@@ -478,6 +479,7 @@ export function AdvancedLesson10Part1() {
         <p>Переведите на английский язык следующие слова и словосочетания:</p>
         <TransExercise
           direction="ru-en"
+          excludeFromPractice
           items={[
             { ru: "Будильник не зазвонил.", en: "{{The alarm clock didn't go off.}}" },
             { ru: "Меня отругали.", en: "{{I was reproached.}}" },
