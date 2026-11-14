@@ -79,7 +79,7 @@ export function BeginnerLesson03Appendix() {
         <p>В сочетании с существительными это слово уточняет их значение:</p>
         <VocabList
           items={[
-            { en: "through train", ru: "прямой поезд (экспресс)" },
+            { en: "through train", ru: "прямой поезд" },
             { en: "through traffic", ru: "сквозное движение (движение без остановок, транзит)" },
           ]}
         />

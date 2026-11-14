@@ -528,7 +528,7 @@ export function BeginnerLesson15Part2() {
             },
             { en: "He is not so old as I am.", ru: "Он не такой старый, как я." },
             {
-              en: "They are as good in it as you are.",
+              en: "They are as good at it as you are.",
               ru: "Они в этом так же хороши, как и вы.",
             },
             {

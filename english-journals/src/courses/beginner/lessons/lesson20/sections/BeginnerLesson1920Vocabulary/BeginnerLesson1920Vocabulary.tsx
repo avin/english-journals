@@ -87,7 +87,7 @@ export function BeginnerLesson1920Vocabulary() {
               { en: "sheet", ru: "простыня" },
               { en: "shower", ru: "ливень" },
               { en: "single", ru: "одинарный" },
-              { en: "sleepy", ru: "сонный, спящий" },
+              { en: "sleepy", ru: "сонный" },
               { en: "slippery", ru: "скользкий" },
               { en: "to snore", ru: "храпеть" },
               { en: "soldier", ru: "солдат" },

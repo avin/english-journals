@@ -31,7 +31,7 @@ export function BeginnerLesson01Homework() {
             <li>Он идёт пешком до (этой) башни.</li>
             <li>На (этой) железнодорожной станции есть двери.</li>
             <li>Итак, мы идём до церковной башни.</li>
-            <li>Мы видим жилой дом (apartment-building).</li>
+            <li>Мы видим жилой дом (apartment building).</li>
           </ol>
         </Group>
       </ExerciseSection>

@@ -531,8 +531,8 @@ export function BeginnerLesson02Part1() {
               en: "They also have {{five}} cars.",
             },
             {
-              ru: "Я вижу возле работы *двух парней*.",
-              en: "I see {{two}} boys near the work.",
+              ru: "Я вижу возле офиса *двух парней*.",
+              en: "I see {{two}} boys near the office.",
             },
             { ru: "Это *плохой велосипед*.", en: "It’s a {{bad}} bicycle." },
           ]}
@@ -550,7 +550,7 @@ export function BeginnerLesson02Part1() {
             { ru: "пять окон", en: "five windows" },
             { ru: "два вечера", en: "two evenings" },
             { ru: "хорошая школа", en: "a good school" },
-            { ru: "плохая работа", en: "a bad work" },
+            { ru: "плохая работа", en: "bad work" },
             { ru: "возле (этой) красной башни", en: "near the red tower" },
             { ru: "в (этом) белом магазине", en: "in the white shop" },
             { ru: "не утром", en: "not in the morning" },

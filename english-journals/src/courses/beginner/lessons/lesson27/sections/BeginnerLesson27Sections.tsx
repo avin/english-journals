@@ -252,7 +252,7 @@ export function BeginnerLesson27Part1() {
           items={[
             {
               ru: "Родители Анны живут в Нью-Йорке (уже) с 1952 года.",
-              en: "Anna’s parents {{have lived}} in New-York since 1952.",
+              en: "Anna’s parents {{have lived}} in New York since 1952.",
             },
             {
               ru: "На прошлой неделе исполнилось пять лет, как мы знали её (досл.: мы знали её (уже) 5 лет).",

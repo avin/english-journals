@@ -41,7 +41,7 @@ export function BeginnerLesson09Part1() {
             { en: "the **hospital**", ru: "(эта) больница" },
             { en: "our **shirts**", ru: "наши рубашки" },
             { en: "these **lamps**", ru: "эти лампы" },
-            { en: "good **breakfast**", ru: "хороший завтрак" },
+            { en: "a good **breakfast**", ru: "хороший завтрак" },
             { en: "our **dining-room**", ru: "наша столовая" },
             { en: "his **bookcase**", ru: "его книжный шкаф" },
           ]}

@@ -241,14 +241,14 @@ export function BeginnerLesson19Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "Fifty two people were killed.", ru: "52 человека были убиты." },
+            { en: "Fifty-two people were killed.", ru: "52 человека были убиты." },
             { en: "The soldier was killed.", ru: "Солдат погиб." },
             { en: "Her sister has been drowned.", ru: "Её сестра утонула." },
             {
               en: "The ship was wrecked in a hurricane.",
               ru: "Корабль потерпел крушение в ураган.",
             },
-            { en: "The fire was blown out.", ru: "Огонь был погашен." },
+            { en: "The candle was blown out.", ru: "Свеча была задута." },
             {
               en: "Many trees have been blown down.",
               ru: "Много деревьев было повалено.",
@@ -290,7 +290,7 @@ export function BeginnerLesson19Part2() {
               en: "People {{kill}} other people every day.",
             },
             { ru: "Вы сжигаете зимой дрова?", en: "Do you {{burn}} wood in winter?" },
-            { ru: "Пожар был погашен.", en: "The fire {{has been blown out}}." },
+            { ru: "Свеча была задута.", en: "The candle {{has been blown out}}." },
           ]}
         />
       </Group>
@@ -301,7 +301,7 @@ export function BeginnerLesson19Part2() {
         </p>
         <VocabList
           items={[
-            { en: "sleepy", ru: "сонный, спящий" },
+            { en: "sleepy", ru: "сонный" },
             { en: "quiet", ru: "тихий, спокойный" },
             { en: "unpleasant", ru: "неприятный" },
             { en: "noisy", ru: "громкий, шумный" },
@@ -363,7 +363,7 @@ export function BeginnerLesson19Part2() {
             },
             {
               ru: "Мы там неприятно провели время. (досл.: Мы провели там неприятное время.)",
-              en: "We spent {{unpleasant}} time there.",
+              en: "We had an {{unpleasant}} time there.",
             },
           ]}
         />
@@ -377,7 +377,7 @@ export function BeginnerLesson19Part2() {
             { ru: "спокойный, тихий", en: "{{quiet}}" },
             { ru: "современный", en: "{{modern}}" },
             { ru: "грязный", en: "{{dirty}}" },
-            { ru: "сонный, спящий", en: "{{sleepy}}" },
+            { ru: "сонный", en: "{{sleepy}}" },
             { ru: "шумный", en: "{{noisy}}" },
             { ru: "неприятный", en: "{{unpleasant}}" },
           ]}
@@ -406,7 +406,7 @@ export function BeginnerLesson19Part2() {
           <em>
             Если перед таким существительным стоит неопределённый артикль или числительное, то перед
             этим существительным употребляется оборот <strong>pair of</strong> пара. Во
-            множественном числе слово <strong>pair</strong> не имеет окончания -s.
+            множественном числе слово <strong>pair</strong> обычно получает окончание -s.
           </em>
         </p>
         <p>Вот несколько примеров. Прочтите вслух:</p>
@@ -421,10 +421,10 @@ export function BeginnerLesson19Part2() {
             { en: "She cannot find her glasses.", ru: "Она не может найти свои очки." },
             { en: "I need a pair of glasses.", ru: "Мне нужны очки." },
             {
-              en: "We have sold three pair of spectacles.",
+              en: "We have sold three pairs of spectacles.",
               ru: "Мы продали три пары очков.",
             },
-            { en: "He has two pair of scissors.", ru: "У него две пары ножниц." },
+            { en: "He has two pairs of scissors.", ru: "У него две пары ножниц." },
           ]}
         />
       </Group>
@@ -617,7 +617,7 @@ export function BeginnerLesson19Part2() {
             },
             {
               ru: "Нам нужно пять пар ножниц.",
-              en: "{{We need five pair of scissors.}}",
+              en: "{{We need five pairs of scissors.}}",
             },
             {
               ru: "Нам показали две пары обуви.",

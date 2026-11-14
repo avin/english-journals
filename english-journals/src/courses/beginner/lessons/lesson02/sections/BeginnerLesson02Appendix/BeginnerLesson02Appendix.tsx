@@ -83,7 +83,7 @@ export function BeginnerLesson02Appendix() {
               ru: "водить (машину), управлять (автомобилем) — водитель",
             },
             { en: "to speak — a speech", ru: "разговаривать — речь" },
-            { en: "to work — a work", ru: "работать — работа" },
+            { en: "to work — work", ru: "работать — работа" },
             { en: "to walk — a walk", ru: "гулять — прогулка" },
             { en: "to enter — an entrance", ru: "входить — вход" },
           ]}

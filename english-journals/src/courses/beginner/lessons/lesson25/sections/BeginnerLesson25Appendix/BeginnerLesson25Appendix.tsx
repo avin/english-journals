@@ -7,17 +7,15 @@ export function BeginnerLesson25Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 25</h2>
       <Group>
         <p>
-          <strong>25.1.</strong> Относительные местоимения <strong>who</strong> и{" "}
-          <strong>what</strong> в роли союзных слов могут употребляться без определяемого слова в
-          главном предложении. Определяемое слово подразумевается в самом относительном местоимении.
-          Значение этих местоимений следующее:
+          <strong>25.1.</strong> Слова <strong>whoever</strong> и <strong>what</strong> могут
+          вводить придаточные без определяемого слова. Их значения:
         </p>
         <p>
-          <strong>who</strong> = he who, she who или the person who;
+          <strong>whoever</strong> = anyone who
           <br />
-          <strong>what</strong> = that which или the thing/s which, например:
+          <strong>what</strong> = the thing or things that
           <br />
-          <strong>Who</strong> comes first will be helped first.
+          <strong>Whoever</strong> comes first will be helped first.
           <br />
           <strong>What</strong> I have read is very bad news.
         </p>

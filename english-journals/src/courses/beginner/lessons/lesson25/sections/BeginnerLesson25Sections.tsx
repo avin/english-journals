@@ -78,8 +78,8 @@ export function BeginnerLesson25Part1() {
               ru: "Плуг делает борозды в почве.",
             },
             {
-              en: "The farmers have paid for this **tractor** together.",
-              ru: "Фермеры вместе заплатили за этот трактор.",
+              en: "The farmers have shared the cost of this **tractor**.",
+              ru: "Фермеры разделили расходы на этот трактор.",
             },
             {
               en: "What kinds of **corn** do you know?",
@@ -107,8 +107,8 @@ export function BeginnerLesson25Part1() {
               en: "We want to buy a modern {{plough}}.",
             },
             {
-              ru: "Это зерновые с плохого поля.",
-              en: "This is {{corn}} from a bad field.",
+              ru: "Это зерно с нашего поля.",
+              en: "This is {{corn}} from our field.",
             },
             {
               ru: "Борозды должны быть достаточно широкими.",
@@ -170,21 +170,21 @@ export function BeginnerLesson25Part1() {
       <Group>
         <p>
           <em>
-            Относительные местоимения <strong>who</strong> и <strong>what</strong> в качестве
-            союзных слов могут употребляться без определяемого слова в главном предложении.
-            Определяемое слово подразумевается в самом относительном местоимении, например:
+            Слова <strong>whoever</strong> и <strong>what</strong> могут вводить придаточные без
+            определяемого слова. <strong>Whoever</strong> относится к людям, а <strong>what</strong>{" "}
+            — к тому, о чём говорят, например:
           </em>
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "**Who** comes first will be helped first.",
-              ru: "**(Тот) Кто** придет первым, получит помощь в первую очередь.",
+              en: "**Whoever** comes first will be helped first.",
+              ru: "**Тому, кто** придёт первым, помогут в первую очередь.",
             },
             {
-              en: "**Who** drinks too much cannot drive a car.",
-              ru: "**(Тот) Кто** пьёт слишком много, не может вести машину.",
+              en: "**Whoever** finishes first can go home.",
+              ru: "**Тот, кто** закончит первым, может идти домой.",
             },
             {
               en: "**What** I have read is very bad news.",
@@ -197,8 +197,7 @@ export function BeginnerLesson25Part1() {
           ]}
         />
         <p>
-          <strong>Who</strong> <em>означает:</em> <strong>he who, she who</strong> <em>или</em>{" "}
-          <strong>the person who.</strong>
+          <strong>Whoever</strong> <em>означает:</em> <strong>anyone who.</strong>
           <br />
           <strong>What</strong> <em>означает:</em> <strong>that which</strong> <em>или</em>{" "}
           <strong>the thing(s) which.</strong>
@@ -230,7 +229,7 @@ export function BeginnerLesson25Part1() {
               ru: "Мы живём в сельскохозяйственном регионе.",
             },
             {
-              en: "You need a **fertile** soil for a good crop.",
+              en: "You need **fertile** soil for a good crop.",
               ru: "Для хорошего урожая Вам нужна плодородная земля.",
             },
             {
@@ -422,8 +421,8 @@ export function BeginnerLesson25Part1() {
               ru: "Они сеяли с утра до вечера.",
             },
             {
-              en: "Where have you **stored** the abundant crop?",
-              ru: "Где вы складировали (этот) богатый урожай?",
+              en: "Where have you **stored** all that grain?",
+              ru: "Где вы храните всё это зерно?",
             },
             {
               en: "They **harvested** the rye before the wheat.",
@@ -475,7 +474,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               ru: "Они почти ничего *не собрали* в том году.",
-              en: "They hardly {{harvested}} anything that year.",
+              en: "They {{harvested}} hardly anything that year.",
             },
             {
               ru: "Он *доил* меньше коров, чем я (доил).",
@@ -537,8 +536,8 @@ export function BeginnerLesson25Part1() {
           direction="en-ru"
           items={[
             {
-              en: "He **is** always **forbidding** me meetings!",
-              ru: "Он всегда запрещает мне всякие собрания!",
+              en: "He **is** always **forbidding** me to go to meetings!",
+              ru: "Он вечно запрещает мне ходить на собрания!",
             },
             {
               en: "She **is** always **smoking** those cigarettes.",

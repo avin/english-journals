@@ -14,7 +14,7 @@ export function BeginnerLesson0102Vocabulary() {
               { en: "an", ru: "неопределённый артикль (вариант)" },
               { en: "and", ru: "и; а (союз)" },
               { en: "apartment", ru: "квартира" },
-              { en: "apartment-building", ru: "жилой дом" },
+              { en: "apartment building", ru: "жилой дом" },
               { en: "bad", ru: "плохой, нехороший" },
               { en: "bicycle", ru: "велосипед" },
               { en: "boy", ru: "мальчик" },

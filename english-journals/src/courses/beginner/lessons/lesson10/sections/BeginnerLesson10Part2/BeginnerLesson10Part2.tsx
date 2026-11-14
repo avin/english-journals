@@ -199,8 +199,8 @@ export function BeginnerLesson10Part2() {
               en: "{{There’s a restaurant at the corner.}}",
             },
             {
-              ru: "На (этом) окне - красивые растения.",
-              en: "{{There are nice plants on the window.}}",
+              ru: "У (этого) окна стоят красивые растения.",
+              en: "{{There are nice plants by the window.}}",
             },
             { ru: "Не забудь свои носки.", en: "{{Don’t forget your socks.}}" },
             { ru: "В апреле тридцать дней.", en: "{{April has thirty days.}}" },

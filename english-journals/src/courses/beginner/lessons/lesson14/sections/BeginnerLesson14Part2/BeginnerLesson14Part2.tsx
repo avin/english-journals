@@ -151,8 +151,8 @@ export function BeginnerLesson14Part2() {
             },
             { ru: "Она уже ушла?", en: "{{Has she left yet?}}" },
             {
-              ru: "Вчера в восемь она уже ушла.",
-              en: "{{Yesterday she left at eight already.}}",
+              ru: "Вчера она ушла уже в восемь.",
+              en: "{{Yesterday she left as early as eight.}}",
             },
             {
               ru: "Почему некоторые люди толстые?",

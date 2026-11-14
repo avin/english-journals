@@ -35,9 +35,9 @@ export function BeginnerLesson27Homework() {
           <strong>C.</strong> <em>Исправьте ошибки в каждом из предложений:</em>
         </p>
         <ol>
-          <li>How long did they live there when they moved?</li>
-          <li>Have they punished the murder?</li>
-          <li>They would left when they have had breakfast.</li>
+          <li>How long had they lived there when they move?</li>
+          <li>Have they punished the murderor?</li>
+          <li>They would left when they had had breakfast.</li>
           <li>When was he been released?</li>
           <li>Is there suficient evidence?</li>
         </ol>

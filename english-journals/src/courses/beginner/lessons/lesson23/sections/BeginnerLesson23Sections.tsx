@@ -457,8 +457,8 @@ export function BeginnerLesson23Part1() {
               en: "Five pictures have been {{stolen}}.",
             },
             {
-              ru: "У них *ушло* немного времени на одевание.",
-              en: "It {{cost}} them little time to dress.",
+              ru: "Ремонт *обошёлся* им недорого.",
+              en: "The repairs {{cost}} them very little.",
             },
             {
               ru: "Я *выбросила* те старые газеты.",

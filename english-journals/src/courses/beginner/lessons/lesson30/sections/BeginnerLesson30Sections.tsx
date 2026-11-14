@@ -123,7 +123,7 @@ export function BeginnerLesson30Part1() {
             { ru: "Он не знает ответа.", en: "He doesn’t know the {{answer}}." },
             {
               ru: "Не давай слишком много обещаний.",
-              en: "Don’t give too many {{promises}}.",
+              en: "Don’t make too many {{promises}}.",
             },
             {
               ru: "Его внешний вид вызвал у нас улыбку.",
@@ -359,7 +359,7 @@ export function BeginnerLesson30Part1() {
             },
             {
               ru: "Они потратили полчаса на разговор.",
-              en: "They {{wasted}} half an hour on talking.",
+              en: "They {{wasted}} half an hour talking.",
             },
             {
               ru: "Он подписался на еженедельник.",
@@ -567,7 +567,7 @@ export function BeginnerLesson30Part1() {
             },
             {
               ru: "Люди, *которые пользуются этими инструментами*, очень довольны.",
-              en: "{{The people using these tools are satisfied very much.}}",
+              en: "{{The people using these tools are very satisfied.}}",
             },
             {
               ru: "Картины, *которые тут висят*, будут проданы.",

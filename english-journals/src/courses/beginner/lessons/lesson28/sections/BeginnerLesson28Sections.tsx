@@ -68,7 +68,7 @@ export function BeginnerLesson28Part1() {
               ru: "Он купил дорогие обручальные кольца.",
             },
             {
-              en: "Do all people think there is **God**?",
+              en: "Do all people think there is a **God**?",
               ru: "Все люди считают (думают), что есть бог?",
             },
             {
@@ -113,7 +113,7 @@ export function BeginnerLesson28Part1() {
               ru: "Я не буду на их бракосочетании.",
               en: "I shall not be at their {{wedding}}.",
             },
-            { ru: "Я знаю, что есть Бог.", en: "I know there is {{God}}." },
+            { ru: "Я знаю, что есть Бог.", en: "I know there is a {{God}}." },
             {
               ru: "Все говорили об их разводе.",
               en: "Everybody talked about their {{divorce}}.",
@@ -754,7 +754,7 @@ export function BeginnerLesson28Part1() {
           </em>
         </p>
         <p>
-          I don’t like the kind of man, <strong>which</strong> he has become.
+          I don’t like the kind of man <strong>that</strong> he has become.
         </p>
         <p>
           <em>

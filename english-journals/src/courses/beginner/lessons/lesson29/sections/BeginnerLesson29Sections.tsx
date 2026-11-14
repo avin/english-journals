@@ -19,8 +19,8 @@ export function BeginnerLesson29Part1() {
             { en: "midnight", ru: "полночь" },
             { en: "noon", ru: "полдень" },
             { en: "fortnight", ru: "две недели" },
-            { en: "week-day", ru: "будний день" },
-            { en: "leap-year", ru: "високосный год" },
+            { en: "weekday", ru: "будний день" },
+            { en: "leap year", ru: "високосный год" },
             { en: "century", ru: "век, столетие" },
             { en: "day before yesterday", ru: "позавчера" },
             { en: "day after tomorrow", ru: "послезавтра" },
@@ -42,9 +42,9 @@ export function BeginnerLesson29Part1() {
             { en: "future", ru: "будущий, будущее" },
             { en: "day after tomorrow", ru: "послезавтра" },
             { en: "midnight", ru: "полночь" },
-            { en: "week-day", ru: "будний день" },
+            { en: "weekday", ru: "будний день" },
             { en: "century", ru: "век, столетие" },
-            { en: "leap-year", ru: "високосный год" },
+            { en: "leap year", ru: "високосный год" },
           ]}
         />
 
@@ -60,10 +60,10 @@ export function BeginnerLesson29Part1() {
             { en: "They came after **midnight**.", ru: "Они пришли после полуночи." },
             { en: "I’ll be there at **noon**.", ru: "Я буду там в полдень." },
             { en: "She died a **fortnight** ago.", ru: "Она умерла две недели назад." },
-            { en: "It will be on a **week-day**.", ru: "Это будет в будний день." },
+            { en: "It will be on a **weekday**.", ru: "Это будет в будний день." },
             {
-              en: "Every fourth year is a **leap-year**.",
-              ru: "Каждый четвёртый год - високосный (год).",
+              en: "February has 29 days in a **leap year**.",
+              ru: "В високосном году в феврале 29 дней.",
             },
             { en: "This is the twentieth **century**.", ru: "Это двадцатый век." },
             {
@@ -100,7 +100,7 @@ export function BeginnerLesson29Part1() {
             },
             {
               ru: "Почему бывают високосные годы?",
-              en: "Why are there {{leap-years}}?",
+              en: "Why are there {{leap years}}?",
             },
             {
               ru: "В прошлом всё было иначе.",
@@ -123,7 +123,7 @@ export function BeginnerLesson29Part1() {
             { ru: "Минутку, пожалуйста.", en: "A {{moment}}, please." },
             {
               ru: "Ты работаешь во все будние дни?",
-              en: "Do you work on all {{week-days}}?",
+              en: "Do you work on {{weekdays}}?",
             },
             {
               ru: "Они выезжают через две недели.",
@@ -141,12 +141,12 @@ export function BeginnerLesson29Part1() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "високосный год", en: "{{leap-year}}" },
+            { ru: "високосный год", en: "{{leap year}}" },
             { ru: "минута, момент", en: "{{moment}}" },
             { ru: "позавчера", en: "{{day before yesterday}}" },
             { ru: "полдень", en: "{{noon}}" },
             { ru: "прошлое", en: "{{past}}" },
-            { ru: "будний день", en: "{{week-day}}" },
+            { ru: "будний день", en: "{{weekday}}" },
             { ru: "будущее", en: "{{future}}" },
             { ru: "две недели", en: "{{fortnight}}" },
             { ru: "полночь", en: "{{midnight}}" },

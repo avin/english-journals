@@ -13,7 +13,7 @@ export function BeginnerLesson06Homework() {
           <ol>
             <li>My sister knows more than one way to go to the station.</li>
             <li>This has been a big question for her for a long time.</li>
-            <li>I pay them money for many fishes and some expensive animals.</li>
+            <li>I pay them money for many fish and some expensive animals.</li>
             <li>He would be in the garden at ten in the morning.</li>
             <li>Tomorrow I’ll know the names of the seven daughters.</li>
           </ol>

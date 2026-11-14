@@ -58,7 +58,7 @@ export function BeginnerLesson21Part1() {
             { en: "It is a dangerous disease.", ru: "Это опасная болезнь." },
             { en: "Do you see the difference?", ru: "Ты видишь разницу?" },
             { en: "This is a nice gesture.", ru: "Это милый жест." },
-            { en: "Who are these persons?", ru: "Кто эти люди?" },
+            { en: "Who are these people?", ru: "Кто эти люди?" },
             {
               en: "Is television a useful invention?",
               ru: "Телевидение полезное изобретение?",
@@ -99,7 +99,7 @@ export function BeginnerLesson21Part1() {
             },
             {
               ru: "Мы видели прибытие этих людей.",
-              en: "We saw the arrival of these {{persons}}.",
+              en: "We saw these {{people}} arrive.",
             },
             { ru: "Это был странный жест.", en: "It was a strange {{gesture}}." },
             { ru: "Ты знаешь каких-нибудь шпионов?", en: "Do you know any {{spies}}?" },
@@ -152,7 +152,7 @@ export function BeginnerLesson21Part1() {
           items={[
             { en: "This job is exhausting.", ru: "Эта работа утомительна." },
             { en: "The difference is striking.", ru: "Эта разница поразительна." },
-            { en: "The work is tiring.", ru: "Эта работа мучительна." },
+            { en: "The work is tiring.", ru: "Эта работа утомительна." },
             { en: "His gesture was inviting.", ru: "Его жест был приглашающим." },
             { en: "This disease is catching.", ru: "Эта болезнь заразна." },
             { en: "This news is surprising.", ru: "Эти новости неожиданны." },
@@ -357,7 +357,7 @@ export function BeginnerLesson21Part1() {
             },
             {
               ru: "Он потерял часы и заплатил много денег за новые.",
-              en: "He lost his watch and paid much money for a new {{one}}.",
+              en: "He lost his watch and paid a lot of money for a new {{one}}.",
             },
             {
               ru: "Вы продаёте также заграничные?",
@@ -477,7 +477,7 @@ export function BeginnerLesson21Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Чем они были встревожены?", en: "By what were they {{alarmed}}?" },
+            { ru: "Чем они были встревожены?", en: "What were they {{alarmed}} by?" },
             { ru: "Мужчина не двигался.", en: "The man didn’t {{move}}." },
             { ru: "Что Вас взволновало?", en: "What has {{excited}} you?" },
             {

@@ -227,7 +227,7 @@ export function BeginnerLesson16Part1() {
           items={[
             {
               ru: "Эта шерстяная юбка для зимы?",
-              en: "Is this {{woolen}} skirt for winter days?",
+              en: "Is this {{woollen}} skirt for winter days?",
             },
             { ru: "Шляпы немодные.", en: "Hats are {{out}} of fashion." },
             {
@@ -319,7 +319,7 @@ export function BeginnerLesson16Part1() {
               ru: "Я прочитала ту книгу. (подразумевается: Я теперь знаю, о чём она.)",
             },
             {
-              en: "I have put handbag on the table.",
+              en: "I have put the handbag on the table.",
               ru: "Я положила сумочку на стол. (подразумевается: Сумочка лежит на столе в данную минуту.)",
             },
           ]}

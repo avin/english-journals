@@ -122,7 +122,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               ru: "Мы живём в *переулке главной улицы.*",
-              en: "We live in a {{side street}} of a {{thoroughfare}}.",
+              en: "We live in a {{side street}} off a {{thoroughfare}}.",
             },
             { ru: "Лондон - большой *город.*", en: "London is a big {{city}}." },
             {
@@ -132,7 +132,7 @@ export function BeginnerLesson23Part2() {
             { ru: "(Эта) *Ратуша* старая?", en: "Is the {{town hall}} old?" },
             {
               ru: "*Столица* США - Вашингтон.",
-              en: "The {{capital}} of USA is Washington.",
+              en: "The {{capital}} of the USA is Washington.",
             },
             {
               ru: "*Жители* любят уезжать из (большого) города летом.",
@@ -426,7 +426,7 @@ export function BeginnerLesson23Part2() {
             { ru: "*Какой* дорогой стул!", en: "{{What an}} expensive chair!" },
             { ru: "*Какие* красивые брюки!", en: "{{What}} nice trousers!" },
             { ru: "*Какой* трудный вопрос!", en: "{{What a}} difficult question!" },
-            { ru: "*Как* холодно! (*Какая* холодина!)", en: "{{What}} cold!" },
+            { ru: "*Какая* сильная холодина!", en: "{{What}} terrible cold!" },
             { ru: "*Что* за погода!", en: "{{What}} weather!" },
             { ru: "*Что* за ужасные краски!", en: "{{What}} ugly colours!" },
             { ru: "*Какая* быстрая машина!", en: "{{What a}} fast car!" },

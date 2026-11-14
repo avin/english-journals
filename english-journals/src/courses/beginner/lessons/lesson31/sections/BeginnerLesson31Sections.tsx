@@ -83,7 +83,7 @@ export function BeginnerLesson31Part1() {
               ru: "Есть достаточно места для нашей мебели?",
             },
             {
-              en: "**Space travels** started in 1957.",
+              en: "**Space travel** started in 1957.",
               ru: "Космические полеты начались в 1957 году.",
             },
             { en: "Is that **luggage** yours?", ru: "Тот багаж твой?" },
@@ -438,7 +438,7 @@ export function BeginnerLesson31Part1() {
             { ru: "Она согласилась прийти?", en: "{{Has}} she {{agreed}} to come?" },
             {
               ru: "Мы не соглашаемся почти ни с чем.",
-              en: "We {{disagree}} almost about everything.",
+              en: "We {{disagree}} about almost everything.",
             },
             {
               ru: "Ты уже решил, куда идти?",

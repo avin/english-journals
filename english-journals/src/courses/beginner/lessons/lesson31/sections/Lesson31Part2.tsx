@@ -514,10 +514,13 @@ export function BeginnerLesson31Part2() {
               en: "Did you hear last night’s news?",
               ru: "Вы слышали вчерашние вечерние новости?",
             },
-            { en: "There was a two hours’ delay.", ru: "Была двухчасовая задержка." },
             {
-              en: "The building was at a mile’s distance from us.",
-              ru: "Здание находилось на расстоянии одной мили от нас.",
+              en: "The train leaves in two hours’ time.",
+              ru: "Поезд отправляется через два часа.",
+            },
+            {
+              en: "The school is two minutes’ walk from here.",
+              ru: "До школы отсюда две минуты пешком.",
             },
           ]}
         />
@@ -574,7 +577,7 @@ export function BeginnerLesson31Part2() {
           items={[
             {
               ru: "Мы совершили 50-мильное путешествие.",
-              en: "{{We made a fifty miles’ trip.}}",
+              en: "{{We went on a journey of fifty miles.}}",
             },
             {
               ru: "Это сигареты клиентов.",
@@ -593,8 +596,8 @@ export function BeginnerLesson31Part2() {
               en: "{{Have you seen Olga’s new car?}}",
             },
             {
-              ru: "Мы были на 5-часовом собрании.",
-              en: "{{We were at the five hours’ meeting.}}",
+              ru: "После пяти часов работы мы ушли.",
+              en: "{{We left after five hours’ work.}}",
             },
             {
               ru: "Велосипед моей матери не в порядке.",
@@ -641,7 +644,7 @@ export function BeginnerLesson31Part2() {
             },
             {
               ru: "Ты знаешь, когда была шестидневная война?",
-              en: "{{Do you know when the six days’ war was?}}",
+              en: "{{Do you know when the Six-Day War was?}}",
             },
             {
               ru: "Это будет в завтрашней газете.",

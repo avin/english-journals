@@ -73,9 +73,9 @@ export function BeginnerLesson02Part2() {
           <strong>Then</strong> you <strong>go</strong> to <strong>school</strong>.<br />
           There is <strong>no sidewalk</strong> in the <strong>street</strong>.<br />
           <strong>So</strong> you have to go by <strong>bicycle</strong>.<br />
-          It’s an <strong>office</strong> and a <strong>waiting-room</strong>.<br />
+          It’s an <strong>office</strong> and a <strong>waiting room</strong>.<br />
           The hotel has a <strong>white entrance</strong>.<br />
-          The <strong>street-door</strong> is also <strong>white</strong>.<br />
+          The <strong>street door</strong> is also <strong>white</strong>.<br />
           It’s a <strong>good</strong> hotel.
           <br />I <strong>like to work</strong> there.
         </p>
@@ -178,7 +178,7 @@ export function BeginnerLesson02Part2() {
             },
             {
               ru: "Потом она идет на (ту) железнодорожную станцию.",
-              en: "{{Then she goes to the railway-station.}}",
+              en: "{{Then she goes to the railway station.}}",
             },
             {
               ru: "На (той) станции есть ресторан.",
@@ -190,7 +190,7 @@ export function BeginnerLesson02Part2() {
             },
             {
               ru: "(Тот) Мальчик входит в (тот) поезд.",
-              en: "{{The boy enters the train.}}",
+              en: "{{The boy gets on the train.}}",
             },
             { ru: "Это (есть) красный поезд.", en: "{{It’s a red train.}}" },
             {

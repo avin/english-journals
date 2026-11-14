@@ -39,8 +39,9 @@ export function BeginnerLesson04Part2() {
           <strong>She looks through</strong> the <strong>window</strong> in the{" "}
           <strong>shopping</strong> street.
           <br />
-          <strong>She</strong> enters a <strong>shop</strong>. <strong>Are</strong> there the{" "}
-          <strong>boys</strong> she <strong>knows</strong>?<br />
+          <strong>She</strong> enters a <strong>shop</strong>. <strong>Are</strong> the{" "}
+          <strong>boys</strong> she <strong>knows</strong> there?
+          <br />
           <strong>No, this</strong> is a <strong>shop</strong> for <strong>girls</strong>.{" "}
           <strong>You know</strong> that, does <strong>she also know</strong> it?
           <br />
@@ -64,8 +65,8 @@ export function BeginnerLesson04Part2() {
           <strong>There</strong> I’ll <strong>take</strong> that <strong>through</strong> train to{" "}
           <strong>Kiev</strong>.<br />
           Do <strong>you have to go there</strong>? <strong>I think I do</strong>.<br />
-          <strong>Is</strong> it the <strong>first time</strong> you <strong>go</strong> by{" "}
-          <strong>train</strong>? <strong>No, I often</strong> take a train.
+          Do <strong>you often go</strong> by <strong>train</strong>? <strong>Yes, I often</strong>{" "}
+          take a train.
         </p>
         <p>
           At <strong>five o’clock</strong> he’s in the <strong>restaurant</strong>.{" "}

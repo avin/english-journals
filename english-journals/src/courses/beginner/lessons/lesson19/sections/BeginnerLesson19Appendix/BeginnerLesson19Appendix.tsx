@@ -22,7 +22,7 @@ export function BeginnerLesson19Appendix() {
         <p>
           first — fifth — twenty-first
           <br />
-          second — eight — forty-second
+          second — eighth — forty-second
           <br />
           third — ninth — eighty-third
           <br />
@@ -48,17 +48,17 @@ export function BeginnerLesson19Appendix() {
       </Group>
       <Group>
         <p>
-          19.4. <strong>Pair of</strong> (без -s во мн. ч.) перед существительными, обозначающими
-          предметы, состоящие из двух частей, перед которыми стоит неопределённый артикль или
-          числительное.
+          19.4. <strong>Pair of</strong> (обычно с -s во мн. ч.) перед существительными,
+          обозначающими предметы, состоящие из двух частей, перед которыми стоит неопределённый
+          артикль или числительное.
         </p>
         <p>
-          He has bought a pair of trousers. I want two pair of scissors.
-          <br />I was shown five pair of glasses.
+          He has bought a pair of trousers. I want two pairs of scissors.
+          <br />I was shown five pairs of glasses.
         </p>
         <p>
-          Окончание -s во мн. числе добавляется, если слово <em>пара</em> относится к ”парным”
-          предметам:
+          Та же форма множественного числа используется, если слово <em>пара</em> относится к
+          ”парным” предметам:
         </p>
         <p>I want three pairs of socks.</p>
       </Group>

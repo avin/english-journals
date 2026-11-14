@@ -77,7 +77,7 @@ export function BeginnerLesson0304Vocabulary() {
               { en: "those", ru: "те" },
               { en: "three", ru: "три" },
               { en: "through", ru: "через" },
-              { en: "through train", ru: "поезд-экспресс" },
+              { en: "through train", ru: "прямой поезд" },
               { en: "time", ru: "время" },
               { en: "in time", ru: "вовремя" },
               { en: "today", ru: "сегодня" },

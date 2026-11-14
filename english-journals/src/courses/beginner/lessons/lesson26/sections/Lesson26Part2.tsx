@@ -11,14 +11,14 @@ export function BeginnerLesson26Part2() {
           внимание на расстановку ударений в предложении. Читайте вслух:
         </p>
         <p>
-          To people who live in the country and earn their money in agriculture, the weather is much
-          more important than to those who live in a town or city.
+          The weather matters much more to people who work on farms than to people who live in towns
+          and cities.
           <br />
           Favourable weather is necessary for a good crop.
           <br />
           Sometimes it is too dry and at other times it is too wet.
           <br />
-          Also there has to be enough sun.
+          There also has to be enough sunshine.
           <br />
           If it is too cold for too long the crop will not grow fast enough.
           <br />
@@ -39,8 +39,8 @@ export function BeginnerLesson26Part2() {
           <br />
           Even a thunderstorm or a shower can be beautiful in its own way.
           <br />
-          Whatever way you look at it, the best thing is to be satisfied with the weather, for there
-          is nothing about it that we can change.
+          Whatever way you look at it, the best thing is to be satisfied with the weather, because
+          there is nothing we can do to change it.
         </p>
       </Group>
       <Group>
@@ -82,7 +82,7 @@ export function BeginnerLesson26Part2() {
             },
             {
               ru: "Тот, кто читает книги, научится многому.",
-              en: "{{He, who reads books, will learn much.}}",
+              en: "{{People who read books will learn a lot.}}",
             },
             {
               ru: "Он отвезёт меня домой сегодня вечером.",
@@ -93,8 +93,8 @@ export function BeginnerLesson26Part2() {
               en: "{{If only the weather would change!}}",
             },
             {
-              ru: "Они взялись убирать рожь.",
-              en: "{{They offered themselves to harvest the rye.}}",
+              ru: "Они предложили сами убрать рожь.",
+              en: "{{They offered to harvest the rye themselves.}}",
             },
             {
               ru: "Когда Вы собираетесь стричь овец?",
@@ -107,11 +107,11 @@ export function BeginnerLesson26Part2() {
             { ru: "Я сама это видела.", en: "{{I have seen it myself.}}" },
             {
               ru: "Это единственная зерновая культура, которая уже складирована.",
-              en: "{{This is the only corn that has been stored already.}}",
+              en: "{{This is the only crop that has already been stored.}}",
             },
             {
               ru: "Какие бы семена ты не использовал, погода должна быть благоприятной.",
-              en: "{{Whatever seed you use the weather will have to be favourable.}}",
+              en: "{{Whatever seed you use, the weather will have to be favourable.}}",
             },
             {
               ru: "Это самая мягкая погода за долгое время.",
@@ -122,8 +122,8 @@ export function BeginnerLesson26Part2() {
               en: "{{The rodents eat a lot of corn.}}",
             },
             {
-              ru: "Сельские жители самые здоровые (люди)?",
-              en: "{{Are country people the healthiest ones?}}",
+              ru: "Люди, которые живут за городом, здоровее?",
+              en: "{{Are people who live in the country healthier?}}",
             },
             {
               ru: "Самые вредные животные, которых мы знаем, - крысы.",
@@ -151,7 +151,7 @@ export function BeginnerLesson26Part2() {
             },
             {
               ru: "Много старых людей умерло в период жары.",
-              en: "{{Many old people died during the heat-wave.}}",
+              en: "{{Many old people died during the heatwave.}}",
             },
             { ru: "Овцы уже острижены?", en: "{{Have the sheep been shorn yet?}}" },
             {

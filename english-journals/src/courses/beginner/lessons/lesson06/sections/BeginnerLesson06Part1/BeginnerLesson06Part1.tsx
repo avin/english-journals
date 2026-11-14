@@ -78,14 +78,14 @@ export function BeginnerLesson06Part1() {
         <p>
           Примечание:
           <br />
-          Слово <strong>fish</strong> имеет форму ед. и мн. числа. Форма мн. числа{" "}
-          <strong>fishes</strong> чаще употребляется в разговорной речи:
+          Слово <strong>fish</strong> имеет одинаковую форму в единственном и множественном числе.
+          Форма <strong>fishes</strong> обычно обозначает разные виды рыб:
         </p>
         <VocabList
           items={[
             { en: "one fish", ru: "одна рыба" },
             { en: "five fish", ru: "пять рыб (рыбин)" },
-            { en: "five fishes", ru: "пять рыб (рыбин)" },
+            { en: "five fishes", ru: "пять видов рыб" },
           ]}
         />
       </Group>
@@ -221,7 +221,7 @@ export function BeginnerLesson06Part1() {
         <VocabList
           items={[
             { en: "much fish", ru: "много рыбы" },
-            { en: "many fishes", ru: "много рыбы" },
+            { en: "many fish", ru: "много рыб" },
           ]}
         />
         <p>
@@ -316,8 +316,8 @@ export function BeginnerLesson06Part1() {
               ru: "Я слышу интенсивное уличное движение за этими домами.",
             },
             {
-              en: "He keeps twenty fishes in his hands.",
-              ru: "Он держит 20 рыбин в (своих) руках.",
+              en: "He keeps twenty fish at home.",
+              ru: "Он держит дома двадцать рыб.",
             },
           ]}
         />
@@ -345,7 +345,7 @@ export function BeginnerLesson06Part1() {
             { ru: "Это неправильный путь.", en: "{{This is not the right way.}}" },
             {
               ru: "Иногда он посещает два почтамта.",
-              en: "{{Sometimes he visits two post-offices.}}",
+              en: "{{Sometimes he visits two post offices.}}",
             },
             {
               ru: "Я также должен заплатить за много книг.",
@@ -421,7 +421,7 @@ export function BeginnerLesson06Part1() {
           items={[
             {
               ru: "Я не была на почте больше, чем двенадцать недель.",
-              en: "{{I haven’t been to the post-office for more than twelve weeks.}}",
+              en: "{{I haven’t been to the post office for more than twelve weeks.}}",
             },
             {
               ru: "Она пытается посетить ту часовню со своей мамой.",
@@ -733,7 +733,7 @@ export function BeginnerLesson06Part1() {
               ru: "Я храню этот дорогой костюм.",
               en: "{{I keep this expensive suit.}}",
             },
-            { ru: "Он видит много рыбы (рыбин).", en: "{{He sees many fishes.}}" },
+            { ru: "Он видит много рыбы (рыбин).", en: "{{He sees many fish.}}" },
             {
               ru: "У меня нет денег, чтобы заплатить тебе.",
               en: "{{I have no money to pay you.}}",

@@ -35,10 +35,10 @@ export function BeginnerLesson26Homework() {
           <strong>C.</strong> <em>Исправьте ошибку в каждом предложении:</em>
         </p>
         <ol>
-          <li>This is the cheapest lamp which I could find.</li>
+          <li>This is the cheapest lamp who I could find.</li>
           <li>We were shivvering in the cold.</li>
           <li>Have they stored the corn herselves?</li>
-          <li>I have seen much which is useless.</li>
+          <li>All who I need is a little time.</li>
           <li>If only I have more time!</li>
         </ol>
       </Group>

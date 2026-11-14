@@ -10,7 +10,7 @@ export function BeginnerLesson25Part2() {
         <p>Можно бесконечно говорить о деревне. Запомните еще ряд слов на эту тему:</p>
         <VocabList
           items={[
-            { en: "country-lane", ru: "сельская дорога" },
+            { en: "country lane", ru: "сельская дорога" },
             { en: "hedge", ru: "(живая) изгородь, ограда" },
             { en: "crow", ru: "ворона" },
             { en: "scarecrow", ru: "пугало (огородное)" },
@@ -38,7 +38,7 @@ export function BeginnerLesson25Part2() {
             { en: "arable farming", ru: "земледельческое хозяйство, земледелие" },
             { en: "dairy", ru: "молочная ферма, маслобойня" },
             { en: "crow", ru: "ворона" },
-            { en: "country-lane", ru: "сельская дорога" },
+            { en: "country lane", ru: "сельская дорога" },
             { en: "rodent", ru: "грызун" },
             { en: "dairy produce", ru: "молочные продукты" },
             { en: "rat", ru: "крыса" },
@@ -59,10 +59,10 @@ export function BeginnerLesson25Part2() {
           direction="en-ru"
           items={[
             {
-              en: "A **country-lane** is a road through the fields.",
+              en: "A **country lane** is a road through the fields.",
               ru: "Сельская дорога - это дорога, проходящая через поля.",
             },
-            { en: "There are usually **hedges** there.", ru: "Там обычные ограды." },
+            { en: "There are usually **hedges** there.", ru: "Там обычно есть живые изгороди." },
             {
               en: "There are many **crows** in the fields.",
               ru: "На полях много ворон.",
@@ -81,7 +81,7 @@ export function BeginnerLesson25Part2() {
               ru: "Земледельческое хозяйство более важно.",
             },
             {
-              en: "We are in **mixed farming**.",
+              en: "We practise **mixed farming**.",
               ru: "Мы занимаемся смешанным хозяйством.",
             },
             { en: "A **rat** is bigger than a mouse.", ru: "Крыса крупнее мыши." },
@@ -109,7 +109,7 @@ export function BeginnerLesson25Part2() {
             },
             {
               ru: "В этом районе много смешанных хозяйств.",
-              en: "There is much {{mixed}} farming in this region.",
+              en: "{{Mixed}} farming is common in this region.",
             },
             {
               ru: "Ты любишь молочные продукты?",
@@ -117,7 +117,7 @@ export function BeginnerLesson25Part2() {
             },
             {
               ru: "Мы шли сельской дорогой.",
-              en: "We were walking along a {{country-lane}}.",
+              en: "We were walking along a {{country lane}}.",
             },
             {
               ru: "Он не любит земледельческое хозяйство.",
@@ -154,7 +154,7 @@ export function BeginnerLesson25Part2() {
           excludeFromPractice
           items={[
             { ru: "грызун", en: "{{rodent}}" },
-            { ru: "сельская дорога", en: "{{country-lane}}" },
+            { ru: "сельская дорога", en: "{{country lane}}" },
             { ru: "смешанное хозяйство", en: "{{mixed farming}}" },
             { ru: "скот", en: "{{cattle}}" },
             { ru: "огородное пугало", en: "{{scarecrow}}" },
@@ -233,7 +233,7 @@ export function BeginnerLesson25Part2() {
           <br />
           to look at &gt; to look at oneself — смотреть на себя
           <br />
-          to offer &gt; to offer oneself — жертвовать собой (вызываться делать что-либо)
+          to introduce &gt; to introduce oneself — представлять(ся)
         </p>
         <p>или новые глаголы:</p>
         <VocabList
@@ -265,16 +265,16 @@ export function BeginnerLesson25Part2() {
               en: "{{Look at yourself! What have you done!}}",
             },
             {
-              ru: "Они *вызвались* сделать эту работу.",
-              en: "{{They have offered themselves for this job.}}",
+              ru: "Они уже *представились*.",
+              en: "{{They have already introduced themselves.}}",
             },
             {
               ru: "Он не может *содержать себя.*",
               en: "{{He can't support himself.}}",
             },
             {
-              ru: "Ты должен *укрыться:* холодно.",
-              en: "{{You have to cover yourself; it is cold.}}",
+              ru: "Холодно. *Укройся* одеялом.",
+              en: "{{It's cold. Cover yourself with a blanket.}}",
             },
             {
               ru: "*Видели бы вы себя* со стороны!",
@@ -285,8 +285,8 @@ export function BeginnerLesson25Part2() {
               en: "{{They tried not to look at themselves.}}",
             },
             {
-              ru: "Кто-нибудь *пожертвовал собой?*",
-              en: "{{Did anybody offer himself?}}",
+              ru: "Ты *представился*?",
+              en: "{{Did you introduce yourself?}}",
             },
           ]}
         />
@@ -395,7 +395,7 @@ export function BeginnerLesson25Part2() {
           direction="en-ru"
           items={[
             {
-              en: "You don't have to look at me, but at **yourself**!",
+              en: "Look at **yourself**, not at me!",
               ru: "Ты должен смотреть не на меня, а на *себя!*",
             },
             {
@@ -404,8 +404,8 @@ export function BeginnerLesson25Part2() {
             },
             { en: "I was soon **myself** again.", ru: "Я быстро пришел в *себя.*" },
             {
-              en: "This will not hurt the others, but **yourself**!",
-              ru: "Это причинит боль не другим, а *тебе самому! (или: самому себе).*",
+              en: "You will only hurt **yourself**!",
+              ru: "Ты только *себе* навредишь!",
             },
           ]}
         />
@@ -459,8 +459,8 @@ export function BeginnerLesson25Part2() {
             },
             { en: "Has the sun **set** already?", ru: "Солнце уже зашло?" },
             {
-              en: "She **set** the flowers in water.",
-              ru: "Она поставила цветы в воду.",
+              en: "She **set** the vase on the table.",
+              ru: "Она поставила вазу на стол.",
             },
             { en: "The thunderstorm **scared** us.", ru: "Буря напугала нас." },
             { en: "Have the sheep been **shorn**?", ru: "Овцы уже пострижены?" },
@@ -479,7 +479,7 @@ export function BeginnerLesson25Part2() {
             },
             { en: "The moon **set** an hour ago.", ru: "Луна зашла час тому назад." },
             {
-              en: "At what hour have you **set** the alarm clock?",
+              en: "What time have you **set** the alarm clock for?",
               ru: "На который час ты поставил будильник?",
             },
           ]}
@@ -544,7 +544,7 @@ export function BeginnerLesson25Part2() {
           items={[
             {
               ru: "Тому, кто усердно работает, не всегда хорошо платят.",
-              en: "{{He, who works hard, is not always paid well.}}",
+              en: "{{People who work hard are not always paid well.}}",
             },
             {
               ru: "То, что ты говоришь, - неправда.",
@@ -552,8 +552,8 @@ export function BeginnerLesson25Part2() {
             },
             { ru: "Завтра мы собираем урожай.", en: "{{We are harvesting tomorrow.}}" },
             {
-              ru: "Она предложила себя в качестве доярки. (досл.: Она взялась за дойку коров.)",
-              en: "{{She offered herself for milking the cows.}}",
+              ru: "Она предложила сама подоить коров.",
+              en: "{{She offered to milk the cows herself.}}",
             },
             {
               ru: "Не делает ли плуг борозды слишком широкими?",
@@ -573,7 +573,7 @@ export function BeginnerLesson25Part2() {
             },
             {
               ru: "Только плодородные поля принесут большой урожай.",
-              en: "{{Only the fertile fields will yield much.}}",
+              en: "{{Only the fertile fields will yield a good crop.}}",
             },
             {
               ru: "Скот пасся на пастбищах.",
@@ -584,10 +584,10 @@ export function BeginnerLesson25Part2() {
               ru: "Он может обеспечить только себя.",
               en: "{{He can support only himself.}}",
             },
-            { ru: "Грызуны едят зерновые.", en: "{{Rodents eat grains of corn.}}" },
+            { ru: "Грызуны едят зерновые.", en: "{{Rodents eat grain.}}" },
             {
               ru: "Я люблю гулять по сельским дорогам.",
-              en: "{{I like walking along the country-lanes.}}",
+              en: "{{I like walking along the country lanes.}}",
             },
             {
               ru: "В вашей деревне есть молочная ферма?",

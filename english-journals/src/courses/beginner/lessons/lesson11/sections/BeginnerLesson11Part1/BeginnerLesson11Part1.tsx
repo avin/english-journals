@@ -88,7 +88,7 @@ export function BeginnerLesson11Part1() {
             },
             {
               ru: "Какая температура в мае?",
-              en: "What {{temperature}} is it in May?",
+              en: "What is the {{temperature}} in May?",
             },
             { ru: "Сегодня небо голубое.", en: "The {{sky}} is blue today." },
             { ru: "Это его плащ?", en: "Is this his {{coat}}?" },

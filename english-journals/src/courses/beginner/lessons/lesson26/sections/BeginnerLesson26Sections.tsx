@@ -16,7 +16,7 @@ export function BeginnerLesson26Part1() {
             { en: "frost", ru: "мороз" },
             { en: "rainbow", ru: "радуга" },
             { en: "thunder", ru: "гром" },
-            { en: "heat-wave", ru: "жара, горячий воздух" },
+            { en: "heatwave", ru: "период сильной жары" },
             { en: "hailstone", ru: "град" },
             { en: "distance", ru: "расстояние, даль" },
             { en: "shelter", ru: "укрытие, приют" },
@@ -40,7 +40,7 @@ export function BeginnerLesson26Part1() {
             { en: "shelter", ru: "укрытие, приют" },
             { en: "thunder", ru: "гром" },
             { en: "rainbow", ru: "радуга" },
-            { en: "heat-wave", ru: "жара, горячий воздух" },
+            { en: "heatwave", ru: "период сильной жары" },
             { en: "dawn", ru: "рассвет" },
             { en: "sunset", ru: "заход солнца" },
             { en: "twilight", ru: "сумерки, сумрак" },
@@ -61,7 +61,7 @@ export function BeginnerLesson26Part1() {
             },
             { en: "The **ditches** are frozen over.", ru: "Канавы замёрзли." },
             {
-              en: "How many colours has a **rainbow**?",
+              en: "How many colours does a **rainbow** have?",
               ru: "Сколько цветов у радуги?",
             },
             { en: "**Thunder** scares many people.", ru: "Гром пугает многих людей." },
@@ -78,7 +78,7 @@ export function BeginnerLesson26Part1() {
               en: "Can we work after **sunset**?",
               ru: "Мы можем работать после захода солнца?",
             },
-            { en: "The **heat-wave** started in June.", ru: "Жара началась в июне." },
+            { en: "The **heatwave** started in June.", ru: "Жара началась в июне." },
             {
               en: "The **hailstones** were very big.",
               ru: "Градины были очень большие.",
@@ -110,9 +110,9 @@ export function BeginnerLesson26Part1() {
             },
             {
               ru: "Во время бури мы нашли приют.",
-              en: "We found a {{shelter}} during the thunderstorm.",
+              en: "We found {{shelter}} during the thunderstorm.",
             },
-            { ru: "Я люблю рассвет.", en: "I like the {{dawn}}." },
+            { ru: "Я люблю гулять на рассвете.", en: "I like going for a walk at {{dawn}}." },
             {
               ru: "Какие животные живут в (этом) рве?",
               en: "What animals live in a {{ditch}}?",
@@ -120,7 +120,7 @@ export function BeginnerLesson26Part1() {
             { ru: "Мы не видели молнию.", en: "We didn't see the {{lightning}}." },
             {
               ru: "Здесь не часто бывает жара.",
-              en: "There aren't often {{heat-waves}} here.",
+              en: "We rarely get {{heatwaves}} here.",
             },
             {
               ru: "Градины были величиной с яйцо.",
@@ -135,8 +135,8 @@ export function BeginnerLesson26Part1() {
               en: "What is the {{distance}} between these two villages?",
             },
             {
-              ru: "В сумерках мы никого не встретили.",
-              en: "We met nobody in the {{twilight}}.",
+              ru: "В сумерках мы никого не видели.",
+              en: "We didn't see anyone at {{twilight}}.",
             },
           ]}
         />
@@ -147,7 +147,7 @@ export function BeginnerLesson26Part1() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "жара", en: "{{heat-wave}}" },
+            { ru: "период сильной жары", en: "{{heatwave}}" },
             { ru: "рассвет", en: "{{dawn}}" },
             { ru: "мороз", en: "{{frost}}" },
             { ru: "град", en: "{{hailstone}}" },
@@ -203,7 +203,7 @@ export function BeginnerLesson26Part1() {
             { en: "mild", ru: "мягкий, тихий, кроткий" },
             { en: "raw", ru: "сырой, промозглый" },
             { en: "piercing", ru: "пронизывающий, острый" },
-            { en: "cool", ru: "холодный" },
+            { en: "cool", ru: "прохладный" },
             { en: "gloomy", ru: "печальный, понурый, унылый" },
             { en: "unsettled", ru: "переменчивый, неустойчивый (о погоде)" },
             { en: "endless", ru: "бесконечный, без конца" },
@@ -220,7 +220,7 @@ export function BeginnerLesson26Part1() {
             { en: "mild", ru: "мягкий, тихий, кроткий" },
             { en: "unsettled", ru: "переменчивый, неустойчивый (о погоде)" },
             { en: "raw", ru: "сырой, промозглый" },
-            { en: "cool", ru: "холодный" },
+            { en: "cool", ru: "прохладный" },
           ]}
         />
 
@@ -270,8 +270,8 @@ export function BeginnerLesson26Part1() {
               en: "We had to work in the {{raw}} wind.",
             },
             {
-              ru: "Мы можем работать лучше, когда холодно.",
-              en: "We can work better when it is {{cold}}.",
+              ru: "В прохладную погоду мы работаем лучше.",
+              en: "We work better when it is {{cool}}.",
             },
             {
               ru: "Для некоторых людей неделя может быть бесконечной.",
@@ -294,7 +294,7 @@ export function BeginnerLesson26Part1() {
             { ru: "печальный, унылый", en: "{{gloomy}}" },
             { ru: "пронизывающий", en: "{{piercing}}" },
             { ru: "бесконечный, без конца", en: "{{endless}}" },
-            { ru: "холодный", en: "{{cool}}" },
+            { ru: "прохладный", en: "{{cool}}" },
             { ru: "мягкий, тихий, кроткий", en: "{{mild}}" },
           ]}
         />
@@ -315,7 +315,6 @@ export function BeginnerLesson26Part1() {
             { en: "if...", ru: "если ..." },
             { en: "if only...", ru: "чтобы только ..." },
             { en: "Suppose...", ru: "Предположим, что ..." },
-            { en: "Fancy...", ru: "Допустим, что ..." },
             { en: "Imagine...", ru: "Представь себе, что ..." },
           ]}
         />
@@ -345,7 +344,7 @@ export function BeginnerLesson26Part1() {
               ru: "*Предположим*, что он приехал бы сегодня вечером.",
             },
             {
-              en: "**Fancy** the man you saw **wasn't** your father.",
+              en: "**Suppose** the man you saw **wasn't** your father.",
               ru: "*Допустим*, что человек, которого ты видел, не был бы твоим отцом.",
             },
             {
@@ -355,8 +354,10 @@ export function BeginnerLesson26Part1() {
           ]}
         />
         <p>
-          В условных придаточных предложениях с простым прошедшим временем для всех лиц
-          употребляется форма <strong>were.</strong>
+          В нереальных ситуациях после <strong>if</strong> и <strong>wish</strong> можно употреблять
+          <strong>were</strong> со всеми лицами. В разговорной речи с <strong>I</strong>,{" "}
+          <strong>he</strong>, <strong>she</strong> и <strong>it</strong> также употребляется{" "}
+          <strong>was</strong>.
         </p>
       </Group>
       <Group>
@@ -370,13 +371,13 @@ export function BeginnerLesson26Part1() {
               en: "It is time he {{wrote}} a letter to you.",
             },
             {
-              ru: "Допустим, что этот дом был бы моим.",
-              en: "Fancy this house {{were}} mine.",
+              ru: "Представь, что этот дом был бы моим.",
+              en: "Imagine this house {{were}} mine.",
             },
             { ru: "Только бы он быстрее ехал!", en: "If only he {{drove}} faster!" },
             {
               ru: "Я рассказал бы тебе, если бы мог.",
-              en: "I should tell you if I {{could}}",
+              en: "I would tell you if I {{could}}.",
             },
             {
               ru: "Предположим, мы бы здесь остановились.",
@@ -433,8 +434,8 @@ export function BeginnerLesson26Part1() {
               ru: "Машины громыхали по дороге.",
             },
             {
-              en: "It has **seemed** for a long time that there will be snow.",
-              ru: "Долгое время кажется, что будет снег.",
+              en: "For days it has **seemed** like it might snow.",
+              ru: "Уже несколько дней кажется, что может пойти снег.",
             },
             {
               en: "His mother **died** last year.",
@@ -481,7 +482,7 @@ export function BeginnerLesson26Part1() {
             { ru: "Я дрожала всё утро.", en: "I have {{shivered}} all morning." },
             {
               ru: "Животные страдали от жары.",
-              en: "The animals {{suffered}} from the heat-wave.",
+              en: "The animals {{suffered}} from the heatwave.",
             },
             {
               ru: "Много людей умерло на этой неделе.",
@@ -578,12 +579,12 @@ export function BeginnerLesson26Part1() {
         />
       </Group>
       <Group>
-        <p>Два следующих правила касаются относительных местоимений.</p>
+        <p>Рассмотрим употребление относительного местоимения that.</p>
         <p>
           <em>
             Мы знаем, что определительные придаточные предложения могут присоединяться к главному с
-            помощью союзного слова, выраженного местоимением <strong>that</strong>. Это местоимение
-            всегда может употребляться вместо местоимения <strong>which</strong>:
+            помощью союзного слова, выраженного местоимением <strong>that</strong>. Оно часто
+            употребляется вместо <strong>which</strong> в следующих случаях:
           </em>
         </p>
         <p>
@@ -601,8 +602,8 @@ export function BeginnerLesson26Part1() {
               ru: "Он купил самый дешёвый велосипед из тех, что были ему показаны.",
             },
             {
-              en: "These are the highest wages that are paid.",
-              ru: "Это самые высокие заработки, которые только платят.",
+              en: "These are the highest wages that any farm here pays.",
+              ru: "Это самые высокие зарплаты на здешних фермах.",
             },
             {
               en: "This is the fastest plane that has ever flown.",
@@ -628,12 +629,12 @@ export function BeginnerLesson26Part1() {
               ru: "Может быть, я что-то забыл?",
             },
             {
-              en: "Tell me nothing that isn't true.",
-              ru: "Скажи мне правду. (досл.: Не говори мне ничего, что не является правдой.)",
+              en: "Don't tell me anything that isn't true.",
+              ru: "Не говори мне ничего, что не соответствует действительности.",
             },
             {
-              en: "All the people - the few that we saw - were leaving.",
-              ru: "Все люди - те немногие, которых мы видели, - уезжали.",
+              en: "The few guests that were still there were leaving.",
+              ru: "Те немногие гости, которые ещё оставались, уходили.",
             },
             {
               en: "There is little that I can do for you.",
@@ -650,7 +651,7 @@ export function BeginnerLesson26Part1() {
           ]}
         />
         <p>
-          <em>3) при употреблении перед определяемым словом:</em>
+          <em>3) если перед определяемым словом стоит any или only:</em>
         </p>
         <TransExercise
           direction="en-ru"
@@ -690,11 +691,11 @@ export function BeginnerLesson26Part1() {
               ru: "Кто бы это ни купил, будет доволен.",
             },
             {
-              en: "Whatever happens I shall help you.",
+              en: "Whatever happens, I shall help you.",
               ru: "Что бы ни случилось, я помогу тебе.",
             },
             {
-              en: "Whichever of these cars you choose, it will be an expensive one.",
+              en: "Whichever of these cars you choose, it will be expensive.",
               ru: "Какую бы из этих машин ты ни выбрал, это будет дорогая (машина).",
             },
           ]}
@@ -747,10 +748,10 @@ export function BeginnerLesson26Part1() {
             },
             {
               ru: "Это был самый длительный период жары, который когда-либо у нас был.",
-              en: "{{This was the longest heat-wave that we have ever had.}}",
+              en: "{{This was the longest heatwave that we have ever had.}}",
             },
             {
-              ru: "Сегодня вечером будет холодно.",
+              ru: "Сегодня вечером будет прохладно.",
               en: "{{It is going to be cool tonight.}}",
             },
             { ru: "Хотел бы я не дрожать так!", en: "{{I wish I didn't shiver so!}}" },
@@ -764,7 +765,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               ru: "Немногое было видно нам в сумерках.",
-              en: "{{There was not much that we could see in the twilight.}}",
+              en: "{{There was not much that we could see at twilight.}}",
             },
           ]}
         />

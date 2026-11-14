@@ -68,10 +68,10 @@ export function BeginnerLesson31Appendix() {
           используется с существительными, обозначающими время или расстояние, например:
         </p>
         <p>
-          There was a two <strong>hours’</strong> delay. — Случилась двухчасовая задержка.
+          The train leaves in two <strong>hours’</strong> time. — Поезд отправляется через два часа.
           <br />
-          The building was at a <strong>mile’s</strong> distance from us. — Здание находилось на
-          расстоянии мили от нас.
+          The school is two <strong>minutes’</strong> walk from here. — До школы отсюда две минуты
+          пешком.
         </p>
       </Group>
       <Group>

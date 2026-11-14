@@ -15,7 +15,7 @@ export function BeginnerLesson22Part1() {
           items={[
             { en: "account", ru: "счёт, банковский счёт" },
             { en: "cheque", ru: "чек" },
-            { en: "instalment", ru: "рассрочка" },
+            { en: "instalment", ru: "очередной платёж" },
             { en: "loan", ru: "заём" },
             { en: "rate of interest", ru: "ставка процента" },
             { en: "coin", ru: "монета" },
@@ -36,7 +36,7 @@ export function BeginnerLesson22Part1() {
             { en: "loan", ru: "заём" },
             { en: "account", ru: "счёт, банковский счёт" },
             { en: "deposit", ru: "вклад, депозит" },
-            { en: "instalment", ru: "рассрочка" },
+            { en: "instalment", ru: "очередной платёж" },
             { en: "rate of interest", ru: "ставка процента" },
             { en: "information", ru: "информация" },
             { en: "cheque", ru: "чек" },
@@ -69,7 +69,7 @@ export function BeginnerLesson22Part1() {
             },
             { en: "Do you take **coins**?", ru: "Вы принимаете монеты?" },
             { en: "You need these **forms**.", ru: "Вам нужны эти формуляры." },
-            { en: "This is a useful **information**.", ru: "Это полезная информация." },
+            { en: "This is useful **information**.", ru: "Это полезная информация." },
             {
               en: "Is my **balance** high enough?",
               ru: "Моё сальдо достаточно высоко?",
@@ -108,7 +108,7 @@ export function BeginnerLesson22Part1() {
             { ru: "Каково моё сальдо?", en: "What is my {{balance}}?" },
             { ru: "Нам нужно больше информации.", en: "We need more {{information}}." },
             { ru: "Этот заём нужен нам сегодня.", en: "We need this {{loan}} today." },
-            { ru: "Это последняя рассрочка.", en: "This is the last {{instalment}}." },
+            { ru: "Это последний платёж.", en: "This is the last {{instalment}}." },
             {
               ru: "Он хочет обменять эти монеты.",
               en: "He wants to change these {{coins}}.",
@@ -122,7 +122,7 @@ export function BeginnerLesson22Part1() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "рассрочка", en: "{{instalment}}" },
+            { ru: "очередной платёж", en: "{{instalment}}" },
             { ru: "монета", en: "{{coin}}" },
             { ru: "сальдо", en: "{{balance}}" },
             { ru: "снятие денег со счета", en: "{{withdrawal}}" },
@@ -228,7 +228,7 @@ export function BeginnerLesson22Part1() {
           items={[
             { en: "to cash — cashed — cashed", ru: "реализовать (чек)" },
             { en: "to borrow — borrowed — borrowed", ru: "одалживать (у кого-то)" },
-            { en: "to fill in — filled — filled", ru: "заполнять" },
+            { en: "to fill in — filled in — filled in", ru: "заполнять" },
             { en: "to deposit — deposited — deposited", ru: "вкладывать, депонировать" },
             { en: "to call — called — called", ru: "называть, звать" },
             { en: "to learn — learned — learned", ru: "учиться" },

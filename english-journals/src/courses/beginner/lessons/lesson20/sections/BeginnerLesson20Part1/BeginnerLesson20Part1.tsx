@@ -220,8 +220,8 @@ export function BeginnerLesson20Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Наши вопросы были напрасны.",
-              en: "Our questions were {{in vain}}.",
+              ru: "Мы напрасно задавали вопросы.",
+              en: "We asked questions {{in vain}}.",
             },
             {
               ru: "Они продают главным образом овощи.",
@@ -608,7 +608,7 @@ export function BeginnerLesson20Part1() {
             },
             {
               ru: "К каким друзьям ты часто ходишь?",
-              en: "{{What}} friends do you often go to?",
+              en: "{{What}} friends do you often visit?",
             },
             { ru: "Что ты делаешь?", en: "{{What}} are you doing?" },
             {
@@ -759,7 +759,7 @@ export function BeginnerLesson20Part1() {
             },
             {
               ru: "Какими людьми это было вызвано?",
-              en: "{{By which people was it caused?}}",
+              en: "{{Which people caused it?}}",
             },
             { ru: "Ее ударил (сбил) автобус.", en: "{{She has been hit by a bus.}}" },
             { ru: "Он серьёзно ранен?", en: "{{Is he seriously injured?}}" },

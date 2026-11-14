@@ -60,7 +60,7 @@ export function BeginnerLesson07Part2() {
             { ru: "Я приду *сегодня вечером*.", en: "I shall come {{tonight}}." },
             {
               ru: "Она *давно* была на почте.",
-              en: "She was at the post-office {{long ago}}.",
+              en: "She was at the post office {{long ago}}.",
             },
             {
               ru: "Твой сын *беден*, а твоя дочь *богата*?",

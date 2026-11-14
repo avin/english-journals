@@ -59,7 +59,7 @@ export function BeginnerLesson12Part1() {
             { en: "I like this **settee**.", ru: "Мне нравится этот диван." },
             { en: "The **curtains** are brown.", ru: "(Эти) Шторы коричневые." },
             { en: "We have a **fireplace**.", ru: "У нас есть камин." },
-            { en: "This is a cheap **wall-paper**.", ru: "Это дешевые обои." },
+            { en: "This is cheap **wall-paper**.", ru: "Это дешевые обои." },
             { en: "I have bought an **ashtray**.", ru: "Я купил пепельницу." },
             {
               en: "Is the **table-lamp** on the floor?",

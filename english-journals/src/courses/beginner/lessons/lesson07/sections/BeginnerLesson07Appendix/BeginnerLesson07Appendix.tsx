@@ -117,12 +117,12 @@ export function BeginnerLesson07Appendix() {
       <Group>
         <p>7.6. С исчисляемыми и неисчисляемыми существительными употребляются:</p>
         <p>
-          <strong>less than:</strong>
+          <strong>less than / fewer than:</strong>
         </p>
         <p>
           I have <strong>less money than</strong> you. <em>(неисчисляемое, ед. число)</em>
           <br />
-          He has <strong>less apples than</strong> his brother. <em>(исчисляемое, мн. число)</em>
+          He has <strong>fewer apples than</strong> his brother. <em>(исчисляемое, мн. число)</em>
         </p>
         <p>
           <strong>a lot of:</strong>

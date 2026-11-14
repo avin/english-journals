@@ -63,8 +63,8 @@ export function BeginnerLesson08Part1() {
             },
             { en: "Is **August** the third month?", ru: "Август - это третий месяц?" },
             { en: "These **shoes** are expensive.", ru: "Эти туфли дорогие." },
-            { en: "Have cats four **legs**?", ru: "У котов четыре лапы?" },
-            { en: "He goes to **the West**.", ru: "Он едет на Запад." },
+            { en: "Do cats have four **legs**?", ru: "У котов четыре лапы?" },
+            { en: "He goes **west**.", ru: "Он едет на Запад." },
             {
               en: "Is the weather nice in **December**?",
               ru: "В декабре хорошая погода?",
@@ -217,7 +217,7 @@ export function BeginnerLesson08Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "В августе тридцать дней?", en: "Has August {{thirty}} days?" },
+            { ru: "В августе тридцать дней?", en: "Does August have {{thirty}} days?" },
             { ru: "Этот парикмахер - мой брат.", en: "This {{barber}} is my brother." },
             {
               ru: "Некоторые мужчины имеют мало волос.",
@@ -656,7 +656,7 @@ export function BeginnerLesson08Part1() {
           items={[
             {
               ru: "Мы живем на востоке Украины.",
-              en: "We live in the {{East}} of Ukraine.",
+              en: "We live in the {{east}} of Ukraine.",
             },
             { ru: "Она пришла в декабре.", en: "She {{came}} in December." },
             { ru: "Они порезали свои руки.", en: "They have {{cut}} their hands." },
@@ -673,7 +673,7 @@ export function BeginnerLesson08Part1() {
             { ru: "Кто любит плохую погоду?", en: "Who likes bad {{weather}}?" },
             { ru: "Они шли через снег.", en: "They walked through the {{snow}}." },
             {
-              ru: "Он сделал эти часы? (*Они работают сейчас?*)",
+              ru: "Он сделал эти часы? (*Они теперь здесь?*)",
               en: "Has he {{made}} this clock?",
             },
             { ru: "Он выше тебя?", en: "Is he {{taller}} than you?" },
@@ -720,9 +720,9 @@ export function BeginnerLesson08Part1() {
               ru: "Мы подождём хорошей погоды.",
               en: "{{We shall wait for nice weather.}}",
             },
-            { ru: "Солнце на западе.", en: "{{The sun is in the West.}}" },
+            { ru: "Солнце на западе.", en: "{{The sun is in the west.}}" },
             { ru: "Эти женщины пришли вчера.", en: "{{These women came yesterday.}}" },
-            { ru: "На твоих волосах снег.", en: "{{There is snow on your hair.}}" },
+            { ru: "В твоих волосах снег.", en: "{{There is snow in your hair.}}" },
             { ru: "Не порежь свою руку!", en: "{{Do not cut your hand!}}" },
             { ru: "Почти пора остановиться.", en: "{{It is almost time to stop.}}" },
           ]}

@@ -14,7 +14,7 @@ export function BeginnerLesson28Homework() {
           <li>This is all the evidence I could find.</li>
           <li>I came to report a robbery.</li>
           <li>He is still the religious man he was then.</li>
-          <li>This is the criminal we have looked for so long.</li>
+          <li>This is the criminal we have been looking for all this time.</li>
         </ol>
       </Group>
       <Group>
@@ -36,7 +36,7 @@ export function BeginnerLesson28Homework() {
         </p>
         <ol>
           <li>They were incredible happy.</li>
-          <li>We were married for 5 years yesterday.</li>
+          <li>We have been married for five years yesterday.</li>
           <li>He is obviously gilty.</li>
           <li>Who is the woman which we saw?</li>
           <li>When they left it has snowed.</li>

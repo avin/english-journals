@@ -63,7 +63,7 @@ export function BeginnerLesson0506Vocabulary() {
               { en: "pen", ru: "ручка" },
               { en: "plane", ru: "самолет" },
               { en: "please", ru: "пожалуйста" },
-              { en: "post-office", ru: "почта" },
+              { en: "post office", ru: "почта" },
               { en: "question", ru: "вопрос" },
               { en: "(to) read", ru: "читать" },
               { en: "shall", ru: "вспомогательный глагол буд. времени" },

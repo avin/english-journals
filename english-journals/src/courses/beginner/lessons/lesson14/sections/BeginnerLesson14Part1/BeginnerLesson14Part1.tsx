@@ -736,8 +736,8 @@ export function BeginnerLesson14Part1() {
             },
             { ru: "Вы пробовали (это) пиво?", en: "{{Have you tasted the beer?}}" },
             {
-              ru: "Мы уже включили это в четыре.",
-              en: "{{We switched it on at four already.}}",
+              ru: "Мы включили это уже в четыре часа.",
+              en: "{{We switched it on as early as four.}}",
             },
             { ru: "Эти овощи чистые?", en: "{{Are these vegetables clean?}}" },
             { ru: "Это сделано из дерева.", en: "{{This is made of wood.}}" },

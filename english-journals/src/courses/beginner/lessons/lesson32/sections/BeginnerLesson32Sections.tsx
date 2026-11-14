@@ -338,8 +338,8 @@ export function BeginnerLesson32Part1() {
         </p>
         <VocabList
           items={[
-            { en: "to bring down — brought — brought", ru: "сбить, сбивать" },
-            { en: "to take off — took — taken", ru: "взлетать, стартовать" },
+            { en: "to bring down — brought down — brought down", ru: "сбить, сбивать" },
+            { en: "to take off — took off — taken off", ru: "взлетать, стартовать" },
           ]}
         />
 
@@ -653,7 +653,7 @@ export function BeginnerLesson32Part1() {
             { en: "Germany — German", ru: "Германия — немецкий" },
             { en: "Ireland — Irish", ru: "Ирландия — ирландский" },
             { en: "Denmark — Danish", ru: "Дания — датский" },
-            { en: "Portugal — Portugese", ru: "Португалия — португальский" },
+            { en: "Portugal — Portuguese", ru: "Португалия — португальский" },
             { en: "Austria — Austrian", ru: "Австрия — австрийский" },
             { en: "Sweden — Swedish", ru: "Швеция — шведский" },
             { en: "Spain — Spanish", ru: "Испания — испанский" },

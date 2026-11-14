@@ -30,14 +30,16 @@ export function BeginnerLesson08Part2() {
           <strong>Do those families live</strong> in <strong>Kharkov</strong>?<br />
           <strong>Cars</strong> are <strong>often faster</strong> than <strong>buses</strong>.<br />
           <strong>Have</strong> you <strong>seen</strong> her this <strong>week</strong>?<br />
-          There <strong>was much rain between August</strong> and <strong>December</strong>.<br />
+          There <strong>was a lot of rain between August</strong> and <strong>December</strong>.
+          <br />
           <strong>Tonight they</strong> will <strong>smoke thirty cigarettes</strong>.<br />
           <strong>Why</strong> is <strong>there</strong> no <strong>music</strong> on the{" "}
           <strong>radio</strong>?<br />
-          <strong>Which</strong> is to <strong>sit</strong> on, a table or a <strong>chair</strong>?
+          <strong>Which</strong> do you <strong>sit</strong> on, a table or a <strong>chair</strong>
+          ?
           <br />
           Can <strong>you always understand</strong> what <strong>you read</strong>?<br />
-          The <strong>fourth year</strong> is <strong>one day longer</strong>.<br />
+          Every <strong>fourth year</strong> is usually <strong>one day longer</strong>.<br />
           He <strong>doesn’t</strong> like <strong>cats</strong> and <strong>dogs</strong>.<br />
           You <strong>cannot sit</strong> in this <strong>kitchen forever</strong>.<br />
           <strong>Why</strong> don’t you <strong>drink</strong> some <strong>water</strong>?<br />
@@ -108,7 +110,7 @@ export function BeginnerLesson08Part2() {
             },
             {
               ru: "Он забрал все наши книги. (*наст. заверш.вр.*)",
-              en: "{{He has taken all the books.}}",
+              en: "{{He has taken all our books.}}",
             },
             { ru: "Солнце скоро будет светить.", en: "{{The sun will soon shine.}}" },
             { ru: "Женщины курят меньше?", en: "{{Do women smoke less?}}" },
@@ -162,7 +164,7 @@ export function BeginnerLesson08Part2() {
             { ru: "Не беспокойся о погоде.", en: "{{Don’t worry about the weather.}}" },
             {
               ru: "(Этот) Самолёт летит на восток.",
-              en: "{{The plane flies to the East.}}",
+              en: "{{The plane flies east.}}",
             },
             { ru: "Он выше тебя?", en: "{{Is he taller than you?}}" },
             {
@@ -185,7 +187,7 @@ export function BeginnerLesson08Part2() {
             { ru: "Кто учит нас английскому?", en: "{{Who teaches us English?}}" },
             {
               ru: "Пожалуйста, не кури в (этой) спальне.",
-              en: "{{Please, don’t smoke in the bedroom.}}",
+              en: "{{Please don’t smoke in the bedroom.}}",
             },
             {
               ru: "Вы слушали (,как идёт) дождь?",
@@ -212,8 +214,8 @@ export function BeginnerLesson08Part2() {
               ru: "Это самая большая башня в нашем городе.",
               en: "{{This is the tallest tower in our town.}}",
             },
-            { ru: "Почему она не платила?", en: "{{Why did not she pay?}}" },
-            { ru: "Пожалуйста, не забудь нас!", en: "{{Please, don’t forget us!}}" },
+            { ru: "Почему она не платила?", en: "{{Why didn’t she pay?}}" },
+            { ru: "Пожалуйста, не забудь нас!", en: "{{Please don’t forget us!}}" },
             {
               ru: "Какой (цвет) приятнее, черный или коричневый?",
               en: "{{Which is nicer, black or brown?}}",

@@ -101,7 +101,7 @@ export function BeginnerLesson22Part2() {
             { ru: "Но я люблю хорошие.", en: "{{But I like the good ones.}}" },
             {
               ru: "Ты смотришь больше фильмов, чем я (смотрю).",
-              en: "{{You see more films then I do.}}",
+              en: "{{You see more films than I do.}}",
             },
             {
               ru: "Я просил механика проверить мотор, и он проверил (досл.: это сделал).",
@@ -142,7 +142,7 @@ export function BeginnerLesson22Part2() {
             },
             {
               ru: "Прежде чем отремонтировать тормоза, он проверил индикатор.",
-              en: "{{Before repairing the breaks he checked the indicator.}}",
+              en: "{{Before repairing the brakes he checked the indicator.}}",
             },
             {
               ru: "Замена покрышки не так трудна.",

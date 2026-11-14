@@ -258,7 +258,7 @@ export function BeginnerLesson24Part1() {
             { ru: "Овцы домашние животные?", en: "Are sheep {{domestic}} animals?" },
             {
               ru: "Сегодня благоприятный ветер.",
-              en: "There is {{favourable}} wind today.",
+              en: "There is a {{favourable}} wind today.",
             },
             {
               ru: "Эти сельские окрестности очень спокойны.",
@@ -274,7 +274,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               ru: "На селе нет большого дорожного движения.",
-              en: "There is not much traffic {{in the country}}",
+              en: "There is not much traffic {{in the country}}.",
             },
           ]}
         />
@@ -617,7 +617,7 @@ export function BeginnerLesson24Part1() {
               ru: "Письмо, *которое написано карандашом*, трудно читать.",
             },
             {
-              en: "Children **__who__**** live by a sea** usually begin to swim at an early age.",
+              en: "Children **__who__**** live by the sea** usually begin to swim at an early age.",
               ru: "Дети, *которые живут у моря*, обычно начинают плавать в раннем возрасте.",
             },
           ]}
@@ -715,7 +715,7 @@ export function BeginnerLesson24Part1() {
               ru: "Не беспокойся о вещах, о которых ты (по)забыл.",
             },
             {
-              en: "Where are the ties which I have bought yesterday?",
+              en: "Where are the ties which I bought yesterday?",
               ru: "Где галстуки, которые я купил вчера?",
             },
             {
@@ -794,8 +794,8 @@ export function BeginnerLesson24Part1() {
               en: "{{These are the fields which are not worth ploughing.}}",
             },
             {
-              ru: "В этом году пшеница растёт в изобилии.",
-              en: "{{The wheat grows abundant this year.}}",
+              ru: "В этом году урожай пшеницы обильный.",
+              en: "{{The wheat crop is abundant this year.}}",
             },
             {
               ru: "Они те люди, которым мы продали наш урожай.",

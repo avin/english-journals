@@ -495,7 +495,7 @@ export function BeginnerLesson13Part2() {
           direction="ru-en"
           items={[
             { ru: "Они любят сыр.", en: "{{They like cheese.}}" },
-            { ru: "Это масло слишком жирное.", en: "{{This butter is too fat.}}" },
+            { ru: "Это масло слишком жирное.", en: "{{This butter is too fatty.}}" },
             {
               ru: "Мы всегда пользуемся этими ложками.",
               en: "{{We always use these spoons.}}",

@@ -244,7 +244,7 @@ export function BeginnerLesson18Part1() {
           items={[
             { ru: "сдавать внаём", en: "{{to let}}" },
             { ru: "изолированный", en: "{{insulated}}" },
-            { ru: "жирный", en: "{{gresy}}" },
+            { ru: "жирный", en: "{{greasy}}" },
             { ru: "обычно", en: "{{usually}}" },
             { ru: "испорченный", en: "{{out of order}}" },
             { ru: "на продажу", en: "{{for sale}}" },
@@ -339,7 +339,7 @@ export function BeginnerLesson18Part1() {
             { en: "Have you ironed the shirts?", ru: "Ты погладил сорочки?" },
             { en: "We dusted the chairs.", ru: "Мы вытерли стулья от пыли." },
             { en: "He has peeled potatoes.", ru: "Он почистил картофель." },
-            { en: "She emptied the ashtrays.", ru: "Она вытряхнула пепельницу." },
+            { en: "She emptied the ashtrays.", ru: "Она вытряхнула пепельницы." },
             { en: "I have turned off the radio.", ru: "Я выключил радио." },
             { en: "He has turned on the television.", ru: "Он включил телевизор." },
             { en: "Have you mopped it?", ru: "Ты это протёрла?" },
@@ -430,11 +430,11 @@ export function BeginnerLesson18Part1() {
           items={[
             { en: "She left earlier.", ru: "Она вышла раньше." },
             { en: "We have waited longest.", ru: "Мы ждали дольше всего." },
-            { en: "It happened oftener then.", ru: "Это тогда случалось чаще." },
+            { en: "It happened more often then.", ru: "Это тогда случалось чаще." },
             { en: "You work hardest.", ru: "Ты работаешь упорнее всего." },
             { en: "He came later.", ru: "Он пришел позже." },
             { en: "They opened the door wider.", ru: "Они открыли дверь шире." },
-            { en: "I have bought it cheapest.", ru: "Я это купила дешевле всего." },
+            { en: "I bought it most cheaply.", ru: "Я это купила дешевле всего." },
             {
               en: "She sang higher than her sister.",
               ru: "Она пела выше, чем ее сестра.",
@@ -524,7 +524,7 @@ export function BeginnerLesson18Part1() {
               en: "Can you open the door {{wider}}?",
             },
             { ru: "Они шли быстрее всех.", en: "They walked {{fastest}}." },
-            { ru: "Мы приходили чаще всего.", en: "We came {{oftenest}}." },
+            { ru: "Мы приходили чаще всего.", en: "We came {{most often}}." },
             { ru: "Кто ушел раньше всех?", en: "Who left {{earliest}}?" },
             { ru: "Они пели лучше всех.", en: "They sang {{best}}." },
             {
@@ -737,7 +737,7 @@ export function BeginnerLesson18Part1() {
             { ru: "Мы работали дольше.", en: "{{We worked longer.}}" },
             {
               ru: "Пол должен вытираться чаще.",
-              en: "{{The floor has to be mopped oftener.}}",
+              en: "{{The floor has to be mopped more often.}}",
             },
             {
               ru: "Тебе была рассказана (эта) новость.",

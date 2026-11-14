@@ -36,7 +36,7 @@ export function BeginnerLesson17Part2() {
             { en: "shop-window", ru: "витрина" },
             { en: "sales", ru: "распродажа" },
             { en: "exit", ru: "выход" },
-            { en: "bargin", ru: "выгодная, дешёвая покупка, сделка" },
+            { en: "bargain", ru: "выгодная, дешёвая покупка, сделка" },
             { en: "shopping-bag", ru: "сумка для покупок" },
             { en: "discount", ru: "скидка" },
             { en: "receipt", ru: "квитанция" },
@@ -162,7 +162,7 @@ export function BeginnerLesson17Part2() {
             { en: "How much is...?", ru: "Сколько стоит...?" },
             { en: "cash", ru: "наличные" },
             { en: "unskilled", ru: "неквалифицированный" },
-            { en: "hardly any", ru: "едва ли" },
+            { en: "hardly any", ru: "почти нет" },
             { en: "hardly ever", ru: "едва ли когда-нибудь, редко" },
             { en: "useful", ru: "полезный, пригодный" },
           ]}
@@ -179,7 +179,7 @@ export function BeginnerLesson17Part2() {
             { en: "cash", ru: "наличные" },
             { en: "useful", ru: "полезный, пригодный" },
             { en: "important", ru: "важный" },
-            { en: "hardly any", ru: "едва ли" },
+            { en: "hardly any", ru: "почти нет" },
             { en: "satisfied", ru: "довольный" },
             { en: "even", ru: "даже" },
             { en: "hardly", ru: "едва, лишь" },
@@ -210,7 +210,7 @@ export function BeginnerLesson17Part2() {
               ru: "Он всегда покупает полезные вещи.",
             },
             { en: "That is not important.", ru: "Это неважно." },
-            { en: "There is hardly any salt.", ru: "Здесь вряд ли есть соль." },
+            { en: "There is hardly any salt.", ru: "Здесь почти нет соли." },
             { en: "This is even cheaper.", ru: "Это даже дешевле." },
             { en: "You have to pay cash.", ru: "Ты должен заплатить наличными." },
             {
@@ -268,7 +268,7 @@ export function BeginnerLesson17Part2() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "едва ли", en: "{{hardly any}}" },
+            { ru: "почти нет", en: "{{hardly any}}" },
             { ru: "полезный, пригодный", en: "{{useful}}" },
             { ru: "важный", en: "{{important}}" },
             { ru: "едва, лишь", en: "{{hardly}}" },

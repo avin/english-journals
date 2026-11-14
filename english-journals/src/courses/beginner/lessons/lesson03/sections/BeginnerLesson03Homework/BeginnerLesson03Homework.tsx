@@ -15,9 +15,9 @@ export function BeginnerLesson03Homework() {
             <em>Переведите на русский язык:</em>
           </p>
           <ol>
-            <li>I think he wants to go by through train.</li>
+            <li>I think he wants to take a through train.</li>
             <li>The girl looks at the house behind the church.</li>
-            <li>Where&apos;s his white clock and her nice mother?</li>
+            <li>Where is his white clock? Where is her mother?</li>
             <li>Do seven girls want to have a good time in the evening?</li>
             <li>The big car goes five times through the town.</li>
             <li>Does the boy look for his new bicycle?</li>

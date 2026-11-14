@@ -12,7 +12,7 @@ export function BeginnerLesson05Part1() {
           items={[
             { en: "the letter", ru: "(это) письмо" },
             { en: "the book", ru: "(эта) книга" },
-            { en: "the post-office", ru: "(этот) почтамт" },
+            { en: "the post office", ru: "(этот) почтамт" },
             { en: "the pen", ru: "(эта) ручка" },
             { en: "the kitchen", ru: "(эта) кухня" },
             { en: "on Monday", ru: "в понедельник" },
@@ -30,7 +30,7 @@ export function BeginnerLesson05Part1() {
         <VocabList
           items={[
             { en: "the kitchen", ru: "(эта) кухня" },
-            { en: "the post-office", ru: "(этот) почтамт" },
+            { en: "the post office", ru: "(этот) почтамт" },
             { en: "on Monday", ru: "в понедельник" },
             { en: "the son", ru: "(этот) сын" },
             { en: "the pen", ru: "(эта) ручка" },
@@ -51,7 +51,7 @@ export function BeginnerLesson05Part1() {
         </p>
         <VocabList
           items={[
-            { en: "the post-office", ru: "(этот) почтамт" },
+            { en: "the post office", ru: "(этот) почтамт" },
             { en: "yes", ru: "да" },
             { en: "Ukraine", ru: "Украина" },
             { en: "on Monday", ru: "в понедельник" },
@@ -82,7 +82,7 @@ export function BeginnerLesson05Part1() {
             },
             {
               ru: "Его третье письмо на почтамте.",
-              en: "{{His third letter is at the post-office.}}",
+              en: "{{His third letter is at the post office.}}",
             },
             {
               ru: "В понедельник я еду в Украину.",
@@ -107,7 +107,7 @@ export function BeginnerLesson05Part1() {
             { ru: "(эта) ручка", en: "{{the pen}}" },
             { ru: "(это) письмо", en: "{{the letter}}" },
             { ru: "(эта) книга", en: "{{the book}}" },
-            { ru: "(этот) почтамт", en: "{{the post-office}}" },
+            { ru: "(этот) почтамт", en: "{{the post office}}" },
             { ru: "(этот) мужчина", en: "{{the man}}" },
             { ru: "(этот) сын", en: "{{the son}}" },
             { ru: "(эта) неделя", en: "{{the week}}" },
@@ -124,7 +124,7 @@ export function BeginnerLesson05Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "(Есть) Он в кухне?", en: "Is he in the {{kitchen}} ?" },
+            { ru: "(Есть) Он в кухне?", en: "Is he in the {{kitchen}}?" },
             { ru: "Да. (он есть).", en: "{{Yes}}, he is." },
             { ru: "Он там третий раз.", en: "He’s there for the {{third}} time." },
             {
@@ -143,7 +143,7 @@ export function BeginnerLesson05Part1() {
               ru: "Понедельник - первый день недели.",
               en: "{{Monday}} is the first day of the week.",
             },
-            { ru: "Ты на почтамте?", en: "Are you at the {{post-office}}?" },
+            { ru: "Ты на почтамте?", en: "Are you at the {{post office}}?" },
             { ru: "У меня есть 3 голубые ручки.", en: "I have three blue {{pens}}." },
             { ru: "Я работаю в Украине.", en: "I work in {{Ukraine}}." },
           ]}
@@ -237,7 +237,7 @@ export function BeginnerLesson05Part1() {
             { ru: "Да.", en: "{{Yes, it does.}}" },
             {
               ru: "Я часто бывал на почтамте.",
-              en: "{{I was often at the post-office.}}",
+              en: "{{I was often at the post office.}}",
             },
             {
               ru: "На этой неделе я был там третий раз.",
@@ -283,7 +283,7 @@ export function BeginnerLesson05Part1() {
               ru: "(Этот) Мужчина любит своего сына.",
             },
             {
-              en: "He **comes** to the post-office.",
+              en: "He **comes** to the post office.",
               ru: "Он приходит на (этот) почтамт.",
             },
             {
@@ -354,7 +354,7 @@ export function BeginnerLesson05Part1() {
             { ru: "(эта) кухня", en: "{{the kitchen}}" },
             { ru: "говорить (кому-то)", en: "{{to talk (to)}}" },
             { ru: "понедельник", en: "{{Monday}}" },
-            { ru: "почтамт", en: "{{a post-office}}" },
+            { ru: "почтамт", en: "{{a post office}}" },
             { ru: "любить", en: "{{to love}}" },
             { ru: "наш мужчина", en: "{{our man}}" },
             { ru: "ваша неделя", en: "{{your week}}" },
@@ -404,7 +404,7 @@ export function BeginnerLesson05Part1() {
             { ru: "Он приходит на кухню.", en: "{{He comes to the kitchen.}}" },
             {
               ru: "Посещение почты занимает много времени.",
-              en: "{{A visit to the post-office takes a long time.}}",
+              en: "{{A visit to the post office takes a long time.}}",
             },
             {
               ru: "Мне нравится (я люблю) иметь семь зеленых ручек.",
@@ -474,7 +474,7 @@ export function BeginnerLesson05Part1() {
             { en: "Ukraine", ru: "Украина" },
             { en: "Russia", ru: "Россия" },
             { en: "England", ru: "Англия" },
-            { en: "a russian car", ru: "русская машина" },
+            { en: "a Russian car", ru: "русская машина" },
             { en: "an English bicycle", ru: "английский велосипед" },
             { en: "I speak Russian.", ru: "Я говорю по-русски." },
             { en: "I speak English.", ru: "Я говорю по-английски." },

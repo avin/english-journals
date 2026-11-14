@@ -20,7 +20,7 @@ export function BeginnerLesson18Part2() {
           If you <strong>want</strong> to <strong>buy</strong> a <strong>house</strong> you{" "}
           <strong>have</strong> to <strong>earn much</strong>.<br />
           <strong>Not many houses</strong> are offered <strong>cheap</strong>.<br />
-          You have to <strong>buy also all</strong> the <strong>other things</strong>.<br />
+          You also have to <strong>buy all</strong> the <strong>other things</strong>.<br />
           <strong>Gas-cookers, fridges</strong> and television sets are <strong>expensive</strong>.
         </p>
         <p>
@@ -149,11 +149,11 @@ export function BeginnerLesson18Part2() {
               ru: "Он показал мне своё богатство.",
               en: "{{He showed his riches to me.}}",
             },
-            { ru: "У нас нет на складе овса.", en: "{{Oats are not stocked by us.}}" },
+            { ru: "У нас нет на складе овса.", en: "{{Oats are not stocked here.}}" },
             { ru: "Мы начали поздно.", en: "{{We started late.}}" },
             {
               ru: "Они были поддержаны хуже всего.",
-              en: "{{They were supported worst.}}",
+              en: "{{They were supported least.}}",
             },
             {
               ru: "Нам было задано много вопросов.",

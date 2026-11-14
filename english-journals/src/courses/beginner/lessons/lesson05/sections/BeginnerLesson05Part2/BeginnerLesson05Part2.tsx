@@ -340,7 +340,7 @@ export function BeginnerLesson05Part2() {
           direction="en-ru"
           items={[
             {
-              en: "Who brings these pens to the post-office?",
+              en: "Who brings these pens to the post office?",
               ru: "{{Кто приносит эти ручки на почту?}}",
             },
             {
@@ -479,7 +479,7 @@ export function BeginnerLesson05Part2() {
               ru: "Они любят **их (своих)** матерей.",
               en: "{{They}} love {{their}} mothers.",
             },
-            { ru: "Мы ездили на **его** машине.", en: "We went by {{his}} car." },
+            { ru: "Мы ездили на **его** машине.", en: "We went in {{his}} car." },
           ]}
         />
       </Group>
@@ -569,7 +569,7 @@ export function BeginnerLesson05Part2() {
             },
             { ru: "В котором часу ты приходишь?", en: "{{At what time do you come?}}" },
             { ru: "Я люблю их сына.", en: "{{I love their son.}}" },
-            { ru: "Украинский почтамт.", en: "{{(The) Ukrainian post-office.}}" },
+            { ru: "Украинский почтамт.", en: "{{(The) Ukrainian post office.}}" },
             { ru: "Твой третий день.", en: "{{Your third day.}}" },
             { ru: "Я читаю эту книгу.", en: "{{I read this book.}}" },
             {

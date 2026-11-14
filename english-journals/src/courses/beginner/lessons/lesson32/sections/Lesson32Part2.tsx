@@ -145,7 +145,7 @@ export function BeginnerLesson32Part2() {
             },
             {
               ru: "Стреляли также в гражданские самолеты.",
-              en: "{{Also civilian planes were fired at.}}",
+              en: "{{Civilian planes were also fired at.}}",
             },
             {
               ru: "Ты заметил большое количество противовоздушных орудий?",

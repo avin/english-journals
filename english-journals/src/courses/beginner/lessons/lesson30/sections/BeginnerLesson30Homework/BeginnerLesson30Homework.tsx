@@ -38,11 +38,11 @@ export function BeginnerLesson30Homework() {
           <strong>C.</strong> <em>Исправьте ошибку в каждом из следующих предложений:</em>
         </p>
         <ol>
-          <li>It sounds well.</li>
+          <li>It sounds badly.</li>
           <li>The clock striked eleven.</li>
-          <li>I told him two times.</li>
-          <li>She sings lovelily.</li>
-          <li>The watch work digital.</li>
+          <li>I told him twice times.</li>
+          <li>She sings in a lovelily way.</li>
+          <li>The watch works digital.</li>
         </ol>
       </Group>
       <p>

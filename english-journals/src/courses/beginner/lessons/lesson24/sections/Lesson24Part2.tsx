@@ -14,9 +14,9 @@ export function BeginnerLesson24Part2() {
           <strong>Many people think</strong> that <strong>living</strong> in the{" "}
           <strong>country</strong> is <strong>very nice.</strong>
           <br />
-          <strong>There is not so much traffic,</strong> it is <strong>also less noisy.</strong>
+          <strong>There is not so much traffic,</strong> and it is <strong>also less noisy.</strong>
           <br />
-          The <strong>air,</strong> that <strong>we all need,</strong> is{" "}
+          The <strong>air,</strong> which <strong>we all need,</strong> is{" "}
           <strong>cleaner there,</strong> and it is <strong>nicer</strong> to{" "}
           <strong>see fields</strong> and <strong>meadows</strong> than <strong>all those</strong>{" "}
           buildings and <strong>crowded streets.</strong>
@@ -78,7 +78,7 @@ export function BeginnerLesson24Part2() {
             },
             {
               ru: "Какие прекрасные окрестности!",
-              en: "{{What beautiful outskirts (surroundings)!}}",
+              en: "{{What beautiful surroundings!}}",
             },
             {
               ru: "Его отец, который живёт в селе, работает в городе.",
@@ -152,7 +152,7 @@ export function BeginnerLesson24Part2() {
             { ru: "Это много стоило?", en: "{{Has it cost much?}}" },
             {
               ru: "На каких полях ты разбросал удобрения?",
-              en: "{{On what fields have you thrown the fertilizer?}}",
+              en: "{{Which fields have you spread the fertiliser on?}}",
             },
             {
               ru: "Что означает для тебя переезд?",
@@ -188,7 +188,7 @@ export function BeginnerLesson24Part2() {
             },
             {
               ru: "Рожь и пшеница - это продукты.",
-              en: "{{Rye and wheat are produce.}}",
+              en: "{{Rye and wheat are agricultural produce.}}",
             },
             {
               ru: "Ты когда-нибудь плавал в этом канале?",

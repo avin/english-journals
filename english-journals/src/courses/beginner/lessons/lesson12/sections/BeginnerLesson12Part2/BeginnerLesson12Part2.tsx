@@ -206,7 +206,7 @@ export function BeginnerLesson12Part2() {
             { ru: "Они забыли купить билеты.", en: "{{They forgot to buy tickets.}}" },
             {
               ru: "В такой холод я еду автобусом.",
-              en: "{{In such cold I go by bus.}}",
+              en: "{{In such cold weather I go by bus.}}",
             },
             {
               ru: "Можешь положить (эти) сигареты в (эту) пепельницу?",

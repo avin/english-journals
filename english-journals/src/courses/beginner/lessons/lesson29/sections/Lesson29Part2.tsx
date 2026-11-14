@@ -40,7 +40,7 @@ export function BeginnerLesson29Part2() {
             { en: "occasion", ru: "случай" },
             { en: "trip", ru: "путешествие" },
             { en: "birthday", ru: "день рождения" },
-            { en: "opportunity", ru: "способность, шанс" },
+            { en: "opportunity", ru: "возможность, шанс" },
             { en: "display", ru: "экран" },
             { en: "word", ru: "слово" },
             { en: "number", ru: "количество, число" },
@@ -157,7 +157,7 @@ export function BeginnerLesson29Part2() {
             { ru: "опоздание", en: "{{delay}}" },
             { ru: "присутствие", en: "{{presence}}" },
             { ru: "слово", en: "{{word}}" },
-            { ru: "шанс, способность", en: "{{opportunity}}" },
+            { ru: "шанс, возможность", en: "{{opportunity}}" },
             { ru: "путешествие", en: "{{trip}}" },
             { ru: "экран", en: "{{display}}" },
             { ru: "секундная стрелка", en: "{{second-hand}}" },
@@ -175,7 +175,7 @@ export function BeginnerLesson29Part2() {
           </em>
         </p>
         <p>
-          (<strong>While we left the house</strong>), we forgot to close the door behind us.
+          (<strong>When we left the house</strong>), we forgot to close the door behind us.
           <br />(<strong>Когда мы выходили из дому</strong>), мы забыли закрыть за собой дверь.
         </p>
         <p>
@@ -225,7 +225,7 @@ export function BeginnerLesson29Part2() {
             { en: "second-hand", ru: "из вторых рук (бывший в употреблении), подержанный" },
             { en: "occasionally", ru: "случайно; время от времени" },
             { en: "sharp", ru: "острый; пунктуальный" },
-            { en: "digital", ru: "кварцевый, цифровой" },
+            { en: "digital", ru: "цифровой" },
             { en: "to be fast", ru: "спешить (о часах)" },
             { en: "to be slow", ru: "отставать (о часах)" },
           ]}
@@ -253,7 +253,7 @@ export function BeginnerLesson29Part2() {
             },
             {
               en: "A **digital** watch has a small display.",
-              ru: "Кварцевые часы имеют небольшое табло.",
+              ru: "Цифровые часы имеют небольшое табло.",
             },
             {
               en: "I see that our clock is **fast**.",
@@ -282,7 +282,7 @@ export function BeginnerLesson29Part2() {
             },
             { ru: "Часы опять отстают.", en: "The clock {{is slow}} again." },
             {
-              ru: "Кварцевые часы уже недорогие.",
+              ru: "Цифровые часы уже недорогие.",
               en: "{{Digital}} watches are no longer expensive.",
             },
             {
@@ -301,7 +301,7 @@ export function BeginnerLesson29Part2() {
             { ru: "отставать", en: "{{to be slow}}" },
             { ru: "из вторых рук (бывший в употреблении)", en: "{{second-hand}}" },
             { ru: "время от времени, случайно", en: "{{occasionally}}" },
-            { ru: "кварцевый", en: "{{digital}}" },
+            { ru: "цифровой", en: "{{digital}}" },
             { ru: "спешить", en: "{{to be fast}}" },
             { ru: "острый, пунктуальный", en: "{{sharp}}" },
           ]}

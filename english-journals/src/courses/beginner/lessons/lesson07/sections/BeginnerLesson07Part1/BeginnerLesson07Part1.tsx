@@ -82,7 +82,7 @@ export function BeginnerLesson07Part1() {
               ru: "Это твоя четвертая сигарета?",
             },
             { en: "I hear a song on the **radio**.", ru: "Я слышу песню по радио." },
-            { en: "Has a man four **feet**?", ru: "У человека четыре ноги?" },
+            { en: "Does a man have four **feet**?", ru: "У человека четыре ноги?" },
             { en: "It is a bad **year**.", ru: "Это плохой год." },
             {
               en: "Our **family** is in the square.",
@@ -541,7 +541,7 @@ export function BeginnerLesson07Part1() {
             },
             {
               ru: "(Эта) Почта близко от дома Джона.",
-              en: "The post-office is near {{John’s}} house.",
+              en: "The post office is near {{John’s}} house.",
             },
             {
               ru: "Уличное движение меньше, чем во вторник?",

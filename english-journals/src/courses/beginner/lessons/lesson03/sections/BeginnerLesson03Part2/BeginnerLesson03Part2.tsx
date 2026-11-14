@@ -354,8 +354,8 @@ export function BeginnerLesson03Part2() {
               en: "Do you go through the hotel?",
             },
             {
-              ru: "Он часто любит ходить пешком на *свою* работу.",
-              en: "He often likes to walk to his work.",
+              ru: "Он часто ходит на работу пешком.",
+              en: "He often walks to work.",
             },
             {
               ru: "Хочешь посмотреть *позади* ее часов?",
@@ -504,7 +504,7 @@ export function BeginnerLesson03Part2() {
             { en: "five times", ru: "пять раз" },
             { en: "to have a good time", ru: "приятно провести время" },
             { en: "It’s time to go.", ru: "Пора идти. Время идти." },
-            { en: "She’s in time here.", ru: "Она здесь вовремя." },
+            { en: "She’s here in time.", ru: "Она здесь вовремя." },
           ]}
         />
       </Group>
@@ -544,7 +544,7 @@ export function BeginnerLesson03Part2() {
               en: "This **long** train is **green**.",
               ru: "Этот *длинный* поезд *зеленый*.",
             },
-            { en: "A **Blue** bicycle is there.", ru: "Там есть *голубой* велосипед." },
+            { en: "There is a **blue** bicycle there.", ru: "Там есть *голубой* велосипед." },
           ]}
         />
       </Group>
@@ -597,7 +597,7 @@ export function BeginnerLesson03Part2() {
             { ru: "Я люблю зеленый и белый.", en: "{{I like green and white.}}" },
             { ru: "Она его мама?", en: "{{Is she his mother?}}" },
             { ru: "Он хочет два стола.", en: "{{He wants two tables.}}" },
-            { ru: "Я думаю, что я иду.", en: "{{I think I go.}}" },
+            { ru: "Я думаю, что знаю.", en: "{{I think I know.}}" },
             { ru: "Она просит машину.", en: "{{She asks for a car.}}" },
             { ru: "Я жду семь дней.", en: "{{I wait for seven days.}}" },
             { ru: "Это его ресторан.", en: "{{It’s his restaurant.}}" },

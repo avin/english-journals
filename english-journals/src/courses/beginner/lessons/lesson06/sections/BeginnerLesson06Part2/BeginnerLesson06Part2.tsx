@@ -45,7 +45,7 @@ export function BeginnerLesson06Part2() {
         <p>
           Do you <strong>know</strong> the <strong>name</strong> of this month? No,{" "}
           <strong>I don’t</strong>.<br />
-          <strong>Please</strong>, ask my father. <strong>I think he knows</strong>.<br />
+          <strong>Please</strong> ask my father. <strong>I think he knows</strong>.<br />
           <strong>This morning</strong> he <strong>was</strong> in the <strong>chapel</strong> for{" "}
           <strong>more</strong> than an <strong>hour</strong>.<br />
           He <strong>went</strong> there by <strong>bus</strong>. He should <strong>be here</strong>{" "}
@@ -57,7 +57,7 @@ export function BeginnerLesson06Part2() {
         </p>
         <p>
           I would like to <strong>ask</strong> you a <strong>question</strong>.<br />
-          <strong>What</strong> is the <strong>way</strong> you <strong>talk</strong> to me?
+          <strong>Why</strong> do you <strong>talk</strong> to me this <strong>way</strong>?
           <br />
           <strong>I don’t like</strong> this way.
           <br />
@@ -85,7 +85,7 @@ export function BeginnerLesson06Part2() {
           <strong>Sometimes</strong> my <strong>daughter visits</strong> my <strong>office</strong>.
           <br />
           She <strong>always asks</strong> for money. She <strong>thinks I have more</strong> money
-          then <strong>she</strong> has.
+          than <strong>she</strong> has.
           <br />
           <strong>Have</strong> you? <strong>Yes, I have</strong>.
         </p>
@@ -97,8 +97,8 @@ export function BeginnerLesson06Part2() {
           <strong>Your house</strong> has a garden. <strong>His house</strong> has a{" "}
           <strong>little garden</strong> and <strong>our house</strong> hasn’t a{" "}
           <strong>garden</strong>.<br />
-          <strong>We keep</strong> some animals, a <strong>dog</strong> and <strong>fishes</strong>.
-          It’s <strong>nice</strong> to have some animals.
+          <strong>We keep</strong> a <strong>dog</strong> and some <strong>fish</strong>. It’s{" "}
+          <strong>nice</strong> to have some animals.
         </p>
         <p>
           <strong>I</strong> haven’t <strong>been</strong> to <strong>England</strong> for a{" "}
@@ -142,7 +142,7 @@ export function BeginnerLesson06Part2() {
             { ru: "Мы были там два месяца.", en: "{{We were there for two months.}}" },
             {
               ru: "Я была вместе с моим отцом.",
-              en: "{{I was together with my father.}}",
+              en: "{{I was with my father.}}",
             },
             {
               ru: "Твоя сестра платит какие-то (немного) деньги.",
@@ -155,7 +155,7 @@ export function BeginnerLesson06Part2() {
             { ru: "Их сын читает наши книги.", en: "{{Their son reads our books.}}" },
             {
               ru: "Возьми (эти) письма на почту.",
-              en: "{{Take the letters to the post-office.}}",
+              en: "{{Take the letters to the post office.}}",
             },
             {
               ru: "Моя дочь ходила со своим ребенком.",
@@ -271,7 +271,7 @@ export function BeginnerLesson06Part2() {
             },
             {
               ru: "Иногда я бывал и в том дешёвом ресторане.",
-              en: "{{Sometimes I have been to that cheap restaurant.}}",
+              en: "{{I have been to that cheap restaurant a few times.}}",
             },
             {
               ru: "Я должен прийти на фабрику в пятницу, в десять часов.",

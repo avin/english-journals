@@ -11,10 +11,10 @@ export function BeginnerLesson25Homework() {
         <ol>
           <li>We have harvested all our corn, except the rye.</li>
           <li>Are the cattle still grazing?</li>
-          <li>If you use good seed these fields will yield a good crop.</li>
+          <li>If you use good seed, these fields will yield a good crop.</li>
           <li>Rodents eat much of the stored corn.</li>
           <li>Without fertilizer the crop will fail.</li>
-          <li>Dairy produce is made at a dairy.</li>
+          <li>The dairy makes butter and cheese.</li>
         </ol>
       </Group>
       <Group>
@@ -37,7 +37,7 @@ export function BeginnerLesson25Homework() {
         <ol>
           <li>Are they enjoying themself?</li>
           <li>The corn has dryd.</li>
-          <li>We have sheared the sheep.</li>
+          <li>We have shore the sheep.</li>
           <li>These fields are fertil.</li>
           <li>We have taken the milk to the dairy yesterday.</li>
         </ol>

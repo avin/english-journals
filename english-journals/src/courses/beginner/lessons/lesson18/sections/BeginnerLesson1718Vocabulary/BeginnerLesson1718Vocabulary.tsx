@@ -37,7 +37,7 @@ export function BeginnerLesson1718Vocabulary() {
               { en: "greasy", ru: "жирный (сальный)" },
               { en: "hard", ru: "тяжёлый, твёрдый, сильный (напр., о ветре)" },
               { en: "hardly", ru: "едва, лишь" },
-              { en: "hardly any", ru: "едва ли" },
+              { en: "hardly any", ru: "почти нет" },
               { en: "hardly ever", ru: "едва ли когда-нибудь, редко" },
               { en: "how much", ru: "сколько, как много" },
               { en: "How much is...?", ru: "Сколько стоит...?" },

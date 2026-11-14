@@ -13,10 +13,10 @@ export function BeginnerLesson19Homework() {
           <ol>
             <li>Hardly any people were killed when the house was burnt down.</li>
             <li>I was offered these glasses.</li>
-            <li>When the sunny spells set in, the ice melted in a short time.</li>
+            <li>When the sun came out, the ice soon melted.</li>
             <li>Will three pairs of shoes be enough?</li>
             <li>Today is the thirtieth day of the month.</li>
-            <li>He bought three pair of trousers.</li>
+            <li>He bought three pairs of trousers.</li>
           </ol>
         </Group>
       </ExerciseSection>
@@ -43,7 +43,7 @@ export function BeginnerLesson19Homework() {
           <ol>
             <li>We have waited for fourty days.</li>
             <li>Where have you bought this scissor?</li>
-            <li>Her son drowned last week.</li>
+            <li>Her son drown last week.</li>
             <li>They need eight pair of socks.</li>
             <li>The wind blowed very hard.</li>
           </ol>

@@ -35,7 +35,7 @@ export function BeginnerLesson20Part2() {
           We <strong>all have</strong> to <strong>try</strong> to <strong>prevent accidents</strong>
           .
           <br />
-          <strong>Policeman cannot do everything</strong>.<br />
+          <strong>Policemen cannot do everything</strong>.<br />
           It is <strong>better</strong> when there are <strong>also traffic-lights</strong>.
         </p>
         <p>
@@ -111,18 +111,18 @@ export function BeginnerLesson20Part2() {
             },
             {
               ru: "Они купили шесть пар брюк.",
-              en: "{{They bought six pair of trousers.}}",
+              en: "{{They bought six pairs of trousers.}}",
             },
             { ru: "Эти места заняты?", en: "{{Are these seats taken?}}" },
             {
               ru: "В ту суровую зиму было много густого тумана.",
-              en: "{{That severe winter there was much dense fog.}}",
+              en: "{{There was a lot of dense fog that severe winter.}}",
             },
             { ru: "Лёд уже растаял.", en: "{{The ice has melted already.}}" },
             { ru: "Дождь уже перестал?", en: "{{Has the rain stopped yet?}}" },
             {
               ru: "Этот бинокль старый, мне нужен новый.",
-              en: "{{These binoculars are old, I need a new pair.}}",
+              en: "{{These binoculars are old. I need a new pair.}}",
             },
             {
               ru: "Какой из этих халатов самый красивый?",
@@ -162,7 +162,7 @@ export function BeginnerLesson20Part2() {
             },
             {
               ru: "Какой из этих ковриков ты купила дешевле всего?",
-              en: "{{Which of these rugs have you bought cheapest?}}",
+              en: "{{Which of these rugs did you buy most cheaply?}}",
             },
             { ru: "Я обожгла себе руку.", en: "{{I have burnt my hand.}}" },
             {

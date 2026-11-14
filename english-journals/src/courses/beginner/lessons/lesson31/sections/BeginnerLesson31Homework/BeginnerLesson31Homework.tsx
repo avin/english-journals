@@ -35,9 +35,9 @@ export function BeginnerLesson31Homework() {
           <strong>C.</strong> <em>Исправьте ошибки в каждом из следующих предложений:</em>
         </p>
         <ol>
-          <li>The table’s legs are too long.</li>
-          <li>They have their own ones.</li>
-          <li>We made a three hour’s trip.</li>
+          <li>The tables’s legs are too long.</li>
+          <li>They have their owns.</li>
+          <li>We had three hour’s rest.</li>
           <li>She has three one.</li>
           <li>This is a peacefull village.</li>
         </ol>

@@ -412,7 +412,7 @@ export function BeginnerLesson27Part2() {
               en2: "He says **it is a nice evening.**",
             },
             {
-              en: "Ann tells, “I cannot come“.",
+              en: "Ann tells us, “I cannot come.”",
               en2: "She tells us **she cannot come.**",
             },
             {
@@ -486,8 +486,8 @@ export function BeginnerLesson27Part2() {
           direction="en-en2"
           items={[
             {
-              en: "1. I asked you, “Do you like anything to drink?”",
-              en2: "1. I asked **if you liked something to drink.**",
+              en: "1. I asked you, “Would you like something to drink?”",
+              en2: "1. I asked **if you wanted something to drink.**",
             },
             {
               en: "2. I wonder, “Is John at home?”",
