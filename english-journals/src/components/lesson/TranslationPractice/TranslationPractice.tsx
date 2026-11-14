@@ -42,7 +42,7 @@ export function TranslationPractice({ speech, headerHeight }: Props) {
     audioRef.current = null;
   };
 
-  const say = (text: string, language: SpeechLanguage, enabled = sound) => {
+  const say = (text: string, language: SpeechLanguage, enabled = true) => {
     cancel();
     if (enabled && speech.canSpeakLanguage(language)) {
       lastSpokenRef.current = { text, language };
@@ -63,7 +63,7 @@ export function TranslationPractice({ speech, headerHeight }: Props) {
     lastSpokenRef.current = null;
     dialogRef.current?.showModal();
     cardRef.current?.focus();
-    say(next[0].ru, "ru");
+    say(next[0].ru, "ru", sound);
   };
 
   const playRoundSound = () => {
@@ -103,15 +103,16 @@ export function TranslationPractice({ speech, headerHeight }: Props) {
     setIndex(nextIndex);
     setRevealed(language === "en");
     cardRef.current?.focus({ preventScroll: true });
-    say(nextDeck[nextIndex][language], language);
+    lastSpokenRef.current = null;
+    say(nextDeck[nextIndex][language], language, sound);
   };
 
-  const reveal = () => {
+  const reveal = (enabled = true) => {
     if (!current) {
       return;
     }
     setRevealed(true);
-    say(current.en, "en");
+    say(current.en, "en", enabled);
   };
 
   const toggleSound = () => {
@@ -133,14 +134,14 @@ export function TranslationPractice({ speech, headerHeight }: Props) {
         if (revealed) {
           move(1);
         } else {
-          reveal();
+          reveal(sound);
         }
         break;
       case "ArrowLeft":
         event.preventDefault();
         if (revealed) {
           setRevealed(false);
-          say(current.ru, "ru");
+          say(current.ru, "ru", sound);
         } else {
           move(-1, "en");
         }
@@ -213,9 +214,9 @@ export function TranslationPractice({ speech, headerHeight }: Props) {
             <button
               type="button"
               className={styles.iconButton}
-              aria-label="Озвучка предложений"
+              aria-label="Автоматическая озвучка предложений"
               aria-pressed={sound}
-              title={sound ? "Выключить озвучку" : "Включить озвучку"}
+              title={sound ? "Выключить автоозвучку" : "Включить автоозвучку"}
               onClick={toggleSound}
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -259,7 +260,7 @@ export function TranslationPractice({ speech, headerHeight }: Props) {
                 type="button"
                 className={revealed ? styles.answer : styles.mask}
                 aria-label={revealed ? undefined : "Показать перевод"}
-                onClick={reveal}
+                onClick={() => reveal(revealed || sound)}
                 lang={revealed ? "en" : "ru"}
               >
                 <span
