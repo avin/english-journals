@@ -14,7 +14,7 @@ export function AdvancedLesson09Part2() {
           items={[
             {
               ru: "Я не могу поверить, что наш старый друг — владелец табачного магазина.",
-              en: "I can't {{beleive}} that our old friend is a {{tobacconist}}.",
+              en: "I can't {{believe}} that our old friend is a {{tobacconist}}.",
             },
             {
               ru: "Новый завод будет построен в этом районе.",
@@ -568,7 +568,7 @@ export function AdvancedLesson09Part2() {
             },
             {
               ru: "Он отделался штрафом в двадцать долларов.",
-              en: "He {{got off}} with a 20 $ fine.",
+              en: "He {{got off}} with a $20 fine.",
             },
             {
               ru: "Прошлой ночью я просто не мог заснуть.",

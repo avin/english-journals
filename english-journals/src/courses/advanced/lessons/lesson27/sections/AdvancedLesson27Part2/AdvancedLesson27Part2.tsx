@@ -284,7 +284,7 @@ export function AdvancedLesson27Part2() {
           <p>
             J: I can't believe that. When he was fifteen, he dropped out of school and became a
             labourer. He said he didn't like to study. He claimed he had a practical mind and didn't
-            need to sit long hours in libraries. His girlfriend wasn't an industrious college
+            need to spend long hours in libraries. His girlfriend wasn't an industrious college
             student either. She couldn't bring herself to study.
           </p>
           <p>
@@ -293,7 +293,7 @@ export function AdvancedLesson27Part2() {
           </p>
           <p>
             J: Well, it's no wonder they're happy together. She keeps telling him what a cute guy he
-            is and he says never met a more charming girl. And they believe each other.
+            is and he says he's never met a more charming girl. And they believe each other.
           </p>
         </div>
       </Group>
@@ -325,7 +325,7 @@ export function AdvancedLesson27Part2() {
               ru: "{{Когда ему было пятнадцать, он отказался от учебы в школе и стал рабочим.}}",
             },
             {
-              en: "He claimed he had a practical mind and didn't need to sit long hours in libraries.",
+              en: "He claimed he had a practical mind and didn't need to spend long hours in libraries.",
               ru: "{{Он утверждал, что у него практический склад ума и ему не нужно долго просиживать в библиотеке.}}",
             },
             {
@@ -374,7 +374,7 @@ export function AdvancedLesson27Part2() {
             },
             {
               en: "What did he claim?",
-              en2: "{{He claimed he had a practical mind and didn't need to sit long hours in libraries.}}",
+              en2: "{{He claimed he had a practical mind and didn't need to spend long hours in libraries.}}",
             },
             {
               en: "Was his girlfriend an industrious college student?",
@@ -415,7 +415,7 @@ export function AdvancedLesson27Part2() {
             { ru: "практичный склад ума", en: "{{practical mind}}" },
             {
               ru: "долго сидеть в библиотеках",
-              en: "{{to sit long hours in libraries}}",
+              en: "{{to spend long hours in libraries}}",
             },
             { ru: "заставить себя", en: "{{to bring oneself}}" },
             { ru: "быть прилежным студентом", en: "{{to be an industrious student}}" },
@@ -466,7 +466,7 @@ export function AdvancedLesson27Part2() {
           ]}
         />
 
-        <p>3) вопросов менее формальных и более вежливых, чем The Future Simple Tense:</p>
+        <p>3) вопросов о планах, которые могут звучать мягче вопросов в Future Simple:</p>
         <TransExercise
           direction="en-ru"
           items={[
@@ -491,7 +491,8 @@ export function AdvancedLesson27Part2() {
 
         <p>
           Хоть на русский язык каждая пара предложений и переводится одинаково, в английском языке
-          предложения (а) и (в) значительно менее формальны, чем предложения (б) и (г).
+          предложения (а) и (в) обычно воспринимаются как вопросы о планах, а (б) и (г), в
+          зависимости от контекста, могут звучать как просьба или требование.
         </p>
 
         <p>
@@ -547,8 +548,9 @@ export function AdvancedLesson27Part2() {
 
         <p>
           Не забывайте о том, что во всех ситуациях, описанных выше, время Future Continuous
-          сочетается с нейтральностью описания будущих событий, тогда как Future Simple всегда
-          выражает какое-то намерение (приглашение) или эмоции (например, категорический отказ).
+          сочетается с нейтральностью описания будущих событий, тогда как Future Simple в
+          приведённых примерах может выражать намерение, приглашение или категорический отказ. В
+          других контекстах оно также служит для нейтральных предсказаний.
         </p>
       </Group>
       <Group>
@@ -657,7 +659,7 @@ export function AdvancedLesson27Part2() {
         <p>Поупражняемся с этими звуками в предложениях:</p>
         <div>
           <p>
-            She's an extremely nice madam.
+            Good morning, madam. It's an extremely nice day.
             <br />
             The captain's father will assess the extent of the damage.
             <br />

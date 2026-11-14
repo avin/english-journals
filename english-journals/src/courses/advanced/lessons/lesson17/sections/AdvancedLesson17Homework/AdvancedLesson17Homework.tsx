@@ -16,7 +16,7 @@ export function AdvancedLesson17Homework() {
             If any person be found guilty, he or she will be immediately expelled from our
             community.
           </li>
-          <li>No one demands you should benefit by what happened.</li>
+          <li>No one demands that you should benefit from what happened.</li>
           <li>The referee should have awarded a penalty kick.</li>
           <li>Luxury goods are usually heavily taxed.</li>
         </ol>
@@ -52,7 +52,7 @@ export function AdvancedLesson17Homework() {
               prompt: "I'd rather you ______ anybody about it.",
               options: ["a. don't tell", "b. didn't tell"],
             },
-            { prompt: "He has never ______ alcohol.", options: ["a. abused", "b. abused"] },
+            { prompt: "He has never ______ alcohol.", options: ["a. abused", "b. abuse"] },
           ]}
         />
       </Group>

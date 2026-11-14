@@ -62,7 +62,7 @@ export function AdvancedLesson26Part2() {
             },
             {
               ru: "Как долго будет длиться таможенная проверка?",
-              en: "{{How long is the customs control going to be?}}",
+              en: "{{How long will the customs check take?}}",
             },
             {
               ru: "Он не заботится о манерах.",
@@ -143,7 +143,7 @@ export function AdvancedLesson26Part2() {
             },
             {
               ru: "Город очень изменился с тех пор, как мы были здесь в последний раз.",
-              en: "{{The town has changed a lot since we were here last time.}}",
+              en: "{{The town has changed a lot since we were last here.}}",
             },
             {
               ru: "Мы не могли удовлетворить его критериям.",
@@ -180,7 +180,7 @@ export function AdvancedLesson26Part2() {
             },
             {
               ru: "У них нет разрешения входить в этот дом.",
-              en: "{{They have no permission to enter the building.}}",
+              en: "{{They don't have permission to enter the building.}}",
             },
           ]}
         />

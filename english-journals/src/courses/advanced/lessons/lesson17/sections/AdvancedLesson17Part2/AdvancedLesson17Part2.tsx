@@ -41,7 +41,7 @@ export function AdvancedLesson17Part2() {
             },
             {
               ru: "Предположим, что ты завоевал Оскара.",
-              en: "{{Suppose you won an Oskar.}}",
+              en: "{{Suppose you won an Oscar.}}",
             },
             {
               ru: "Это вызывает раздражение, когда с нами обращаются подобным образом.",
@@ -249,7 +249,7 @@ export function AdvancedLesson17Part2() {
             { en: "luxury", ru: "роскошный, люкс" },
             { en: "pond", ru: "пруд" },
             { en: "vicinity", ru: "соседство, близость, окрестность, по соседству" },
-            { en: "in the vicinity (of/to)", ru: "по соседству, вблизи (от чего-либо)" },
+            { en: "in the vicinity (of)", ru: "по соседству, вблизи (от чего-либо)" },
             { en: "nearby", ru: "по соседству, вблизи" },
             { en: "landlord", ru: "хозяин, домовладелец (сдающий квартиры)" },
             { en: "term", ru: "условие" },
@@ -287,7 +287,7 @@ export function AdvancedLesson17Part2() {
               ru: "Этот пруд глубокий?",
             },
             {
-              en: "The school is in the **vicinity** to our house.",
+              en: "The school is in the **vicinity** of our house.",
               ru: "Эта школа находится *по соседству с* нашим домом.",
             },
             {
@@ -420,7 +420,7 @@ export function AdvancedLesson17Part2() {
         </p>
         <div>
           <p>
-            <strong>R:</strong> I desperately need accomodation. Have you heard about a house or a
+            <strong>R:</strong> I desperately need accommodation. Have you heard about a house or a
             flat to let?
           </p>
           <p>
@@ -447,9 +447,9 @@ export function AdvancedLesson17Part2() {
           </p>
           <p>
             <strong>J:</strong> I don't know them exactly, but I think the rent shouldn't exceed £80
-            pounds per week including laundry. It's a real giveaway at that price. There's also a
-            basement garage, which is free of charge. I suggest you phone the landlord to find out
-            more about that flat. Here's his phone number.
+            per week including laundry. It's a real giveaway at that price. There's also a basement
+            garage, which is free of charge. I suggest you phone the landlord to find out more about
+            that flat. Here's his phone number.
           </p>
           <p>
             <strong>R:</strong> Thanks a lot.
@@ -466,7 +466,7 @@ export function AdvancedLesson17Part2() {
           items={[
             {
               en: "What does Robert need desperately?",
-              en2: "{{He desperately needs accomodation.}}",
+              en2: "{{He desperately needs accommodation.}}",
             },
             {
               en: "What has Jane heard about?",
@@ -490,7 +490,7 @@ export function AdvancedLesson17Part2() {
             },
             {
               en: "What is the rent expected to be?",
-              en2: "{{The rent shouldn't exceed £80 pounds per week including laundry.}}",
+              en2: "{{The rent shouldn't exceed £80 per week including laundry.}}",
             },
             { en: "Where's the garage?", en2: "{{It's in the basement.}}" },
             {
@@ -506,7 +506,7 @@ export function AdvancedLesson17Part2() {
           direction="en-ru"
           items={[
             {
-              en: "I desperately need accomodation.",
+              en: "I desperately need accommodation.",
               ru: "{{Я крайне нуждаюсь в жилье.}}",
             },
             {
@@ -531,7 +531,7 @@ export function AdvancedLesson17Part2() {
             },
             { en: "What about his terms?", ru: "{{А как насчет его условий?}}" },
             {
-              en: "The rent shouldn't exceed £80 pounds per week including laundry.",
+              en: "The rent shouldn't exceed £80 per week including laundry.",
               ru: "{{Квартплата не должна превышать 80 фунтов в неделю вместе со стиркой.}}",
             },
             {
@@ -554,7 +554,7 @@ export function AdvancedLesson17Part2() {
           items={[
             {
               ru: "очень нуждаться в жилье",
-              en: "{{to need accomodation desperately}}",
+              en: "{{to need accommodation desperately}}",
             },
             {
               ru: "дом или квартира, сдающиеся внаем",

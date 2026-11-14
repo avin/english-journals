@@ -75,7 +75,7 @@ export function AdvancedLesson18Part2() {
             },
             {
               ru: "Мне не удалось ничего заснять скрытой камерой.",
-              en: "{{I failed to record anything by a concealed camera.}}",
+              en: "{{I failed to record anything with a concealed camera.}}",
             },
             { ru: "Твое поведение неприлично.", en: "{{Your conduct is improper.}}" },
             { ru: "Он провел нас к столу.", en: "{{He conducted us to the table.}}" },
@@ -106,7 +106,7 @@ export function AdvancedLesson18Part2() {
             },
             {
               ru: "Эти квартиросъемщики - прямо беда.",
-              en: "{{These tenants are real nuisance.}}",
+              en: "{{These tenants are a real nuisance.}}",
             },
             {
               ru: "В следующем месяце квартплата будет выше.",
@@ -139,7 +139,7 @@ export function AdvancedLesson18Part2() {
             },
             {
               ru: "Это действительно очень мило с Вашей стороны, что Вы так побеспокоились.",
-              en: "{{It's really very nice of you taking all this trouble.}}",
+              en: "{{It's really very nice of you to take all this trouble.}}",
             },
             {
               ru: "Автомобиль, который я купил на прошлой неделе, уже сломался.",
@@ -147,7 +147,7 @@ export function AdvancedLesson18Part2() {
             },
             {
               ru: "С нашей последней встречи прошло почти два года.",
-              en: "{{It's been nearly two years since we saw each other last time.}}",
+              en: "{{It's been nearly two years since we last saw each other.}}",
             },
             {
               ru: "Я не знаю, куда поехать в отпуск.",

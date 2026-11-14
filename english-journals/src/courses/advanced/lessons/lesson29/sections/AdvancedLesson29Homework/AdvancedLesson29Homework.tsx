@@ -10,7 +10,7 @@ export function AdvancedLesson29Homework() {
           <ol>
             <li>
               When he was introduced to me many years ago, I didn't know I was talking to a would-be
-              Noble Prize winner.
+              Nobel Prize winner.
             </li>
             <li>
               If you don't have the shelves fixed in the pantry this week, we'll have no room to
@@ -64,7 +64,7 @@ export function AdvancedLesson29Homework() {
           <p>a. cookies　b. ball　c. garbage collectors　d. intersection　e. freeway　f. meet</p>
           <ol>
             <li>What is the speed limit on this _____?</li>
-            <li>The prime minister is scheduled to _____ with the president in two day's time.</li>
+            <li>The prime minister is scheduled to _____ with the president in two days' time.</li>
             <li>You're a model. You mustn't eat so many _____.</li>
             <li>In _____ I enjoy going to the mountains.</li>
             <li>The trash will soon be removed by _____.</li>

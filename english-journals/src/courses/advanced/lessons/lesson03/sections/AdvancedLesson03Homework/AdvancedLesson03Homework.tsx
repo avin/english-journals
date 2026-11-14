@@ -14,7 +14,7 @@ export function AdvancedLesson03Homework() {
             When John eventually arrived he said he was late because he hadn&apos;t allowed for
             traffic delays.
           </li>
-          <li>I can hardly believe it myself that Mary walked out on her husband.</li>
+          <li>I can hardly believe that Mary walked out on her husband.</li>
           <li>If you keep working so hard you will fall ill.</li>
           <li>
             You&apos;d better keep an eye on your belongings because the train is crowded and you

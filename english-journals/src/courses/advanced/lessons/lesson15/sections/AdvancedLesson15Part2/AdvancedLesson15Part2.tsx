@@ -95,7 +95,7 @@ export function AdvancedLesson15Part2() {
             },
             {
               ru: "Создание мира длилось семь дней.",
-              en: "{{The creation}} was made in seven days.",
+              en: "The {{creation}} of the world took seven days.",
             },
           ]}
         />
@@ -307,7 +307,7 @@ export function AdvancedLesson15Part2() {
           </p>
           <p>
             <strong>R:</strong> Not bad. By the way, how's Mary keeping? I've heard her institute is
-            about to embark on a new huge translation programme.
+            about to embark on a huge new translation programme.
           </p>
           <p>
             <strong>J:</strong> Actually, she's been off work for two days or so.
@@ -348,7 +348,7 @@ export function AdvancedLesson15Part2() {
           items={[
             {
               en: "What is Mary's institute about to do?",
-              en2: "{{Her institute is about to embark on a new huge translation programme.}}",
+              en2: "{{Her institute is about to embark on a huge new translation programme.}}",
             },
             {
               en: "How long has she been off work?",
@@ -371,7 +371,7 @@ export function AdvancedLesson15Part2() {
           direction="en-ru"
           items={[
             {
-              en: "Her institute is about to embark on a new huge translation programme.",
+              en: "Her institute is about to embark on a huge new translation programme.",
               ru: "{{Ее институт как раз должен приступить к новой огромной программе по выполнению переводов.}}",
             },
             {
@@ -456,7 +456,7 @@ export function AdvancedLesson15Part2() {
         <p>cold — холодный, холодно</p>
         <TransExercise
           direction="en-ru"
-          items={[{ en: "It's was a cold day.", ru: "Это был холодный день." }]}
+          items={[{ en: "It was a cold day.", ru: "Это был холодный день." }]}
         />
         <p>coldly — холодно</p>
         <TransExercise
@@ -602,11 +602,7 @@ export function AdvancedLesson15Part2() {
             { en: "She heard a low sound.", ru: "Она услышала негромкий звук." },
           ]}
         />
-        <p>lowly — низко, слабо</p>
-        <ul>
-          <li>lowly paid — низкооплачиваемый</li>
-          <li>to think lowly of — иметь плохое мнение о ...</li>
-        </ul>
+        <p>lowly — низкий по положению (a lowly servant — слуга низкого ранга)</p>
       </Group>
       <Group>
         <p>

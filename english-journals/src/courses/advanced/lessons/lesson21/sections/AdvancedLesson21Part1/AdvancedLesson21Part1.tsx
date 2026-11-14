@@ -59,7 +59,7 @@ export function AdvancedLesson21Part1() {
               },
               {
                 ru: "Он очень постарел с тех пор, когда я его видела в последний раз.",
-                en: "He has {{aged}} a lot since I saw him last time.",
+                en: "He has {{aged}} a lot since I last saw him.",
               },
               {
                 ru: "Ни один из моих детей еще не является совершеннолетним.",
@@ -339,7 +339,7 @@ export function AdvancedLesson21Part1() {
               ru: "плечо, рука, подлокотник, поручень (кресла), передняя лапа (у животных)",
             },
             { en: "to carry something under one's arm", ru: "нести что-то под мышкой" },
-            { en: "to take someone in one's arm", ru: "взять кого-то в руки" },
+            { en: "to take someone in one's arms", ru: "взять кого-то в руки" },
           ]}
         />
       </Group>
@@ -771,7 +771,7 @@ export function AdvancedLesson21Part1() {
           direction="en-ru"
           items={[
             {
-              en: "__Under the table__ **laid a big cat**.",
+              en: "__Under the table__ **lay a big cat**.",
               ru: "*Под столом* лежал большой кот.",
             },
             {

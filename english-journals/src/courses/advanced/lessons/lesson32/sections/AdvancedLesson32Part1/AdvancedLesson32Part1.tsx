@@ -27,7 +27,7 @@ export function AdvancedLesson32Part1() {
               },
               {
                 ru: "Вам не следует настаивать на том, чтобы он изменил свое мнение.",
-                en: "You shouldn’t {{insist on}} him to change his mind.",
+                en: "You shouldn’t {{insist on}} him changing his mind.",
               },
               {
                 ru: "Ты очень нуждаешься в деньгах?",
@@ -211,7 +211,7 @@ export function AdvancedLesson32Part1() {
               ru: "Как ты *разбил себе голову*?",
             },
             {
-              en: "There are 20 patients **in casualty (ward)**.",
+              en: "There are 20 patients **in casualty**.",
               ru: "*В отделении для жертв несчастных случаев* 20 пациентов.",
             },
             {
@@ -267,7 +267,7 @@ export function AdvancedLesson32Part1() {
               en: "Don’t {{jump headlong into}} that pond.",
             },
             { ru: "Не растяни себе руку.", en: "Don’t {{sprain}} your arm." },
-            { ru: "Связка была порвана.", en: "The {{ligament}} has been broken." },
+            { ru: "Связка была порвана.", en: "The {{ligament}} has been torn." },
             {
               ru: "Дети необычайно легко подвергаются несчастным случаям.",
               en: "Children are unusually {{accident prone.}}",

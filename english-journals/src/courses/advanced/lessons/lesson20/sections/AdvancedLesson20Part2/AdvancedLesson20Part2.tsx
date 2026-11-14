@@ -75,7 +75,7 @@ export function AdvancedLesson20Part2() {
             { ru: "Мы встретились случайно.", en: "{{We met by chance.}}" },
             {
               ru: "Каждый индивидуальный случай будет рассмотрен в соответствии со школьными правилами.",
-              en: "{{Each individual case will be examined with school regulations.}}",
+              en: "{{Each individual case will be examined in accordance with school regulations.}}",
             },
             {
               ru: "Они делают это в погоне за прибылью.",
@@ -83,7 +83,7 @@ export function AdvancedLesson20Part2() {
             },
             {
               ru: "Этот термин используется по отношению к студентам университета.",
-              en: "{{The term is used to university students.}}",
+              en: "{{The term is used in relation to university students.}}",
             },
             {
               ru: "Это - искусство ради искусства.",

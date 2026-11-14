@@ -129,13 +129,13 @@ export function AdvancedLesson17Appendix() {
         />
         <p>
           <strong>в)</strong> для выражения пожеланий, относящихся к будущему, —{" "}
-          <strong>would</strong> + глагол:
+          <strong>could</strong> + глагол для выражения возможности:
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "I wish I would go there next year.",
+              en: "I wish I could go there next year.",
               ru: "Я хотел бы туда поехать в следующем году.",
             },
           ]}

@@ -53,7 +53,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               ru: "Я хотел бы забронировать билет до Франции.",
-              en: "I'd like to {{book for}} France.",
+              en: "I'd like to {{book a ticket to}} France.",
             },
             {
               ru: "Какой же она робкий ребенок!",
@@ -163,7 +163,7 @@ export function AdvancedLesson03Part2() {
             { en: "to be a trial", ru: "быть проблемой, доставлять беспокойство" },
             { en: "life-guard", ru: "спасатель" },
             { en: "to drag", ru: "тянуть" },
-            { en: "to do sightseeing", ru: "посещать (достопримечательности)" },
+            { en: "to go sightseeing", ru: "посещать (достопримечательности)" },
           ]}
         />
       </Group>
@@ -202,7 +202,7 @@ export function AdvancedLesson03Part2() {
               ru: "Я никогда не видел лучшего *загара*.",
             },
             {
-              en: "I prefer **doing sightseeing** to lying on the beach.",
+              en: "I prefer **going sightseeing** to lying on the beach.",
               ru: "Я предпочитаю *осматривать достопримечательности*, а не лежать на пляже.",
             },
             {

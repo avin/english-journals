@@ -15,7 +15,7 @@ export function AdvancedLesson15Homework() {
           <li>He will shortly leave our country.</li>
           <li>Doctor Brown is unable to tell us when the disease came on.</li>
           <li>I've been investigating the case for two years or so.</li>
-          <li>I've gone down with cold twice within the last six months.</li>
+          <li>I've gone down with a cold twice within the last six months.</li>
         </ol>
       </Group>
       <h3>B.</h3>

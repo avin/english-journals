@@ -127,7 +127,7 @@ export function AdvancedLesson11Part2() {
             },
             {
               ru: "Эти проблемы сложны как для мужчин, так и для женщин.",
-              en: "These problems are difficult {{both}} to women {{and}} men.",
+              en: "These problems are difficult for {{both}} women {{and}} men.",
             },
             {
               ru: "Ни один из нас (двоих) еще не ужинал.",
@@ -164,7 +164,7 @@ export function AdvancedLesson11Part2() {
             { en: "civilization", ru: "цивилизация" },
             { en: "suitable", ru: "подходящий, соответствующий" },
             { en: "clothing", ru: "одежда" },
-            { en: "as well as", ru: "так же, как; так как" },
+            { en: "as well as", ru: "а также, так же как" },
             { en: "to assist", ru: "помогать, содействовать" },
             { en: "therapy", ru: "терапия" },
             { en: "development", ru: "здесь: событие" },
@@ -172,7 +172,7 @@ export function AdvancedLesson11Part2() {
             { en: "yet", ru: "однако" },
             { en: "to aid", ru: "помогать, оказывать помощь" },
             { en: "to impair", ru: "ухудшать, ослаблять" },
-            { en: "wheel-chair bound", ru: "прикованный к инвалидному креслу" },
+            { en: "wheelchair-bound", ru: "прикованный к инвалидному креслу" },
             { en: "to undergo", ru: "перенести (операцию), пережить" },
             { en: "rehabilitation", ru: "реабилитация" },
             { en: "horseback", ru: "конный" },
@@ -206,7 +206,7 @@ export function AdvancedLesson11Part2() {
               ru: "Это моя обязанность — помогать нуждающимся людям.",
             },
             {
-              en: "This **therapy** is indispensible.",
+              en: "This **therapy** is indispensable.",
               ru: "Эта терапия необходима.",
             },
             {
@@ -230,7 +230,7 @@ export function AdvancedLesson11Part2() {
               ru: "Эта болезнь ослабила его работоспособность.",
             },
             {
-              en: "He has been **wheel-chair bound** for many years.",
+              en: "He has been **wheelchair-bound** for many years.",
               ru: "Он прикован к инвалидному креслу много лет.",
             },
             {
@@ -254,7 +254,7 @@ export function AdvancedLesson11Part2() {
               ru: "У него хорошая координация движений.",
             },
             {
-              en: "I lost **balance** and fell off the ladder.",
+              en: "I lost my **balance** and fell off the ladder.",
               ru: "Я потерял равновесие и упал с лестницы.",
             },
           ]}
@@ -269,12 +269,12 @@ export function AdvancedLesson11Part2() {
           </p>
           <p>
             Ancient civilizations first discovered that some animals could be suitable for
-            companionship as well as for food and clothing, but animal assisted therapy is a
+            companionship as well as for food and clothing, but animal-assisted therapy is a
             relatively new development. Guide dogs for blind people are the most familiar images of
-            helpful pets, yet companion animals aid those with impaired hearing, wheel-chair bound
-            and those undergoing physical rehabilitation as well. The use of horseback riding for
-            disabled people has been documented for centuries in Europe and is prescribed by
-            physicians today to improve coordination balance and strength.
+            helpful pets, yet companion animals aid those with impaired hearing, those who use
+            wheelchairs and those undergoing physical rehabilitation as well. The use of horseback
+            riding for disabled people has been documented for centuries in Europe and is prescribed
+            by physicians today to improve coordination, balance and strength.
           </p>
         </div>
         <p>Самостоятельно переведите предложения текста на русский язык:</p>
@@ -286,7 +286,7 @@ export function AdvancedLesson11Part2() {
               ru: "Древние первыми открыли, что некоторые животные могут выступать в роли друзей человека и служить источником пищи и одежды,",
             },
             {
-              en: "but animal assisted therapy is a relatively new development.",
+              en: "but animal-assisted therapy is a relatively new development.",
               ru: "но терапия с использованием животных – сравнительно новое достижение.",
             },
             {
@@ -294,12 +294,12 @@ export function AdvancedLesson11Part2() {
               ru: "Собаки-поводыри для слепых – наиболее известный пример животных-помощников,",
             },
             {
-              en: "yet companion animals aid those with impaired hearing, wheel-chair bound and those undergoing physical rehabilitation as well.",
+              en: "yet companion animals aid those with impaired hearing, those who use wheelchairs and those undergoing physical rehabilitation as well.",
               ru: "однако четвероногие друзья помогают людям с ослабленным слухом, прикованным к инвалидному креслу, а также тем, которые проходят физическую реабилитацию.",
             },
             {
-              en: "The use of horseback riding for disabled people has been documented for centuries in Europe and is prescribed by physicians today to improve coordination balance and strength.",
-              ru: "Использование верховой езды для инвалидов описано в Европе столетия назад и назначается врачами сегодня для улучшения координации (движений) и развития силы.",
+              en: "The use of horseback riding for disabled people has been documented for centuries in Europe and is prescribed by physicians today to improve coordination, balance and strength.",
+              ru: "Использование верховой езды для инвалидов описано в Европе столетия назад и назначается врачами сегодня для улучшения координации движений, равновесия и развития силы.",
             },
           ]}
         />
@@ -316,16 +316,16 @@ export function AdvancedLesson11Part2() {
               en2: "{{Yes, it is.}}",
             },
             {
-              en: "What are the most familiar images of helpful dogs?",
+              en: "What are the most familiar examples of helpful animals?",
               en2: "{{Guide dogs for blind people are the most familiar images of helpful pets.}}",
             },
             {
               en: "Who do companion animals aid?",
-              en2: "{{Companion animals aid those with impaired hearing, wheel-chair bound and those undergoing physical rehabilitation.}}",
+              en2: "{{Companion animals aid those with impaired hearing, those who use wheelchairs and those undergoing physical rehabilitation.}}",
             },
             {
               en: "Why do physicians prescribe horseback riding for disabled people?",
-              en2: "{{Physicians prescribe horseback riding for disabled people to improve their coordination and strength.}}",
+              en2: "{{Physicians prescribe horseback riding for disabled people to improve their coordination, balance and strength.}}",
             },
           ]}
         />
@@ -339,7 +339,7 @@ export function AdvancedLesson11Part2() {
           items={[
             { ru: "античные цивилизации", en: "{{ancient civilizations}}" },
             { ru: "подходящие для товарищества", en: "{{suitable for companionship}}" },
-            { ru: "терапия с помощью животных", en: "{{animal assisted therapy}}" },
+            { ru: "терапия с помощью животных", en: "{{animal-assisted therapy}}" },
             {
               ru: "относительно новое достижение",
               en: "{{a relatively new development}}",
@@ -349,7 +349,7 @@ export function AdvancedLesson11Part2() {
             { ru: "люди с ослабленным слухом", en: "{{people with impaired hearing}}" },
             {
               ru: "люди, прикованные к инвалидному креслу",
-              en: "{{the wheel-chair bound}}",
+              en: "{{wheelchair users}}",
             },
             {
               ru: "те, кто проходит реабилитацию",
@@ -433,7 +433,7 @@ export function AdvancedLesson11Part2() {
 
         <p>Теперь познакомьтесь с несколькими примерами предложений:</p>
         <p>Why did your boss tell you off?</p>
-        <p>There is no telling what'll happen if he stops supporting us.</p>
+        <p>There is no telling what will happen if he stops supporting us.</p>
         <p>I'll tell you what - let's have a game of chess.</p>
         <p>He is wrong, I'll tell you.</p>
         <p>I can't tell these two sisters apart.</p>

@@ -6,7 +6,7 @@ export function AdvancedLesson07Appendix() {
       <Group>
         <p>
           <strong>7.1.</strong> Модальные глаголы, описывающие действие в прошедшем времени.
-          Конструкция <em>модальный глагол + have + причастие в страдательном залоге</em>, например:
+          Конструкция <em>модальный глагол + have + причастие прошедшего времени</em>, например:
         </p>
         <ul>
           <li>He must have failed his exam because he didn&apos;t phone me this afternoon.</li>

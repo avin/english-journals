@@ -158,7 +158,7 @@ export function AdvancedLesson01Part2() {
               ru: "Почему ты еще не написал свою биографию?",
             },
             {
-              en: "He is a **graduate** from Oxford University.",
+              en: "He is a **graduate** of Oxford University.",
               ru: "Он выпускник Оксфордского Университета.",
             },
             {
@@ -307,7 +307,7 @@ export function AdvancedLesson01Part2() {
             apply for the position of a social worker with your Council.
           </p>
           <p>
-            As you can see from my enclosed curriculum vitae, I am a twenty-six-year old graduate
+            As you can see from my enclosed curriculum vitae, I am a twenty-six-year-old graduate
             from the University of Cambridge, where I read the social sciences.
           </p>
           <p>
@@ -319,7 +319,7 @@ export function AdvancedLesson01Part2() {
           </p>
           <p>
             Since returning to England I have been engaged in doing voluntary social work at local
-            schools in Northampton, and now extremely keen to broaden my horizons at an
+            schools in Northampton, and am now extremely keen to broaden my horizons at an
             establishment such as yours.
           </p>
           <p>
@@ -403,7 +403,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               ru: "Джон — выпускник этого университета.",
-              en: "John is a {{graduate from}} this university.",
+              en: "John is a {{graduate of}} this university.",
             },
             {
               ru: "Анна изучает право в Оксфордском Университете.",
@@ -498,7 +498,7 @@ export function AdvancedLesson01Part2() {
             { en: "to threaten", ru: "грозить, угрожать" },
             { en: "to be unable", ru: "не быть в состоянии" },
             { en: "to refuse", ru: "отвергать, отказываться" },
-            { en: "to pretend", ru: "притворяться, претендовать" },
+            { en: "to pretend", ru: "притворяться" },
             { en: "to hesitate", ru: "колебаться, сомневаться" },
           ]}
         />
@@ -602,8 +602,8 @@ export function AdvancedLesson01Part2() {
               ru: "Он *решил* остаться.",
             },
             {
-              en: "He **chose** __me__ __to stay__.",
-              ru: "Он *решил*, что я останусь.",
+              en: "He **chose** __me__ __to lead__ the project.",
+              ru: "Он *выбрал* меня руководить проектом.",
             },
           ]}
         />
@@ -713,7 +713,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               ru: "Банки обычно надежные учреждения.",
-              en: "{{Banks are usually reliable establishements.}}",
+              en: "{{Banks are usually reliable establishments.}}",
             },
             {
               ru: "В этой стране военная служба добровольная.",

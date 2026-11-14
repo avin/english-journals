@@ -7,7 +7,7 @@ export function AdvancedLesson06Homework() {
       <Group>
         <p>Переведите на русский язык:</p>
         <ol>
-          <li>How many times have you had this fit since I examined you last time?</li>
+          <li>How many fits have you had since I last examined you?</li>
           <li>I haven&apos;t got the slightest idea how to handle this problem.</li>
           <li>You cannot remain here any longer because you are exposed to their attack.</li>
           <li>You oughtn&apos;t to look down on them only because they are illiterate.</li>

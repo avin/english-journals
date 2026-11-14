@@ -35,7 +35,7 @@ export function AdvancedLesson03Part1() {
             },
             {
               ru: "По дороге домой я сделаю покупки.",
-              en: "I'll do shopping {{on my way home}}.",
+              en: "I'll do the shopping {{on my way home}}.",
             },
             {
               ru: "Этот поезд согласован с автобусной службой Нортхэмптона.",
@@ -165,7 +165,7 @@ export function AdvancedLesson03Part1() {
             { en: "to exaggerate", ru: "преувеличивать" },
             { en: "civil engineer", ru: "инженер-строитель" },
             { en: "scrooge", ru: "скупец, жадина" },
-            { en: "to be short of money", ru: "не иметь денег" },
+            { en: "to be short of money", ru: "испытывать недостаток денег" },
             { en: "final", ru: "окончательный" },
             { en: "moreover", ru: "кроме того, более того" },
           ]}
@@ -222,7 +222,7 @@ export function AdvancedLesson03Part1() {
               ru: "Какой же ты *скупец*!",
             },
             {
-              en: "Why are you lying you're **short of money**?",
+              en: "Why are you lying about being **short of money**?",
               ru: "Почему ты врешь, что у тебя *нет денег*?",
             },
             {

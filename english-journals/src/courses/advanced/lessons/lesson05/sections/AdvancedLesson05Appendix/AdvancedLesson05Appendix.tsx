@@ -8,12 +8,12 @@ export function AdvancedLesson05Appendix() {
           <strong>5.1.</strong> Словосочетания с глаголом <strong>to do</strong>:
         </p>
         <ul>
-          <li>do a business</li>
+          <li>do business</li>
           <li>do one&apos;s homework</li>
           <li>do the cleaning</li>
         </ul>
         <p>
-          I&apos;ve never <strong>done</strong> such a good <strong>business</strong>.
+          I&apos;ve never <strong>done business</strong> with them before.
         </p>
         <p>
           Why haven&apos;t you <strong>done</strong> your <strong>homework</strong> yet?

@@ -27,8 +27,8 @@ export function AdvancedLesson16Appendix() {
           <li>It matters a lot. — Это имеет большое значение. Это много значит.</li>
           <li>What's the matter? — Что случилось? Что происходит?</li>
           <li>What's the matter with you? — Что с тобой случилось? Что с тобой происходит?</li>
-          <li>It's a matter-of-fact man. — Это трезвомыслящий человек.</li>
-          <li>It's a matter of death and life. — Это дело жизни или смерти.</li>
+          <li>He's a matter-of-fact man. — Это трезвомыслящий человек.</li>
+          <li>It's a matter of life and death. — Это дело жизни или смерти.</li>
           <li>That's only a matter of time. — Это только вопрос времени.</li>
         </ul>
       </Group>

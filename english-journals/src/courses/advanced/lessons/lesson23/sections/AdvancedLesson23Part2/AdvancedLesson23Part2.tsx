@@ -187,7 +187,7 @@ export function AdvancedLesson23Part2() {
             },
             { en: "unrest", ru: "волнения, беспорядки" },
             { en: "coup", ru: "государственный переворот" },
-            { en: "uprise (or: uprising)", ru: "восстание (вооруженное), мятеж" },
+            { en: "uprising", ru: "восстание (вооруженное), мятеж" },
             { en: "inevitable", ru: "неизбежный, неминуемый" },
             { en: "speculation", ru: "размышление, теория, предположение, спекуляция" },
             { en: "speculative", ru: "спекулятивный, теоретический" },
@@ -238,7 +238,7 @@ export function AdvancedLesson23Part2() {
               ru: "Эта авария была *неизбежна*.",
             },
             {
-              en: "The event has raised many **speculations**.",
+              en: "The event has prompted much **speculation**.",
               ru: "Это событие вызвало много *догадок* (предположений).",
             },
             {
@@ -274,7 +274,7 @@ export function AdvancedLesson23Part2() {
             },
             {
               ru: "Эти домыслы неуместны.",
-              en: "These {{speculations}} are out of place.",
+              en: "This {{speculation}} is out of place.",
             },
             {
               ru: "Я люблю разные литературные формы.",
@@ -311,7 +311,7 @@ export function AdvancedLesson23Part2() {
             },
             {
               ru: "Вооруженное восстание потерпело неудачу.",
-              en: "The armed {{uprise/uprising}} was not successful.",
+              en: "The armed {{uprising}} was not successful.",
             },
           ]}
         />
@@ -351,8 +351,8 @@ export function AdvancedLesson23Part2() {
             Broland's President has been in office for three years. His major achievement was to
             unite the country. However, two weeks ago an unidentified terrorist attempted to
             assassinate the President. A few days later because of the national unrest there was a
-            coup. Due to the uprise the President suffered a heart attack and is now recovering in
-            his own private clinic. He intends to stay in office, but his illness raises inevitable
+            coup. Due to the coup the President suffered a heart attack and is now recovering in his
+            own private clinic. He intends to stay in office, but his illness raises inevitable
             speculation concerning who should succeed him if he dies or decides to quit politics.
             Undoubtedly, the leaders meeting in Broland won't be discussing these speculative
             issues.
@@ -381,8 +381,8 @@ export function AdvancedLesson23Part2() {
               en2: "{{A few days later there was a coup.}}",
             },
             {
-              en: "What did the President suffer due to the uprise?",
-              en2: "{{Due to the uprise the President suffered a heart attack.}}",
+              en: "What did the President suffer due to the coup?",
+              en2: "{{Due to the coup the President suffered a heart attack.}}",
             },
             {
               en: "Where is he recovering now?",
@@ -394,7 +394,7 @@ export function AdvancedLesson23Part2() {
               en2: "{{His illness raises speculation concerning who should succeed him if he dies or decides to quit politics.}}",
             },
             {
-              en: "Will the leaders meeting in Broland be discussing these speculating issues?",
+              en: "Will the leaders meeting in Broland be discussing these speculative issues?",
               en2: "{{No, they won't.}}",
             },
           ]}
@@ -422,7 +422,7 @@ export function AdvancedLesson23Part2() {
               ru: "{{Несколькими днями позже в результате волнений по всей стране произошел государственный переворот.}}",
             },
             {
-              en: "Due to the uprise the President suffered heart attack and is now recovering in his own private clinic.",
+              en: "Due to the coup the President suffered a heart attack and is now recovering in his own private clinic.",
               ru: "{{Из-за переворота у президента был сердечный удар, и сейчас он выздоравливает в своей личной клинике.}}",
             },
             {
@@ -537,10 +537,9 @@ export function AdvancedLesson23Part2() {
         </p>
 
         <p>
-          Но в том случае, если в предложении точно указана{" "}
-          <em>частота выполнения определенного действия</em>, то не используется ни{" "}
-          <strong>used to</strong>, ни <strong>would</strong>, а только{" "}
-          <strong>The Past Simple Tense</strong>, например:
+          Для конкретного числа случаев в завершенном периоде используем{" "}
+          <strong>The Past Simple Tense</strong>. Указание обычной частоты само по себе не исключает{" "}
+          <strong>used to</strong> или <strong>would</strong>, например:
         </p>
         <TransExercise
           direction="en-ru"
@@ -721,7 +720,7 @@ export function AdvancedLesson23Part2() {
             },
             {
               ru: "Он не наш союзник, он наш противник.",
-              en: "{{He is not our ally, he is our adversary.}}",
+              en: "{{He is not our ally; he is our adversary.}}",
             },
           ]}
         />

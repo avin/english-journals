@@ -16,7 +16,7 @@ export function AdvancedLesson1718Vocabulary() {
               { en: "to collapse", ru: "упасть, опрокинуться, рухнуть" },
               { en: "to come about", ru: "приходить по делу, по поводу" },
               { en: "(to) deposit", ru: "залог; давать залог" },
-              { en: "despeately", ru: "отчаянно, безрассудно; крайне, остро" },
+              { en: "desperately", ru: "отчаянно, безрассудно; крайне, остро" },
               { en: "to detain", ru: "задержать, арестовать" },
               { en: "(to) discipline", ru: "дисциплина; дисциплинировать" },
               { en: "draw", ru: "ничья" },
@@ -32,7 +32,7 @@ export function AdvancedLesson1718Vocabulary() {
               { en: "giveaway", ru: "товар, отдаваемый по случаю (недорогой)" },
               { en: "goal", ru: "гол; ворота" },
               { en: "(to) guarantee", ru: "гарантия; гарантировать, давать гарантию" },
-              { en: "indentity card", ru: "удостоверение личности" },
+              { en: "identity card", ru: "удостоверение личности" },
               { en: "including", ru: "включая" },
               { en: "to install", ru: "установить, смонтировать" },
               { en: "landlord", ru: "хозяин, домовладелец (сдающий квартиры)" },
@@ -41,8 +41,8 @@ export function AdvancedLesson1718Vocabulary() {
               { en: "nearby", ru: "по соседству, вблизи" },
               { en: "not at all", ru: "не за что (ответ на чью-то благодарность)" },
               { en: "penalty kick", ru: "штрафной удар" },
-              { en: "to award penalty kick", ru: "назначать штрафной удар (пенальти)" },
-              { en: "to execute penalty kick", ru: "выполнить штрафной удар (пенальти)" },
+              { en: "to award a penalty kick", ru: "назначать штрафной удар (пенальти)" },
+              { en: "to take a penalty kick", ru: "выполнить штрафной удар (пенальти)" },
               { en: "pond", ru: "пруд" },
               { en: "to procure", ru: "получать, добывать, доставать" },
               { en: "to presume", ru: "предполагать" },
@@ -64,7 +64,7 @@ export function AdvancedLesson1718Vocabulary() {
               { en: "troublemaker", ru: "хулиган, интриган, провокатор" },
               { en: "vacant", ru: "свободная (о комнате, месте)" },
               { en: "vicinity", ru: "соседство, близость, окрестность; по соседству" },
-              { en: "in the visinity (of/to)", ru: "по соседству, вблизи (от чего-либо)" },
+              { en: "in the vicinity (of)", ru: "по соседству, вблизи (от чего-либо)" },
             ]}
           />
         </div>

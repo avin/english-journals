@@ -30,7 +30,7 @@ export function AdvancedLesson24Part1() {
               },
               {
                 ru: "В какие часы действуют низкие расценки на переговоры?",
-                en: "Between what time is the {{cheap rate?}}",
+                en: "When does the {{cheap rate}} apply?",
               },
               {
                 ru: "Этот общественный телефон неисправен.",
@@ -42,7 +42,7 @@ export function AdvancedLesson24Part1() {
               },
               {
                 ru: "Мне не смогли помочь в справочном бюро.",
-                en: "{{Directory inquires}} couldn't help me.",
+                en: "{{Directory enquiries}} couldn't help me.",
               },
               {
                 ru: "Когда ты закончил этот телефонный разговор?",
@@ -96,7 +96,7 @@ export function AdvancedLesson24Part1() {
               },
               {
                 ru: "Она всегда может говорить увлекательно.",
-                en: "She can always speak in {{engaging}} way.",
+                en: "She can always speak in an {{engaging}} way.",
               },
             ]}
           />
@@ -236,7 +236,7 @@ export function AdvancedLesson24Part1() {
               ru: "У тебя много противников, *особенно* среди политиков.",
             },
             {
-              en: "How to solve the problem of **joblessness**?",
+              en: "How can we solve the problem of **joblessness**?",
               ru: "Как решить проблему *безработицы*?",
             },
             {
@@ -380,13 +380,13 @@ export function AdvancedLesson24Part1() {
         <div>
           <h3>Joblessness</h3>
           <p>
-            How to create more jobs? That is the most important economic challenge facing industrial
-            nations today. Many international organizations for economic cooperation and development
-            paint a stark picture of how serious the problem has become. Among some age groups,
-            notably young people, unemployment averages twenty percent. Joblessness on such a scale,
-            as one report drawn up by an international organization dealing with the problem says,
-            “brings with it an unravelling of the social fabric and so the democratic system loses
-            its authority”.
+            How can we create more jobs? That is the most important economic challenge facing
+            industrial nations today. Many international organizations for economic cooperation and
+            development paint a stark picture of how serious the problem has become. Among some age
+            groups, notably young people, unemployment averages twenty percent. Joblessness on such
+            a scale, as one report drawn up by an international organization dealing with the
+            problem says, “brings with it an unravelling of the social fabric and so the democratic
+            system loses its authority”.
           </p>
           <p>
             All industrial economies are shedding old jobs far faster than new industries can
@@ -433,7 +433,7 @@ export function AdvancedLesson24Part1() {
           direction="en-ru"
           items={[
             {
-              en: "How to create more jobs?",
+              en: "How can we create more jobs?",
               ru: "{{Как создать больше рабочих мест?}}",
             },
             {
@@ -457,7 +457,7 @@ export function AdvancedLesson24Part1() {
               ru: "{{Все промышленно развитые страны (досл.: экономики) теряют старые рабочие места намного быстрее, чем новые отрасли промышленности могут их создать (досл.: заменить).}}",
             },
             {
-              en: "For this reason all countries of (with) high unemployment levels are advised to restore their ability to adapt to changes in technology.",
+              en: "For this reason all countries with high unemployment levels are advised to restore their ability to adapt to changes in technology.",
               ru: "{{По этой причине всем странам с высоким уровнем безработицы советуют, чтобы они восстановили свои способности приспосабливаться к изменениям в технологии.}}",
             },
             {
@@ -639,7 +639,7 @@ export function AdvancedLesson24Part1() {
               ru: "Я не могу писать левой рукой.",
               en: "{{I can't write with my left hand.}}",
             },
-            { ru: "Не ешь мясо пальцами.", en: "{{Don't eat meat with fingers.}}" },
+            { ru: "Не ешь мясо пальцами.", en: "{{Don't eat meat with your fingers.}}" },
             {
               ru: "Я не знал, что ты будешь на меня злиться.",
               en: "{{I didn't know you'd be cross with me.}}",

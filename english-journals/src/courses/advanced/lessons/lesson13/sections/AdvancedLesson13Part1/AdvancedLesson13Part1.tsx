@@ -11,15 +11,15 @@ export function AdvancedLesson13Part1() {
           <strong>A.</strong> Дополните английские предложения одним из следующих слов:
         </p>
         <p>
-          1. season 2. moment 3. midnight 4. noon 5. fortnight 6. week-day 7. leap year 8. century
-          9. the day before yesterday 10. the day after tomorrow 11. past 12. future
+          1. season 2. moment 3. midnight 4. noon 5. fortnight 6. weekday 7. leap year 8. century 9.
+          the day before yesterday 10. the day after tomorrow 11. past 12. future
         </p>
         <TransExercise
           direction="ru-en"
           items={[
             {
               ru: "Она никогда не ходит в ресторан в рабочие дни.",
-              en: "She never goes out to a restaurant on a {{week-day}}.",
+              en: "She never goes out to a restaurant on a {{weekday}}.",
             },
             { ru: "Подождите минутку, пожалуйста.", en: "Wait a {{moment}}, please." },
             {
@@ -132,7 +132,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               ru: "Моя бабушка невысокого мнения о поп-музыке.",
-              en: "My grandmother has a low opinion of {{pop-music}}.",
+              en: "My grandmother has a low opinion of {{pop music}}.",
             },
             {
               ru: "Сколько раз ты дирижировал этим оркестром?",
@@ -168,7 +168,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               ru: "Ты в самом деле предпочитаешь популярную музыку классической?",
-              en: "Do you really prefer pop-music to {{classical}} music?",
+              en: "Do you really prefer pop music to {{classical}} music?",
             },
             {
               ru: "Мои друзья — люди среднего возраста.",
@@ -280,7 +280,7 @@ export function AdvancedLesson13Part1() {
               ru: "Этот процесс необратимый, так что мы ничего не можем сделать, чтобы остановить катастрофу.",
             },
             {
-              en: "It's difficult to say how large the destruction will be.",
+              en: "It's difficult to say how extensive the destruction will be.",
               ru: "Трудно сказать, насколько большими будут разрушения.",
             },
             {
@@ -338,7 +338,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               ru: "Бесконтрольная торговля оружием представляет опасность для всего мира.",
-              en: "The {{unchecked}} trade of weapons contributes to the danger for the whole world.",
+              en: "The {{unchecked}} trade in weapons contributes to the danger for the whole world.",
             },
             {
               ru: "Скажи ему, что он находится в большой опасности.",
@@ -391,7 +391,7 @@ export function AdvancedLesson13Part1() {
           <p>
             Throughout our planet Earth, the danger of irreversible destruction due to human
             activity threatens our future. Not only are the seas in peril but so are the mountains,
-            from which the lifegiving water we need for our existence flows. Many old people have
+            from which the life-giving water we need for our existence flows. Many old people have
             personal memories of the harm done in their countries by unchecked and heedless
             deforestation. A few years ago mankind became alarmed by the interlinked problems of
             deforestation and soil erosion.
@@ -429,7 +429,7 @@ export function AdvancedLesson13Part1() {
           threatens our future.
         </p>
         <p>
-          Not only are the seas in peril but so are the mountains, from which the lifegiving water
+          Not only are the seas in peril but so are the mountains, from which the life-giving water
           we need for our existence flows.
         </p>
         <p>
@@ -453,7 +453,7 @@ export function AdvancedLesson13Part1() {
               en: "{{the danger of irreversible destruction}}",
             },
             { ru: "в связи с деятельностью человека", en: "{{due to human activity}}" },
-            { ru: "дающая жизнь вода", en: "{{lifegiving water}}" },
+            { ru: "дающая жизнь вода", en: "{{life-giving water}}" },
             {
               ru: "иметь личные воспоминания",
               en: "{{to have personal memories (of)}}",
@@ -587,7 +587,7 @@ export function AdvancedLesson13Part1() {
               ru: "Он протестовал против расовой дискриминации.",
             },
             {
-              en: "It's high time someone **spoke up** for these truth.",
+              en: "It's high time someone **spoke up** and told the truth.",
               ru: "Самое время, чтобы кто-то, наконец, сказал правду (эти правдивые факты).",
             },
             {

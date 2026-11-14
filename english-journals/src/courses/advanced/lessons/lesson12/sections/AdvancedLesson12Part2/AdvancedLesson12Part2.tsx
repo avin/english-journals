@@ -38,12 +38,12 @@ export function AdvancedLesson12Part2() {
             },
             {
               ru: "Какая тебе была выгода от этого?",
-              en: "{{What did you benefit from it?}}",
+              en: "{{How did you benefit from it?}}",
             },
             { ru: "Почему ты его отчитывал?", en: "{{Why did you tell him off?}}" },
             {
               ru: "В некоторых случаях реабилитация также включает в себя терапию с использованием животных.",
-              en: "{{In some cases rehabilitation also includes animal assisted therapy.}}",
+              en: "{{In some cases rehabilitation also includes animal-assisted therapy.}}",
             },
             {
               ru: "Какая цивилизация самая древняя?",

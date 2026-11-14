@@ -205,7 +205,7 @@ export function AdvancedLesson31Part2() {
             { en: "searching", ru: "любознательный, любопытный, каверзный" },
             { en: "background", ru: "происхождение, прошлое (человека)" },
             { en: "at ease", ru: "расслабленный" },
-            { en: "trustworthy", ru: "вероятный" },
+            { en: "trustworthy", ru: "заслуживающий доверия, надежный" },
             { en: "dotted", ru: "разбросанный, рассеянный" },
             { en: "in terms of", ru: "если речь идет о, с точки зрения" },
             { en: "to stand a good chance of", ru: "иметь высокие шансы" },
@@ -222,7 +222,7 @@ export function AdvancedLesson31Part2() {
               ru: "Они сейчас *проводят сокращения*.",
             },
             {
-              en: "How large is their **personnel**?",
+              en: "How many **personnel** do they have?",
               ru: "Какова численность их *персонала*?",
             },
             {

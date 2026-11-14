@@ -26,7 +26,7 @@ export function AdvancedLesson26Part1() {
               },
               {
                 ru: "У меня не слишком крепкие нервы для этого.",
-                en: "I haven't too strong {{nerves}} for that.",
+                en: "I don't have strong enough {{nerves}} for that.",
               },
               {
                 ru: "Я не нашел никаких орфографических ошибок в его очерке.",
@@ -163,7 +163,7 @@ export function AdvancedLesson26Part1() {
               },
               {
                 ru: "Как только я сказал эти слова, все замолчали.",
-                en: "{{As I had said the words, everybody became silent.}}",
+                en: "{{As soon as I said the words, everybody fell silent.}}",
               },
               {
                 ru: "Я не мог тебе позвонить, так как у меня с собой не было телефонной карточки.",
@@ -251,7 +251,7 @@ export function AdvancedLesson26Part1() {
               ru: "Они не продают негазированную воду.",
             },
             {
-              en: "I'll be drinking alternately tea and water.",
+              en: "I'll drink tea and water alternately.",
               ru: "Я буду по очереди пить чай и воду.",
             },
             {
@@ -275,8 +275,8 @@ export function AdvancedLesson26Part1() {
               en: "The {{rigours}} of the situation are hardly bearable.",
             },
             {
-              ru: "Если эти исследования ничего не выяснят, ты должен будешь пройти госпитализацию.",
-              en: "If these check-ups don't clear up anything, you'll have to undergo {{hospitalization.}}",
+              ru: "Если эти анализы ничего не выявят, тебе понадобится госпитализация.",
+              en: "If these tests don't reveal anything, you'll need {{hospitalization.}}",
             },
             {
               ru: "Я против перемен, ослабляющих наш контроль.",
@@ -299,8 +299,8 @@ export function AdvancedLesson26Part1() {
               en: "He has many friends {{overseas.}}",
             },
             {
-              ru: "Что ты думаешь о сорте алкоголя, который мы собираемся импортировать?",
-              en: "What do you think of the {{brand}} of the alcohols we're about to import?",
+              ru: "Что ты думаешь о марке крепких напитков, которые мы собираемся импортировать?",
+              en: "What do you think of the {{brand}} of spirits we're about to import?",
             },
             {
               ru: "Он представляет собой реальную угрозу для нашей власти.",
@@ -312,7 +312,7 @@ export function AdvancedLesson26Part1() {
             },
             {
               ru: "Втирай по очереди мазь и жидкость.",
-              en: "Rub in {{alternately}} the ointment and the liquid.",
+              en: "Rub in the ointment and the liquid {{alternately}}.",
             },
           ]}
         />
@@ -322,13 +322,13 @@ export function AdvancedLesson26Part1() {
         <div>
           <h3>Advice for stomach upsets</h3>
           <p>
-            Stomach upsets are one of inevitable rigours of the road. In a strange country, because
-            of a sudden change in climate and diet, they can pose a significant threat and sometimes
-            even prove debilitating. Then you may be offered medicine. Avoid buying medicines
-            overseas. The standards and brands differ from country to country. The best advice for
-            travellers is to let the organism rest for a few days and drink alternately
-            non-carbonated water and weak tea. A prolonged illness or fever, however, means you need
-            medical treatment and, if the worst comes to the worst, hospitalization.
+            Stomach upsets are one of the inevitable rigours of the road. In a strange country,
+            because of a sudden change in climate and diet, they can pose a significant threat and
+            sometimes even prove debilitating. Then you may be offered medicine. Avoid buying
+            medicines overseas. The standards and brands differ from country to country. The best
+            advice for travellers is to let your stomach rest for a few days and drink
+            non-carbonated water and weak tea alternately. A prolonged illness or fever, however,
+            means you need medical treatment and, if the worst comes to the worst, hospitalization.
           </p>
         </div>
       </Group>
@@ -338,7 +338,7 @@ export function AdvancedLesson26Part1() {
           direction="en-ru"
           items={[
             {
-              en: "Stomach upsets are one of inevitable rigours of the road.",
+              en: "Stomach upsets are one of the inevitable rigours of the road.",
               ru: "{{Желудочные проблемы - одна из неизбежных трудностей путешествия (досл.: дороги).}}",
             },
             {
@@ -358,8 +358,8 @@ export function AdvancedLesson26Part1() {
               ru: "{{Стандарты и разновидности (лекарств) различны в разных странах.}}",
             },
             {
-              en: "The best advice for travellers is to let your stomach rest for a few days and drink alternately non-carbonated water and weak tea.",
-              ru: "{{Самый лучший совет для путешественников - позволить организму отдохнуть в течение нескольких дней и пить по очереди негазированную воду и слабый чай.}}",
+              en: "The best advice for travellers is to let your stomach rest for a few days and drink non-carbonated water and weak tea alternately.",
+              ru: "{{Самый лучший совет для путешественников - дать желудку отдохнуть в течение нескольких дней и пить по очереди негазированную воду и слабый чай.}}",
             },
             {
               en: "A prolonged illness or fever, however, means you need medical treatment and, if the worst comes to the worst, hospitalization.",
@@ -374,8 +374,8 @@ export function AdvancedLesson26Part1() {
           direction="en-en2"
           items={[
             {
-              en: "What is one of inevitable rigours of the road?",
-              en2: "{{Stomach upsets are one of inevitable rigours of the road.}}",
+              en: "What is one of the inevitable rigours of the road?",
+              en2: "{{Stomach upsets are one of the inevitable rigours of the road.}}",
             },
             {
               en: "What are they like in a strange country?",
@@ -387,7 +387,7 @@ export function AdvancedLesson26Part1() {
             },
             {
               en: "What is the best advice for travellers?",
-              en2: "{{The best advice for travellers is to let the organism rest for a few days and drink alternately non-carbonated water and weak tea.}}",
+              en2: "{{The best advice for travellers is to let your stomach rest for a few days and drink non-carbonated water and weak tea alternately.}}",
             },
             {
               en: "What does a prolonged illness or fever mean?",
@@ -411,10 +411,10 @@ export function AdvancedLesson26Part1() {
               ru: "представлять значительную угрозу",
               en: "{{to pose a significant threat}}",
             },
-            { ru: "дать организму отдохнуть", en: "{{to let the organism rest}}" },
+            { ru: "дать желудку отдохнуть", en: "{{to let your stomach rest}}" },
             {
               ru: "пить по очереди негазированную воду и слабый чай",
-              en: "{{to drink alternately non-carbonated water and weak tea}}",
+              en: "{{to drink non-carbonated water and weak tea alternately}}",
             },
             { ru: "продолжительная болезнь", en: "{{prolonged illness}}" },
             { ru: "смена климата", en: "{{a change in climate}}" },
@@ -444,10 +444,7 @@ export function AdvancedLesson26Part1() {
           существительному.
         </p>
 
-        <p>
-          2. Существительные, состоящие из предлога и другой части речи (не главного
-          существительного):
-        </p>
+        <p>2. Сложные существительные без главного существительного:</p>
         <VocabList
           items={[
             { en: "forget-me-not", ru: "незабудка" },
@@ -474,7 +471,7 @@ export function AdvancedLesson26Part1() {
             { en: "notary public", ru: "нотариус" },
             { en: "notaries public", ru: "нотариусы" },
             { en: "spoonful", ru: "ложка (полная)" },
-            { en: "spoonful/spoonfuls", ru: "ложки (полные)" },
+            { en: "spoonfuls", ru: "ложки (полные)" },
           ]}
         />
       </Group>
@@ -521,7 +518,7 @@ export function AdvancedLesson26Part1() {
             },
             {
               ru: "В этом году у нас уже было два генеральных прокурора.",
-              en: "{{This year we've already had two attorney generals.}}",
+              en: "{{This year we've already had two attorneys general.}}",
             },
           ]}
         />

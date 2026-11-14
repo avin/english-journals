@@ -8,8 +8,8 @@ export function AdvancedLesson09Homework() {
         <p>Переведите предложения на русский язык:</p>
         <ol>
           <li>You must know that your words are getting across.</li>
-          <li>Are You going to get away during Christmas holidays?</li>
-          <li>There have been a few burglaries to our house since we moved here last month.</li>
+          <li>Are you going to get away during the Christmas holidays?</li>
+          <li>There have been a few burglaries at our house since we moved here last month.</li>
           <li>He grabbed the jewels and got away.</li>
           <li>I have enough money to get by.</li>
           <li>The fashion magazine shows what sophisticated women should wear this summer.</li>

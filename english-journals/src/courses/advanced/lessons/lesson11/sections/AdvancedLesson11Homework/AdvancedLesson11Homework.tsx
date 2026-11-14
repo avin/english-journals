@@ -7,7 +7,7 @@ export function AdvancedLesson11Homework() {
       <Group>
         <p>Переведите предложения на русский язык:</p>
         <ol>
-          <li>To tell the truth, I don't believe in animal assisted therapy.</li>
+          <li>To tell the truth, I don't believe in animal-assisted therapy.</li>
           <li>I can never tell these twins apart.</li>
           <li>I'll tell you what - let's go fishing today.</li>
           <li>That therapy is effective in treating neurological disorders.</li>

@@ -57,7 +57,7 @@ export function AdvancedLesson28Homework() {
               c. Have
             </li>
             <li>
-              There _____ be no race discrimination in this school.
+              There _____ be no racial discrimination in this school.
               <br />
               a. shall
               <br />

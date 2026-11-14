@@ -13,7 +13,7 @@ export function AdvancedLesson26Homework() {
               None of the notaries public I know has witnessed the signing of these documents.
             </li>
             <li>You can recognize forget-me-nots by their tiny blue flowers.</li>
-            <li>In the heavy industry another 800 lay-offs were announced last week.</li>
+            <li>In heavy industry another 800 lay-offs were announced last week.</li>
             <li>We are about to invest large sums overseas.</li>
             <li>
               Though now under control, cholera is still one of the most debilitating illnesses.

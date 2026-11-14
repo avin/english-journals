@@ -311,9 +311,9 @@ export function AdvancedLesson19Part2() {
             bank.
           </p>
           <p>
-            <strong>J:</strong> I wouldn't like to do that. I loathe the idea of that at the very
-            least. I wouldn't be able to stand it if we couldn't pay it off and the bank foreclosed
-            on us. I don't want us to become homeless.
+            <strong>J:</strong> I wouldn't like to do that. I loathe the very idea of that. I
+            wouldn't be able to stand it if we couldn't pay it off and the bank foreclosed on us. I
+            don't want us to become homeless.
           </p>
           <p>
             <strong>T:</strong> But darling, we have steady jobs, so we will be able to pay off the
@@ -356,7 +356,7 @@ export function AdvancedLesson19Part2() {
               ru: "{{Мы могли бы взять ипотечный займ в нашем банке.}}",
             },
             {
-              en: "I loathe the idea of that at the very least.",
+              en: "I loathe the very idea of that.",
               ru: "{{От одной мысли об этом мне становится дурно.}}",
             },
             {

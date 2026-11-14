@@ -54,8 +54,8 @@ export function AdvancedLesson15Appendix() {
 
         <ul>
           <li>
-            low — низкий, низко; тихий, тихо (to have a low opinion of); lowly — низко, слабо (lowly
-            paid, to think lowly of)
+            low — низкий, низко; тихий, тихо (to have a low opinion of); lowly — низкий по положению
+            (a lowly servant)
           </li>
           <li>nearly — почти (the near future, nearly killed)</li>
           <li>

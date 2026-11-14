@@ -13,7 +13,7 @@ export function AdvancedLesson05Part2() {
           items={[
             {
               ru: "Солнце и планеты, вращающиеся вокруг него, образуют Солнечную Систему.",
-              en: "The sun together with the planets going around it constitute the {{Solar System}}.",
+              en: "The sun and the planets going around it constitute the {{Solar System}}.",
             },
             {
               ru: "Тишину нарушил громкий крик.",
@@ -106,7 +106,7 @@ export function AdvancedLesson05Part2() {
             },
             {
               ru: "У нее тридцать голов крупного рогатого скота.",
-              en: "She has thirty {{cattle}}.",
+              en: "She has thirty head of {{cattle}}.",
             },
             {
               ru: "Правительство планирует новое повышение налогов.",
@@ -287,7 +287,7 @@ export function AdvancedLesson05Part2() {
             },
             {
               en: "As a result, people predisposed to violence are encouraged to assume that violence is just a normal part of everyday life.",
-              ru: "В результате люди, предрасположенные к насилию, привыкают к тому, что оно является нормой повседневной жизни.",
+              ru: "В результате людей, предрасположенных к насилию, подталкивают к мысли, что оно является нормой повседневной жизни.",
             },
           ]}
         />
@@ -331,7 +331,7 @@ export function AdvancedLesson05Part2() {
               en: "...{{gruesome images}} shown on television.",
             },
             {
-              ru: "В результате люди, предрасположенные к насилию, привыкают к тому, что насилие является нормой повседневной жизни.",
+              ru: "В результате людей, предрасположенных к насилию, подталкивают к мысли, что насилие является нормой повседневной жизни.",
               en: "As a result people {{predisposed to}} violence are encouraged to {{assume}} that violence is just a normal part of everyday life.",
             },
           ]}
@@ -353,7 +353,7 @@ export function AdvancedLesson05Part2() {
               ru: "люди, склонные к (предрасположенные)",
               en: "{{people predisposed to}}",
             },
-            { ru: "они привыкают к...", en: "{{they are encouraged to}}" },
+            { ru: "их побуждают...", en: "{{they are encouraged to}}" },
           ]}
         />
       </Group>
@@ -560,7 +560,7 @@ export function AdvancedLesson05Part2() {
             },
             {
               ru: "В этом докладе полно ужасных фактов.",
-              en: "{{The report is full of many gruesome facts.}}",
+              en: "{{The report is full of gruesome facts.}}",
             },
             {
               ru: "Вам не следовало прибегать к насилию.",

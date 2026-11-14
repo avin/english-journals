@@ -55,7 +55,7 @@ export function AdvancedLesson05Part1() {
             },
             {
               ru: "Сколько пассажиров может вместить этот самолет?",
-              en: "How many passengers can this plane {{accomodate}}?",
+              en: "How many passengers can this plane {{accommodate}}?",
             },
             { ru: "Это могучая держава.", en: "This is a {{powerful}} country." },
             {
@@ -64,7 +64,7 @@ export function AdvancedLesson05Part1() {
             },
             {
               ru: "Много искусственных спутников движется вокруг этой планеты.",
-              en: "Many artifical satellites move around this {{planet}}.",
+              en: "Many artificial satellites move around this {{planet}}.",
             },
             {
               ru: "Полет на воздушном шаре над Скалистыми горами был незабываем.",
@@ -176,7 +176,7 @@ export function AdvancedLesson05Part1() {
           </p>
           <p>
             It is generally accepted that violence on television can harm children psychologically.
-            It is also concerned that violence is offensive to most adults to some degree and
+            It is also conceded that violence is offensive to most adults to some degree and
             therefore must be duly controlled. But until recently there has been little willingness
             to acknowledge the most powerful reason for concern: the fact that violence on the
             screen may encourage real violence.
@@ -199,7 +199,7 @@ export function AdvancedLesson05Part1() {
               ru: "Считается, что телевизионное насилие может психически травмировать детей.",
             },
             {
-              en: "It is also concerned that violence is offensive to most adults to some degree and therefore must be duly controlled.",
+              en: "It is also conceded that violence is offensive to most adults to some degree and therefore must be duly controlled.",
               ru: "Также признается, что насилие в некоторой степени отвратительно для большинства взрослых и поэтому должно контролироваться соответствующим образом.",
             },
             {

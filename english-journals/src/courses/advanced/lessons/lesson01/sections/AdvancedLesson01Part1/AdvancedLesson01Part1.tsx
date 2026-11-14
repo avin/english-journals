@@ -157,7 +157,7 @@ export function AdvancedLesson01Part1() {
               ru: "Фирма *ищет* коммивояжеров.",
             },
             {
-              en: "I would never think he's such a **resourceful** man.",
+              en: "I would never have thought he was such a **resourceful** man.",
               ru: "Я бы никогда не подумал, что он такой *изобретательный* человек.",
             },
             {
@@ -637,7 +637,7 @@ export function AdvancedLesson01Part1() {
             },
             {
               ru: "Я не в состоянии обеспечить тебя жильем.",
-              en: "{{I'm not able to arrange accomodation for you.}}",
+              en: "{{I'm not able to arrange accommodation for you.}}",
             },
           ]}
         />

@@ -18,7 +18,7 @@ export function AdvancedLesson10Part2() {
             },
             {
               ru: "Я надеюсь, что я сдам экзамены по этим двум предметам.",
-              en: "{{I hope to get through these two subjects.}}",
+              en: "{{I hope to get through my exams in these two subjects.}}",
             },
             {
               ru: "Когда он приступил к работе?",

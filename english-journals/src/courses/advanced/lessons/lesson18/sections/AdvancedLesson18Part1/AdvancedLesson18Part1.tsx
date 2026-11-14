@@ -318,7 +318,7 @@ export function AdvancedLesson18Part1() {
             room gets a lot of sunshine. Last year I had new roller blinds installed.
           </p>
           <p>
-            <strong>R:</strong> And where's a bedroom?
+            <strong>R:</strong> And where's the bedroom?
           </p>
           <p>
             <strong>L:</strong> Right here.
@@ -508,8 +508,8 @@ export function AdvancedLesson18Part1() {
               ru: "У меня есть несколько причин, оправдывающих мое поведение.",
             },
             {
-              en: "These things might undoubtedly conflict.",
-              ru: "Эти вещи могут, вне сомнения, конфликтовать (входить в противоречие).",
+              en: "These things might well conflict.",
+              ru: "Эти вещи вполне могут противоречить друг другу.",
             },
             {
               en: "Who did you come into conflict with?",
@@ -624,12 +624,12 @@ export function AdvancedLesson18Part1() {
             },
             {
               ru: "Ты сделал огромный прогресс со времени нашей последней встречи (досл.: с тех пор, как мы виделись в последний раз).",
-              en: "{{You've made enormous progress since we saw each other last time.}}",
+              en: "{{You've made enormous progress since we last saw each other.}}",
             },
             { ru: "Их протест проигнорировали.", en: "{{Their protest was ignored.}}" },
             {
               ru: "Его поведение было заснято скрытой камерой.",
-              en: "{{His conduct was recorded by a concealed camera.}}",
+              en: "{{His conduct was recorded with a concealed camera.}}",
             },
           ]}
         />

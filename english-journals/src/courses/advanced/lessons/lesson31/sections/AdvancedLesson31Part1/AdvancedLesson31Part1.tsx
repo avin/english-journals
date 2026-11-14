@@ -18,8 +18,8 @@ export function AdvancedLesson31Part1() {
                 en: "His {{ancestors}} arrived here a few centuries ago.",
               },
               {
-                ru: "Их помолвка состоится в эту субботу.",
-                en: "Their {{engagement}} will be held this Saturday.",
+                ru: "Вечеринка в честь их помолвки состоится в эту субботу.",
+                en: "Their {{engagement}} party will be held this Saturday.",
               },
               {
                 ru: "Я не видел более наивного человека.",
@@ -112,7 +112,7 @@ export function AdvancedLesson31Part1() {
                 ru: "Почему ты был зол на свою тещу?",
                 en: "Why were you {{angry with}} your mother-in-law?",
               },
-              { ru: "Он не мог не отставать.", en: "He didn’t {{keep up with.}}" },
+              { ru: "Он не мог за нами угнаться.", en: "He couldn’t {{keep up with}} us." },
               {
                 ru: "Он должен был справиться со многими проблемами.",
                 en: "He had to {{cope with}} many problems.",
@@ -139,8 +139,8 @@ export function AdvancedLesson31Part1() {
                 en: "You shouldn’t {{meddle with}} their marital problems.",
               },
               {
-                ru: "Мы должны сверстать этот материал.",
-                en: "We must {{make up for}} this material.",
+                ru: "Мы должны возместить эту потерю.",
+                en: "We must {{make up for}} this loss.",
               },
               {
                 ru: "Я много раз обращался по поводу этой работы.",
@@ -231,7 +231,7 @@ export function AdvancedLesson31Part1() {
               ru: "О чем ты опять *мечтаешь*?",
             },
             {
-              en: "I don’t believe in a **destiny**.",
+              en: "I don’t believe in **destiny**.",
               ru: "Я не верю в *судьбу*.",
             },
             {
@@ -331,7 +331,7 @@ export function AdvancedLesson31Part1() {
             { ru: "Судьба иногда жестока.", en: "{{Destiny}} is sometimes cruel." },
             {
               ru: "Она воплощение заботливой матери.",
-              en: "She is the {{epitomy}} of a caring mother.",
+              en: "She is the {{epitome}} of a caring mother.",
             },
             {
               ru: "Как велика была Британская Империя?",
@@ -397,11 +397,11 @@ export function AdvancedLesson31Part1() {
             <strong>JW:</strong> Yes, that’s right, but in the beginning life was very hard. In my
             first restaurant I only had one employee, who was a close friend of mine and who had
             agreed to work without pay for one month. He was my only employee for the first six
-            months. I couldn’t afford to employ any more people, I couldn’t lure them with the
+            months. I couldn’t afford to employ any more people. I couldn’t lure them with the
             promise of high wages because our income was small and the threat of bankruptcy was
-            becoming more and more realistic. I must tell you that during that time I managed to get
-            a very favourable loan. But the loan was running out very quickly and so the chance of
-            paying it back was very slim.
+            growing. I must tell you that during that time I managed to get a very favourable loan.
+            But the loan was running out very quickly and so the chance of paying it back was very
+            slim.
           </p>
           <p>
             <strong>J:</strong> How did you feel then - did you feel despair?
@@ -421,7 +421,7 @@ export function AdvancedLesson31Part1() {
           <p>
             <strong>J:</strong> And you became a man of success. Now you’re the epitome of a
             self-made man. Everyone knows you. People admire and respect you. You claim you’re an
-            honest man and that you have very few for no enemies. It sounds rather strange if a
+            honest man and that you have very few if any enemies. It sounds rather strange if a
             millionaire says that, doesn’t it?
           </p>
           <p>
@@ -469,7 +469,7 @@ export function AdvancedLesson31Part1() {
               ru: "{{Прежде всего Вы пытались сделать как можно больше, чтобы ваши мечты сбылись.}}",
             },
             {
-              en: "I couldn’t afford to employ any more people, I couldn’t lure them with the promise of high wages because our income was small and the threat of bankruptcy was becoming more and more realistic.",
+              en: "I couldn’t afford to employ any more people. I couldn’t lure them with the promise of high wages because our income was small and the threat of bankruptcy was growing.",
               ru: "{{Я не мог позволить себе нанять больше людей, я не мог соблазнить их обещаниями высоких заработков, так как наш доход был маленьким, а угроза банкротства становилась все более реальной.}}",
             },
             {
@@ -526,7 +526,7 @@ export function AdvancedLesson31Part1() {
             },
             {
               en: "Did he like it?",
-              en2: "{{No, he didn’t. He could never come to terms the way they had to live.}}",
+              en2: "{{No, he didn’t. He could never come to terms with the way they had to live.}}",
             },
             {
               en: "What impression couldn’t he resist?",
@@ -546,7 +546,7 @@ export function AdvancedLesson31Part1() {
             },
             {
               en: "Why couldn’t he afford to hire any more people?",
-              en2: "{{Because the income was small and the threat of bankruptcy was becoming more and more realistic.}}",
+              en2: "{{Because the income was small and the threat of bankruptcy was growing.}}",
             },
             { en: "How did he feel?", en2: "{{He felt lonely and helpless.}}" },
             {
@@ -653,8 +653,8 @@ export function AdvancedLesson31Part1() {
               en2: "{{What foreign languages were you taught at school?}}",
             },
             {
-              en: "The shop-assistant recommended him to buy more expensive boots.",
-              en2: "{{He was recommended to buy more expensive boots.}}",
+              en: "The shop assistant advised him to buy more expensive boots.",
+              en2: "{{He was advised to buy more expensive boots.}}",
             },
             {
               en: "Someone told him that doctors had given his mother three months to live.",

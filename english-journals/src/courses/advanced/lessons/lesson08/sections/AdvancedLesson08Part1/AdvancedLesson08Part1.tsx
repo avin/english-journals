@@ -195,7 +195,7 @@ export function AdvancedLesson08Part1() {
             { en: "to weave one's way", ru: "маневрировать, прижимать" },
             { en: "motorist", ru: "автомобилист" },
             { en: "to detest", ru: "ненавидеть, питать отвращение" },
-            { en: "It's the pits.", ru: "Это ни к чему." },
+            { en: "It's the pits.", ru: "Это ужасно." },
             { en: "department store", ru: "универмаг" },
             { en: "hassle", ru: "хлопоты, беспокойство" },
             { en: "stuff", ru: "материал, вещество, что-то, вещи" },
@@ -289,7 +289,7 @@ export function AdvancedLesson08Part1() {
           <p>
             <strong>M:</strong> I couldn&apos;t arrive earlier owing to a traffic hold-up. I had to
             pull up at all the traffic lights on my way here. Moreover, I had to queue at the
-            checkout about twenty minutes.
+            checkout for about twenty minutes.
           </p>
           <p>
             <strong>J:</strong> You sound as if you hate travelling by car in town. It seems to me
@@ -337,7 +337,7 @@ export function AdvancedLesson08Part1() {
               ru: "По пути домой я была вынуждена останавливаться на всех светофорах.",
             },
             {
-              en: "Moreover, I had to queue at the checkout about twenty minutes.",
+              en: "Moreover, I had to queue at the checkout for about twenty minutes.",
               ru: "Более того, я простояла в очереди у кассы около двадцати минут.",
             },
             {
@@ -429,7 +429,7 @@ export function AdvancedLesson08Part1() {
               ru: "Извини, что я заставила тебя ждать.",
               en: "{{I'm sorry I've kept you waiting.}}",
             },
-            { ru: "Это ни к чему.", en: "{{It's the pits.}}" },
+            { ru: "Это ужасно.", en: "{{It's the pits.}}" },
             { ru: "из-за уличных пробок", en: "{{owing to a traffic hold-up}}" },
             {
               ru: "маневрировать в дорожном движении",
@@ -633,7 +633,7 @@ export function AdvancedLesson08Part1() {
             },
             {
               ru: "Как это произошло, что ты опоздал на поезд?",
-              en: "{{How come that you missed the train?}}",
+              en: "{{How come you missed the train?}}",
             },
             {
               ru: "Мы много заплатим за все эти вещи.",
@@ -644,7 +644,7 @@ export function AdvancedLesson08Part1() {
               ru: "Наш поезд опаздывает из-за плохих погодных условий.",
               en: "{{Our train is delayed owing to bad weather conditions.}}",
             },
-            { ru: "Этот фильм ни к чему.", en: "{{That film is the pits.}}" },
+            { ru: "Этот фильм ужасный.", en: "{{That film is the pits.}}" },
             {
               ru: "Не будем терять времени и приступим к проекту.",
               en: "{{Let's not waste time and get down to the project.}}",

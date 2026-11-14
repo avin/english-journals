@@ -23,7 +23,7 @@ export function AdvancedLesson26Appendix() {
           главному слову (существительному).
         </p>
 
-        <p>2. Существительные, состоящие из предлога и другой части речи (не существительного):</p>
+        <p>2. Сложные существительные без главного существительного:</p>
         <VocabList
           items={[
             { en: "forget-me-not", ru: "незабудка" },
@@ -52,13 +52,13 @@ export function AdvancedLesson26Appendix() {
             { en: "notary public", ru: "нотариус" },
             { en: "notaries public", ru: "нотариусы" },
             { en: "spoonful", ru: "ложка (полная)" },
-            { en: "spoonful/spoonfuls", ru: "ложки (полные)" },
+            { en: "spoonfuls", ru: "ложки (полные)" },
           ]}
         />
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "Two spoonful, please.", ru: "Две полных ложечки, пожалуйста." },
+            { en: "Two spoonfuls, please.", ru: "Две полных ложечки, пожалуйста." },
             {
               en: "The only grown-ups I know are my parents.",
               ru: "Единственные взрослые, которых я знаю, - мои родители.",

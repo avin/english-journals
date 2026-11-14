@@ -16,7 +16,7 @@ export function AdvancedLesson14Homework() {
             action against them.
           </li>
           <li>
-            A man by the name White claims that it was he who attempted to kill the president.
+            A man by the name of White claims that it was he who attempted to kill the president.
           </li>
           <li>Our new lawyer is expected to arrive at our office within the next two hours.</li>
         </ol>

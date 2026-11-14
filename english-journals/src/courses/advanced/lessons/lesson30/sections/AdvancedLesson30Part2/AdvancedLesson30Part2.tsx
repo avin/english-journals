@@ -30,7 +30,7 @@ export function AdvancedLesson30Part2() {
             },
             {
               ru: "Коллекционирование марок - его любимое хобби.",
-              en: "{{Stamp collecting is his hobby horse.}}",
+              en: "{{Stamp collecting is his favourite hobby.}}",
             },
             {
               ru: "Нет ничего лучше, чем домашнее вино.",
@@ -99,7 +99,7 @@ export function AdvancedLesson30Part2() {
           items={[
             {
               ru: "Он получил выговор за опоздание на работу.",
-              en: "{{He was told off for his coming late to work.}}",
+              en: "{{He was told off for coming late to work.}}",
             },
             {
               ru: "Мне будет не хватать присутствия моих друзей.",
@@ -131,7 +131,7 @@ export function AdvancedLesson30Part2() {
             },
             {
               ru: "Увидев его, она рассмеялась.",
-              en: "{{At his sight she burst out laughing.}}",
+              en: "{{At the sight of him she burst out laughing.}}",
             },
             {
               ru: "Он не прислушивался к нашему совету.",
@@ -151,7 +151,7 @@ export function AdvancedLesson30Part2() {
             },
             {
               ru: "Он не сказал ни слова, но его действия говорили сами за себя.",
-              en: "{{He didn’t say a word, but his feats spoke for themselves.}}",
+              en: "{{He didn’t say a word, but his actions spoke for themselves.}}",
             },
             {
               ru: "Ты не можешь купить этот автомобиль. Уже есть договоренность о его продаже.",
@@ -178,8 +178,8 @@ export function AdvancedLesson30Part2() {
               en: "{{I must have picked up the infection when I was at his place.}}",
             },
             {
-              ru: "Это великолепный случай. Ты не можешь его упустить.",
-              en: "{{That’s a great give-away. You can’t miss it.}}",
+              ru: "По такой цене это почти даром. Нельзя упускать такую покупку.",
+              en: "{{At that price, it’s a giveaway. You can’t miss it.}}",
             },
             {
               ru: "Сколько голов он забил в том матче?",

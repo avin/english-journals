@@ -73,7 +73,7 @@ export function AdvancedLesson29Part1() {
               { ru: "Поупражняй свою память.", en: "{{Exercise}} your memory." },
               {
                 ru: "Как дать определение тому явлению?",
-                en: "How to {{define}} that phenomenon?",
+                en: "How can we {{define}} that phenomenon?",
               },
               {
                 ru: "Подчеркнутые предложения должны быть напечатаны.",
@@ -171,7 +171,7 @@ export function AdvancedLesson29Part1() {
             { en: "immunity", ru: "иммунитет" },
             { en: "would-be", ru: "предполагаемый, потенциальный, будущий" },
             { en: "midwife", ru: "акушерка" },
-            { en: "to sterilize", ru: "стерилизовать, истощать" },
+            { en: "to sterilize", ru: "стерилизовать" },
             { en: "teat", ru: "соска (для бутылки)" },
           ]}
         />
@@ -194,7 +194,7 @@ export function AdvancedLesson29Part1() {
               ru: "Какая *коляска* нравится тебе больше всего?",
             },
             {
-              en: "In this shop there is a big variety of baby **bathtubs**.",
+              en: "This shop has a wide variety of baby **bathtubs**.",
               ru: "В этом магазине большой выбор *ванночек* для детей.",
             },
             {
@@ -222,7 +222,7 @@ export function AdvancedLesson29Part1() {
               ru: "Мы должны поддерживать *будущих* артистов.",
             },
             {
-              en: "The **midwife** gave us a few precious hints.",
+              en: "The **midwife** gave us some valuable advice.",
               ru: "*Акушерка* дала нам несколько ценных советов.",
             },
             {
@@ -243,7 +243,7 @@ export function AdvancedLesson29Part1() {
           items={[
             {
               ru: "Эти вещества должны укрепить иммунитет вашего организма.",
-              en: "These substances should strengthen the {{immunity}} of your organism.",
+              en: "These substances should strengthen your {{immunity}}.",
             },
             {
               ru: "Кесарево сечение опасно для женщины и ее ребенка?",
@@ -505,8 +505,8 @@ export function AdvancedLesson29Part1() {
           </tbody>
         </table>
         <p>
-          2. В AE не используется в вопросах и ответах конструкция to have got, она заменяется
-          использованием глагола to have и вспомогательных слов do (does):
+          2. В AE часто используют to have с do/does там, где в BE обычно говорят to have got.
+          Конструкция have got употребляется и в AE:
         </p>
         <table>
           <thead>
@@ -556,10 +556,7 @@ export function AdvancedLesson29Part1() {
           items={[{ en: "Got a cigarette?", ru: "У тебя есть сигарета?" }]}
         />
 
-        <p>
-          3. В AE наречие, заканчивающееся на -ly, часто теряет этот суффикс. Это особенно
-          характерно для слова really, которое изменяется на real:
-        </p>
+        <p>3. В разговорном AE вместо really иногда используют real:</p>
         <table>
           <thead>
             <tr>
@@ -580,7 +577,10 @@ export function AdvancedLesson29Part1() {
             </tr>
           </tbody>
         </table>
-        <p>4. В AE опускают should с формой subjunctive:</p>
+        <p>
+          4. В AE после некоторых глаголов чаще используют subjunctive без should; в BE возможны обе
+          конструкции:
+        </p>
         <table>
           <thead>
             <tr>
@@ -611,7 +611,7 @@ export function AdvancedLesson29Part1() {
           </tbody>
         </table>
         <p>5. Формы некоторых глаголов отличаются в BE и AE:</p>
-        <p>а) форма страдательного причастия get - это gotten в AE:</p>
+        <p>а) форма причастия прошедшего времени get часто имеет вид gotten в AE:</p>
         <table>
           <thead>
             <tr>
@@ -632,8 +632,11 @@ export function AdvancedLesson29Part1() {
             </tr>
           </tbody>
         </table>
-        <p>б) глаголы to quit и to dive являются неправильными в AE:</p>
-        <p>BE: quit - quitted - quitted; AE: quit - quit - quit.</p>
+        <p>
+          б) глагол to dive может иметь разные формы в BE и AE; to quit обычно имеет одинаковые
+          формы:
+        </p>
+        <p>BE и AE: quit - quit - quit (форма quitted встречается редко).</p>
         <table>
           <thead>
             <tr>
@@ -644,7 +647,7 @@ export function AdvancedLesson29Part1() {
           </thead>
           <tbody>
             <tr>
-              <td>He has quitted smoking.</td>
+              <td>He has quit smoking.</td>
               <td>He has quit smoking.</td>
               <td>Он бросил курить.</td>
             </tr>
@@ -669,8 +672,7 @@ export function AdvancedLesson29Part1() {
         </table>
         <p>
           в) глаголы to burn, to dream, to learn, to smell, to spell, to spill, to spoil являются
-          правильными в AE и BE, хотя в BE они имеют также и неправильные формы, которые
-          используются чаще, чем правильные:
+          правильными в AE и BE; формы на -t также употребляются, особенно в BE:
         </p>
         <table>
           <thead>
@@ -698,28 +700,28 @@ export function AdvancedLesson29Part1() {
             </tr>
             <tr>
               <td>learn</td>
-              <td>learned / learned</td>
-              <td>learnt / learnt</td>
+              <td>learned / learnt</td>
+              <td>learned / learnt</td>
             </tr>
             <tr>
               <td>smell</td>
               <td>smelt / smelled</td>
-              <td>smelt / smelt</td>
+              <td>smelled / smelt</td>
             </tr>
             <tr>
               <td>spell</td>
-              <td>spelled / spelled</td>
-              <td>spelt / spelt</td>
+              <td>spelled / spelt</td>
+              <td>spelled / spelt</td>
             </tr>
             <tr>
               <td>spill</td>
-              <td>spilled / spilled</td>
-              <td>spilt / spilt</td>
+              <td>spilled / spilt</td>
+              <td>spilled / spilt</td>
             </tr>
             <tr>
               <td>spoil</td>
-              <td>spoiled / spoiled</td>
-              <td>spoilt / spoilt</td>
+              <td>spoiled / spoilt</td>
+              <td>spoiled / spoilt</td>
             </tr>
           </tbody>
         </table>
@@ -754,7 +756,7 @@ export function AdvancedLesson29Part1() {
             </tr>
             <tr>
               <td>smell</td>
-              <td>smelt</td>
+              <td>smelled</td>
               <td>smelled</td>
             </tr>
             <tr>
@@ -832,7 +834,7 @@ export function AdvancedLesson29Part1() {
             },
             {
               ru: "Я мечтал о великих путешествиях.",
-              en: "{{I dreamt about great travels.}} {{I dreamed about great travels.}}",
+              en: "{{I dreamt of travelling widely.}} {{I dreamed of traveling widely.}}",
             },
             {
               ru: "Он говорит так, как будто он был президентом.",
@@ -840,7 +842,7 @@ export function AdvancedLesson29Part1() {
             },
             {
               ru: "Он как раз бросил свою работу.",
-              en: "{{He has just quitted his job.}} {{He just quit his job.}}",
+              en: "{{He has just quit his job.}} {{He just quit his job.}}",
             },
             {
               ru: "Я никогда ничего не получал от тебя.",

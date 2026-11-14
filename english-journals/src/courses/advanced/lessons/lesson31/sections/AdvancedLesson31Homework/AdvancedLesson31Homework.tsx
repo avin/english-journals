@@ -9,8 +9,8 @@ export function AdvancedLesson31Homework() {
           <p>Переведите предложения на русский язык:</p>
           <ol>
             <li>
-              No further social disturbances are expected to happen unless the government doesn’t
-              fulfil any of its promises.
+              No further social disturbances are expected unless the government fails to fulfil its
+              promises.
             </li>
             <li>
               Access to these data is denied to anyone who is not the holder of such a magnetic

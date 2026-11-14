@@ -54,7 +54,7 @@ export function AdvancedLesson02Part2() {
             },
             {
               ru: "Я думаю, что Вы будете не в состоянии контролировать такую сложную ситуацию.",
-              en: "{{I think you'll be unable to handle such challenging situation.}}",
+              en: "{{I think you'll be unable to handle such a challenging situation.}}",
             },
             {
               ru: "Я решился на то, чтобы стать политиком.",
@@ -68,7 +68,7 @@ export function AdvancedLesson02Part2() {
               ru: "Я размышляю, стоит ли добиваться этой должности.",
               en: "{{I am wondering whether to apply for this position.}}",
             },
-            { ru: "Потанцуем?", en: "{{Do you mind dancing?}}" },
+            { ru: "Потанцуем?", en: "{{Would you like to dance?}}" },
             {
               ru: "Нет смысла отправляться в такое короткое путешествие.",
               en: "{{It's no use going on such a short trip.}}",

@@ -12,7 +12,7 @@ export function AdvancedLesson12Homework() {
           <li>His ownership of the property is more than doubtful.</li>
           <li>My husband was badly hurt, to say nothing of the damage to the car.</li>
           <li>What would you say to getting together at my place tomorrow?</li>
-          <li>I can hardly believe that pet owners are less prone to heart diseases.</li>
+          <li>I can hardly believe that pet owners are less prone to heart disease.</li>
         </ol>
       </Group>
       <h3>B.</h3>

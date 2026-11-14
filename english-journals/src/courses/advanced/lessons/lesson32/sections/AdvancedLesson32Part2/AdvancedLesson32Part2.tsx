@@ -24,7 +24,7 @@ export function AdvancedLesson32Part2() {
             },
             {
               ru: "Прежде чем он скажет что-то, они закончат собрание.",
-              en: "{{By the time he says anything, they’ll end the meeting.}}",
+              en: "{{By the time he says anything, they’ll have ended the meeting.}}",
             },
             { ru: "Он начинающий ученый.", en: "{{He is a budding scholar.}}" },
             {
@@ -89,11 +89,11 @@ export function AdvancedLesson32Part2() {
             },
             {
               ru: "Пересчитывая на деньги, мы должны им тысячу фунтов.",
-              en: "{{In terms of money we owe them L1000.}}",
+              en: "{{In terms of money we owe them £1,000.}}",
             },
             {
               ru: "Я оступился и растянул свою лодыжку.",
-              en: "{{I didn’t step well and I sprained my ankle.}}",
+              en: "{{I misstepped and sprained my ankle.}}",
             },
             {
               ru: "У него есть хороший шанс выиграть скачки.",

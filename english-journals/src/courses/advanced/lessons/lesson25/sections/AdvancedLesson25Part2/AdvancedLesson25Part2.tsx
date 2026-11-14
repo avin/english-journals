@@ -43,11 +43,11 @@ export function AdvancedLesson25Part2() {
               },
               {
                 ru: "Почему он делает намеки на мой рост?",
-                en: "Why is he making {{allusions}} about my height?",
+                en: "Why is he making {{allusions}} to my height?",
               },
               {
-                ru: "Твой совет был очень ценным для меня.",
-                en: "Your {{hint}} was very precious for me.",
+                ru: "Твоя подсказка очень мне помогла.",
+                en: "Your {{hint}} was very helpful to me.",
               },
               {
                 ru: "После того, как его ударили камнем, он потерял сознание.",
@@ -55,11 +55,11 @@ export function AdvancedLesson25Part2() {
               },
               {
                 ru: "Я не люблю надоедливых людей.",
-                en: "I don't like {{meddlesome}} persons.",
+                en: "I don't like {{meddlesome}} people.",
               },
               {
                 ru: "Он не понимал того, что вокруг него происходило.",
-                en: "He wasn't {{conscious}} of what was going around him.",
+                en: "He wasn't {{conscious}} of what was going on around him.",
               },
               {
                 ru: "Подсознательно он понимал, что ему не следует туда идти.",
@@ -70,8 +70,8 @@ export function AdvancedLesson25Part2() {
                 en: "Can you {{recollect}} when he arrived at the station?",
               },
               {
-                ru: "Моя свадьба - один из самых памятных дней моей жизни.",
-                en: "My wedding is one of the most {{memorable}} days of my life.",
+                ru: "День моей свадьбы был одним из самых памятных дней моей жизни.",
+                en: "My wedding day was one of the most {{memorable}} days of my life.",
               },
               {
                 ru: "Ты напоминаешь мне моего покойного дядю.",
@@ -121,7 +121,7 @@ export function AdvancedLesson25Part2() {
               },
               {
                 ru: "Они вскоре будут праздновать свою золотую свадьбу.",
-                en: "{{They'll be soon celebrating their golden wedding.}}",
+                en: "{{They'll soon be celebrating their golden wedding.}}",
               },
               {
                 ru: "В (этом) амбаре нет земляного пола.",
@@ -136,12 +136,12 @@ export function AdvancedLesson25Part2() {
                 en: "{{I don't like brass buttons.}}",
               },
               {
-                ru: "Его деревянное лицо не много скажет тебе.",
-                en: "{{His wooden face won't tell you much.}}",
+                ru: "Его безжизненное выражение лица мало что тебе скажет.",
+                en: "{{His wooden expression won't tell you much.}}",
               },
               {
                 ru: "Эта свинцовая защита должна защитить нас от радиоактивного излучения.",
-                en: "{{The lead shield should protect us from radioactive radiation.}}",
+                en: "{{The lead shield should protect us from radiation.}}",
               },
               {
                 ru: "Мы должны купить несколько восковых свеч.",
@@ -274,8 +274,8 @@ export function AdvancedLesson25Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Задержка жидкости - результат чрезмерного питья воды или иных жидкостей.",
-              en: "Fluid {{retention}} results from excessive drinking water or other liquids.",
+              ru: "Из-за задержки жидкости у вас могут отекать ноги.",
+              en: "Fluid {{retention}} can make your feet swell.",
             },
             {
               ru: "(Этот) бальзам принес мне облегчение.",
@@ -290,8 +290,8 @@ export function AdvancedLesson25Part2() {
               en: "Why don't you wear {{contact lenses?}}",
             },
             {
-              ru: "Я опухаю, когда меня кусают комары.",
-              en: "I {{swell up}} when I am bitten by mosquito.",
+              ru: "Моя кожа обычно опухает после укуса комара.",
+              en: "My skin tends to {{swell up}} when I am bitten by a mosquito.",
             },
             {
               ru: "Я советую тебе использовать этот увлажняющий крем.",
@@ -479,7 +479,7 @@ export function AdvancedLesson25Part2() {
       />
       <TransExercise
         direction="en-ru"
-        items={[{ en: "I went through the customs.", ru: "Я прошел таможенный контроль." }]}
+        items={[{ en: "I went through customs.", ru: "Я прошел таможенный контроль." }]}
       />
       <VocabList
         items={[
@@ -545,8 +545,8 @@ export function AdvancedLesson25Part2() {
             ru: "Модная одежда в этом году - миниюбки и кеды.",
           },
           {
-            en: "I think of her looks a lot.",
-            ru: "Я много думаю о том, как она выглядит.",
+            en: "I admire her looks.",
+            ru: "Я восхищаюсь её внешностью.",
           },
         ]}
       />
@@ -744,7 +744,7 @@ export function AdvancedLesson25Part2() {
             <br />
             The singer said “bang” and “gong”.
             <br />
-            He put his finger on the lips.
+            He put his finger to his lips.
             <br />I think he bought two things.
             <br />I saw him walking along the river bank.
           </p>

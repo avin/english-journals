@@ -13,7 +13,7 @@ export function AdvancedLesson06Part1() {
           items={[
             {
               ru: "Лев - четвероногое животное.",
-              en: "The lion is a {{quadruped}} animal.",
+              en: "The lion is a {{quadruped}}.",
             },
             { ru: "Тигр является хищником.", en: "The tiger is a {{predator}}." },
             { ru: "Люди - млекопитающие.", en: "Humans are {{mammals}}." },
@@ -118,7 +118,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               ru: "Говорят, что в аварии погиб четырехлетний мальчик.",
-              en: "A {{four-year}} old boy is said to have been killed in the accident.",
+              en: "A {{four-year}}-old boy is said to have been killed in the accident.",
             },
             {
               ru: "Это статья на четыре страницы.",
@@ -147,7 +147,7 @@ export function AdvancedLesson06Part1() {
             { en: "exposed to", ru: "подверженный действию чего-то" },
             { en: "rubbishy", ru: "(о программах) низкопробный, некачественный" },
             { en: "commercial", ru: "реклама (радио или телевизионная)" },
-            { en: "conclusion", ru: "заключение, предложение" },
+            { en: "conclusion", ru: "вывод, заключение" },
             { en: "in conclusion", ru: "в заключение, в итоге" },
             { en: "to jump to conclusions", ru: "делать поспешные выводы" },
             { en: "to convey", ru: "выражать, проявлять (например: чувства)" },
@@ -231,7 +231,7 @@ export function AdvancedLesson06Part1() {
             <strong>Television - a &quot;one-eyed monster&quot;</strong>
           </p>
           <p>
-            Television is one of the most popular mass media in the contemporary world. It reaches
+            Television is one of the most popular mass media in the contemporary world. It reaches a
             great number of viewers at the same moment in time, using both pictures and words.
             Television appeals to literate and illiterate viewers.
           </p>
@@ -262,7 +262,7 @@ export function AdvancedLesson06Part1() {
               ru: "Телевидение - одно из самых популярных средств массовой информации в современном мире.",
             },
             {
-              en: "It reaches great number of viewers at the same moment in time, using both pictures and words.",
+              en: "It reaches a great number of viewers at the same moment in time, using both pictures and words.",
               ru: "Оно достигает огромного количества зрителей одновременно, используя как изображение, так и звук.",
             },
             {
@@ -443,7 +443,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               ru: "У тебя нет малейшего понятия о том, что я чувствую.",
-              en: "{{You haven't got a slightest idea how I feel.}}",
+              en: "{{You haven't got the slightest idea how I feel.}}",
             },
             {
               ru: "Сегодня у меня встреча по поводу работы.",
@@ -542,7 +542,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               ru: "Я не могу поверить в то, что некоторые люди в нашей стране по-прежнему являются неграмотными.",
-              en: "{{I can't believe it that some people in our country are still illiterate.}}",
+              en: "{{I can't believe that some people in our country are still illiterate.}}",
             },
             {
               ru: "Их деятельность приносит вред нашей фирме.",

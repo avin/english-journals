@@ -80,9 +80,9 @@ export function AdvancedLesson25Appendix() {
             { en: "a range of possibilities", ru: "целый ряд (диапазон) возможностей" },
             { en: "a set of teacups", ru: "набор чайных чашек" },
             { en: "a shoal of fish", ru: "косяк рыб" },
-            { en: "a shoal of people", ru: "толпа людей" },
+            { en: "a crowd of people", ru: "толпа людей" },
             { en: "a swarm of bees/insects", ru: "рой пчел/насекомых" },
-            { en: "a tuft of grass", ru: "пучек травы" },
+            { en: "a tuft of grass", ru: "пучок травы" },
             { en: "a tuft of hair", ru: "прядь волос" },
           ]}
         />

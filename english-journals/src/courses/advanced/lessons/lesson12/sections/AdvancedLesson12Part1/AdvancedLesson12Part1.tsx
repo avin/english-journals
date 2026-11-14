@@ -276,14 +276,14 @@ export function AdvancedLesson12Part1() {
             <strong>Effect of Pet Ownership on Heart Diseases</strong>
           </p>
           <p>
-            Recently, cardiologists in Australia completed a three year study of people who came to
+            Recently, cardiologists in Australia completed a three-year study of people who came to
             them for preventive heart check-ups. In addition to questions about their lifestyle and
             medical history, people were also queried about pet ownership. Out of 8,000 people
             studied, pet owners had consistently lower blood pressure, blood fat and cholesterol
             levels. A closer examination of the results revealed few differences in body mass
             between the two groups. In analyzing the blood chemistry and the physiological results
             of both groups the cardiologists concluded that statistically pet owners were less prone
-            to heart diseases.
+            to heart disease.
           </p>
           <p>
             If a pharmaceutical company were able to market a drug that could produce these results,
@@ -297,7 +297,7 @@ export function AdvancedLesson12Part1() {
           direction="en-ru"
           items={[
             {
-              en: "Recently, cardiologists in Australia completed a three year study of people who came to them for preventive heart check-ups.",
+              en: "Recently, cardiologists in Australia completed a three-year study of people who came to them for preventive heart check-ups.",
               ru: "Недавно кардиологи в Австралии закончили трехлетние исследования людей, которые обращались к ним для профилактического обследования сердца.",
             },
             {
@@ -309,7 +309,7 @@ export function AdvancedLesson12Part1() {
               ru: "Из 8.000 обследованных людей у владельцев домашних животных было более низкое кровяное давление, пониженное содержание жиров в крови и более низкий уровень холестерина.",
             },
             {
-              en: "In analyzing the blood chemistry and the physiological results of both groups the cardiologists concluded that statistically pet owners were less prone to heart diseases.",
+              en: "In analyzing the blood chemistry and the physiological results of both groups the cardiologists concluded that statistically pet owners were less prone to heart disease.",
               ru: "Анализируя химический состав крови и физиологические результаты обеих групп, кардиологи пришли к выводу, что, согласно статистике, владельцы животных в меньшей степени подвержены болезням сердца.",
             },
             {
@@ -325,7 +325,7 @@ export function AdvancedLesson12Part1() {
           direction="en-en2"
           items={[
             {
-              en: "What did people go to cardiologist for?",
+              en: "What did people go to cardiologists for?",
               en2: "{{People went to cardiologists for preventive heart check-ups.}}",
             },
             {
@@ -338,7 +338,7 @@ export function AdvancedLesson12Part1() {
             },
             {
               en: "What were pet owners less prone to?",
-              en2: "{{Pet owners were less prone to heart diseases.}}",
+              en2: "{{Pet owners were less prone to heart disease.}}",
             },
           ]}
         />
@@ -354,7 +354,7 @@ export function AdvancedLesson12Part1() {
           items={[
             {
               ru: "закончить трехлетние исследования",
-              en: "{{to complete a three year study}}",
+              en: "{{to complete a three-year study}}",
             },
             { ru: "история болезней", en: "{{medical history}}" },
             { ru: "обладание (домашними) животными", en: "{{pet ownership}}" },
@@ -363,7 +363,7 @@ export function AdvancedLesson12Part1() {
             { ru: "уровень холестерина", en: "{{cholesterol level}}" },
             {
               ru: "менее подвержены болезням сердца",
-              en: "{{less prone to heart diseases}}",
+              en: "{{less prone to heart disease}}",
             },
             { ru: "прорыв (переворот) в медицине", en: "{{breakthrough in medicine}}" },
           ]}

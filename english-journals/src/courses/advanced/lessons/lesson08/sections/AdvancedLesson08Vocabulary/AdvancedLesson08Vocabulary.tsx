@@ -47,7 +47,7 @@ export function AdvancedLesson08Vocabulary() {
               { en: "hold-up", ru: "останавливать, задерживать, пробка, затор" },
               { en: "How come?", ru: "Как (это) получается?" },
               { en: "to indicate", ru: "здесь: включить указатель поворота" },
-              { en: "It's the pits.", ru: "Это ни к чему." },
+              { en: "It's the pits.", ru: "Это ужасно." },
               { en: "jaywalker", ru: "неосторожный/невнимательный пешеход" },
               {
                 en: "to keep a watch out for",
@@ -79,7 +79,7 @@ export function AdvancedLesson08Vocabulary() {
               { en: "pangs of conscience", ru: "угрызения совести" },
               { en: "to pick up", ru: "здесь: поднять" },
               { en: "presumably", ru: "вероятно, предположительно" },
-              { en: "to pull ower", ru: "съехать на обочину" },
+              { en: "to pull over", ru: "съехать на обочину" },
               { en: "to pull up", ru: "остановить (автомобиль)" },
               { en: "to rush", ru: "спешить, мчаться, нестись" },
               { en: "a sense of guilt", ru: "чувство вины" },

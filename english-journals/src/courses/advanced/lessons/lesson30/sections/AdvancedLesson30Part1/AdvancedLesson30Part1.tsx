@@ -16,7 +16,7 @@ export function AdvancedLesson30Part1() {
             items={[
               {
                 ru: "Результат деления был неверный.",
-                en: "The result of the {{division}} was false.",
+                en: "The result of the {{division}} was incorrect.",
               },
               {
                 ru: "Арифметика - сложный предмет.",
@@ -60,7 +60,7 @@ export function AdvancedLesson30Part1() {
                 ru: "Приведи мне пример нечетного числа.",
                 en: "Give me an example of an {{odd}} number.",
               },
-              { ru: "Четыре делится на два.", en: "Four is {{divided by}} two." },
+              { ru: "Четыре делится на два.", en: "Four is {{divisible by}} two." },
               {
                 ru: "У нас не было дополнительных проблем.",
                 en: "We didn’t have {{additional}} problems.",
@@ -257,7 +257,7 @@ export function AdvancedLesson30Part1() {
             },
             {
               ru: "Ходят слухи, что его когда-то обвинили в вымогательстве.",
-              en: "{{Rumour}} has it he was once accused of embezzlement.",
+              en: "{{Rumour}} has it he was once accused of extortion.",
             },
             {
               ru: "Мы поддерживаем контакт перепиской.",
@@ -375,7 +375,7 @@ export function AdvancedLesson30Part1() {
           items={[
             {
               en: "When did Robert and Tom leave school?",
-              en2: "{{They left school thirty years ago.}}",
+              en2: "{{They left school over thirty years ago.}}",
             },
             {
               en: "Does Tom still remember the strict teachers?",
@@ -383,7 +383,7 @@ export function AdvancedLesson30Part1() {
             },
             {
               en: "Why was the literature teacher made redundant?",
-              en2: "{{Because he had an affair with the headmaster’s eldest daughter.}}",
+              en2: "{{There was a rumour that he had an affair with the headmaster’s eldest daughter, but they do not know why.}}",
             },
             {
               en: "What happened to the headmaster’s daughter?",
@@ -569,7 +569,7 @@ export function AdvancedLesson30Part1() {
               en: "{{What colour/color are her eyes?}}",
             },
             {
-              ru: "Нужно найти эти публикации в каталоге.",
+              ru: "Нужно найти эту публикацию в каталоге.",
               en: "{{This publication must be found in the catalogue/catalog.}}",
             },
           ]}

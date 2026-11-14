@@ -21,8 +21,8 @@ export function AdvancedLesson22Part2() {
               en: "{{Under the bed lay a big dog.}}",
             },
             {
-              ru: "Мы не могли до них дозвониться. Мы тоже.",
-              en: "{{We couldn't get through to them. Neither could we.}}",
+              ru: "Они не могли до них дозвониться. Мы тоже.",
+              en: "{{They couldn't get through to them. Neither could we.}}",
             },
             {
               ru: "Я редко видел таких диких животных.",

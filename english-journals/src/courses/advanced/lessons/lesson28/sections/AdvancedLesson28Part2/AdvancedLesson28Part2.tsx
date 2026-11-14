@@ -145,8 +145,8 @@ export function AdvancedLesson28Part2() {
               en: "{{It is likely that the rain will soon ease off.}}",
             },
             {
-              ru: "Он эксперт. Он знает проблему досконально.",
-              en: "{{He is an expert. He knows the problem backwards.}}",
+              ru: "Он эксперт. Он знает эту тему досконально.",
+              en: "{{He is an expert. He knows the subject backwards.}}",
             },
             {
               ru: "Наши дети хотят шифровать сообщения, произнося слова наоборот.",
@@ -174,7 +174,7 @@ export function AdvancedLesson28Part2() {
             },
             {
               ru: "Не должно быть трудностей с передачей им этого сообщения.",
-              en: "{{There shouldn't be difficulty in getting the message over to them.}}",
+              en: "{{There shouldn't be any difficulty in getting the message over to them.}}",
             },
           ]}
         />
@@ -201,11 +201,11 @@ export function AdvancedLesson28Part2() {
             },
             {
               ru: "Именно в Лондоне мы познакомились.",
-              en: "{{It was in London where we met.}}",
+              en: "{{It was in London that we met.}}",
             },
             {
               ru: "Никто не возражал против увольнения с работы.",
-              en: "{{Nobody protested against being discharged from work.}}",
+              en: "{{Nobody protested against being dismissed from work.}}",
             },
             {
               ru: "Имея много времени, они решили обсудить наиболее важные вопросы еще раз.",
@@ -233,7 +233,7 @@ export function AdvancedLesson28Part2() {
             },
             {
               ru: "Закрытие этой фабрики означает увольнение с работы двух тысяч человек.",
-              en: "{{Closing the factory means putting out of work two thousand people.}}",
+              en: "{{Closing the factory means putting two thousand people out of work.}}",
             },
             {
               ru: "Он настаивает на том, чтобы его выпустили из больницы в течение следующих двух дней.",

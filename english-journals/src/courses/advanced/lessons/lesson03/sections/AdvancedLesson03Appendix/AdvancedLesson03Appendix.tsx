@@ -10,14 +10,14 @@ export function AdvancedLesson03Appendix() {
         </p>
         <ul>
           <li>
-            <strong>actually</strong> — фактически, в действительности, в настоящее время
+            <strong>actually</strong> — фактически, в действительности
           </li>
           <li>
             <strong>eventually</strong> — в конечном счете, в конце концов
           </li>
         </ul>
         <p>
-          I <strong>beleive</strong> I will be <strong>eventually</strong> promoted.
+          I <strong>believe</strong> I will be <strong>eventually</strong> promoted.
         </p>
         <p>
           <strong>Actually</strong>, I don&apos;t know him.

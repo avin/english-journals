@@ -666,7 +666,7 @@ export function AdvancedLesson07Part1() {
           <em>
             Модальные глаголы (выделенные жирным) описывают действие в настоящем или будущем. Если
             необходимо обратиться к прошлому времени, к модальному глаголу добавляется{" "}
-            <strong>глагол have + причастие в страдательном залоге</strong>
+            <strong>глагол have + причастие прошедшего времени</strong>
           </em>
         </p>
         <p>
@@ -796,8 +796,8 @@ export function AdvancedLesson07Part1() {
               en: "{{You needn't have translated for him. He knows English very well.}}",
             },
             {
-              ru: "Я должен был его увидеть, когда ехал домой.",
-              en: "{{I had to see him when I was driving home.}}",
+              ru: "Я должен был встретиться с ним по дороге домой, но встреча не состоялась.",
+              en: "{{I was to have seen him on my way home.}}",
             },
             {
               ru: "Возможно, ты потерял бумажник по дороге на работу.",

@@ -62,7 +62,7 @@ export function AdvancedLesson1314Vocabulary() {
               { en: "serenity", ru: "ясность, безмятежность" },
               { en: "slope", ru: "склон, скат" },
               { en: "timber", ru: "лесоматериалы, строевой лес" },
-              { en: "tiranny", ru: "тирания" },
+              { en: "tyranny", ru: "тирания" },
               { en: "totally", ru: "в целом, целиком" },
               { en: "tranquility", ru: "спокойствие" },
               { en: "unchecked", ru: "необузданный, непроверенный, неконтролируемый" },

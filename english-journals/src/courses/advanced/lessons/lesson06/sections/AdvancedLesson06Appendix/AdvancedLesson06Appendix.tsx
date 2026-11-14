@@ -27,7 +27,7 @@ export function AdvancedLesson06Appendix() {
           Tom always <strong>has</strong> splendid <strong>ideas</strong>.
         </p>
         <p>
-          I haven&apos;t <strong>had any fit</strong> since I was discharged from hospital.
+          I haven&apos;t <strong>had any fits</strong> since I was discharged from hospital.
         </p>
       </Group>
       <Group>

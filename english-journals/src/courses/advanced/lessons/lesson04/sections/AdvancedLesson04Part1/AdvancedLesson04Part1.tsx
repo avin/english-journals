@@ -25,7 +25,7 @@ export function AdvancedLesson04Part1() {
             },
             {
               ru: "У меня есть полчаса перед отлетом моего самолета в Нью-Йорк.",
-              en: "I have half an hour to wait for my {{flight}} to New-York.",
+              en: "I have half an hour to wait for my {{flight}} to New York.",
             },
             {
               ru: "Мы должны идти в зал для отбывающих, чтобы оформить паспорта и пройти таможенный контроль.",
@@ -45,7 +45,7 @@ export function AdvancedLesson04Part1() {
             },
             {
               ru: "Не будь таким строгим по отношению к своим детям.",
-              en: "Don't be so {{strict}} to your children.",
+              en: "Don't be so {{strict}} with your children.",
             },
             {
               ru: "Я боюсь, что мы будем вынуждены сменить курс.",
@@ -62,7 +62,7 @@ export function AdvancedLesson04Part1() {
             { ru: "Нарисуй горизонтальную линию.", en: "Draw a {{horizontal}} line." },
             {
               ru: "Впиши это слово по вертикали.",
-              en: "Write this word in {{vertically}}.",
+              en: "Write this word {{vertically}}.",
             },
             {
               ru: "Это одномоторный самолет?",
@@ -238,7 +238,7 @@ export function AdvancedLesson04Part1() {
             },
             {
               ru: "Невероятно, но я был только легко ранен, а мой автомобиль оказался совершенно разбит.",
-              en: "{{Miraculously}}, I was only slightly injured, but my car was completely damaged.",
+              en: "{{Miraculously}}, I was only slightly injured, but my car was completely wrecked.",
             },
             {
               ru: "Когда я был в прошлом году во Франции, у меня было лобовое столкновение.",
@@ -261,7 +261,7 @@ export function AdvancedLesson04Part1() {
             { ru: "уговорить кого-то сделать что-то", en: "{{to talk into}}" },
             { ru: "кстати", en: "{{by the way}}" },
             { ru: "легко ранен", en: "{{slightly injured}}" },
-            { ru: "совершенно разбит", en: "{{completely damaged}}" },
+            { ru: "совершенно разбит", en: "{{completely wrecked}}" },
             { ru: "прогулки в горах", en: "{{hill-walking}}" },
             { ru: "бегло говорить по-французски", en: "{{to speak fluent French}}" },
             { ru: "прекрасно провести время", en: "{{to have a jolly good time}}" },

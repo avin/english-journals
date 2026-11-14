@@ -41,7 +41,7 @@ export function AdvancedLesson06Part2() {
             },
             {
               ru: "Время от времени на него находит приступ смеха.",
-              en: "{{Occasionally, he has a fit of laughing.}}",
+              en: "{{Occasionally, he has a fit of laughter.}}",
             },
             {
               ru: "Я попытаюсь изменить свое поведение.",
@@ -85,7 +85,7 @@ export function AdvancedLesson06Part2() {
             },
             {
               ru: "У нее хороший музыкальный вкус.",
-              en: "{{She has a good taste in music.}}",
+              en: "{{She has good taste in music.}}",
             },
             {
               ru: "Кто занял ему так много денег?",

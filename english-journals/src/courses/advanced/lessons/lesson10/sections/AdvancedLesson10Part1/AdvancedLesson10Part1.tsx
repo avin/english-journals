@@ -203,8 +203,8 @@ export function AdvancedLesson10Part1() {
               ru: "В результате аварии его автомобиль остановился на площадке перед автозаправочной станцией.",
             },
             {
-              en: "The car almost **swerved** off the road and fell into the river.",
-              ru: "Автомобиль едва не съехал с дороги и не упал в реку.",
+              en: "The car **swerved** off the road and almost fell into the river.",
+              ru: "Автомобиль съехал с дороги и едва не упал в реку.",
             },
             {
               en: "**Initially**, I couldn't answer his question.",
@@ -293,7 +293,7 @@ export function AdvancedLesson10Part1() {
             a very careless driver.
           </p>
           <p>
-            <strong>T:</strong> I was one of those days. Luckily, I didn&apos;t cause any damage or
+            <strong>T:</strong> It was one of those days. Luckily, I didn&apos;t cause any damage or
             hurt anyone. I was only fined 200 pounds for reckless driving.
           </p>
         </div>

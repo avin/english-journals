@@ -14,12 +14,12 @@ export function AdvancedLesson27Homework() {
               when I was searching for the criminal who had assassinated your Prime Minister.
             </li>
             <li>
-              Whether I'll be carrying on with the experiments this time next year or not, still
+              Whether I'll be carrying on with the experiments this time next year or not still
               remains an open question.
             </li>
             <li>
               I'll be discussing the issues with the Prime Minister tomorrow, and then I'll try to
-              explain all your doubts.
+              clear up all your doubts.
             </li>
             <li>
               He has vanished into thin air and there's no chance of getting in touch with him.

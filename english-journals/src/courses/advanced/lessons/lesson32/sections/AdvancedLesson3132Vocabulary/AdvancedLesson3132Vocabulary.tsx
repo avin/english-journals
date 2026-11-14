@@ -56,7 +56,7 @@ export function AdvancedLesson3132Vocabulary() {
               { en: "in terms of", ru: "если речь идет о, с точки зрения" },
               { en: "in terms of money", ru: "пересчитав (это) на деньги" },
               { en: "to think in terms of...", ru: "мыслить категориями..." },
-              { en: "trustworthy", ru: "вероятный" },
+              { en: "trustworthy", ru: "заслуживающий доверия, надежный" },
               { en: "to turn down", ru: "отбросить" },
               { en: "to sprain", ru: "растянуть связки" },
               { en: "to stand a good chance of", ru: "иметь высокие шансы" },

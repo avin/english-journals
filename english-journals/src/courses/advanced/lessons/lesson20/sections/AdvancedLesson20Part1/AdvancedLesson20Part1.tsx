@@ -82,7 +82,7 @@ export function AdvancedLesson20Part1() {
             { ru: "Это была смертельная рана.", en: "It was a {{deadly}} wound." },
             {
               ru: "В течение последних двух часов меня стошнило несколько раз.",
-              en: "Within the last two hours I've {{vomitted}} several times.",
+              en: "Within the last two hours I've {{vomited}} several times.",
             },
           ]}
         />
@@ -530,7 +530,7 @@ export function AdvancedLesson20Part1() {
               ru: "Наши заработки низкие *по отношению к* тому, что мы делаем.",
             },
             {
-              en: "I am studying this subject **for the sake of** its studying.",
+              en: "I am studying this subject **for the sake of** learning.",
               ru: "Я изучаю этот предмет *ради* самого изучения.",
             },
             {

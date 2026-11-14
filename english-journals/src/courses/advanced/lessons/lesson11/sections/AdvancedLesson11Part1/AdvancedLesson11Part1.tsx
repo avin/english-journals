@@ -190,7 +190,7 @@ export function AdvancedLesson11Part1() {
             { en: "therapeutic", ru: "терапевтический, лечебный" },
             { en: "neurological", ru: "неврологический; на нервной почве" },
             { en: "disorder", ru: "расстройство, нарушение, расстройства, нарушения" },
-            { en: "child abuse", ru: "сексуальные издевательства над детьми" },
+            { en: "child abuse", ru: "жестокое обращение с детьми" },
             { en: "impairment", ru: "ухудшение, повреждение" },
           ]}
         />
@@ -250,12 +250,12 @@ export function AdvancedLesson11Part1() {
               ru: "Это неврологическое заболевание.",
             },
             {
-              en: "There is evidence showing that this is kidney **disorder**.",
+              en: "There is evidence showing that this is a kidney **disorder**.",
               ru: "Есть доказательства того, что это почечное расстройство.",
             },
             {
               en: "The book is about **child abuse**.",
-              ru: "Эта книга о сексуальных издевательствах над детьми.",
+              ru: "Эта книга о жестоком обращении с детьми.",
             },
             {
               en: "This disease may lead to hearing **impairment**.",
@@ -277,8 +277,8 @@ export function AdvancedLesson11Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Как нам получить большую часть этих данных?",
-              en: "How can we get a vast {{body}} of these data?",
+              ru: "Как нам получить большой объём данных?",
+              en: "How can we get a vast {{body}} of data?",
             },
             {
               ru: "Эти страны связаны узами дружбы.",
@@ -322,10 +322,10 @@ export function AdvancedLesson11Part1() {
             },
             {
               ru: "Она страдает от расстройства желудка.",
-              en: "She suffers from stomach {{disorder}}.",
+              en: "She suffers from a stomach {{disorder}}.",
             },
             {
-              ru: "Можешь ли ты доказать, что это было сексуальное надругательство над детьми?",
+              ru: "Можешь ли ты доказать, что это было жестокое обращение с детьми?",
               en: "Can you prove that it was {{child abuse}}?",
             },
             {
@@ -365,7 +365,7 @@ export function AdvancedLesson11Part1() {
             have on our mental and physical health. While results are still inconclusive, there are
             indications that aside from the benefit of companionship for people who feel isolated or
             vulnerable, therapeutic involvement with pets can be effective in treating heart
-            diseases, neurological disorders, child abuse, family stress, learning impairment and
+            disease, neurological disorders, child abuse, family stress, learning impairment and
             physical disabilities.
           </p>
         </div>
@@ -398,12 +398,12 @@ export function AdvancedLesson11Part1() {
               ru: "Хотя результаты еще неокончательные,",
             },
             {
-              en: "there are indications that aside from the benefit of companionship for people who feel isolated or vulnerable, therapeutic involvement with pets can be effective in treating heart diseases,",
+              en: "there are indications that aside from the benefit of companionship for people who feel isolated or vulnerable, therapeutic involvement with pets can be effective in treating heart disease,",
               ru: "существуют признаки того, что, кроме пользы от товарищеских отношений для людей, которые чувствуют себя одинокими или уязвимыми, терапия с участием животных может быть эффективной при лечении болезней сердца,",
             },
             {
               en: "neurological disorders, child abuse, family stress,",
-              ru: "неврологических расстройств, сексуального насилия над детьми, семейного стресса,",
+              ru: "неврологических расстройств, последствий жестокого обращения с детьми, семейного стресса,",
             },
             {
               en: "learning impairment and physical disabilities.",
@@ -428,8 +428,8 @@ export function AdvancedLesson11Part1() {
               en2: "{{Recently scientists have begun studying the human-animal bond and the effect it can have on our mental and physical health.}}",
             },
             {
-              en: "What can therapeutic involvment with pets be effective in?",
-              en2: "{{Therapeutic involvement with pets can be effective in treating heart diseases, neurological disorders, child abuse, family stress, learning impairment and physical disabilities.}}",
+              en: "What can therapeutic involvement with pets be effective in?",
+              en2: "{{Therapeutic involvement with pets can be effective in treating heart disease, neurological disorders, child abuse, family stress, learning impairment and physical disabilities.}}",
             },
           ]}
         />
@@ -456,7 +456,7 @@ export function AdvancedLesson11Part1() {
               en: "{{mental and physical health}}",
             },
             { ru: "кроме пользы от", en: "{{aside from the benefit of}}" },
-            { ru: "лечить болезни сердца", en: "{{to treat heart diseases}}" },
+            { ru: "лечить болезни сердца", en: "{{to treat heart disease}}" },
             {
               ru: "Результаты по-прежнему неокончательные.",
               en: "{{Results are still inconclusive.}}",

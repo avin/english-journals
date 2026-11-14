@@ -56,7 +56,7 @@ export function AdvancedLesson16Part2() {
             },
             {
               ru: "Неважно, что ты говоришь, не критикуй его.",
-              en: "{{No matter, what you say, don't criticize him.}}",
+              en: "{{No matter what you say, don't criticize him.}}",
             },
             {
               ru: "Это не имело для меня никакого значения тогда.",

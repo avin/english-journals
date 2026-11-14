@@ -27,7 +27,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               ru: "Он говорит, что он не может делать черно-белые фотографии.",
-              en: "He says he can't make black-and-white {{photographs}}.",
+              en: "He says he can't take black-and-white {{photographs}}.",
             },
             {
               ru: "Когда была основана эта галерея искусств?",
@@ -331,7 +331,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               ru: "Кто собирается выполнить штрафной удар?",
-              en: "Who is going to execute the {{penalty kick}}?",
+              en: "Who is going to take the {{penalty kick}}?",
             },
             {
               ru: "Если крышу не укрепить, то она рухнет во время бури.",
@@ -372,7 +372,7 @@ export function AdvancedLesson17Part1() {
             <strong>J:</strong> Yesterday I saw a soccer match.
           </p>
           <p>
-            <strong>R:</strong> A soccer match? I didn't know you were a soccer fun.
+            <strong>R:</strong> A soccer match? I didn't know you were a soccer fan.
           </p>
           <p>
             <strong>J:</strong> I am not. But my husband had procured two tickets and insisted I
@@ -455,7 +455,7 @@ export function AdvancedLesson17Part1() {
               en2: "{{The first half ended in a draw.}}",
             },
             {
-              en: "What did the referee award for the opposing team?",
+              en: "What did the referee award to the opposing team?",
               en2: "{{The referee awarded a penalty kick.}}",
             },
             { en: "Did the opposing team score a goal?", en2: "{{Yes, they did.}}" },
@@ -505,7 +505,7 @@ export function AdvancedLesson17Part1() {
               ru: "{{Первая половина закончилась вничью.}}",
             },
             {
-              en: "The referee awarded a penalty kick for the opposing team.",
+              en: "The referee awarded a penalty kick to the opposing team.",
               ru: "{{Судья назначил пенальти в пользу команды-соперника.}}",
             },
             {
@@ -628,8 +628,9 @@ export function AdvancedLesson17Part1() {
         </p>
         <p>
           <em>
-            <strong>Внимание:</strong> После этих глаголов нельзя использовать инфинитив.
-            Неправильно: He suggested us to go. Неправильно: He proposed us to talk about it.
+            <strong>Внимание:</strong> После suggest и propose нельзя использовать дополнение с
+            инфинитивом в такой конструкции. Неправильно: He suggested us to go. Неправильно: He
+            proposed us to talk about it.
           </em>
         </p>
         <TransExercise
@@ -727,18 +728,18 @@ export function AdvancedLesson17Part1() {
         />
         <p>
           <strong>в)</strong> для выражения пожеланий, относящихся к будущему, —{" "}
-          <strong>would</strong> + глагол:
+          <strong>could</strong> + глагол для выражения возможности:
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "I wish I would go there next year.",
+              en: "I wish I could go there next year.",
               ru: "Я хотел бы туда поехать в следующем году.",
             },
             {
-              en: "If only I would save so much money!",
-              ru: "Если бы я только сэкономил столько денег!",
+              en: "If only I could save that much money!",
+              ru: "Если бы я только мог сэкономить столько денег!",
             },
           ]}
         />

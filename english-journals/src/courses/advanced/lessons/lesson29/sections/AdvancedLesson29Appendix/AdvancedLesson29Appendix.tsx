@@ -31,8 +31,8 @@ export function AdvancedLesson29Appendix() {
           </tbody>
         </table>
         <p>
-          2. В AE не используется в вопросах и ответах конструкция to have got, она заменяется
-          использованием глагола to have и вспомогательных слов do (does):
+          2. В AE часто используют to have с do/does там, где в BE обычно говорят to have got.
+          Конструкция have got употребляется и в AE:
         </p>
         <table>
           <thead>
@@ -73,10 +73,7 @@ export function AdvancedLesson29Appendix() {
           items={[{ en: "Got a cigarette?", ru: "У тебя есть сигарета?" }]}
         />
 
-        <p>
-          3. В AE наречие, заканчивающееся на -ly, часто теряет этот суффикс. Это особенно
-          характерно для слова really, которое изменяется на real:
-        </p>
+        <p>3. В разговорном AE вместо really иногда используют real:</p>
         <table>
           <thead>
             <tr>
@@ -97,7 +94,10 @@ export function AdvancedLesson29Appendix() {
             </tr>
           </tbody>
         </table>
-        <p>4. В AE опускают should с формой subjunctive:</p>
+        <p>
+          4. В AE после некоторых глаголов чаще используют subjunctive без should; в BE возможны обе
+          конструкции:
+        </p>
         <table>
           <thead>
             <tr>
@@ -119,7 +119,7 @@ export function AdvancedLesson29Appendix() {
           </tbody>
         </table>
         <p>5. Формы некоторых глаголов отличаются в BE и AE:</p>
-        <p>а) форма страдательного причастия get - это gotten в AE:</p>
+        <p>а) форма причастия прошедшего времени get часто имеет вид gotten в AE:</p>
         <table>
           <thead>
             <tr>
@@ -140,16 +140,18 @@ export function AdvancedLesson29Appendix() {
             </tr>
           </tbody>
         </table>
-        <p>б) глаголы to quit и to dive являются неправильными в AE:</p>
         <p>
-          BE: quit - quitted - quitted; AE: quit - quit - quit.
+          б) глагол to dive может иметь разные формы в BE и AE; to quit обычно имеет одинаковые
+          формы:
+        </p>
+        <p>
+          BE и AE: quit - quit - quit (форма quitted встречается редко).
           <br />
           BE: dive - dived - dived; AE: dive - dove - dived.
         </p>
         <p>
           в) глаголы to burn, to dream, to learn, to smell, to spell, to spill, to spoil являются
-          правильными в AE и BE, хотя в BE они имеют также и неправильные формы, которые
-          используются чаще, чем правильные:
+          правильными в AE и BE; формы на -t также употребляются, особенно в BE:
         </p>
         <table>
           <thead>
@@ -182,7 +184,7 @@ export function AdvancedLesson29Appendix() {
             </tr>
             <tr>
               <td>smell</td>
-              <td>smelt / smelt</td>
+              <td>smelled / smelt</td>
               <td>smelled / smelt</td>
             </tr>
             <tr>
@@ -277,7 +279,7 @@ export function AdvancedLesson29Appendix() {
             </tr>
             <tr>
               <td>ground floor</td>
-              <td>fist floor</td>
+              <td>first floor</td>
               <td>первый этаж</td>
             </tr>
             <tr>
@@ -296,7 +298,7 @@ export function AdvancedLesson29Appendix() {
               <td>тротуар</td>
             </tr>
             <tr>
-              <td>pertrol</td>
+              <td>petrol</td>
               <td>gas, gasoline</td>
               <td>бензин</td>
             </tr>

@@ -48,8 +48,8 @@ export function AdvancedLesson23Homework() {
             <li>Why not to go to the cinema?</li>
             <li>Yesterday morning my car won't start.</li>
             <li>The meeting will hold in Japan.</li>
-            <li>He used to travel to Spain ten times a year.</li>
-            <li>I would have a big car.</li>
+            <li>He used to travelled to Spain ten times a year.</li>
+            <li>When I was young, I would have a big car.</li>
           </ol>
         </Group>
       </ExerciseSection>

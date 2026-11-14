@@ -204,7 +204,7 @@ export function AdvancedLesson28Part1() {
               ru: "Экономика нуждается в оживлении.",
             },
             {
-              en: "They have no conditions conducive to proper intellectual development.",
+              en: "They lack conditions conducive to proper intellectual development.",
               ru: "У них нет условий, благоприятных для должного интеллектуального развития.",
             },
             {
@@ -265,7 +265,7 @@ export function AdvancedLesson28Part1() {
             },
             {
               ru: "У нас нет условий, благоприятных для проведения исследований.",
-              en: "We have no conditions {{conducive}} to conducting research.",
+              en: "We lack conditions {{conducive}} to conducting research.",
             },
             {
               ru: "Какие конкретные шаги предприняты, чтобы уменьшить уровень преступности?",
@@ -338,13 +338,13 @@ export function AdvancedLesson28Part1() {
             established gangs after gaining a little criminal experience. Aside from that, extortion
             is a regular practice. No entrepreneurs or shop owners dare to refuse to pay protection
             money if they want to keep their businesses going. Juvenile delinquency and extortion
-            are merely two from a long list of crime-related problems. What tangible steps has the
-            government taken or will take to solve the previously mentioned problems?
+            are merely two on a long list of crime-related problems. What tangible steps has the
+            government taken, and what will it do next, to solve these problems?
           </p>
           <p>
             P: We realized we would have many problems to contend with, including crime and violence
             which we promised to deal with. As regards extortion, many criminals and gangs who
-            specialized in it, are currently facing charges. I assure you that no one can bail them
+            specialized in it are currently facing charges. I assure you that no one can bail them
             out nor will they have the right to apply for parole in prison. Juvenile delinquency is
             also a problem we've given thought to. We will get the results soon.
           </p>
@@ -397,19 +397,19 @@ export function AdvancedLesson28Part1() {
               ru: "{{Никакие предприниматели или владельцы магазинов не смеют отказать в уплате денег за охрану, если они хотят, чтобы их бизнес продолжался.}}",
             },
             {
-              en: "Juvenile delinquency and extortion are merely two from a long list of crime-related problems.",
+              en: "Juvenile delinquency and extortion are merely two on a long list of crime-related problems.",
               ru: "{{Преступность несовершеннолетних и вымогательство денег - это только две из длинного списка проблем, связанных с преступностью.}}",
             },
             {
-              en: "What tangible steps has the government taken or will take to solve the previously mentioned problems?",
-              ru: "{{Какие конкретные шаги предприняло или будет предпринимать правительство, чтобы решить упоминавшиеся выше проблемы?}}",
+              en: "What tangible steps has the government taken, and what will it do next, to solve these problems?",
+              ru: "{{Какие конкретные шаги уже предприняло правительство и что оно будет делать дальше, чтобы решить эти проблемы?}}",
             },
             {
               en: "We realized we would have many problems to contend with, including crime and violence which we promised to deal with.",
               ru: "{{Мы поняли, что у нас будет много проблем, требующих решения, включая преступность и насилие, с которыми мы обещали бороться.}}",
             },
             {
-              en: "As regards extortion, many criminals and gangs who specialized in it, are currently facing charges.",
+              en: "As regards extortion, many criminals and gangs who specialized in it are currently facing charges.",
               ru: "{{Если дело идет о вымогательстве денег, многим преступникам и бандам, которые на этом специализируются, предъявлены обвинения.}}",
             },
             {
@@ -429,7 +429,7 @@ export function AdvancedLesson28Part1() {
           direction="en-en2"
           items={[
             {
-              en: "How much time will have passed as of tomorrow since last election?",
+              en: "How much time will have passed as of tomorrow since the last election?",
               en2: "{{As of tomorrow two years will have passed since the last election.}}",
             },
             {
@@ -562,7 +562,7 @@ export function AdvancedLesson28Part1() {
             },
             {
               ru: "Никто не верит, что он доберется сюда до понедельника.",
-              en: "{{Nobody believes he'll have reached there by Monday.}}",
+              en: "{{Nobody believes he'll have arrived here by Monday.}}",
             },
             {
               ru: "На этой неделе минует три года с тех пор, как мы знакомы.",
@@ -692,7 +692,7 @@ export function AdvancedLesson28Part1() {
             },
             {
               ru: "На нижнем этаже не будет шума после восьми часов вечера.",
-              en: "{{There shall be no noises after eight p.m. on the lower floor.}}",
+              en: "{{There shall be no noise after eight p.m. on the lower floor.}}",
             },
             {
               ru: "Нельзя употреблять алкоголь в школе.",
@@ -785,7 +785,7 @@ export function AdvancedLesson28Part1() {
           <p>
             Did Robert Redford study in Oxford?
             <br />
-            How to make this water drinkable?
+            How can we make this water drinkable?
             <br />
             We haven't got much storage space.
             <br />

@@ -20,7 +20,7 @@ export function AdvancedLesson29Part2() {
               },
               {
                 ru: "Я пишу Вам в связи с Вашим объявлением.",
-                en: "I am writing to you in connection to your {{advertisement.}}",
+                en: "I am writing to you in connection with your {{advertisement.}}",
               },
               {
                 ru: "Я не хочу заниматься политикой.",
@@ -168,7 +168,7 @@ export function AdvancedLesson29Part2() {
             { en: "to drill", ru: "сверлить (дрелью)" },
             { en: "pantry", ru: "кладовая (для провизии)" },
             { en: "to fix", ru: "устанавливать, закреплять" },
-            { en: "hobby horse", ru: "любимое хобби" },
+            { en: "hobby horse", ru: "любимая тема, которую часто обсуждают" },
             { en: "odd jobs", ru: "мелкий ремонт" },
             { en: "home-made", ru: "кустарный, домашнего изготовления" },
             { en: "to shake off", ru: "стряхнуть, стряхивать, избавиться" },
@@ -199,8 +199,8 @@ export function AdvancedLesson29Part2() {
               ru: "Я не имею понятия, как можно *закрепить* эту полку.",
             },
             {
-              en: "Gardening is his **hobby horse**.",
-              ru: "Садоводство - его *любимое хобби*.",
+              en: "Gardening is his **hobby horse**; he talks about it all the time.",
+              ru: "Садоводство - его *любимая тема*: он все время о нем говорит.",
             },
             {
               en: "I hate doing **odd jobs**.",
@@ -227,7 +227,7 @@ export function AdvancedLesson29Part2() {
               ru: "Этот *пятновыводитель* не годится.",
             },
             {
-              en: "Your trip to the mountain this week is **out of the question**.",
+              en: "Your trip to the mountains this week is **out of the question**.",
               ru: "Твое путешествие в горы на этой неделе *исключено*.",
             },
             {
@@ -282,8 +282,8 @@ export function AdvancedLesson29Part2() {
               en: "I recommend this {{stain remover.}}",
             },
             {
-              ru: "У меня никогда не было любимого хобби.",
-              en: "I've never had a {{hobby horse.}}",
+              ru: "Политика — его любимая тема; он постоянно о ней говорит.",
+              en: "Politics is his {{hobby horse}}; he talks about it constantly.",
             },
             { ru: "Жаль, что у нас нет кладовой.", en: "I wish we had a {{pantry.}}" },
             {
@@ -310,7 +310,7 @@ export function AdvancedLesson29Part2() {
           <h3>Jack and Mary are talking about the shelves Jack is fixing in the pantry.</h3>
           <p>
             <strong>M:</strong> Why are you drilling in the pantry again? Are you still fixing the
-            shelves? Is it your hobby horse or what?
+            shelves? Is it your favourite hobby or what?
           </p>
           <p>
             <strong>J:</strong> You know I'm good at odd jobs. And I don't like leaving things
@@ -362,12 +362,12 @@ export function AdvancedLesson29Part2() {
               ru: "{{Ты по-прежнему устанавливаешь полки?}}",
             },
             {
-              en: "Is it your hobby horse or what?",
+              en: "Is it your favourite hobby or what?",
               ru: "{{Это твое (любимое) хобби или что?}}",
             },
             {
               en: "All we have are five or six bottles of home-made wine your father brought us the other day.",
-              ru: "{{Все, что у нас есть, - это шесть бутылок домашнего вина, которое твой папа принес нам несколько дней тому назад.}}",
+              ru: "{{Все, что у нас есть, - это пять или шесть бутылок домашнего вина, которое твой папа принес нам несколько дней тому назад.}}",
             },
             {
               en: "You did so much drilling that Ann's coffee shook right off the table and spilt on her jumper.",
@@ -445,7 +445,7 @@ export function AdvancedLesson29Part2() {
             { ru: "в этот момент", en: "{{this instant}}" },
             {
               ru: "Это твое любимое хобби или что?",
-              en: "{{Is it your hobby horse or what?}}",
+              en: "{{Is it your favourite hobby or what?}}",
             },
             { ru: "Не о чем беспокоиться.", en: "{{There's nothing to worry about.}}" },
             { ru: "Я займусь этим. (Я улажу это.)", en: "{{I'll handle it.}}" },
@@ -785,7 +785,7 @@ export function AdvancedLesson29Part2() {
             },
             {
               ru: "Сколько бензина потребляет твой автомобиль на сто километров?",
-              en: "{{How much gas does your car use per hundred miles?}}",
+              en: "{{How much gas does your car use per hundred kilometres?}}",
             },
             {
               ru: "Сторож не видел вора.",
@@ -807,7 +807,7 @@ export function AdvancedLesson29Part2() {
             },
             {
               ru: "Прошел почти месяц с тех пор, как я был в кино последний раз.",
-              en: "{{It's been nearly a month since I was at the movies last time.}}",
+              en: "{{It's been nearly a month since I last went to the movies.}}",
             },
             {
               ru: "Его грязные брюки должны быть постираны.",

@@ -52,13 +52,14 @@ export function AdvancedLesson01Appendix() {
           Now nobody will <strong>invite</strong> <em>him to cooperate</em> on any project.
         </p>
         <p>
-          в) после некоторых существительных, например: <strong>to choose, to want.</strong>
+          в) после некоторых глаголов с дополнением или без него, например:{" "}
+          <strong>to choose, to want.</strong>
         </p>
         <p>
           Two years ago I <strong>chose</strong> <em>to stay</em> here.
         </p>
         <p>
-          Two years ago I <strong>chose</strong> <em>him to stay</em> here.
+          Two years ago I <strong>chose</strong> <em>him to lead</em> the project.
         </p>
         <p>
           г) после союзных слов, например: <strong>how, what, whether.</strong>

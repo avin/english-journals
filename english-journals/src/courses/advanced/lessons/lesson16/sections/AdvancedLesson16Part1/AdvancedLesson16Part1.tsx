@@ -93,7 +93,7 @@ export function AdvancedLesson16Part1() {
             },
             {
               ru: "Создание мира длилось семь дней.",
-              en: "{{The creation}} was made in seven days.",
+              en: "The {{creation}} of the world took seven days.",
             },
           ]}
         />
@@ -260,7 +260,7 @@ export function AdvancedLesson16Part1() {
             },
             {
               ru: "У моих детей никогда не было никакой сыпи.",
-              en: "My children have never {{come out in}} any rash.",
+              en: "My children have never {{come out in}} a rash.",
             },
             {
               ru: "Мы будем иметь это на складе на следующей неделе.",
@@ -479,7 +479,7 @@ export function AdvancedLesson16Part1() {
             },
             {
               ru: "Я буду с ним разговаривать, несмотря на то, что произойдет.",
-              en: "{{I'll talk to him no matter what'll happen.}}",
+              en: "{{I'll talk to him no matter what happens.}}",
             },
             {
               ru: "Я ее люблю, но это уже другая история.",
@@ -522,7 +522,7 @@ export function AdvancedLesson16Part1() {
           items={[
             {
               ru: "Он говорит, что сделал это сразу.",
-              en: "{{He says he did it straightway.}}",
+              en: "{{He says he did it straightaway.}}",
             },
             {
               ru: "Никогда не втирай эту мазь.",
@@ -563,7 +563,7 @@ export function AdvancedLesson16Part1() {
           <li>This fellow phoned me.</li>
           <li>I don't know whether to unload this boat.</li>
           <li>I have seen no phone in the post office.</li>
-          <li>He has broken a nose.</li>
+          <li>He has broken his nose.</li>
           <li>She is low in funds.</li>
         </ol>
       </Group>

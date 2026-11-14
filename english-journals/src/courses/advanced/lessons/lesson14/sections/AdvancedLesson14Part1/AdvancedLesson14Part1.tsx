@@ -58,7 +58,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               ru: "Этот театр может вместить много публики.",
-              en: "The theatre can accomodate a very large {{audience}}.",
+              en: "The theatre can accommodate a very large {{audience}}.",
             },
             {
               ru: "Ты достиг уже всего, чего хотел.",
@@ -330,7 +330,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               ru: "Никто не в состоянии этого достичь, как бы сильно они ни пытались.",
-              en: "Nobody will attain it no matter how hard they will try.",
+              en: "Nobody will attain it no matter how hard they try.",
             },
             {
               ru: "Я нигде не видел таких идеограмм.",
@@ -391,9 +391,9 @@ export function AdvancedLesson14Part1() {
           </p>
           <p>
             In China the ideogram for a man who has attained wisdom and serenity is a combination of
-            the word for "man" and "mountain". Inner tranquility and the knowledge of self is linked
-            to the concept of a mountain. Ascending a mountain is not only a physical feat; it is,
-            above all, a spiritual attainment as man spiritually unites with nature.
+            the word for "man" and "mountain". Inner tranquility and the knowledge of self are
+            linked to the concept of a mountain. Ascending a mountain is not only a physical feat;
+            it is, above all, a spiritual attainment as man spiritually unites with nature.
           </p>
           <p>
             In view of it, humans must learn that they should not "conquer" all things around them.
@@ -412,7 +412,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               en: "What is inner tranquility and the knowledge of self linked to?",
-              en2: "{{Inner tranquility and the knowledge of self is linked to the concept of a mountain.}}",
+              en2: "{{Inner tranquility and the knowledge of self are linked to the concept of a mountain.}}",
             },
             {
               en: "What does ascending a mountain mean?",
@@ -435,7 +435,7 @@ export function AdvancedLesson14Part1() {
               ru: 'В Китае идеограмма, обозначающая человека, который достиг мудрости и спокойствия духа, является сочетанием слов, обозначающих "человек" и "гора".',
             },
             {
-              en: "Inner tranquility and the knowledge of self is linked to the concept of a mountain.",
+              en: "Inner tranquility and the knowledge of self are linked to the concept of a mountain.",
               ru: "Внутренний покой и знание самого себя связано с понятием горы.",
             },
             {
@@ -443,7 +443,7 @@ export function AdvancedLesson14Part1() {
               ru: "Восхождение на гору является не только триумфом физического тела;",
             },
             {
-              en: "it is, above all, a spiritual attainment as man spirituality unites with nature.",
+              en: "it is, above all, a spiritual attainment as man spiritually unites with nature.",
               ru: "это, прежде всего, духовное достижение, когда человек духовно объединяется с природой.",
             },
             {
@@ -541,11 +541,14 @@ export function AdvancedLesson14Part1() {
       </Group>
       <Group>
         <p>
-          <strong>at the same time</strong> — одновременно; <strong>in the same time</strong> — в то
-          же самое время
+          <strong>at the same time</strong> — одновременно; <strong>in the same time</strong> — за
+          то же время
         </p>
         <p>We reached London at the same time. — Мы достигли Лондона одновременно.</p>
-        <p>We reached London in the same time. — Мы добрались до Лондона в то же самое время.</p>
+        <p>
+          We reached London in the same time as they did. — Мы добрались до Лондона за то же время,
+          что и они.
+        </p>
       </Group>
       <Group>
         <p>
@@ -568,8 +571,8 @@ export function AdvancedLesson14Part1() {
           <strong>in</strong> — через (какое-то время); <strong>within</strong> — в течение
           (какого-то времени)
         </p>
-        <p>He will be in an hour. — Он будет через час.</p>
-        <p>He will be within an hour. — Он будет в течение часа.</p>
+        <p>He will arrive in an hour. — Он будет через час.</p>
+        <p>He will arrive within an hour. — Он будет в течение часа.</p>
       </Group>
       <Group>
         <p>Переведите предложения на английский язык, используя новые выражения:</p>
@@ -631,7 +634,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               ru: "Идеограммы — это письменные знаки, которые символизируют идею или вещь.",
-              en: "{{Ideograms are written signs which represent an idea of thing.}}",
+              en: "{{Ideograms are written signs which represent an idea or thing.}}",
             },
             {
               ru: "Никто не надеялся, что он прибудет в течение двух ближайших часов.",

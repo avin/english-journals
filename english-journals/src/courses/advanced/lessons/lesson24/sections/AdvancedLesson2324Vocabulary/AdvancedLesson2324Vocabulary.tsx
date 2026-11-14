@@ -66,7 +66,7 @@ export function AdvancedLesson2324Vocabulary() {
               { en: "unidentified", ru: "неопределенный, неопознанный, неузнанный" },
               { en: "to unravel", ru: "распутывать, разгадывать, объяснять" },
               { en: "unrest", ru: "волнения, беспорядки" },
-              { en: "uprise (or: uprising)", ru: "восстание (вооруженное), мятеж" },
+              { en: "uprising", ru: "восстание (вооруженное), мятеж" },
               { en: "welfare", ru: "благосостояние, благотворительность" },
               {
                 en: "welfare state",

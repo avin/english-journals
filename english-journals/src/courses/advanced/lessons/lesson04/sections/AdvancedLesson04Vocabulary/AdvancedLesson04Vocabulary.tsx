@@ -8,7 +8,7 @@ export function AdvancedLesson04Vocabulary() {
         <div>
           <VocabList
             items={[
-              { en: "actually", ru: "фактически, в действительности, в настоящее время" },
+              { en: "actually", ru: "фактически, в действительности" },
               { en: "to adore", ru: "обожать" },
               { en: "air-conditioned", ru: "с кондиционером, кондиционированный" },
               {
@@ -21,7 +21,7 @@ export function AdvancedLesson04Vocabulary() {
               },
               { en: "bank", ru: "берег (реки)" },
               { en: "belongings", ru: "собственность" },
-              { en: "to be short of money", ru: "не иметь денег" },
+              { en: "to be short of money", ru: "испытывать недостаток денег" },
               { en: "to be a trial", ru: "быть проблемой, доставлять беспокойство" },
               { en: "by the way", ru: "кстати говоря" },
               {
@@ -77,10 +77,10 @@ export function AdvancedLesson04Vocabulary() {
               { en: "to presume", ru: "предполагать" },
               { en: "to recognize", ru: "узнавать; признавать" },
               { en: "to run into", ru: "столкнуться с кем-то, случайно встретить" },
-              { en: "to remember me to him", ru: "передать привет ему от меня" },
+              { en: "remember me to him", ru: "передать привет ему от меня" },
               { en: "scrooge", ru: "скупец, жадина" },
               { en: "sightseeing", ru: "осмотр достопримечательностей" },
-              { en: "to do sightseeing", ru: "посещать (достопримечательности)" },
+              { en: "to go sightseeing", ru: "посещать (достопримечательности)" },
               { en: "spot", ru: "место" },
               { en: "stroll", ru: "прогулка" },
               { en: "to go for a stroll", ru: "идти на прогулку" },

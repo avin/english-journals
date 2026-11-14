@@ -156,9 +156,9 @@ export function AdvancedLesson23Appendix() {
         />
 
         <p>
-          Если приводится частота выполнения данного действия, то не используются ни{" "}
-          <strong>used to</strong>, ни <strong>would</strong>, а только{" "}
-          <strong>The Past Simple Tense</strong>:
+          Для конкретного числа случаев в завершенном периоде используем{" "}
+          <strong>The Past Simple Tense</strong>. Указание обычной частоты само по себе не исключает{" "}
+          <strong>used to</strong> или <strong>would</strong>:
         </p>
         <TransExercise
           direction="en-ru"

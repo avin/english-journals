@@ -10,7 +10,7 @@ export function AdvancedLesson19Appendix() {
         </p>
         <ul>
           <li>to keep something at the boil — держать что-либо на огне</li>
-          <li>to do something at choice — сделать что-то по выбору</li>
+          <li>to do something at will — делать что-то по желанию</li>
           <li>to do something at all costs — сделать что-то любой ценой</li>
           <li>to be at someone's disposal — быть в чьем-либо распоряжении</li>
           <li>at a distance — на расстоянии, на некотором расстоянии</li>
@@ -43,8 +43,8 @@ export function AdvancedLesson19Appendix() {
               ru: "Почему ты не держал суп на огне? Теперь он холодный.",
             },
             {
-              en: "She married **at choice**. Nobody forced her to do that.",
-              ru: "Она вышла замуж по собственному выбору. Никто не заставлял ее делать это.",
+              en: "She can leave **at will**. Nobody can stop her.",
+              ru: "Она может уйти по своему желанию. Никто не может ее остановить.",
             },
             {
               en: "We must keep him alive **at all costs**.",

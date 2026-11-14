@@ -17,11 +17,11 @@ export function AdvancedLesson14Appendix() {
           <li>at the sight of — от вида, при виде</li>
           <li>in the sight of — перед лицом</li>
           <li>at the same time — одновременно</li>
-          <li>in the same time — в то же самое время</li>
+
           <li>at the time of — во время (конкретное)</li>
           <li>in time of — во время, в период (вообще)</li>
           <li>in time — вовремя (перед каким-то моментом времени)</li>
-          <li>on time of — пунктуально (не заранее)</li>
+          <li>on time — пунктуально (не заранее)</li>
           <li>in — через (какое-то время)</li>
           <li>within — в течение (какого-то времени)</li>
         </ul>

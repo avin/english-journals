@@ -15,7 +15,7 @@ export function AdvancedLesson2122Vocabulary() {
               { en: "allusive", ru: "символический, иносказательный" },
               { en: "arm", ru: "плечо, рука; поручень (кресла), передняя лапа (животного)" },
               { en: "to carry something under one's arm", ru: "нести что-то под мышкой" },
-              { en: "to take someone in one's arm", ru: "взять кого-то в руки" },
+              { en: "to take someone in one's arms", ru: "взять кого-то в руки" },
               { en: "banger", ru: "драндулет (о средстве передвижения)" },
               { en: "to bet", ru: "держать пари, биться об заклад" },
               { en: "blaze", ru: "пламя, огонь" },

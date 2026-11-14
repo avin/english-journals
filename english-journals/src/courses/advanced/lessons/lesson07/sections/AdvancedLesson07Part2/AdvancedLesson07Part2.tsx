@@ -349,7 +349,7 @@ export function AdvancedLesson07Part2() {
           direction="en-ru"
           items={[
             {
-              en: "(Change up) Into first gear, and check your mirror.",
+              en: "Put the car into first gear, and check your mirror.",
               ru: "Включай первую передачу и посмотри в зеркало (заднего вида).",
             },
             {
@@ -415,7 +415,7 @@ export function AdvancedLesson07Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Включи первую передачу.", en: "Change up into first {{gear}}." },
+            { ru: "Включи первую передачу.", en: "Put the car into first {{gear}}." },
             {
               ru: "Не забывай включить поворот и трогай.",
               en: "Don't forget to {{indicate}} and {{off you go}}.",
@@ -568,8 +568,8 @@ export function AdvancedLesson07Part2() {
               en: "{{He knows the story backwards.}}",
             },
             {
-              ru: "Стулья повернуты к нам передней частью.",
-              en: "{{The chairs face us forwards.}}",
+              ru: "Все пассажиры сидят лицом вперед.",
+              en: "{{All the passengers are facing forwards.}}",
             },
             {
               ru: "(Этот) Самолет летит на запад?",
@@ -585,7 +585,10 @@ export function AdvancedLesson07Part2() {
               en: "{{Cut the container lengthways.}}",
             },
             { ru: "Он наклонился вперед.", en: "{{He leant forwards.}}" },
-            { ru: "Он всегда хорошо работает.", en: "{{He always works backwards.}}" },
+            {
+              ru: "Он всегда идет от ответа к началу решения.",
+              en: "{{He always works backwards from the answer.}}",
+            },
             {
               ru: "Мы должны пронести этот стол боком через дверь.",
               en: "{{We have to carry this table sideways through the door.}}",
@@ -633,7 +636,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               ru: "Он потерял контроль над рулевым управлением и врезался в дерево.",
-              en: "{{He lost control over the steering wheel and crashed into a tree.}}",
+              en: "{{He lost control of the car and crashed into a tree.}}",
             },
             {
               ru: "Я знаю этого парня много лет.",

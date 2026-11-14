@@ -104,7 +104,7 @@ export function AdvancedLesson02Part1() {
             },
             {
               ru: "По случаю восемнадцатилетия родители купят ему автомобиль.",
-              en: "{{On the occasion of his eighteenth birthay his parents will buy him a car.}}",
+              en: "{{On the occasion of his eighteenth birthday his parents will buy him a car.}}",
             },
           ]}
         />
@@ -118,7 +118,7 @@ export function AdvancedLesson02Part1() {
             { en: "marital status", ru: "семейное положение" },
             { en: "to award", ru: "присуждать, награждать" },
             { en: "major", ru: "главный, важнейший" },
-            { en: "contribution", ru: "вклад, причина" },
+            { en: "contribution", ru: "вклад" },
             { en: "development", ru: "развитие" },
             { en: "to supervise", ru: "заведовать, надзирать, руководить" },
             { en: "to raise", ru: "собирать (деньги)" },
@@ -525,7 +525,7 @@ export function AdvancedLesson02Part1() {
               ru: "Он забыл *принести* книгу.",
             },
             {
-              en: "He **forgot** __bringing__ the book.",
+              en: "He **forgot** __bringing__ the book with him.",
               ru: "Он забыл, что *принес* книгу.",
             },
           ]}

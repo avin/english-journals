@@ -64,7 +64,7 @@ export function AdvancedLesson24Part2() {
               ru: "Ребенком он играл в футбол и бейсбол.",
               en: "{{As a child he used to play football and baseball.}}",
             },
-            { ru: "Чем ты огорчен?", en: "{{What are you upset with?}}" },
+            { ru: "Чем ты огорчен?", en: "{{What are you upset about?}}" },
             {
               ru: "У меня когда-то был дом у самого моря.",
               en: "{{I used to have a nice house by the sea.}}",
@@ -79,7 +79,7 @@ export function AdvancedLesson24Part2() {
             },
             {
               ru: "Руководители наиболее промышленно развитых европейских стран встретятся на конференции на высшем уровне.",
-              en: "{{The leaders of the most industrialized European countries will meet in (at) a summit conference.}}",
+              en: "{{The leaders of the most industrialized European countries will meet at a summit conference.}}",
             },
             {
               ru: "Этот звук частично искажен.",

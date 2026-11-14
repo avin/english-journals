@@ -54,7 +54,7 @@ export function AdvancedLesson04Part2() {
             },
             {
               ru: "Я покажу тебе, как воровать чужую собственность!",
-              en: "{{I'll teach you to steal other peoples belongings!}}",
+              en: "{{I'll teach you to steal other people's belongings!}}",
             },
             {
               ru: "Если ты будешь упорно работать, в конце концов тебе повезет.",

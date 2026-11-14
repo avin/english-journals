@@ -19,7 +19,7 @@ export function AdvancedLesson0910Vocabulary() {
               { en: "buzzer", ru: "зуммер, звонок" },
               { en: "climax", ru: "кульминационный момент, вершина, высшая точка" },
               { en: "to come to rest", ru: "задержаться, остановиться" },
-              { en: "comprehensible", ru: "понятный, исчерпывающий" },
+              { en: "comprehensible", ru: "понятный" },
               { en: "to drive at", ru: "намекать, иметь в виду" },
               { en: "duration", ru: "продолжение, время действия, промежуток (времени)" },
               { en: "flat", ru: "квартира" },

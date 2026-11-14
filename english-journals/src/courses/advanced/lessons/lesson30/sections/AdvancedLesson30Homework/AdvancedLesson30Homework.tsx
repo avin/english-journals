@@ -9,7 +9,7 @@ export function AdvancedLesson30Homework() {
           <p>Переведите на русский язык:</p>
           <ol>
             <li>When will he finally overcome his shyness and tell us the truth?</li>
-            <li>As far as I can remember he has always kept on to himself.</li>
+            <li>As far as I can remember he has always kept to himself.</li>
             <li>Nothing can stop him from having numerous affairs with his female colleagues.</li>
             <li>We’re going to organize a get-together for all our classmates.</li>
             <li>His stammering made it difficult for him to find a well-paid job.</li>

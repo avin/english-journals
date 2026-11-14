@@ -16,8 +16,8 @@ export function AdvancedLesson31Appendix() {
               en2: "He is expected to pass the exam.",
             },
             {
-              en: "It is believed he’ll remain in power.",
-              en2: "He is believed to remain in power.",
+              en: "It is believed that he is likely to remain in power.",
+              en2: "He is believed to be likely to remain in power.",
             },
           ]}
         />
@@ -28,11 +28,11 @@ export function AdvancedLesson31Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "We were all wondering why he wasn’t still coming.",
+              en: "We were all wondering why he still hadn’t come.",
               ru: "Все мы гадали, почему он еще не приходит.",
             },
             {
-              en: "They wanted to know how long had been absent.",
+              en: "They wanted to know how long he had been absent.",
               ru: "Они хотели знать, как долго он отсутствовал.",
             },
             {

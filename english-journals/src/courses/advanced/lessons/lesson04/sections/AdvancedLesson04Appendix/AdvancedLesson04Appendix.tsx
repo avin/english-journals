@@ -27,7 +27,7 @@ export function AdvancedLesson04Appendix() {
           <li>I&apos;ll call for you tomorrow.</li>
           <li>This type of work calls for experience.</li>
           <li>They call for higher wages.</li>
-          <li>I don&apos;t recognize his achivements.</li>
+          <li>I don&apos;t recognize his achievements.</li>
           <li>I could hardly recognize her.</li>
           <li>I appreciate your work.</li>
           <li>I don&apos;t think you appreciate the situation.</li>

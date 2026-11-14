@@ -75,7 +75,7 @@ export function AdvancedLesson27Appendix() {
             <tr>
               <td>hear</td>
               <td>слышать</td>
-              <td>прислушиваться</td>
+              <td>слушать (судебное дело)</td>
             </tr>
             <tr>
               <td>hope</td>
@@ -103,9 +103,9 @@ export function AdvancedLesson27Appendix() {
               <td>нюхать</td>
             </tr>
             <tr>
-              <td>suppose</td>
-              <td>предполагать</td>
-              <td>держать пари</td>
+              <td>have</td>
+              <td>иметь</td>
+              <td>есть, принимать пищу</td>
             </tr>
             <tr>
               <td>taste</td>
@@ -134,7 +134,7 @@ export function AdvancedLesson27Appendix() {
           items={[
             { en: "I am seeing him today.", ru: "Сегодня я с ним встречаюсь." },
             { en: "I can see him.", ru: "Я его вижу (могу видеть)." },
-            { en: "A am thinking about his plan.", ru: "Я думаю о его плане." },
+            { en: "I am thinking about his plan.", ru: "Я думаю о его плане." },
             {
               en: "I think his plan isn't good.",
               ru: "Я думаю, что его план нехороший.",
@@ -204,7 +204,7 @@ export function AdvancedLesson27Appendix() {
           ]}
         />
 
-        <p>3) вопросов менее формальных и более вежливых, чем Future Simple Tense:</p>
+        <p>3) вопросов о планах, которые могут звучать мягче вопросов в Future Simple:</p>
         <TransExercise
           direction="en-ru"
           items={[
@@ -229,7 +229,8 @@ export function AdvancedLesson27Appendix() {
 
         <p>
           Хоть на русский язык каждая пара предложений и переводится одинаково, в английском языке
-          предложения (а) и (в) значительно менее формальны, чем предложения (б) и (г).
+          предложения (а) и (в) обычно воспринимаются как вопросы о планах, а (б) и (г), в
+          зависимости от контекста, могут звучать как просьба или требование.
         </p>
 
         <p>

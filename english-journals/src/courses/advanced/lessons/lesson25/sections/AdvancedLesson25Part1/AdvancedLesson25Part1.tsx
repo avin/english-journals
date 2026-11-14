@@ -35,7 +35,7 @@ export function AdvancedLesson25Part1() {
               },
               {
                 ru: "Кто оказал ей первую помощь?",
-                en: "Who applied {{first aid}} to her?",
+                en: "Who gave her {{first aid}}?",
               },
               {
                 ru: "Почему ты это сказал при моей маме (досл.: в области слышимости мамы)?",
@@ -59,7 +59,7 @@ export function AdvancedLesson25Part1() {
               },
               {
                 ru: "Она была жертвой обстоятельств.",
-                en: "She was a {{victim}} of the circumstances.",
+                en: "She was a {{victim}} of circumstances.",
               },
               { ru: "У него волчий аппетит.", en: "He has a {{hearty}} appetite." },
               {
@@ -84,7 +84,7 @@ export function AdvancedLesson25Part1() {
               },
               {
                 ru: "Когда я его видел в последний раз, он выглядел очень бледным.",
-                en: "When I saw him last time, he looked very {{pale.}}",
+                en: "When I last saw him, he looked very {{pale.}}",
               },
               {
                 ru: "Его левая рука парализована.",
@@ -202,7 +202,7 @@ export function AdvancedLesson25Part1() {
               },
               {
                 ru: "Ситуация почти безнадежна.",
-                en: "{{The situation is rather helpless.}}",
+                en: "{{The situation is rather hopeless.}}",
               },
               {
                 ru: "Они справлялись о твоем здоровье.",
@@ -254,15 +254,15 @@ export function AdvancedLesson25Part1() {
               ru: "Когда началось это *недомогание*?",
             },
             {
-              en: "Don't **wreak** your rage upon us.",
-              ru: "Не *срывай* (досл.: давай выход) свою злость на нас.",
+              en: "Don't **wreak** your vengeance on us.",
+              ru: "Не *мсти* нам.",
             },
             {
               en: "They've got a lot of **internal** problems.",
               ru: "У них много *внутренних* проблем.",
             },
             {
-              en: "She rocked with the **rhythm** of the music.",
+              en: "She swayed to the **rhythm** of the music.",
               ru: "Она раскачивалась в *ритме* музыки.",
             },
             {
@@ -290,7 +290,7 @@ export function AdvancedLesson25Part1() {
               ru: "*Во время путешествия* не следует много есть.",
             },
             {
-              en: "This food is **low in** vitamines.",
+              en: "This food is **low in** vitamins.",
               ru: "Эта пища бедна (досл.: содержит немного) витаминами.",
             },
             {
@@ -310,8 +310,8 @@ export function AdvancedLesson25Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я всегда испытываю усталость после того, как попадаю в другой климатический и часовой пояс.",
-              en: "I always experience {{jet lag}} after dropping into a different climate and time {{zone.}}",
+              ru: "Я всегда испытываю джетлаг после перелёта в другой часовой пояс.",
+              en: "I always experience {{jet lag}} after flying to a different time {{zone.}}",
             },
             {
               ru: "Это молоко содержит мало жира.",
@@ -372,15 +372,15 @@ export function AdvancedLesson25Part1() {
         <div>
           <h3>Long-haul travelling</h3>
           <p>
-            Today, despite all the modern conveniences, we can still experience the disastrous
-            effects a small ailment can wreak on an air trip. Dropping suddenly into a different
-            time zone throws many internal body functions out of rhythm. As a result, one third of
-            all long-haul travellers suffer jet lag. To shrug off jet lag, physicians recommend
-            protein-rich breakfasts and lunches and heavy evening meals. When it comes to travel
-            fatigue, not to be confused with jet lag, there is much flyers can do. En route they
-            should avoid pre-dinner drinks, heavy meals and cigarettes. Alcohol is twice as
-            dangerous in flight. Instead, they are advised to eat light, balanced food low in salt
-            and dairy products with top-quality organic ingredients.
+            Today, despite all the modern conveniences, we can still experience the havoc a small
+            ailment can wreak on an air trip. Dropping suddenly into a different time zone throws
+            many internal body functions out of rhythm. As a result, one third of all long-haul
+            travellers suffer jet lag. To shrug off jet lag, physicians recommend protein-rich
+            breakfasts and lunches and heavy evening meals. When it comes to travel fatigue, not to
+            be confused with jet lag, there is much flyers can do. En route they should avoid
+            pre-dinner drinks, heavy meals and cigarettes. Alcohol is twice as dangerous in flight.
+            Instead, they are advised to eat light, balanced food low in salt and dairy products
+            with top-quality organic ingredients.
           </p>
         </div>
       </Group>
@@ -390,7 +390,7 @@ export function AdvancedLesson25Part1() {
           direction="en-ru"
           items={[
             {
-              en: "Today, despite all the modern conveniences, we can still experience the disastrous effects a small ailment can wreak on an air trip.",
+              en: "Today, despite all the modern conveniences, we can still experience the havoc a small ailment can wreak on an air trip.",
               ru: "{{Сегодня, несмотря на все современные удобства, мы по-прежнему испытываем катастрофические последствия, которые могут быть вызваны небольшим недомоганием во время путешествия самолетом.}}",
             },
             {
@@ -454,7 +454,7 @@ export function AdvancedLesson25Part1() {
           items={[
             {
               en: "What can we still experience despite all the modern conveniences?",
-              en2: "{{Despite all the modern conveniences, we can still experience the disastrous effects a small ailment can wreak on an air trip.}}",
+              en2: "{{Despite all the modern conveniences, we can still experience the havoc a small ailment can wreak on an air trip.}}",
             },
             {
               en: "What happens after dropping suddenly into a different time zone?",
@@ -485,7 +485,7 @@ export function AdvancedLesson25Part1() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "катастрофические последствия", en: "{{disastrous effects}}" },
+            { ru: "серьёзные неприятности", en: "{{havoc}}" },
             { ru: "небольшое недомогание", en: "{{a small ailment}}" },
             { ru: "часовой пояс", en: "{{time zone}}" },
             {
@@ -593,8 +593,8 @@ export function AdvancedLesson25Part1() {
               en: "{{He doesn't like being touched on the ears.}}",
             },
             {
-              ru: "Он нанес такой сильный удар мне в живот, что я едва мог дышать.",
-              en: "{{He delivered such a severe blow in my belly that I could hardly breathe.}}",
+              ru: "Он так сильно ударил меня в живот, что я едва мог дышать.",
+              en: "{{He hit me so hard in the stomach that I could hardly breathe.}}",
             },
             { ru: "Мяч ударил его в нос.", en: "{{The ball hit him on the nose.}}" },
             {
@@ -636,7 +636,7 @@ export function AdvancedLesson25Part1() {
         direction="en-ru"
         items={[
           {
-            en: "This assembly of senators is cancelled.",
+            en: "The meeting of this assembly of senators has been cancelled.",
             ru: "Это собрание сенаторов отменяется.",
           },
           {
@@ -895,7 +895,7 @@ export function AdvancedLesson25Part1() {
             ru: "Все, что нам нужно, - это колода карт.",
           },
           {
-            en: "That's a pack of lies. I don't believe any word of yours.",
+            en: "That's a pack of lies. I don't believe a word you say.",
             ru: "Это - сплошная ложь. Я не верю ни одному твоему слову.",
           },
           {
@@ -1007,7 +1007,7 @@ export function AdvancedLesson25Part1() {
             ru: "Этот пучок травы должен быть срезан.",
           },
           {
-            en: "This tuft of your hair looks great.",
+            en: "This tuft of hair looks great on you.",
             ru: "Эта прядь твоих волос выглядит великолепно.",
           },
         ]}
@@ -1043,7 +1043,7 @@ export function AdvancedLesson25Part1() {
             },
             {
               ru: "Эта трава (досл.: этот пучок травы) очень высокая.",
-              en: "{{This tuft of grass is very high.}}",
+              en: "{{This tuft of grass is very tall.}}",
             },
             {
               ru: "Стадо овец пасется на пастбище.",

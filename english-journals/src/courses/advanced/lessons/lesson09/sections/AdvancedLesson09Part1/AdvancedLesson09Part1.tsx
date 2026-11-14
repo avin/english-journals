@@ -16,7 +16,7 @@ export function AdvancedLesson09Part1() {
           items={[
             {
               ru: "Он отказывается мне сказать, кто он по профессии.",
-              en: "He refuses to tell me what he is {{by profession}}.",
+              en: "He refuses to tell me what he does {{for a living}}.",
             },
             { ru: "Докеры снова бастуют.", en: "{{Dockers}} are on strike again." },
             {
@@ -49,7 +49,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               ru: "Нашей фирме нужно больше торговцев (коммивояжеров).",
-              en: "Our company needs more {{tradesmen}}.",
+              en: "Our company needs more {{salespeople}}.",
             },
             {
               ru: "В прошлом месяце были уволены еще сто фабричных рабочих.",
@@ -82,7 +82,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               ru: "В этом районе много бумажных фабрик.",
-              en: "In this area there are a lot of {{paper-mills}}.",
+              en: "In this area there are a lot of {{paper mills}}.",
             },
             {
               ru: "Я хочу покрасить свой дом в белый цвет.",
@@ -124,11 +124,11 @@ export function AdvancedLesson09Part1() {
             { ru: "Я поймал вора за руку.", en: "I caught the thief by {{the arm}}." },
             {
               ru: "Не нужно было бить его в лицо.",
-              en: "You shouldn't have hit him on {{the face}}.",
+              en: "You shouldn't have hit him in {{the face}}.",
             },
             {
               ru: "Как это случилось, что ты ушиб спину?",
-              en: "How come that you hurt {{your back}}?",
+              en: "How come you hurt {{your back}}?",
             },
             {
               ru: "Поднимите (ваши) руки, пожалуйста.",
@@ -153,8 +153,8 @@ export function AdvancedLesson09Part1() {
               en: "These are {{the friends of mine}} who were my roommates.",
             },
             {
-              ru: "Не клади ноги на стол.",
-              en: "Don't put {{your legs}} on the table.",
+              ru: "Не клади ноги (ступни) на стол.",
+              en: "Don't put {{your feet}} on the table.",
             },
           ]}
         />
@@ -171,7 +171,7 @@ export function AdvancedLesson09Part1() {
             { en: "duration", ru: "продолжение, время действия, промежуток (времени)" },
             { en: "passage", ru: "фрагмент, отрывок" },
             { en: "gist", ru: "суть, сущность, главный пункт" },
-            { en: "comprehensible", ru: "понятный, исчерпывающий" },
+            { en: "comprehensible", ru: "понятный" },
             { en: "sophisticated", ru: "изощренный, утонченный, сложный" },
             { en: "all in all", ru: "в конце концов, итого" },
           ]}
@@ -204,7 +204,7 @@ export function AdvancedLesson09Part1() {
               ru: "Прочти этот фрагмент и ответь на вопросы, приведенные ниже.",
             },
             {
-              en: "I have no time to read the report. Can you summarize the **gist** of it to me?",
+              en: "I have no time to read the report. Can you give me the **gist** of it?",
               ru: "У меня нет времени читать отчет. Можешь изложить мне его суть?",
             },
             {
@@ -245,8 +245,8 @@ export function AdvancedLesson09Part1() {
             <strong>T:</strong> I&apos;ve got two tickets for the National Theatre.
           </p>
           <p>
-            <strong>A:</strong> That&apos;s lovely. I thought all the tickets had been sold out. How
-            did you get them?
+            <strong>A:</strong> That&apos;s lovely. I thought all the tickets had sold out. How did
+            you get them?
           </p>
           <p>
             <strong>T:</strong> I got them from my brother who is ill.
@@ -337,7 +337,7 @@ export function AdvancedLesson09Part1() {
               ru: "У меня есть два билета в Национальный Театр.",
             },
             {
-              en: "I thought all the tickets had been sold out. How did you get them?",
+              en: "I thought all the tickets had sold out. How did you get them?",
               ru: "Я думала, что все билеты были проданы. Как ты их достал?",
             },
             {
@@ -547,7 +547,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               ru: "Твой отчет должен быть более подробным и содержать больше фактов.",
-              en: "{{Your report should be more lengthy and contain more facts.}}",
+              en: "{{Your report should be longer and contain more facts.}}",
             },
             {
               ru: "Прочти этот смешной отрывок еще раз.",

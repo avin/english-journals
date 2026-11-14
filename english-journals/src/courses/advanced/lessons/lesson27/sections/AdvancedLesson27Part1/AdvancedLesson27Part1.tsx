@@ -63,8 +63,8 @@ export function AdvancedLesson27Part1() {
                 en: "{{Throughout}} that year you did nothing to improve your qualifications.",
               },
               {
-                ru: "Как ты смеешь подслушивать наши разговоры?",
-                en: "How dare you {{overhear}} our conversations?",
+                ru: "Ты случайно не слышал наш разговор?",
+                en: "Did you happen to {{overhear}} our conversation?",
               },
               {
                 ru: "Никто не может предвидеть, будем ли мы нуждаться в их согласии.",
@@ -83,8 +83,8 @@ export function AdvancedLesson27Part1() {
                 en: "What he has {{accomplished}} in his life is admirable.",
               },
               {
-                ru: "Это было своевременное прибытие войск.",
-                en: "It was a {{timely}} arrival of the troops.",
+                ru: "Своевременное прибытие войск спасло нас.",
+                en: "The {{timely}} arrival of the troops saved us.",
               },
               {
                 ru: "Никто не ожидал, что они будут так упорны в достижении своих целей.",
@@ -125,7 +125,7 @@ export function AdvancedLesson27Part1() {
               },
               {
                 ru: "Я связался с ним, чтобы он мог знать, что затем произошло.",
-                en: "{{I contacted him so that he could know what had happened then.}}",
+                en: "{{I contacted him so that he would know what had happened.}}",
               },
               {
                 ru: "Он использовал простые слова, чтобы каждый его понял.",
@@ -149,11 +149,11 @@ export function AdvancedLesson27Part1() {
               },
               {
                 ru: "Я вышел раньше, чтобы они могли поговорить между собой.",
-                en: "{{I left earlier that they might talk to each other.}}",
+                en: "{{I left earlier so that they could talk to each other.}}",
               },
               {
                 ru: "Он выглядел так бедно, что моя мама разразилась слезами.",
-                en: "{{He looked so poor that my mother burst out crying.}}",
+                en: "{{He looked so poor that my mother burst into tears.}}",
               },
               {
                 ru: "Он унаследовал такое большое состояние, что сначала не знал, что с ним делать.",
@@ -339,13 +339,12 @@ export function AdvancedLesson27Part1() {
           <p>
             T: Well, I want to change and start a new life. My ex-wife says she doesn't want the
             children to spend time with me the way I am. You know I was framed and had to go to
-            prison for embezzlement. My criminal record has blighted me since then.
+            prison for embezzlement. My criminal record has blighted my life ever since.
           </p>
           <p>J: Aren't you exaggerating?</p>
           <p>
-            T: You don't know how I feel now. None of the people you want me to go together with
-            tonight helped me when I needed help, so seeing them tonight is the last thing I want to
-            do.
+            T: You don't know how I feel now. None of the people you want me to go out with tonight
+            helped me when I needed help, so seeing them tonight is the last thing I want to do.
           </p>
           <p>
             J: Come on! Pull yourself together. It was you who rejected their help and it was you
@@ -400,7 +399,7 @@ export function AdvancedLesson27Part1() {
               ru: "{{Ты знаешь, что на меня сфабриковали ложное обвинение, и я должен был сесть в тюрьму за растрату.}}",
             },
             {
-              en: "My criminal record has blighted me since then.",
+              en: "My criminal record has blighted my life ever since.",
               ru: "{{Мое криминальное прошлое обременяет меня с тех пор.}}",
             },
             { en: "Pull yourself together.", ru: "{{Возьми себя в руки.}}" },
@@ -429,7 +428,7 @@ export function AdvancedLesson27Part1() {
               en2: "{{Because they always talk about the same things.}}",
             },
             {
-              en: "Can they any longer come up with new ideas?",
+              en: "Can they still come up with new ideas?",
               en2: "{{No, they can't.}}",
             },
             {
@@ -630,7 +629,7 @@ export function AdvancedLesson27Part1() {
               ru: "Он помнит все факты очень хорошо.",
             },
             { en: "It smells bad.", ru: "Это пахнет плохо." },
-            { en: "I suppose you're right.", ru: "Я полагаю, ты прав." },
+            { en: "I have two children.", ru: "У меня двое детей." },
             {
               en: "It tastes great.",
               ru: "Это великолепно на вкус (досл.: имеет прекрасный вкус).",
@@ -676,7 +675,7 @@ export function AdvancedLesson27Part1() {
               ru: "Он вспоминает (постепенно) все факты.",
             },
             { en: "What are you smelling?", ru: "Что ты нюхаешь?" },
-            { en: "I am supposing him to be right.", ru: "Я полагаю, что он прав." },
+            { en: "I am having lunch.", ru: "Я сейчас обедаю." },
             { en: "What are you tasting?", ru: "Что ты пробуешь?" },
             { en: "He is thinking about me a lot.", ru: "Он много думает обо мне." },
             {
@@ -714,7 +713,7 @@ export function AdvancedLesson27Part1() {
             <tr>
               <td>hear</td>
               <td>слышать</td>
-              <td>прислушиваться, слушать (дело)</td>
+              <td>слушать (судебное дело)</td>
             </tr>
             <tr>
               <td>hope</td>
@@ -742,9 +741,9 @@ export function AdvancedLesson27Part1() {
               <td>нюхать</td>
             </tr>
             <tr>
-              <td>suppose</td>
-              <td>предполагать</td>
-              <td>держать пари</td>
+              <td>have</td>
+              <td>иметь</td>
+              <td>есть, принимать пищу</td>
             </tr>
             <tr>
               <td>taste</td>
@@ -820,7 +819,7 @@ export function AdvancedLesson27Part1() {
             },
             {
               ru: "Когда ты с ней встречаешься в следующий раз?",
-              en: "{{When are you seeing her next time?}}",
+              en: "{{When are you seeing her next?}}",
             },
             {
               ru: "Когда ты выступаешь в этом спектакле?",

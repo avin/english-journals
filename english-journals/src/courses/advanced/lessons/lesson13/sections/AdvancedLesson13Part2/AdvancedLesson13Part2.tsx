@@ -280,7 +280,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               ru: "Эта деятельность приведёт к глобальному уничтожению озёр и морей.",
-              en: "This activity will lead up to {{global}} destruction of lakes and seas.",
+              en: "This activity will lead to {{global}} destruction of lakes and seas.",
             },
           ]}
         />
@@ -431,9 +431,9 @@ export function AdvancedLesson13Part2() {
             <strong>Advance of Deserts</strong>
           </p>
           <p>
-            Despite gruelling efforts made by governments, despite the erection of thousands of
+            Despite gruelling efforts made by governments, despite the creation of thousands of
             kilometers of greenbelts to check the cancerous growth of deserts, destruction in many
-            countries goes on. It has been discovered that the global deserts are growing by
+            countries goes on. It has been discovered that the world's deserts are growing by
             thousands of square kilometers every year. To check the advance of desert sands, special
             plants that hold the soil together are planted on many slopes of foothills. In some
             countries airplanes repeatedly seed slopes to reforest them. But in some areas peasants
@@ -458,7 +458,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "What has been discovered?",
-              en2: "{{It has been discovered that the global deserts are growing by thousands of square kilometers every year.}}",
+              en2: "{{It has been discovered that the world's deserts are growing by thousands of square kilometers every year.}}",
             },
             {
               en: "What is done to check the advance of desert sands?",
@@ -489,7 +489,7 @@ export function AdvancedLesson13Part2() {
               ru: "Несмотря на огромные усилия правительств,",
             },
             {
-              en: "despite the erection of thousands of kilometers of greenbelts to check the cancerous growth of deserts,",
+              en: "despite the creation of thousands of kilometers of greenbelts to check the cancerous growth of deserts,",
               ru: "несмотря на создание тысяч километров зелёных поясов с целью остановить разрушительное распространение пустынь,",
             },
             {
@@ -497,7 +497,7 @@ export function AdvancedLesson13Part2() {
               ru: "процесс разрушения продолжается во многих странах.",
             },
             {
-              en: "It has been discovered that the global deserts are growing by thousands of square kilometers every year.",
+              en: "It has been discovered that the world's deserts are growing by thousands of square kilometers every year.",
               ru: "Установлено, что общая площадь пустынь каждый год увеличивается на тысячи квадратных километров.",
             },
             {
@@ -632,7 +632,7 @@ export function AdvancedLesson13Part2() {
               ru: "Как обычно, она говорит ерунду.",
             },
             {
-              en: "Talk of the devil! I've been just telling Kate about you!",
+              en: "Talk of the devil! I've just been telling Kate about you!",
               ru: "Легок на помине! (досл.: Помяни чёрта, и...!) Я как раз говорил Кэйт о тебе!",
             },
             {

@@ -146,7 +146,7 @@ export function AdvancedLesson15Part1() {
             { ru: "Кто навещал тебя вчера?", en: "{{Who came}} to see you yesterday?" },
             {
               ru: "Кто из вас хочет к нему присоединиться?",
-              en: "{{Which of you wants}} to join him.",
+              en: "{{Which of you wants}} to join him?",
             },
             { ru: "Кто вчера не приехал?", en: "Who {{didn't arrive}} yesterday?" },
             {
@@ -236,7 +236,7 @@ export function AdvancedLesson15Part1() {
               ru: "Я удивляюсь, как я подхватил эту болезнь.",
             },
             {
-              en: "This is a dangerous **virus infection**.",
+              en: "This is a dangerous **viral infection**.",
               ru: "Это опасная *вирусная инфекция*.",
             },
             {
@@ -288,7 +288,7 @@ export function AdvancedLesson15Part1() {
             },
             {
               ru: "Я никогда не лечил такую вирусную инфекцию.",
-              en: "I've never treated such a {{virus infection}}.",
+              en: "I've never treated such a {{viral infection}}.",
             },
             {
               ru: "Я подхватил эту инфекцию, когда был ребенком.",
@@ -364,7 +364,7 @@ export function AdvancedLesson15Part1() {
           <p>
             <strong>M:</strong> I don't know exactly. It must have come on about two days ago after
             I got back from work. It started with a sore throat and then my chest began to hurt. But
-            I thought it was temporary. It now seems to me that I must have picked up a virus
+            I thought it was temporary. It now seems to me that I must have picked up a viral
             infection.
           </p>
           <p>
@@ -411,8 +411,8 @@ export function AdvancedLesson15Part1() {
               en2: "{{She had a sore throat and her chest hurt.}}",
             },
             {
-              en: "What does it seem to her now?",
-              en2: "{{It now seems to her that she must have picked up a virus infection.}}",
+              en: "What does she think she has picked up?",
+              en2: "{{It now seems to her that she must have picked up a viral infection.}}",
             },
             {
               en: "Is there anything to worry about?",
@@ -461,7 +461,7 @@ export function AdvancedLesson15Part1() {
               ru: "{{Началось это с болей в горле, а затем стала (досл.: начала) болеть грудная клетка.}}",
             },
             {
-              en: "It now seems to me that I must have picked up a virus infection.",
+              en: "It now seems to me that I must have picked up a viral infection.",
               ru: "{{Сейчас мне кажется, что я подхватила какую-то вирусную инфекцию.}}",
             },
             {

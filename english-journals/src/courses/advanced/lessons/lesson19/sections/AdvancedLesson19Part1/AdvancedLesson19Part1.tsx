@@ -228,7 +228,7 @@ export function AdvancedLesson19Part1() {
               ru: "Она хочет *подать на меня в суд* за повреждение ее собственности.",
             },
             {
-              en: "The country has to be rebuild after the **havoc** of the war.",
+              en: "The country has to be rebuilt after the **havoc** of the war.",
               ru: "Страна должна быть восстановлена после военной *разрухи*.",
             },
             {
@@ -236,7 +236,7 @@ export function AdvancedLesson19Part1() {
               ru: "Я пользуюсь кухней вместе с двумя другими квартиросъемщиками.",
             },
             {
-              en: "I'm not that old to use a **walking stick**.",
+              en: "I'm not old enough to use a **walking stick**.",
               ru: "Я не так стар, чтобы пользоваться *тростью*.",
             },
             {
@@ -433,7 +433,7 @@ export function AdvancedLesson19Part1() {
           items={[
             { en: "What does Tom look like?", en2: "{{He looks distracted.}}" },
             {
-              en: "When does Chappy sneak in the neighbours' garden?",
+              en: "When does Chappy sneak into the neighbours' garden?",
               en2: "{{He always sneaks in when the neighbours leave the gate unlocked.}}",
             },
             {
@@ -453,7 +453,7 @@ export function AdvancedLesson19Part1() {
               en2: "{{No grass has ever grown there.}}",
             },
             {
-              en: "What is the neighbours' wife like?",
+              en: "What is the neighbour's wife like?",
               en2: "{{She seems to be quite a sensible person.}}",
             },
             {
@@ -493,7 +493,7 @@ export function AdvancedLesson19Part1() {
         </p>
         <ul>
           <li>to keep something at the boil — держать что-либо на огне</li>
-          <li>to do something at choice — сделать что-либо по выбору</li>
+          <li>to do something at will — делать что-либо по желанию</li>
           <li>to do something at all costs — сделать что-то любой ценой</li>
           <li>to be at someone's disposal — быть в чьем-либо распоряжении</li>
           <li>at a distance — на расстоянии, на некотором расстоянии</li>
@@ -534,8 +534,8 @@ export function AdvancedLesson19Part1() {
               ru: "Почему ты не держал суп на огне? Теперь он холодный.",
             },
             {
-              en: "She married **at choice**. Nobody forced her to do that.",
-              ru: "Она вышла замуж по собственному выбору. Никто не заставлял ее делать это.",
+              en: "She can leave **at will**. Nobody can stop her.",
+              ru: "Она может уйти по своему желанию. Никто не может ее остановить.",
             },
             {
               en: "We must keep him alive **at all costs**.",
@@ -684,7 +684,7 @@ export function AdvancedLesson19Part1() {
             },
             {
               ru: "Я не верю в любовь с первого взгляда.",
-              en: "{{I don't beleive in love at first sight.}}",
+              en: "{{I don't believe in love at first sight.}}",
             },
             {
               ru: "Я всегда в твоем распоряжении.",
@@ -692,7 +692,7 @@ export function AdvancedLesson19Part1() {
             },
             {
               ru: "Любой ценой не позволяйте ему вступать в контакт с ними.",
-              en: "{{You shouldn't let him contact them at all costs.}}",
+              en: "{{You must prevent him from contacting them at all costs.}}",
             },
             {
               ru: "Мы были на море уже больше двух месяцев.",
@@ -700,7 +700,7 @@ export function AdvancedLesson19Part1() {
             },
             {
               ru: "В такой короткий срок я не могу это для тебя сделать.",
-              en: "{{I can't do that for you at such a short notice.}}",
+              en: "{{I can't do that for you at such short notice.}}",
             },
           ]}
         />

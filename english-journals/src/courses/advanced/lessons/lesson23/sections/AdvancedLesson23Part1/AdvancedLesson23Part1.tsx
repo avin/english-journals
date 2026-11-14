@@ -352,7 +352,7 @@ export function AdvancedLesson23Part1() {
             },
             {
               ru: "Бывший премьер-министр пользовался большей популярностью.",
-              en: "The {{former}} prime minister enjoyed a bigger popularity.",
+              en: "The {{former}} prime minister was more popular.",
             },
           ]}
         />
