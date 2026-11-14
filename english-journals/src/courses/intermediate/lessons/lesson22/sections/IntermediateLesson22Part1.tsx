@@ -239,7 +239,7 @@ export function IntermediateLesson22Part1() {
         />
       </Group>
       <Group>
-        <p>Употребим новые слова в предложениях. Читайте вслух в соответствии с транскрипцией:</p>
+        <p>Употребим новые слова в предложениях. Читайте их вслух:</p>
         <TransExercise
           direction="en-ru"
           items={[
@@ -351,7 +351,7 @@ export function IntermediateLesson22Part1() {
         />
       </Group>
       <Group>
-        <p>Прочтите вслух новые слова, опираясь на транскрипцию и обращая внимание на перевод:</p>
+        <p>Прочтите вслух новые слова, обращая внимание на перевод:</p>
         <VocabList
           items={[
             { en: "solemn", ru: "торжественный" },

@@ -135,10 +135,6 @@ export function AdvancedLesson01Part1() {
             { en: "to provide", ru: "обеспечивать, снабжать" },
           ]}
         />
-        <p>
-          Частицу <strong>to</strong>, которая используется перед инфинитивом глаголов, в
-          транскрипции мы будем опускать.
-        </p>
       </Group>
       <Group>
         <p>
