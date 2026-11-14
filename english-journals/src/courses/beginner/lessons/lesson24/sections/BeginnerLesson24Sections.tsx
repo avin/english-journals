@@ -231,7 +231,7 @@ export function BeginnerLesson24Part1() {
               ru: "Ты любишь жить в деревне?",
             },
             {
-              en: "We shall **make hay** next month.",
+              en: "We will **make hay** next month.",
               ru: "В следующем месяце мы проведём сенокос.",
             },
             { en: "The crop will be **abundant**.", ru: "Урожай будет богатый." },

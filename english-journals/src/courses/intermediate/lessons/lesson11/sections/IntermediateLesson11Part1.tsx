@@ -429,7 +429,7 @@ export function IntermediateLesson11Part1() {
               ru: "Она объявляет все вечерние передачи.",
             },
             {
-              en: "I shall take my **portable** radio set with me.",
+              en: "I will take my **portable** radio set with me.",
               ru: "Я возьму с собой мой переносной радиоприемник.",
             },
           ]}

@@ -79,7 +79,7 @@ export function IntermediateLesson17Appendix() {
           <br />
           <strong>Have a good time!</strong>
           <br />
-          When shall I be <strong>seeing you again?</strong>
+          When will I be <strong>seeing you again?</strong>
         </p>
       </Group>
     </>

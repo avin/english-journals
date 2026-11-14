@@ -118,7 +118,7 @@ export function BeginnerLesson29Part1() {
             },
             {
               ru: "Мы скоро вступим в двадцать первый век.",
-              en: "We shall soon enter the twenty-first {{century}}.",
+              en: "We will soon enter the twenty-first {{century}}.",
             },
             { ru: "Минутку, пожалуйста.", en: "A {{moment}}, please." },
             {
@@ -363,7 +363,7 @@ export function BeginnerLesson29Part1() {
           items={[
             {
               ru: "Будучи уставшим, я останусь дома.",
-              en: "{{Being tired}}, I shall stay at home.",
+              en: "{{Being tired}}, I will stay at home.",
             },
             {
               ru: "Зная, что уже поздно, он ничего не сказал.",

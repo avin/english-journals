@@ -550,7 +550,7 @@ export function BeginnerLesson18Part1() {
             { ru: "Она пишет красиво.", en: "She writes {{beautifully}}." },
             {
               ru: "Я охотно сделаю эту работу.",
-              en: "I shall {{gladly}} do this job.",
+              en: "I will {{gladly}} do this job.",
             },
           ]}
         />

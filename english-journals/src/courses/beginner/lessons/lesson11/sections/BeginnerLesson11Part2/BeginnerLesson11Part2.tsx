@@ -66,7 +66,7 @@ export function BeginnerLesson11Part2() {
             },
             { en: "Do you read **novels**?", ru: "Ты читаешь новеллы?" },
             { en: "She is a **secretary**.", ru: "Она секретарь." },
-            { en: "We shall go by **tram**.", ru: "Мы поедем трамваем." },
+            { en: "We will go by **tram**.", ru: "Мы поедем трамваем." },
             {
               en: "The **bus stop** is at the corner.",
               ru: "(Эта) Автобусная остановка на углу.",

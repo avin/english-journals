@@ -11,7 +11,7 @@ export function BeginnerLesson16Homework() {
             <em>Переведите на русский язык:</em>
           </p>
           <ol>
-            <li>If you can wait I shall try them on.</li>
+            <li>If you can wait I will try them on.</li>
             <li>You have worn that for years.</li>
             <li>She knitted this jersey for me last week.</li>
             <li>We have sold the most expensive hats.</li>

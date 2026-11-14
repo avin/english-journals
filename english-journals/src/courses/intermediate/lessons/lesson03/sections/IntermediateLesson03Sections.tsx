@@ -135,7 +135,7 @@ export function IntermediateLesson03Part1() {
               ru: "Мы выбрали вас как лучший экипаж.",
               en: "{{We have chosen you as the best crew.}}",
             },
-            { ru: "Мы без этого не уйдем.", en: "{{We shall not leave without it.}}" },
+            { ru: "Мы без этого не уйдем.", en: "{{We will not leave without it.}}" },
             { ru: "Как мы можем ему помочь?", en: "{{How can we help him?}}" },
             {
               ru: "Разве они не могут это для нас сделать?",
@@ -209,7 +209,7 @@ export function IntermediateLesson03Part1() {
               ru: "С какой платформы отправится поезд?",
             },
             {
-              en: "We shall take a different **route** now.",
+              en: "We will take a different **route** now.",
               ru: "Теперь мы пойдем другим маршрутом.",
             },
             {
@@ -396,7 +396,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               ru: "Мы дадим им знать заранее, что приезжаем.",
-              en: "We shall let them know {{in advance}} that we are coming.",
+              en: "We will let them know {{in advance}} that we are coming.",
             },
             {
               ru: "Один раз ты можешь прервать свою поездку.",
@@ -416,7 +416,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               ru: "Я попрошу его позаботиться о билетах.",
-              en: "I shall ask him {{to see}} to the tickets.",
+              en: "I will ask him {{to see}} to the tickets.",
             },
             {
               ru: "Им приходится собирать вещи в спешке.",
@@ -546,7 +546,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               ru: "Если нужно, я тебе покажу.",
-              en: "{{If necessary I shall show you.}}",
+              en: "{{If necessary I will show you.}}",
             },
             { ru: "Ты помнишь?", en: "{{Do you remember?}}" },
           ]}

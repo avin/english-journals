@@ -136,7 +136,7 @@ export function BeginnerLesson23Appendix() {
           <strong>if, when, till, as soon as</strong> и др.):
         </p>
         <p>
-          I <u>shall</u> listen to you when <strong>I have finished</strong> this letter. -... когда{" "}
+          I <u>will</u> listen to you when <strong>I have finished</strong> this letter. -... когда{" "}
           <em>прочту...</em>
           <br />
           She <u>will</u> write to you <u>as soon as</u> she <strong>has reached</strong> her

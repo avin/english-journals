@@ -36,7 +36,7 @@ export function BeginnerLesson24Homework() {
         </p>
         <ol>
           <li>Our parents, that are very old, live here.</li>
-          <li>I shall do it when I finished this letter.</li>
+          <li>I will do it when I finished this letter.</li>
           <li>Cars what are expensive are usually fast.</li>
           <li>What a beautiful valleys!</li>
           <li>This man what is my neighbour has caused the accident.</li>

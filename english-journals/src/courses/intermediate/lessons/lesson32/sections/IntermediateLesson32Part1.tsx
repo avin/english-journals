@@ -156,7 +156,7 @@ export function IntermediateLesson32Part1() {
             },
             {
               ru: "Я никогда не забуду вид этих умирающих людей.",
-              en: "{{I shall never forget seeing those dying people.}}",
+              en: "{{I will never forget seeing those dying people.}}",
             },
             {
               ru: "Она забыла, что магазины уже закрылись.",
@@ -185,11 +185,11 @@ export function IntermediateLesson32Part1() {
             },
             {
               ru: "Я позвоню тебе, как только буду иметь билеты.",
-              en: "{{I shall phone you as soon as I have the tickets.}}",
+              en: "{{I will phone you as soon as I have the tickets.}}",
             },
             {
               ru: "Мы будем ждать до темноты.",
-              en: "{{We shall wait till it is dark.}}",
+              en: "{{We will wait till it is dark.}}",
             },
             {
               ru: "Мы только вчера их случайно встретили!",
@@ -278,7 +278,7 @@ export function IntermediateLesson32Part1() {
               ru: "Она стала знаменитостью в мире театра.",
             },
             {
-              en: "I shall give you a **summary** of the topics discussed.",
+              en: "I will give you a **summary** of the topics discussed.",
               ru: "Я дам тебе резюме обсужденных вопросов.",
             },
             {
@@ -451,7 +451,7 @@ export function IntermediateLesson32Part1() {
             },
             {
               ru: "Я напомню ей об этом в подходящий момент.",
-              en: "I shall remind her of it at an {{appropriate}} moment.",
+              en: "I will remind her of it at an {{appropriate}} moment.",
             },
             {
               ru: "Его выражение лица свидетельствовало о том (говорило мне), что он ушел обиженным.",
@@ -791,7 +791,7 @@ export function IntermediateLesson32Part1() {
             },
             {
               ru: "Я приду к тебе между 7 и 8 вечера.",
-              en: "{{I shall call on you between 7 and 8 p.m.}}",
+              en: "{{I will call on you between 7 and 8 p.m.}}",
             },
             {
               ru: "Такого человека следует считать нейтральным.",

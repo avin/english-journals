@@ -92,7 +92,7 @@ export function BeginnerLesson26Appendix() {
           <strong>Whoever</strong> buys this will be satisfied. — Кто бы это ни купил, он будет
           доволен.
           <br />
-          <strong>Whatever</strong> happens, I shall help you. — Что бы ни случилось, я тебе помогу.
+          <strong>Whatever</strong> happens, I will help you. — Что бы ни случилось, я тебе помогу.
           <br />
           <strong>Whichever</strong> of these cars you choose, it will be expensive. — Какую бы из
           этих машин ты ни выбрал, она будет дорогой.

@@ -594,7 +594,7 @@ export function IntermediateLesson13Part2() {
           direction="en-ru"
           items={[
             {
-              en: "We shall have to be very careful not to say too much.",
+              en: "We will have to be very careful not to say too much.",
               ru: "Нам нужно будет быть осторожными, чтобы не сказать слишком много.",
             },
             {
@@ -745,7 +745,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               ru: "Нам придётся заплатить до субботы?",
-              en: "{{Shall we have to pay before Saturday?}}",
+              en: "{{Will we have to pay before Saturday?}}",
             },
             {
               ru: "Нам ещё не приходилось занимать денег.",

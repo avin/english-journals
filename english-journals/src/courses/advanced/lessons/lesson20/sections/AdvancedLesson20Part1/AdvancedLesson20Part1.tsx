@@ -478,7 +478,7 @@ export function AdvancedLesson20Part1() {
               ru: "Они в полном *согласии*.",
             },
             {
-              en: "I shall make up my mind **on the basis of** the advice I was given yesterday.",
+              en: "I will make up my mind **on the basis of** the advice I was given yesterday.",
               ru: "Я буду принимать решение *на основании* совета, который мне дали вчера.",
             },
             {

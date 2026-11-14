@@ -128,7 +128,7 @@ export function IntermediateLesson15Part1() {
             { ru: "Будь же терпеливым!", en: "{{Do be patient!}}" },
             {
               ru: "Я это сделаю на следующей неделе.",
-              en: "{{I shall do it next week.}}",
+              en: "{{I will do it next week.}}",
             },
             {
               ru: "Она сделала прическу своей сестре.",

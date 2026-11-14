@@ -14,7 +14,7 @@ export function BeginnerLesson23Homework() {
           <li>What a beautiful capital this is!</li>
           <li>We have spoken to many inhabitants today.</li>
           <li>Have you got a hammer for me?</li>
-          <li>We shall wait till they have given the information.</li>
+          <li>We will wait till they have given the information.</li>
         </ol>
       </Group>
       <Group>
@@ -37,7 +37,7 @@ export function BeginnerLesson23Homework() {
         <ol>
           <li>I'll do it when I have finished to eat.</li>
           <li>What an impressive mountains!</li>
-          <li>I shall bring them as soon as I shall buy them.</li>
+          <li>I will bring them as soon as I will buy them.</li>
           <li>
             He saw many slums today. <em>(День еще продолжается)</em>
           </li>

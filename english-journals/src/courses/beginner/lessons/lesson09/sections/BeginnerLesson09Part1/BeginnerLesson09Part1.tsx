@@ -91,7 +91,7 @@ export function BeginnerLesson09Part1() {
             { ru: "Твой галстук слишком короткий.", en: "Your {{tie}} is too short." },
             {
               ru: "Я подожду четверть часа.",
-              en: "I shall wait for a {{quarter}} of an hour.",
+              en: "I will wait for a {{quarter}} of an hour.",
             },
           ]}
         />
@@ -125,7 +125,7 @@ export function BeginnerLesson09Part1() {
           <em>1) перед названиями приёмов пищи в их общем значении, например:</em>
         </p>
         <p>
-          I shall not wait for <strong>dinner</strong>. (dinner - обед)
+          I will not wait for <strong>dinner</strong>. (dinner - обед)
           <br />
           She always makes <strong>breakfast</strong>.
         </p>
@@ -355,7 +355,7 @@ export function BeginnerLesson09Part1() {
             { ru: "Это твои ножи?", en: "{{Are these your knives?}}" },
             {
               ru: "Я увижу тебя после завтрака.",
-              en: "{{I shall see you after breakfast.}}",
+              en: "{{I will see you after breakfast.}}",
             },
             {
               ru: "Поставь лампу на книжный шкаф.",

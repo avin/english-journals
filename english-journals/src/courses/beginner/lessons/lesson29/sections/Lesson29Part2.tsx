@@ -80,7 +80,7 @@ export function BeginnerLesson29Part2() {
             { en: "He is waiting for an **opportunity**.", ru: "Он ждёт шанса." },
             { en: "Have a little **patience**!", ru: "Имей немного терпения!" },
             {
-              en: "I shall do it during their **absence**.",
+              en: "I will do it during their **absence**.",
               ru: "Я сделаю это во время их отсутствия.",
             },
             {
@@ -515,7 +515,7 @@ export function BeginnerLesson29Part2() {
             },
             {
               ru: "В будущем у меня не хватит на них терпения.",
-              en: "{{In future I shall not have much patience with them.}}",
+              en: "{{In future I will not have much patience with them.}}",
             },
           ]}
         />

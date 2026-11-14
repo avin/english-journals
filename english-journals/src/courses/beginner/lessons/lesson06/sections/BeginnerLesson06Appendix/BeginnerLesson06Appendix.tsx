@@ -40,7 +40,7 @@ export function BeginnerLesson06Appendix() {
               ru: "В Лондоне интенсивное уличное движение. (досл.: В Лондоне много уличного движения.)",
             },
             {
-              en: "I haven’t much time.",
+              en: "I haven’t got much time.",
               ru: "У меня не много времени. (досл.: У меня нет много времени.)",
             },
             { en: "I have many books.", ru: "У меня много книг." },
@@ -89,18 +89,17 @@ export function BeginnerLesson06Appendix() {
       </Group>
       <Group>
         <p>
-          6.6. Простое будущее время образуется с помощью вспомогательных глаголов{" "}
-          <strong>shall</strong> и <strong>will</strong>. Согласно правилу <strong>shall</strong>{" "}
-          употребляется в 1 лице ед. и мн. числа, а <strong>will</strong> - в остальных лицах. В
-          разговорной речи чаще употребляется <strong>will</strong> для всех лиц:
+          6.6. Простое будущее время образуется с помощью вспомогательного глагола{" "}
+          <strong>will</strong> для всех лиц. С <strong>I</strong> и <strong>we</strong> также
+          используется более формальное <strong>shall</strong>:
         </p>
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I **shall** sleep.", ru: "Я буду спать." },
+            { en: "I **will** sleep.", ru: "Я буду спать." },
             { en: "You **will** sleep.", ru: "Ты будешь спать." },
             { en: "He / She / It **will** sleep.", ru: "Он / Она / Оно будет спать." },
-            { en: "We **shall** sleep.", ru: "Мы будем спать." },
+            { en: "We **will** sleep.", ru: "Мы будем спать." },
             { en: "You **will** sleep.", ru: "Вы будете спать." },
             { en: "They **will** sleep.", ru: "Они будут спать." },
           ]}
@@ -108,11 +107,9 @@ export function BeginnerLesson06Appendix() {
       </Group>
       <Group>
         <p>
-          6.7. <strong>Условное (сослагательное) наклонение</strong> английского предложения
-          образуется с помощью формы прошедшего времени вспомогательных глаголов{" "}
-          <strong>shall</strong> и <strong>will</strong>, то есть с помощью <strong>should</strong>{" "}
-          и <strong>would</strong>. <strong>Would</strong> чаще передает значение <em>бы</em>, а{" "}
-          <strong>should</strong> - <em>следовало бы</em>.
+          6.7. Для описания предполагаемого действия часто используется <strong>would</strong>,
+          соответствующий русской частице <em>бы</em>. <strong>Should</strong> обычно выражает
+          совет или необходимость и переводится как <em>следовало бы</em>.
         </p>
         <TransExercise
           direction="en-ru"
@@ -133,7 +130,7 @@ export function BeginnerLesson06Appendix() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I **shall go** home.", ru: "Я пойду домой." },
+            { en: "I **will go** home.", ru: "Я пойду домой." },
             { en: "We **should be** there.", ru: "Нам следовало бы быть там." },
           ]}
         />

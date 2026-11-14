@@ -380,11 +380,11 @@ export function BeginnerLesson27Part2() {
             },
             {
               ru: "Я выйду, как только перестанет идти дождь.",
-              en: "I shall leave as soon as it {{has stopped}} raining.",
+              en: "I will leave as soon as it {{has stopped}} raining.",
             },
             {
               ru: "Я выслушаю тебя, как только прочитаю это.",
-              en: "I shall listen to you when I {{have read}} this.",
+              en: "I will listen to you when I {{have read}} this.",
             },
             {
               ru: "Он сказал, что ничего не сделает, пока мы не заплатим деньги.",
@@ -462,7 +462,8 @@ export function BeginnerLesson27Part2() {
         />
         <p>
           <strong>Внимание:</strong> в таких случаях <strong>will</strong> меняется на{" "}
-          <strong>would</strong>, а <strong>shall</strong> - на <strong>should.</strong>
+          <strong>would</strong>. В утверждениях <strong>shall</strong> обычно тоже меняется на{" "}
+          <strong>would</strong>, а в вопросах — на <strong>should</strong>.
         </p>
       </Group>
       <Group>

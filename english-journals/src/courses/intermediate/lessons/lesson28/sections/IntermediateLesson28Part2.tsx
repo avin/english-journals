@@ -17,7 +17,7 @@ export function IntermediateLesson28Part2() {
               ru: "{{А если наш нейтралитет будет нарушен, что мы будем делать?}}",
             },
             {
-              en: "I should have done it if I had known it was necessary.",
+              en: "I would have done it if I had known it was necessary.",
               ru: "{{Я бы сделал это, если бы знал, что это необходимо.}}",
             },
             {
@@ -65,7 +65,7 @@ export function IntermediateLesson28Part2() {
               ru: "{{Насколько я знаю, он очень способный.}}",
             },
             {
-              en: "I shall come with you provided you don’t do such absurd things any more.",
+              en: "I will come with you provided you don’t do such absurd things any more.",
               ru: "{{Я пойду с тобой при условии, что ты не будешь больше делать таких абсурдных вещей.}}",
             },
           ]}

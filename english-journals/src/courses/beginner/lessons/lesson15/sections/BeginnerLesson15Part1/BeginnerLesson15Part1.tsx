@@ -478,7 +478,7 @@ export function BeginnerLesson15Part1() {
               ru: "Не оставляй дверь открытой, если уходишь.",
             },
             {
-              en: "If you go out I shall go with you.",
+              en: "If you go out I will go with you.",
               ru: "Если ты уходишь, я пойду с тобой.",
             },
           ]}

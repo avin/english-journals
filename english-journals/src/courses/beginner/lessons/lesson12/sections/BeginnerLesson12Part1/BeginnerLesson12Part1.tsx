@@ -100,7 +100,7 @@ export function BeginnerLesson12Part1() {
               en: "Give me that {{ashtray}}, please.",
             },
             { ru: "Это на полу.", en: "It is on the {{floor}}." },
-            { ru: "У тебя тоже есть камин?", en: "Have you a {{fireplace}} too?" },
+            { ru: "У тебя тоже есть камин?", en: "Have you got a {{fireplace}} too?" },
           ]}
         />
       </Group>
@@ -190,7 +190,7 @@ export function BeginnerLesson12Part1() {
             { en: "They sat **by** the window.", ru: "Они сидели у (этого) окна." },
             { en: "Give them one **by** one.", ru: "Давай им по одной." },
             { en: "He is a Ukrainian.", ru: "Он - украинец." },
-            { en: "We shall go by train.", ru: "Мы поедем поездом." },
+            { en: "We will go by train.", ru: "Мы поедем поездом." },
             { en: "He walks **across** the street.", ru: "Он переходит через улицу." },
             {
               en: "The office is **across** the square.",

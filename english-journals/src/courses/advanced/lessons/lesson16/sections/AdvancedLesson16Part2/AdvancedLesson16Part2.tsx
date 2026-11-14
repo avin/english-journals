@@ -155,7 +155,7 @@ export function AdvancedLesson16Part2() {
             },
             {
               ru: "Так как ты отказываешься отвечать на мои вопросы, я буду вынужден позвонить твоим родителям.",
-              en: "{{Since you refuse to answer my questions, I shall be forced to phone your parents.}}",
+              en: "{{Since you refuse to answer my questions, I will be forced to phone your parents.}}",
             },
             {
               ru: "Ничто не помешает мне победить в этой гонке.",

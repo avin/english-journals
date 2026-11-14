@@ -67,7 +67,7 @@ export function BeginnerLesson2930Vocabulary() {
               { en: "p.m.", ru: "с 12 часов дня до 12 часов ночи (полностью: post meridiem)" },
               { en: "to pollute", ru: "загрязнять, осквернять" },
               { en: "presence", ru: "присутствие" },
-              { en: "presently", ru: "вскоре" },
+              { en: "soon", ru: "вскоре" },
               { en: "promise", ru: "обещание" },
               { en: "rang", ru: "звонил" },
               { en: "recently", ru: "недавно" },

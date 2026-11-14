@@ -218,7 +218,7 @@ export function BeginnerLesson14Part1() {
           items={[
             {
               ru: "У тебя есть своя собственная библиотека?",
-              en: "{{Have you a library of your own?}}",
+              en: "{{Have you got a library of your own?}}",
             },
             {
               ru: "У него есть свой собственный самолет.",
@@ -243,7 +243,7 @@ export function BeginnerLesson14Part1() {
             },
             {
               ru: "У нее есть собственный ребенок?",
-              en: "{{Has she a child of her own?}}",
+              en: "{{Has she got a child of her own?}}",
             },
             {
               ru: "Мы готовим наш собственный завтрак.",

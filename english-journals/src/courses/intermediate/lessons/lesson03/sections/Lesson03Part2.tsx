@@ -114,7 +114,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               ru: "Я предложу себя в качестве шофера.",
-              en: "I shall offer {{myself}} as a driver.",
+              en: "I will offer {{myself}} as a driver.",
             },
             {
               ru: "Сначала тебе нужно на себя посмотреть.",
@@ -176,7 +176,7 @@ export function IntermediateLesson03Part2() {
               ru: "Мы сами почти никогда не выходим.",
               en: "We hardly ever go out {{ourselves}}.",
             },
-            { ru: "Я сам проверю шины.", en: "I shall check the tyres {{myself}}." },
+            { ru: "Я сам проверю шины.", en: "I will check the tyres {{myself}}." },
             {
               ru: "Мы сами набрали (этот) номер.",
               en: "We have dialled the number {{ourselves}}.",

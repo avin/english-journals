@@ -140,7 +140,7 @@ export function IntermediateLesson13Part1() {
             },
             {
               ru: "Мы встретимся здесь сегодня вечером в восемь.",
-              en: "{{We shall meet here at night tonight.}}",
+              en: "{{We will meet here at night tonight.}}",
             },
             {
               ru: "Этот матч начнется днем в половине третьего.",

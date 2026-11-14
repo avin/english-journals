@@ -582,7 +582,7 @@ export function BeginnerLesson15Part2() {
             { ru: "Это более приятный цвет.", en: "{{This is a nicer colour.}}" },
             {
               ru: "Я буду очень рад, если это случится.",
-              en: "{{I shall be glad if it happens.}}",
+              en: "{{I will be glad if it happens.}}",
             },
             { ru: "Микроавтобус кондитера шире.", en: "{{The baker’s van is wider.}}" },
             {

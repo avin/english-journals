@@ -657,7 +657,7 @@ export function IntermediateLesson19Part1() {
           direction="en-ru"
           items={[
             {
-              en: "I shall **have** __it repaired__.",
+              en: "I will **have** __it repaired__.",
               ru: "Я отдам это в ремонт (досл.: отремонтирую, но не сам).",
             },
           ]}

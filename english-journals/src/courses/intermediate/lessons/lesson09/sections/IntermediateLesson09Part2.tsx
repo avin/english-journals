@@ -529,7 +529,7 @@ export function IntermediateLesson09Part2() {
               ru: "Они называли его __преступником__, *кем* он и был.",
             },
             {
-              en: "She wanted to be __an air hostess__, **which** later she became.",
+              en: "She wanted to be __a flight attendant__, **which** later she became.",
               ru: "Она хотела стать __стюардессой__, *кем* и стала впоследствии.",
             },
           ]}

@@ -429,7 +429,7 @@ export function BeginnerLesson31Part2() {
           items={[
             {
               ru: "Мы перестанем воевать, как только враг сдастся.",
-              en: "We {{shall}} stop {{fighting}} as soon as the enemy {{has surrendered}}.",
+              en: "We {{will}} stop {{fighting}} as soon as the enemy {{has surrendered}}.",
             },
             {
               ru: "Через неделю он присоединился к своей жене в Лондоне.",
@@ -449,7 +449,7 @@ export function BeginnerLesson31Part2() {
             },
             {
               ru: "Мы будем биться до последнего человека.",
-              en: "We {{shall fight}} to the last man.",
+              en: "We {{will fight}} to the last man.",
             },
             {
               ru: "Они сдались без боя.",

@@ -175,7 +175,7 @@ export function BeginnerLesson30Part1() {
         <VocabList
           items={[
             { en: "just in time", ru: "как раз вовремя, в самый раз" },
-            { en: "presently", ru: "вскоре" },
+            { en: "soon", ru: "вскоре" },
             { en: "in the meantime", ru: "тем временем, между тем" },
             { en: "Wait a minute!", ru: "Сейчас, сейчас! (Подождите) Минутку!" },
             { en: "plenty of time", ru: "много времени" },
@@ -191,7 +191,7 @@ export function BeginnerLesson30Part1() {
               en: "The child saw the car **just in time**.",
               ru: "Ребёнок увидел машину как раз вовремя.",
             },
-            { en: "She will sing **presently**.", ru: "Она вскоре будет петь." },
+            { en: "She will sing **soon**.", ru: "Она вскоре будет петь." },
             {
               en: "**In the meantime** you can wrap it up.",
               ru: "Вы можете тем временем запаковать это.",
@@ -223,7 +223,7 @@ export function BeginnerLesson30Part1() {
             },
             {
               ru: "Он сейчас приедет тебе помочь.",
-              en: "He will {{presently}} come to help you.",
+              en: "He’ll be here {{soon}} to help you.",
             },
             {
               ru: "Тем временем мы почистили картофель.",
@@ -240,7 +240,7 @@ export function BeginnerLesson30Part1() {
           items={[
             { ru: "Минутку!", en: "{{Wait a minute!}}" },
             { ru: "тем временем, между тем", en: "{{in the meantime}}" },
-            { ru: "вскоре", en: "{{presently}}" },
+            { ru: "вскоре", en: "{{soon}}" },
             { ru: "в самый раз, как раз вовремя", en: "{{just in time}}" },
             { ru: "много времени", en: "{{plenty of time}}" },
           ]}
@@ -629,7 +629,7 @@ export function BeginnerLesson30Part1() {
               ru: "Это лучшая машина, которая есть.",
               en: "{{It is the best car there is.}}",
             },
-            { ru: "Я скажу это только один раз.", en: "{{I shall say it only once.}}" },
+            { ru: "Я скажу это только один раз.", en: "{{I will say it only once.}}" },
             {
               ru: "Они разговаривали по-приятельски.",
               en: "{{They were talking in a friendly manner.}}",

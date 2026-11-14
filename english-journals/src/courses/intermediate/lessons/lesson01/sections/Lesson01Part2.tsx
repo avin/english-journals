@@ -153,7 +153,7 @@ export function IntermediateLesson01Part2() {
               ru: "Из всех тех людей он бежал быстрее всех.",
               en: "Of all those people he ran {{fastest}}.",
             },
-            { ru: "Мы поедем машиной.", en: "We shall go by {{car}}." },
+            { ru: "Мы поедем машиной.", en: "We will go by {{car}}." },
             { ru: "Они вернутся до обеда.", en: "They will return before {{dinner}}." },
             {
               ru: "Столовая достаточно большая?",
@@ -372,7 +372,7 @@ export function IntermediateLesson01Part2() {
               ru: "Они прощаются со своими детьми.",
             },
             {
-              en: "We shall **meet** you at the railway station.",
+              en: "We will **meet** you at the railway station.",
               ru: "Мы встретим вас на вокзале.",
             },
             {
@@ -392,7 +392,7 @@ export function IntermediateLesson01Part2() {
               ru: "Они провели неделю в тропической стране.",
             },
             {
-              en: "We shall **see** you **off** at the bus stop.",
+              en: "We will **see** you **off** at the bus stop.",
               ru: "Мы проводим вас до автобусной остановки.",
             },
             {
@@ -613,7 +613,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Узнаем ли мы, что такое мир на Земле?",
-              en: "Shall we ever know {{peace}} on Earth?",
+              en: "Will we ever know {{peace}} on Earth?",
             },
             {
               ru: "Что нужно нам сейчас, так это выдержка.",

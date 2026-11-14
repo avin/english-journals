@@ -99,7 +99,7 @@ export function IntermediateLesson22Part1() {
               },
               {
                 ru: "Нам нужно будет занять больше.",
-                en: "We shall have to {{borrow}} more.",
+                en: "We will have to {{borrow}} more.",
               },
               {
                 ru: "Уверен ли ты, что этого хватит?",
@@ -117,7 +117,7 @@ export function IntermediateLesson22Part1() {
                 ru: "Вы уже заполнили формуляр?",
                 en: "Have you {{filled}} in the form yet?",
               },
-              { ru: "Скоро мы уплатим больше.", en: "We shall soon {{deposit}} more." },
+              { ru: "Скоро мы уплатим больше.", en: "We will soon {{deposit}} more." },
             ]}
           />
         </Group>
@@ -248,7 +248,7 @@ export function IntermediateLesson22Part1() {
               ru: "Позвольте мне выразить мои соболезнования.",
             },
             {
-              en: "We shall have to send for an **undertaker**.",
+              en: "We will have to send for an **undertaker**.",
               ru: "Нам следует вызвать похоронного агента.",
             },
             {

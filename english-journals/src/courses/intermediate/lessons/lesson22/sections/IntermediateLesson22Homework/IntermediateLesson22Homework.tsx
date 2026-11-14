@@ -10,7 +10,7 @@ export function IntermediateLesson22Homework() {
           <p>Переведите предложения на русский язык:</p>
           <ol>
             <li>Helping those starving people is a rewarding job.</li>
-            <li>I suppose we shall all be affected by it.</li>
+            <li>I suppose we will all be affected by it.</li>
             <li>We can imagine how they must be feeling now.</li>
             <li>He damaged his car leaving his parking-space.</li>
             <li>The rising rate of interest is worrying us.</li>

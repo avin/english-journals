@@ -41,7 +41,7 @@ export function IntermediateLesson05Part1() {
                 ru: "Страна, в которой мы живем, - Украина.",
                 en: "The country we live in is {{Ukraine}}.",
               },
-              { ru: "Я напишу им письмо.", en: "I shall write a {{letter}} to them." },
+              { ru: "Я напишу им письмо.", en: "I will write a {{letter}} to them." },
               {
                 ru: "Мы были там в прошлый понедельник.",
                 en: "We were there last {{Monday}}.",

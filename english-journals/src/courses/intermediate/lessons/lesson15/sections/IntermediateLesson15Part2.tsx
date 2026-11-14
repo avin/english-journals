@@ -571,7 +571,7 @@ export function IntermediateLesson15Part2() {
           direction="en-ru"
           items={[
             {
-              en: "I shall **have my son go** to the greengrocer’s.",
+              en: "I will **have my son go** to the greengrocer’s.",
               ru: "Я попрошу сына (скажу своему сыну), чтобы он сходил в овощной магазин.",
             },
             {

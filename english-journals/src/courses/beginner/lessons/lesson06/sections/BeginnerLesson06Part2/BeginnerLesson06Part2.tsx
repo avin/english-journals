@@ -68,7 +68,7 @@ export function BeginnerLesson06Part2() {
           Tomorrow we <strong>should</strong> (have to) <strong>go</strong> to{" "}
           <strong>Moscow</strong>
           .<br />
-          <strong>I don’t think I</strong> shall. I have <strong>no money</strong> to{" "}
+          <strong>I don’t think I</strong> will. I have <strong>no money</strong> to{" "}
           <strong>pay</strong> for the <strong>train</strong> and <strong>I don’t like</strong> to{" "}
           <strong>walk all</strong> the <strong>way</strong> to Moscow.
           <br />
@@ -95,7 +95,7 @@ export function BeginnerLesson06Part2() {
           The <strong>first</strong> is <strong>yours</strong>, the <strong>second</strong> one is{" "}
           <strong>his</strong> and the <strong>third</strong> one is <strong>ours</strong>.<br />
           <strong>Your house</strong> has a garden. <strong>His house</strong> has a{" "}
-          <strong>little garden</strong> and <strong>our house</strong> hasn’t a{" "}
+          <strong>little garden</strong> and <strong>our house</strong> hasn’t got a{" "}
           <strong>garden</strong>.<br />
           <strong>We keep</strong> a <strong>dog</strong> and some <strong>fish</strong>. It’s{" "}
           <strong>nice</strong> to have some animals.

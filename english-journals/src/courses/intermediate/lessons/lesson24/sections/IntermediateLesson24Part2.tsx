@@ -29,7 +29,7 @@ export function IntermediateLesson24Part2() {
               ru: "{{Мои родители любят гулять летним вечером.}}",
             },
             {
-              en: "We prefer to go on foot because otherwise we shall be there much too early.",
+              en: "We prefer to go on foot because otherwise we will be there much too early.",
               ru: "{{Мы предпочитаем идти пешком, так как в противном случае мы будем там слишком рано.}}",
             },
             {

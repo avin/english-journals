@@ -242,7 +242,7 @@ export function BeginnerLesson08Part1() {
               en: "We talked to those {{people}}.",
             },
             { ru: "В месяце сорок дней?", en: "Are there {{forty}} days in a month?" },
-            { ru: "Мы споем десять песен.", en: "We shall sing {{ten}} songs." },
+            { ru: "Мы споем десять песен.", en: "We will sing {{ten}} songs." },
             { ru: "Вы много читаете зимой?", en: "Do you read a lot in {{winter}}?" },
             { ru: "Наши ноги слишком белые.", en: "Our {{legs}} are too white." },
           ]}
@@ -396,7 +396,7 @@ export function BeginnerLesson08Part1() {
               en: "The baby has **brown** eyes.",
               ru: "У ребенка (досл.: Этот ребенок имеет) карие глаза.",
             },
-            { en: "I shall **soon** be twenty.", ru: "Скоро мне будет двадцать лет." },
+            { en: "I will **soon** be twenty.", ru: "Скоро мне будет двадцать лет." },
             { en: "Is snow white or **black**?", ru: "Снег белый или черный?" },
             {
               en: "This music is too **difficult**.",
@@ -423,12 +423,12 @@ export function BeginnerLesson08Part1() {
           items={[
             { ru: "Черный письменный стол.", en: "{{A black desk.}}" },
             { ru: "Эта трудная книга.", en: "{{This difficult book.}}" },
-            { ru: "Я скоро напишу.", en: "{{I shall write soon.}}" },
+            { ru: "Я скоро напишу.", en: "{{I will write soon.}}" },
             { ru: "Он видит коричневое животное.", en: "{{He sees a brown animal.}}" },
             { ru: "Почти вечер.", en: "{{It is almost evening.}}" },
             { ru: "Это все?", en: "{{Is this all?}}" },
             { ru: "Что еще ест кот?", en: "{{What else does a cat eat?}}" },
-            { ru: "Скоро мы увидим солнце.", en: "{{We shall soon see the sun.}}" },
+            { ru: "Скоро мы увидим солнце.", en: "{{We will soon see the sun.}}" },
             { ru: "Трудно быть богатым?", en: "{{Is it difficult to be rich?}}" },
             {
               ru: "Мы разговаривали почти двадцать минут.",
@@ -634,7 +634,7 @@ export function BeginnerLesson08Part1() {
               ru: "{{Есть больше, чем сорок машин.}}",
             },
             { en: "We took the apples.", ru: "{{Мы взяли (эти) яблоки.}}" },
-            { en: "I shall soon forget it.", ru: "{{Я скоро это забуду.}}" },
+            { en: "I will soon forget it.", ru: "{{Я скоро это забуду.}}" },
             { en: "She likes black cats.", ru: "{{Она любит чёрных котов.}}" },
             { en: "The barber is tall.", ru: "{{(Этот) Парикмахер высокий.}}" },
             { en: "It has not rained much.", ru: "{{Дождь был небольшой.}}" },
@@ -715,7 +715,7 @@ export function BeginnerLesson08Part1() {
             { ru: "Заплати мне скорее.", en: "{{Pay me soon!}}" },
             {
               ru: "Мы подождём хорошей погоды.",
-              en: "{{We shall wait for nice weather.}}",
+              en: "{{We will wait for nice weather.}}",
             },
             { ru: "Солнце на западе.", en: "{{The sun is in the west.}}" },
             { ru: "Эти женщины пришли вчера.", en: "{{These women came yesterday.}}" },

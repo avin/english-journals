@@ -38,7 +38,7 @@ export function BeginnerLesson14Part2() {
         </p>
         <p>
           <strong>I</strong> have <strong>never bought</strong> a <strong>new car</strong>.<br />I{" "}
-          <strong>haven’t much</strong> money and an <strong>old</strong> car is{" "}
+          <strong>haven’t got much</strong> money and an <strong>old</strong> car is{" "}
           <strong>cheap</strong>.<br />
           <strong>Have</strong> you <strong>ever had</strong> a <strong>car</strong> of your{" "}
           <strong>own</strong>?
@@ -141,13 +141,13 @@ export function BeginnerLesson14Part2() {
             },
             {
               ru: "Так я налью Вам еще один стакан.",
-              en: "{{Then I shall pour you another glass.}}",
+              en: "{{Then I will pour you another glass.}}",
             },
             { ru: "Этот хлеб вкусный.", en: "{{This bread is delicious.}}" },
             { ru: "Он (хлеб) еще не старый.", en: "{{It isn’t old yet.}}" },
             {
               ru: "Сегодня после полудня я куплю еще одну буханку.",
-              en: "{{This afternoon I shall buy another loaf.}}",
+              en: "{{This afternoon I will buy another loaf.}}",
             },
             { ru: "Она уже ушла?", en: "{{Has she left yet?}}" },
             {
@@ -173,7 +173,7 @@ export function BeginnerLesson14Part2() {
             { ru: "(Разве) Тот молоток не твой?", en: "{{Isn’t that hammer yours?}}" },
             {
               ru: "У меня нет собственного молотка.",
-              en: "{{I haven’t a hammer of my own.}}",
+              en: "{{I haven’t got a hammer of my own.}}",
             },
             {
               ru: "Те электроинструменты наши.",

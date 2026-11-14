@@ -57,6 +57,8 @@ export function AdvancedLesson28Homework() {
               c. Have
             </li>
             <li>
+              В формулировке школьного правила:
+              <br />
               There _____ be no racial discrimination in this school.
               <br />
               a. shall

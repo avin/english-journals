@@ -195,7 +195,7 @@ export function IntermediateLesson12Part1() {
             { ru: "Они еще не в офисе.", en: "They {{aren’t}} at the office yet." },
             {
               ru: "Мы не уедем раньше шести.",
-              en: "We {{shall not}} leave before six.",
+              en: "We {{will not}} leave before six.",
             },
           ]}
         />
@@ -697,7 +697,7 @@ export function IntermediateLesson12Part1() {
               ru: "Она приходила?",
             },
             {
-              en: "We **shall not** __finish__ it.",
+              en: "We **will not** __finish__ it.",
               ru: "Мы это не закончим.",
             },
             {
@@ -876,7 +876,7 @@ export function IntermediateLesson12Part1() {
               ru: "Я не смогла прочитать это. (прош. вр.)",
             },
             {
-              en: "We **shall be able to** repair it ourselves.",
+              en: "We **will be able to** repair it ourselves.",
               ru: "Мы сможем отремонтировать это сами. (буд. вр.)",
             },
           ]}
@@ -1021,7 +1021,7 @@ export function IntermediateLesson12Part1() {
             },
             {
               ru: "Мы сможем вернуться вовремя?",
-              en: "{{Shall we be able to return in time?}}",
+              en: "{{Will we be able to return in time?}}",
             },
             {
               ru: "Хотя оно и маленькое, но никак не дешевле.",

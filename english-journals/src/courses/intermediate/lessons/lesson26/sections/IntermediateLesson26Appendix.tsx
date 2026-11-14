@@ -73,7 +73,7 @@ export function IntermediateLesson26Appendix() {
               ru: "Так как у меня были гости, я не мог заниматься какой-либо работой.",
             },
             {
-              en: "**Since** you won’t do it, I shall have to do it myself.",
+              en: "**Since** you won’t do it, I will have to do it myself.",
               ru: "Поскольку ты не хочешь это делать, я сделаю это сам.",
             },
           ]}

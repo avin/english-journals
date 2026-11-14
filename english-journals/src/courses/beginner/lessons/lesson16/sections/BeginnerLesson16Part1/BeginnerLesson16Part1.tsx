@@ -456,7 +456,7 @@ export function BeginnerLesson16Part1() {
             { ru: "Он ещё не примерил их.", en: "He {{hasn’t tried}} them on yet." },
             {
               ru: "Я не куплю этот костюм, если он мне не подойдет.",
-              en: "I shall not buy the suit if it doesn’t {{fit}}.",
+              en: "I will not buy the suit if it doesn’t {{fit}}.",
             },
             {
               ru: "Она застегивает свое пальто на молнию.",
@@ -485,15 +485,16 @@ export function BeginnerLesson16Part1() {
           <em>
             Вопросительное местоимение <strong>who</strong>, кроме притяжательной формы{" "}
             <strong>whose</strong>, выступающей в роли определения, имеет также форму дополнения{" "}
-            <strong>whom</strong>. Она используется, главным образом, в письменной речи. В
-            разговорном языке ее чаще заменяет форма <strong>who</strong>, например:
+            <strong>whom</strong>. Она используется преимущественно в формальной речи и на письме.
+            В обычной речи чаще употребляется <strong>who</strong>; в этих вопросах его можно
+            заменить формальным <strong>whom</strong>, например:
           </em>
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "Whom (разг.: who) did you meet there?",
+              en: "Who did you meet there?",
               ru: "Кого ты там встретила?",
             },
             { en: "To whom have you given it?", ru: "Кому ты это отдал?" },
@@ -501,19 +502,19 @@ export function BeginnerLesson16Part1() {
         />
         <p>
           <em>
-            Если перед этим местоимением в вопросительном предложении стоит предлог (смотри второй
-            из приведенных выше примеров), то этот предлог обычно переносится в конец предложения:
+            В обычной речи предлог обычно стоит в конце вопроса, а местоимение имеет форму{" "}
+            <strong>who</strong>:
           </em>
         </p>
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "Whom (разг.: who) have you given it to?", ru: "Кому ты это отдал?" },
+            { en: "Who have you given it to?", ru: "Кому ты это отдал?" },
             {
-              en: "Whom (разг.: who) are you talking to?",
+              en: "Who are you talking to?",
               ru: "С кем ты разговариваешь?",
             },
-            { en: "Whom (разг.: who) will you go to?", ru: "К кому ты пойдешь?" },
+            { en: "Who will you go to?", ru: "К кому ты пойдешь?" },
           ]}
         />
       </Group>
@@ -583,7 +584,7 @@ export function BeginnerLesson16Part1() {
           items={[
             {
               ru: "Кому ты рассказал эти новости?",
-              en: "{{Whom have you told the news?}}",
+              en: "{{Who have you told the news?}}",
             },
             {
               ru: "Они пьют меньше всего кофе.",

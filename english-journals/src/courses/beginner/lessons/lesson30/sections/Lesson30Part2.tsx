@@ -148,7 +148,7 @@ export function BeginnerLesson30Part2() {
             },
             {
               ru: "Вскоре я дам тебе ответ.",
-              en: "{{I’ll give you the answer presently.}}",
+              en: "{{I’ll give you the answer soon.}}",
             },
             {
               ru: "Было много людей, которые выглядели уставшими.",

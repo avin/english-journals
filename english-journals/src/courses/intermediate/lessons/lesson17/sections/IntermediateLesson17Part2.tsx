@@ -63,7 +63,7 @@ export function IntermediateLesson17Part2() {
               },
               {
                 ru: "Я подожду вас у выхода.",
-                en: "I shall wait for you near the {{exit}}.",
+                en: "I will wait for you near the {{exit}}.",
               },
               {
                 ru: "Мы застали (досл.: нашли) их стоящими перед витриной.",
@@ -121,7 +121,7 @@ export function IntermediateLesson17Part2() {
               },
               {
                 ru: "Я *буду* тебя *поддерживать* во всех отношениях.",
-                en: "I shall {{support}} you in every respect.",
+                en: "I will {{support}} you in every respect.",
               },
             ]}
           />
@@ -301,7 +301,7 @@ export function IntermediateLesson17Part2() {
               ru: "Я думаю, его скульптуры безобразны.",
             },
             {
-              en: "We shall think about her **proposal**.",
+              en: "We will think about her **proposal**.",
               ru: "Мы подумаем над её предложением.",
             },
           ]}
@@ -542,7 +542,7 @@ export function IntermediateLesson17Part2() {
             { en: "It was hardly looked at.", ru: "Это почти не осматривалось." },
             { en: "We looked for it in vain.", ru: "Мы напрасно это искали." },
             { en: "It was looked for in vain.", ru: "Это напрасно искали." },
-            { en: "We shall send for the doctor.", ru: "Мы вызовем доктора." },
+            { en: "We will send for the doctor.", ru: "Мы вызовем доктора." },
             { en: "The doctor will be sent for.", ru: "Доктор будет вызван." },
             { en: "He will soon speak to them.", ru: "Он скоро с ними поговорит." },
             { en: "They will soon be spoken to.", ru: "С ними скоро поговорят." },
@@ -589,8 +589,12 @@ export function IntermediateLesson17Part2() {
             { en: "Yes, sir.", ru: "Да, сэр." },
             { en: "Yes, madam.", ru: "Да, мадам." },
             {
-              en: "Pleased to meet you. How do you do?",
-              ru: "Приятно с Вами познакомиться. Здравствуйте.",
+              en: "Pleased to meet you.",
+              ru: "Приятно с Вами познакомиться.",
+            },
+            {
+              en: "How do you do?",
+              ru: "Здравствуйте (официальное приветствие при знакомстве).",
             },
             { en: "I’m looking forward to it.", ru: "Я рад этому (ожидаю это с нетерпением)." },
             {
@@ -603,7 +607,7 @@ export function IntermediateLesson17Part2() {
               ru: "Никогда в жизни не проводил время так хорошо.",
             },
             { en: "You are quite right.", ru: "Ты (Вы) совершенно прав(ы)." },
-            { en: "When shall I be seeing you again?", ru: "Когда я снова тебя увижу?" },
+            { en: "When will I be seeing you again?", ru: "Когда я снова тебя увижу?" },
             { en: "Would Friday suit you?", ru: "Пятница тебе подходит?" },
             { en: "That suits me very well.", ru: "Это мне вполне подходит." },
             { en: "Thank you very much!", ru: "Большое спасибо." },
@@ -716,7 +720,7 @@ export function IntermediateLesson17Part2() {
             { ru: "Кому посвящён роман?", en: "{{Whom is the novel dedicated to?}}" },
             {
               ru: "Я скоро увижусь с вами снова?",
-              en: "{{Shall I be seeing you again soon?}}",
+              en: "{{Will I be seeing you again soon?}}",
             },
             {
               ru: "Я случайно назвала ему её имя.",

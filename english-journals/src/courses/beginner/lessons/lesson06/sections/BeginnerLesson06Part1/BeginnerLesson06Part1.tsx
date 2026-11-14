@@ -639,30 +639,25 @@ export function BeginnerLesson06Part1() {
         <p>
           <em>
             Простое будущее время <strong>Future Indefinite Tense</strong> образуется при помощи
-            вспомогательного глагола
+            вспомогательного глагола <strong>will</strong> для всех лиц.
           </em>
-        </p>
-        <p>
-          <strong>shall</strong> (с 1-м лицом ед. и мн. ч.)
-          <br />и<br />
-          <strong>will</strong> (с остальными лицами)
         </p>
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I **shall be** there in time.", ru: "Я *буду* там вовремя." },
+            { en: "I **will be** there in time.", ru: "Я *буду* там вовремя." },
             { en: "You **will try** to come.", ru: "Ты *постараешься* прийти." },
           ]}
         />
         <p>
           <em>
-            Но в разговорной речи как в Англии, так и в США обычно употребляют <strong>will</strong>{" "}
-            вместо <strong>shall</strong>, и для обоих глаголов принята сокращенная форма{" "}
-            <strong>’ll</strong>:
+            С местоимениями <strong>I</strong> и <strong>we</strong> также можно употреблять{" "}
+            <strong>shall</strong>, но это более формально. В разговорной речи обычно используется
+            сокращённая форма <strong>’ll</strong>:
           </em>
         </p>
         <p>
-          I <strong>shall</strong> write. = <strong>I’ll</strong> write.
+          I <strong>will</strong> write. = <strong>I’ll</strong> write.
           <br />
           You <strong>will</strong> write. = <strong>You’ll</strong> write.
           <br />I <strong>will</strong> be free tonight. = <strong>I’ll</strong> be free tonight.
@@ -687,19 +682,15 @@ export function BeginnerLesson06Part1() {
         <p>
           <em>
             Во втором предложении есть как бы скрытое условие, при выполнении которого действие
-            могло бы произойти. Отсюда и название - <strong>условное наклонение</strong>. Для его
-            образования используются два вспомогательных глагола:
+            могло бы произойти. Отсюда и название — <strong>условное наклонение</strong>.
           </em>
         </p>
         <p>
-          <strong>should</strong> и <strong>would</strong>.
-        </p>
-        <p>
           <em>
-            Они соответствуют глаголам <strong>shall</strong> и <strong>will</strong> в прошедшем
-            времени. После этих вспомогательных глаголов частица <strong>to</strong> не
-            употребляется. Запомните, что <strong>would</strong> передает значение бы, а{" "}
-            <strong>should</strong> чаще используется для передачи значения следовало бы.
+            Для описания предполагаемого действия часто используют <strong>would</strong>,
+            соответствующий русской частице <em>бы</em>. <strong>Should</strong> обычно выражает
+            совет или необходимость и переводится как <em>следовало бы</em>. После этих глаголов
+            частица <strong>to</strong> не употребляется.
           </em>
         </p>
       </Group>
@@ -755,7 +746,7 @@ export function BeginnerLesson06Part1() {
             { ru: "Он приедет завтра.", en: "{{He will come tomorrow.}}" },
             {
               ru: "Я буду пытаться выехать в пятницу.",
-              en: "{{I shall try to go on Friday.}}",
+              en: "{{I will try to go on Friday.}}",
             },
             { ru: "Эти дома дешёвые.", en: "{{These houses are cheap.}}" },
             { ru: "Мы часто ходили вместе.", en: "{{We often went together.}}" },

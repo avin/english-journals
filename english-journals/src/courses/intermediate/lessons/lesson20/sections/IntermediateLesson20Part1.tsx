@@ -57,7 +57,7 @@ export function IntermediateLesson20Part1() {
               },
               {
                 ru: "Скоро мы достигнем места (нашего) назначения.",
-                en: "We shall soon reach our {{destination.}}",
+                en: "We will soon reach our {{destination.}}",
               },
               {
                 ru: "Она была в группе пешеходов, переходящих улицу.",
@@ -269,7 +269,7 @@ export function IntermediateLesson20Part1() {
               ru: "Ее выздоровление займет пять недель.",
             },
             {
-              en: "I shall prescribe an **antibiotic**.",
+              en: "I will prescribe an **antibiotic**.",
               ru: "Я пропишу антибиотик.",
             },
             {
@@ -847,7 +847,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               ru: "Я хотел бы, чтобы его боль успокоилась.",
-              en: "{{I should like his pain to be relieved.}}",
+              en: "{{I would like his pain to be relieved.}}",
             },
             {
               ru: "Эта больная женщина не позволила поставить диагноз.",

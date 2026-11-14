@@ -175,7 +175,7 @@ export function BeginnerLesson26Part1() {
             { en: "I **myself** have given it to you.", ru: "Я *сам* дал тебе это." },
             { en: "You have done it **yourself**.", ru: "Ты *сама* это сделала." },
             {
-              en: "We shall plough the fields **ourselves**.",
+              en: "We will plough the fields **ourselves**.",
               ru: "Мы *сами* перепашем поля.",
             },
             {
@@ -691,7 +691,7 @@ export function BeginnerLesson26Part1() {
               ru: "Кто бы это ни купил, будет доволен.",
             },
             {
-              en: "Whatever happens, I shall help you.",
+              en: "Whatever happens, I will help you.",
               ru: "Что бы ни случилось, я помогу тебе.",
             },
             {
@@ -712,7 +712,7 @@ export function BeginnerLesson26Part1() {
             { ru: "Он хочет это сделать сам.", en: "{{He wants to do it himself.}}" },
             {
               ru: "Я сделаю всё, что необходимо.",
-              en: "{{I shall do everything that is necessary.}}",
+              en: "{{I will do everything that is necessary.}}",
             },
             {
               ru: "Чтобы ты ни просил, у меня этого нет.",
@@ -740,7 +740,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               ru: "Что она ни говорит, я не буду её слушать.",
-              en: "{{Whatever she says, I shall not listen to her.}}",
+              en: "{{Whatever she says, I will not listen to her.}}",
             },
             {
               ru: "Они сами видели град!",

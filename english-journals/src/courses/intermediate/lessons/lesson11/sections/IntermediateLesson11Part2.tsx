@@ -177,7 +177,7 @@ export function IntermediateLesson11Part2() {
               ru: "Первое собрание было самым коротким.",
               en: "{{The first meeting was the shortest.}}",
             },
-            { ru: "Мы отдадим это любому.", en: "{{We shall give it to anyone.}}" },
+            { ru: "Мы отдадим это любому.", en: "{{We will give it to anyone.}}" },
             {
               ru: "Пустые можешь выбросить.",
               en: "{{You can throw the empty ones away.}}",

@@ -121,11 +121,11 @@ export function IntermediateLesson23Part2() {
           items={[
             {
               ru: "Я вышлю это сегодня во второй половине дня.",
-              en: "{{I shall mail it this afternoon.}}",
+              en: "{{I will mail it this afternoon.}}",
             },
             {
               ru: "Мы не остановимся, пока не закончим это.",
-              en: "{{We shall not stop before we have finished this.}}",
+              en: "{{We will not stop before we have finished this.}}",
             },
             {
               ru: "Они тоже будут присутствовать?",
@@ -141,11 +141,11 @@ export function IntermediateLesson23Part2() {
             },
             {
               ru: "Мне будет очень приятно прийти на ваше бракосочетание.",
-              en: "{{I shall be glad to attend your wedding.}}",
+              en: "{{I will be glad to attend your wedding.}}",
             },
             {
               ru: "Я разведусь с ней, как только смогу.",
-              en: "{{I shall divorce her as soon as I can.}}",
+              en: "{{I will divorce her as soon as I can.}}",
             },
             { ru: "Она унаследует все.", en: "{{She will inherit everything.}}" },
             { ru: "Ты позволишь это?", en: "{{Will you permit it?}}" },
@@ -167,7 +167,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               ru: "Нам было сказано, что мы получим необходимые инструменты.",
-              en: "{{We were told we should be given the necessary tools.}}",
+              en: "{{We were told we would be given the necessary tools.}}",
             },
             {
               ru: "Моя тетя сказала, что присмотрит за детьми.",

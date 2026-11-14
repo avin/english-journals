@@ -133,12 +133,12 @@ export function BeginnerLesson04Appendix() {
       <Group>
         <p>
           4.9. При образовании будущего времени (<strong>Future Indefinite Tense</strong>) в
-          английском языке употребляется глагол <strong>shall (will)</strong>, который имеет краткую
+          английском языке употребляется глагол <strong>will</strong>, который имеет краткую
           форму <strong>’ll</strong>:
         </p>
         <TransExercise
           direction="en-ru"
-          items={[{ en: "**I shall (will)** go. = **I’ll** go.", ru: "Я пойду." }]}
+          items={[{ en: "**I will** go. = **I’ll** go.", ru: "Я пойду." }]}
         />
       </Group>
     </>

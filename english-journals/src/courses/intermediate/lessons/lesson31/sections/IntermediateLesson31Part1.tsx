@@ -27,7 +27,7 @@ export function IntermediateLesson31Part1() {
               },
               {
                 ru: "Мы обговорим этот вопрос позже.",
-                en: "We shall discuss this {{matter}} later.",
+                en: "We will discuss this {{matter}} later.",
               },
               {
                 ru: "Космические путешествия наконец-то стали возможны.",

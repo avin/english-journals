@@ -400,7 +400,7 @@ export function BeginnerLesson10Part1() {
           office.
           <br />
           This is my <strong>car</strong>.　<strong>It</strong> is fast.
-          <br />I shall not buy this <strong>lamp</strong>.　<strong>It</strong> is expensive.
+          <br />I will not buy this <strong>lamp</strong>.　<strong>It</strong> is expensive.
         </p>
       </Group>
       <Group>
@@ -442,7 +442,7 @@ export function BeginnerLesson10Part1() {
             { en: "Not water, **but** tea.", ru: "Не вода, а чай." },
             { en: "This cup is **full**.", ru: "Эта чашка полная." },
             { en: "We work **till** five.", ru: "Мы работаем до пяти." },
-            { en: "I shall go **with** him.", ru: "Я пойду с ним." },
+            { en: "I will go **with** him.", ru: "Я пойду с ним." },
           ]}
         />
       </Group>
@@ -626,7 +626,7 @@ export function BeginnerLesson10Part1() {
             { ru: "Он писал в журнале.", en: "He wrote in a {{magazine}}." },
             { ru: "Она сделала (эту) работу.", en: "She has {{done}} the work." },
             { ru: "Пекарь дал мне буханку.", en: "The {{baker}} {{gave}} me a loaf." },
-            { ru: "Мы останемся до апреля.", en: "We shall stay {{till}} April." },
+            { ru: "Мы останемся до апреля.", en: "We will stay {{till}} April." },
             { ru: "Я смотрю за детьми.", en: "I {{watch}} the children." },
             {
               ru: "Она летала в июне в Лондон.",
@@ -771,7 +771,7 @@ export function BeginnerLesson10Part1() {
               ru: "Она дала мне другой галстук.",
               en: "{{She gave me the other tie.}}",
             },
-            { ru: "Я сделаю это после шести.", en: "{{I shall do it after six.}}" },
+            { ru: "Я сделаю это после шести.", en: "{{I will do it after six.}}" },
             { ru: "Эта чашка слишком полная.", en: "{{This cup is too full.}}" },
             {
               ru: "Вчера парикмахер подстриг тебе волосы.",

@@ -154,7 +154,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Если я это найду, то верну тебе.",
-              en: "{{If I find it I shall return it to you.}}",
+              en: "{{If I find it I will return it to you.}}",
             },
             {
               ru: "Не создавай шума, когда будешь выходить.",
@@ -193,7 +193,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Мы останемся еще на неделю.",
-              en: "{{We shall stay for another week.}}",
+              en: "{{We will stay for another week.}}",
             },
             {
               ru: "С прошлого месяца я работаю в другом офисе.",
@@ -764,7 +764,7 @@ export function IntermediateLesson26Part1() {
               ru: "Когда я это говорил, то услышал автомобиль на улице.",
             },
             {
-              en: "I shall wait here **until** he returns.",
+              en: "I will wait here **until** he returns.",
               ru: "Я подожду здесь, пока он вернется.",
             },
             {
@@ -811,7 +811,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Я помогу тебе, как только смогу.",
-              en: "{{I shall help you whenever I can.}}",
+              en: "{{I will help you whenever I can.}}",
             },
             {
               ru: "Много вещей изменилось с тех пор, когда закончилась война.",
@@ -858,7 +858,7 @@ export function IntermediateLesson26Part1() {
               ru: "Так как у меня были посетители, я не мог ничего делать.",
             },
             {
-              en: "**Since** you won’t do it, I shall have to do it myself.",
+              en: "**Since** you won’t do it, I will have to do it myself.",
               ru: "Поскольку ты не хочешь это делать, то я вынужден сделать это сам.",
             },
           ]}
@@ -935,7 +935,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Так как ты не можешь ждать, я скажу тебе прямо сейчас.",
-              en: "{{Since you can’t wait I shall tell you right now.}}",
+              en: "{{Since you can’t wait I will tell you right now.}}",
             },
             {
               ru: "Он не может это купить, так как оно слишком дорого.",
@@ -943,7 +943,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Так как они не хотят платить, мы не будем поставлять им больше никаких товаров.",
-              en: "{{As they won’t pay we shall not supply any more goods to them.}}",
+              en: "{{As they won’t pay we will not supply any more goods to them.}}",
             },
             {
               ru: "Я всегда покупаю вещи там, где они дешевле.",

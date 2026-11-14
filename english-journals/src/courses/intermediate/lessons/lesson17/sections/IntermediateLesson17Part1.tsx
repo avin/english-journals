@@ -356,7 +356,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               ru: "Я застрахую (эту) картину.",
-              en: "I shall have the {{painting}} insured.",
+              en: "I will have the {{painting}} insured.",
             },
             {
               ru: "Он делает только чёрно-белые фотографии.",
@@ -416,7 +416,7 @@ export function IntermediateLesson17Part1() {
               ru: "Она изучает современное искусство.",
             },
             {
-              en: "We shall have it **enlarged**.",
+              en: "We will have it **enlarged**.",
               ru: "Мы велели это увеличить.",
             },
             {

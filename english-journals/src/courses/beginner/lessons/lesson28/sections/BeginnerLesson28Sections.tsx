@@ -111,7 +111,7 @@ export function BeginnerLesson28Part1() {
             { ru: "Супружество не для меня.", en: "{{Marriage}} is not for me." },
             {
               ru: "Я не буду на их бракосочетании.",
-              en: "I shall not be at their {{wedding}}.",
+              en: "I will not be at their {{wedding}}.",
             },
             { ru: "Я знаю, что есть Бог.", en: "I know there is a {{God}}." },
             {
@@ -562,7 +562,7 @@ export function BeginnerLesson28Part1() {
               en: "They {{have been divorced}} for many years.",
             },
             { ru: "Они выглядели счастливыми.", en: "They {{looked}} happy." },
-            { ru: "За кого ты вышла замуж?", en: "Whom {{have}} you {{married}}?" },
+            { ru: "За кого ты вышла замуж?", en: "Who {{have}} you {{married}}?" },
             {
               ru: "Он женился на моей сестре в прошлом месяце.",
               en: "He {{married}} my sister last month.",
@@ -672,7 +672,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               ru: "Мы дадим им деньги, которые они просили.",
-              en: "{{We shall give them the money they have asked for.}}",
+              en: "{{We will give them the money they have asked for.}}",
             },
             {
               ru: "Кто эти люди, на которых ты смотришь?",

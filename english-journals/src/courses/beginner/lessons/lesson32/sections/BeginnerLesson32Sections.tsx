@@ -277,7 +277,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               ru: "Нам будет необходимо больше оборонительного оружия.",
-              en: "We shall need more {{defensive}} weapons.",
+              en: "We will need more {{defensive}} weapons.",
             },
           ]}
         />
@@ -310,7 +310,7 @@ export function BeginnerLesson32Part1() {
               ru: "Я знаю, что те батареи хорошие, но я хочу *эти*.",
             },
             {
-              en: "If I had enough money for shirts, I should buy **those**.",
+              en: "If I had enough money for shirts, I would buy **those**.",
               ru: "Если бы у меня было достаточно денег на сорочки, я бы купил *те*.",
             },
           ]}

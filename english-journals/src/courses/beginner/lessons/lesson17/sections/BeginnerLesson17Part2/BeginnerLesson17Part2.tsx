@@ -343,7 +343,7 @@ export function BeginnerLesson17Part2() {
             { en: "It happens daily.", ru: "Это случается ежедневно." },
             { en: "He fully understands me.", ru: "Он полностью меня понимает." },
             {
-              en: "I shall do it gladly.",
+              en: "I will do it gladly.",
               ru: "Я сделаю это с радостью (досл.: радостно).",
             },
             { en: "She sang beautifully.", ru: "Она прекрасно пела." },

@@ -178,7 +178,7 @@ export function AdvancedLesson17Part2() {
           direction="ru-en"
           items={[
             { ru: "Вскоре с ним поговорят.", en: "He will soon be {{spoken to}}." },
-            { ru: "Мы пошлем за доктором.", en: "We shall {{send for}} the doctor." },
+            { ru: "Мы пошлем за доктором.", en: "We will {{send for}} the doctor." },
             {
               ru: "Политики еще не достигли соглашения.",
               en: "The politicians haven't {{arrived at}} an agreement yet.",
@@ -203,10 +203,7 @@ export function AdvancedLesson17Part2() {
             { ru: "Он дома?", en: "{{Is he in?}}" },
             { ru: "Да, господин.", en: "{{Yes, sir.}}" },
             { ru: "Да, госпожа.", en: "{{Yes, madam.}}" },
-            {
-              ru: "Приятно с Вами познакомиться. Как поживаете?",
-              en: "{{Pleased to meet you. How do you do?}}",
-            },
+            { ru: "Приятно с вами познакомиться.", en: "{{Pleased to meet you.}}" },
             {
               ru: "Я жду этого с удовольствием.",
               en: "{{I am looking forward to it.}}",
@@ -220,7 +217,7 @@ export function AdvancedLesson17Part2() {
             { ru: "Вы совершенно правы.", en: "{{You're quite right.}}" },
             {
               ru: "Когда я снова Вас увижу?",
-              en: "{{When shall I be seeing you again?}}",
+              en: "{{When will I be seeing you again?}}",
             },
             { ru: "Пятница Вам подойдет?", en: "{{Will Friday suit you?}}" },
             {

@@ -139,7 +139,7 @@ export function IntermediateLesson08Part1() {
           items={[
             {
               ru: "Я *с радостью* это сделаю для тебя.",
-              en: "I shall do it for you {{gladly}}.",
+              en: "I will do it for you {{gladly}}.",
             },
             {
               ru: "Он был *жестоко* наказан.",
@@ -1028,7 +1028,7 @@ export function IntermediateLesson08Part1() {
               ru: "У них совершенно разные работы.",
             },
             {
-              en: "We shall watch them **closely**.",
+              en: "We will watch them **closely**.",
               ru: "Мы будем за ними внимательно наблюдать.",
             },
             {

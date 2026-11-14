@@ -72,7 +72,7 @@ export function BeginnerLesson17Part1() {
             },
             { en: "There will be a strike.", ru: "Будет забастовка." },
             {
-              en: "We shall talk about our wages.",
+              en: "We will talk about our wages.",
               ru: "Мы будем говорить о наших заработках.",
             },
             {

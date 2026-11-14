@@ -9,7 +9,6 @@ export function IntermediateLesson0102Vocabulary() {
         <div>
           <VocabList
             items={[
-              { en: "air hostess", ru: "стюардесса" },
               { en: "airliner", ru: "авиалайнер" },
               { en: "appetite", ru: "аппетит" },
               { en: "as a rule", ru: "как правило" },
@@ -49,6 +48,7 @@ export function IntermediateLesson0102Vocabulary() {
               { en: "to fasten", ru: "пристегнуть" },
               { en: "fast train", ru: "скорый поезд" },
               { en: "flight", ru: "рейс" },
+              { en: "flight attendant", ru: "бортпроводник, бортпроводница" },
               { en: "forced landing", ru: "вынужденная посадка" },
               { en: "four-engined", ru: "четырёхмоторный" },
               { en: "glass", ru: "стакан" },

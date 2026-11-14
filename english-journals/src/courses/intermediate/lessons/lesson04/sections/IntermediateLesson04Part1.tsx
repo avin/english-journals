@@ -27,7 +27,7 @@ export function IntermediateLesson04Part1() {
               { ru: "Мой отец знает Вашего.", en: "My {{father}} knows yours." },
               {
                 ru: "Через минуту я буду с Вами.",
-                en: "I shall be with you in a {{minute}}.",
+                en: "I will be with you in a {{minute}}.",
               },
               { ru: "Она все еще дома?", en: "Is she still at {{home}}?" },
               {
@@ -291,7 +291,7 @@ export function IntermediateLesson04Part1() {
               ru: "До взлета пять минут.",
             },
             {
-              en: "I think I shall take a later **flight**.",
+              en: "I think I will take a later **flight**.",
               ru: "Я думаю, что полечу более поздним рейсом.",
             },
             {
@@ -332,7 +332,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Если видимость не улучшится, мы не взлетим.",
-              en: "If {{visibility}} doesn’t get better, we shall not take off.",
+              en: "If {{visibility}} doesn’t get better, we will not take off.",
             },
             { ru: "Когда следующий вылет?", en: "When is the next {{flight}}?" },
             {
@@ -341,7 +341,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Террорист сказал, что убьет стюардессу.",
-              en: "The {{hijacker}} said he would kill the air hostess.",
+              en: "The {{hijacker}} said he would kill the flight attendant.",
             },
             {
               ru: "Это случилось прямо перед вылетом.",
@@ -609,7 +609,7 @@ export function IntermediateLesson04Part1() {
               ru: "Он смирился с потерей.",
             },
             {
-              en: "We shall **avail ourselves** of the opportunity.",
+              en: "We will **avail ourselves** of the opportunity.",
               ru: "Мы воспользуемся возможностью.",
             },
             {
@@ -833,7 +833,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Кто это? Это одна из стюардесс.",
-              en: "Who is that? {{It}} is one of the air hostesses.",
+              en: "Who is that? {{It}} is one of the flight attendants.",
             },
             {
               ru: "Что это за животные? Это (они) есть барсуки.",

@@ -222,7 +222,7 @@ export function BeginnerLesson23Part2() {
               ru: "Они упорно работали *в этом месяце.*",
             },
             {
-              en: "(2) I shall listen to you **when** __I have finished this letter__.",
+              en: "(2) I will listen to you **when** __I have finished this letter__.",
               ru: "Я послушаю тебя, *когда закончу это письмо. (придаточное времени)*",
             },
             {
@@ -278,7 +278,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               ru: "Я их спрошу, как только они *вернутся.*",
-              en: "I shall ask them as soon as they {{have returned}}.",
+              en: "I will ask them as soon as they {{have returned}}.",
             },
             {
               ru: "Он уйдет, когда ты ему *заплатишь.*",
@@ -286,7 +286,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               ru: "Я буду знать, как только *получу* её письмо.",
-              en: "I shall know as soon as I {{have got}} her letter.",
+              en: "I will know as soon as I {{have got}} her letter.",
             },
             {
               ru: "Он придёт, когда *найдёт* свою ручку.",
@@ -294,7 +294,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               ru: "Я подожду до тех пор, пока *прекратится* дождь.",
-              en: "I shall wait till it {{has stopped}} raining.",
+              en: "I will wait till it {{has stopped}} raining.",
             },
           ]}
         />
@@ -631,11 +631,11 @@ export function BeginnerLesson23Part2() {
             { ru: "Ни к чему сейчас уезжать.", en: "{{It's no good leaving now.}}" },
             {
               ru: "Трудно сказать, какие районы мы посетим.",
-              en: "{{There is no saying what regions we shall visit.}}",
+              en: "{{There is no saying what regions we will visit.}}",
             },
             {
               ru: "Мы тебе поможем, как только получим (у нас будут) деньги.",
-              en: "{{We shall help you as soon as we have got the money.}}",
+              en: "{{We will help you as soon as we have got the money.}}",
             },
             {
               ru: "В зоопарках запрещено кормить животных.",
@@ -651,7 +651,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               ru: "Мы напишем письмо, как только будем дома.",
-              en: "{{We shall write a letter as soon as we have reached home.}}",
+              en: "{{We will write a letter as soon as we have reached home.}}",
             },
           ]}
         />

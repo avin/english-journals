@@ -66,7 +66,7 @@ export function BeginnerLesson09Part2() {
             { en: "They see **the Moon**.", ru: "Они видят Луну." },
             { en: "I forget many **things**.", ru: "Я забываю многие вещи." },
             { en: "Is this your **child**?", ru: "Это твой ребенок?" },
-            { en: "We haven’t a **television set**.", ru: "У нас нет телевизора." },
+            { en: "We haven’t got a **television set**.", ru: "У нас нет телевизора." },
             {
               en: "I like a large **living-room**.",
               ru: "Мне нравится большая гостиная.",
@@ -251,6 +251,7 @@ export function BeginnerLesson09Part2() {
             { en: "policewoman — policewomen", ru: "женщина(ы)-полицейский(ие)" },
           ]}
         />
+        <p>Для обозначения профессии независимо от пола также употребляется <strong>firefighter</strong>.</p>
         <p>
           <em>
             Ко второй группе относятся некоторые существительные, оканчивающиеся в единственном
@@ -541,7 +542,7 @@ export function BeginnerLesson09Part2() {
             { ru: "Они снова (сидят) в тюрьме.", en: "{{They are in prison again.}}" },
             {
               ru: "Я пойду, когда ты меня попросишь.",
-              en: "{{I shall go when you ask me.}}",
+              en: "{{I will go when you ask me.}}",
             },
             { ru: "Её муж - полицейский.", en: "{{Her husband is a policeman.}}" },
             {

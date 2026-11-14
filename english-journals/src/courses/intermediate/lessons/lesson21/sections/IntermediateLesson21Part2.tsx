@@ -446,7 +446,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               ru: "Если ты это сделаешь, я лишу тебя наследства.",
-              en: "If you do this I shall {{disinherit}} you.",
+              en: "If you do this I will {{disinherit}} you.",
             },
             {
               ru: "Немного можно унаследовать после моего бедного отца.",

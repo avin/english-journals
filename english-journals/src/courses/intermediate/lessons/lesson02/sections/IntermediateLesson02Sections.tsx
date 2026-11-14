@@ -127,7 +127,7 @@ export function IntermediateLesson02Part1() {
               { ru: "Дважды - значит два раза.", en: "Twice means {{two}} times." },
               {
                 ru: "Я вернусь через пять минут.",
-                en: "I shall return in {{five}} minutes.",
+                en: "I will return in {{five}} minutes.",
               },
             ]}
           />
@@ -199,7 +199,7 @@ export function IntermediateLesson02Part1() {
             },
             {
               ru: "Если мы пойдем пешком, то дорога обойдётся дешевле всего.",
-              en: "If we walk we shall get there {{cheapest}}.",
+              en: "If we walk we will get there {{cheapest}}.",
             },
             {
               ru: "Говорят, что эта церковь была построена в 1740 году.",
@@ -249,7 +249,7 @@ export function IntermediateLesson02Part1() {
             { en: "departure lounge", ru: "зал ожидания" },
             { en: "runway", ru: "взлетно-посадочная полоса" },
             { en: "seat belts", ru: "пристежные ремни (ремни безопасности)" },
-            { en: "air hostess", ru: "стюардесса" },
+            { en: "flight attendant", ru: "бортпроводник, бортпроводница" },
             { en: "cockpit", ru: "кабина самолета" },
             { en: "wings", ru: "крылья" },
             { en: "airliner", ru: "пассажирский самолет" },
@@ -270,7 +270,7 @@ export function IntermediateLesson02Part1() {
             { en: "wings", ru: "крылья" },
             { en: "hangar", ru: "ангар" },
             { en: "crew", ru: "экипаж" },
-            { en: "air hostess", ru: "стюардесса" },
+            { en: "flight attendant", ru: "бортпроводник, бортпроводница" },
             { en: "airliner", ru: "авиалайнер" },
             { en: "pilot", ru: "летчик (пилот)" },
             { en: "departure lounge", ru: "зал ожидания" },
@@ -318,8 +318,8 @@ export function IntermediateLesson02Part1() {
               ru: "Экипаж состоит из восьми человек.",
             },
             {
-              en: "The **air hostesses** are very kind.",
-              ru: "Стюардессы очень добрые.",
+              en: "The **flight attendants** are very kind.",
+              ru: "Бортпроводники очень добрые.",
             },
             {
               en: "Have you ever flown in an **airliner**?",
@@ -374,8 +374,8 @@ export function IntermediateLesson02Part1() {
               en: "The engines are under the {{wings}}.",
             },
             {
-              ru: "Стюардесса приносит нам наши напитки.",
-              en: "The {{hostess}} brings us our drinks.",
+              ru: "Бортпроводник приносит нам наши напитки.",
+              en: "The {{flight attendant}} brings us our drinks.",
             },
             {
               ru: "Зал ожидания часто переполнен.",
@@ -387,7 +387,7 @@ export function IntermediateLesson02Part1() {
             },
             {
               ru: "Мы сменим экипаж в Харькове.",
-              en: "We shall get another {{crew}} at Kharkov.",
+              en: "We will get another {{crew}} at Kharkov.",
             },
           ]}
         />
@@ -439,8 +439,8 @@ export function IntermediateLesson02Part1() {
           direction="en-ru"
           items={[
             {
-              en: "The air hostesses **look after** the passengers.",
-              ru: "Стюардессы заботятся о пассажирах.",
+              en: "The flight attendants **look after** the passengers.",
+              ru: "Бортпроводники заботятся о пассажирах.",
             },
             {
               en: "The plane will make two **intermediate** landings.",
@@ -459,8 +459,8 @@ export function IntermediateLesson02Part1() {
               ru: "Самолеты, совершающие дальние рейсы, могут пересекать океаны.",
             },
             {
-              en: "Air hostesses are always very **helpful**.",
-              ru: "Стюардессы всегда очень предупредительны.",
+              en: "Flight attendants are always very **helpful**.",
+              ru: "Бортпроводники всегда очень предупредительны.",
             },
             {
               en: "The passengers **are boarding** the plane.",

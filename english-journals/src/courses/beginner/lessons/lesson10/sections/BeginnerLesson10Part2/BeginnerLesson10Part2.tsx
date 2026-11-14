@@ -251,7 +251,7 @@ export function BeginnerLesson10Part2() {
               en: "{{Have you been here before?}}",
             },
             { ru: "Они тоже заняты.", en: "{{They are busy too.}}" },
-            { ru: "Я войду за ним.", en: "{{I shall enter after him.}}" },
+            { ru: "Я войду за ним.", en: "{{I will enter after him.}}" },
             {
               ru: "Будет ли (этот) пекарь здесь вовремя?",
               en: "{{Will the baker be here in time?}}",

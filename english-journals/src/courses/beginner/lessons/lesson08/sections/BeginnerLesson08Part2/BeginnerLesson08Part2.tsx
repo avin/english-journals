@@ -17,7 +17,7 @@ export function BeginnerLesson08Part2() {
           <strong>Do</strong> you <strong>know</strong> my <strong>friend’s brother</strong>?<br />
           <strong>This music</strong> is <strong>easy</strong> to <strong>sing</strong>.<br />I{" "}
           <strong>smoke too much</strong>.<br />
-          <strong>Tonight</strong> I shall <strong>stop</strong>.<br />
+          <strong>Tonight</strong> I will <strong>stop</strong>.<br />
           You <strong>cannot make coffee without water</strong>.<br />I <strong>think</strong> there
           is <strong>something</strong> in my <strong>eye</strong>.<br />
           There is a <strong>park all around</strong> the <strong>house</strong>.<br />
@@ -124,7 +124,7 @@ export function BeginnerLesson08Part2() {
               ru: "Она положила ноги на (этот) стол.",
               en: "{{She put her feet on the table.}}",
             },
-            { ru: "Я скоро забуду это.", en: "{{I shall soon forget it.}}" },
+            { ru: "Я скоро забуду это.", en: "{{I will soon forget it.}}" },
             { ru: "Они пришли после полудня.", en: "{{They came in the afternoon.}}" },
             { ru: "Он хочет большее яблоко.", en: "{{He wants a bigger apple.}}" },
             {
@@ -134,7 +134,7 @@ export function BeginnerLesson08Part2() {
             { ru: "Это плохой порез.", en: "{{This is a bad cut.}}" },
             {
               ru: "Сегодня вечером я буду слушать радио.",
-              en: "{{Tonight I shall listen to the radio.}}",
+              en: "{{Tonight I will listen to the radio.}}",
             },
             {
               ru: "Я вижу, ты подстриг волосы. (*наст. заверш.вр.*)",

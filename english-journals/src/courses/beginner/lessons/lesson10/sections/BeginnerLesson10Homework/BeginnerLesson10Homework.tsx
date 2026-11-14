@@ -12,7 +12,7 @@ export function BeginnerLesson10Homework() {
           </p>
           <ol>
             <li>Is the garden ready for spring?</li>
-            <li>We shall see you after the match.</li>
+            <li>We will see you after the match.</li>
             <li>I know she likes sugar.</li>
             <li>But she drinks coffee without milk.</li>
             <li>They listen to all sorts of music.</li>

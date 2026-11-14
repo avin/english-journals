@@ -69,7 +69,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               ru: "Я буду счастлив, если получу постоянную работу.",
-              en: "I shall be happy if I get a {{regular}} job.",
+              en: "I will be happy if I get a {{regular}} job.",
             },
             { ru: "Крыша протекает.", en: "The roof {{leaks}}." },
             {

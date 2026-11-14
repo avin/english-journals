@@ -37,7 +37,7 @@ export function BeginnerLesson32Homework() {
         <ol>
           <li>Theirs are good, but our are the fastest.</li>
           <li>The rifles you bought last week are Spain.</li>
-          <li>We shall have to defensive.</li>
+          <li>We will have to defensive.</li>
           <li>How much aircraft were lost?</li>
           <li>What time will they take of?</li>
         </ol>

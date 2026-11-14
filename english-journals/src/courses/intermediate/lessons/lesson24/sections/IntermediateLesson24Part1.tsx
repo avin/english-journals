@@ -453,7 +453,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               ru: "Я попробую позже: номер занят.",
-              en: "I shall try later; it’s {{engaged}}.",
+              en: "I will try later; it’s {{engaged}}.",
             },
             {
               ru: "Как Вы можете получить секретный номер?",
@@ -519,7 +519,7 @@ export function IntermediateLesson24Part1() {
           items={[
             {
               ru: "Никогда не забуду, как мы были там целую неделю.",
-              en: "{{I shall never forget being there for a week.}}",
+              en: "{{I will never forget being there for a week.}}",
             },
             {
               ru: "Он жалеет, что причинил ей боль.",
@@ -811,7 +811,7 @@ export function IntermediateLesson24Part1() {
           direction="en-ru"
           items={[
             {
-              en: "I shall go as soon as I **have** the information.",
+              en: "I will go as soon as I **have** the information.",
               ru: "Я выйду, как только буду иметь эту информацию.",
             },
             {
@@ -891,7 +891,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               ru: "Я вступлю в контакт с тобой, как только буду иметь дальнейшие новости.",
-              en: "{{I shall contact you as soon as I have further news.}}",
+              en: "{{I will contact you as soon as I have further news.}}",
             },
             {
               ru: "Магазины будут открыты через пять минут.",

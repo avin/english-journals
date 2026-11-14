@@ -59,7 +59,7 @@ export function IntermediateLesson25Part1() {
               },
               {
                 ru: "Мы должны будем купить новый плуг.",
-                en: "We shall have to buy a new {{plough}}.",
+                en: "We will have to buy a new {{plough}}.",
               },
               {
                 ru: "Как ты можешь делать такие прямые борозды?",
@@ -338,7 +338,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               ru: "Мы снова должны будем начать сначала.",
-              en: "We shall have to start from {{scratch again}}.",
+              en: "We will have to start from {{scratch again}}.",
             },
           ]}
         />

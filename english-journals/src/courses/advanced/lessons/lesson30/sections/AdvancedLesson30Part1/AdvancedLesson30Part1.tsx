@@ -446,7 +446,7 @@ export function AdvancedLesson30Part1() {
           путешественник.
         </p>
         <p>3. Окончание -our в BE изменяется на -or в AE: honour — honor — честь.</p>
-        <p>4. Окончание -ogue в BE изменяется на -og в AE: dialogue — dialog — диалог.</p>
+        <p>4. Некоторые слова на -ogue имеют в AE вариант на -og: dialogue — dialogue/dialog — диалог.</p>
         <p>5. Окончание -re в BE изменяется на -er в AE: theatre — theater — театр.</p>
         <p>А вот отличия в написании конкретных слов:</p>
         <table>

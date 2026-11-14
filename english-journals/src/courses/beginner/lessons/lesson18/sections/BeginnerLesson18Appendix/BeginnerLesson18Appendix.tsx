@@ -14,7 +14,7 @@ export function BeginnerLesson18Appendix() {
           direction="en-ru"
           items={[
             { en: "They walked fast.", ru: "Они быстро шли пешком." },
-            { en: "I shall leave early.", ru: "Я уйду рано." },
+            { en: "I will leave early.", ru: "Я уйду рано." },
             { en: "He bought it cheap.", ru: "Он купил это дешево." },
             { en: "She works hard.", ru: "Она усердно работает." },
           ]}

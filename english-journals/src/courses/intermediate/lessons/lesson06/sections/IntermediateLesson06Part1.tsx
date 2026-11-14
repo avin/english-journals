@@ -60,7 +60,7 @@ export function IntermediateLesson06Part1() {
                 ru: "Вчера они продали свой дом.",
                 en: "They sold their house {{yesterday}}.",
               },
-              { ru: "Мы встретимся в среду.", en: "We shall meet on {{Wednesday}}." },
+              { ru: "Мы встретимся в среду.", en: "We will meet on {{Wednesday}}." },
               {
                 ru: "Вы можете нам сказать, как пройти (досл: рассказать дорогу) на почту?",
                 en: "Can you tell us the {{way}} to the post-office?",

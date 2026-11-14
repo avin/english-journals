@@ -97,7 +97,7 @@ export function BeginnerLesson22Part1() {
             { ru: "Для чего этот формуляр?", en: "What is this {{form}} for?" },
             {
               ru: "Сегодня я сниму деньги.",
-              en: "I shall make a {{withdrawal}} today.",
+              en: "I will make a {{withdrawal}} today.",
             },
             {
               ru: "Как давно Вы имеете счёт в банке?",
@@ -199,7 +199,7 @@ export function BeginnerLesson22Part1() {
           items={[
             { ru: "Эта мебель новая?", en: "Is this {{furniture}} new?" },
             { ru: "Доходы выросли.", en: "The {{revenue}} has risen." },
-            { ru: "У него много собственности?", en: "Has he much {{property}}?" },
+            { ru: "У него много собственности?", en: "Has he got much {{property}}?" },
             {
               ru: "У него достаточно сил для этой работы?",
               en: "Has he enough {{strength}} for this work?",

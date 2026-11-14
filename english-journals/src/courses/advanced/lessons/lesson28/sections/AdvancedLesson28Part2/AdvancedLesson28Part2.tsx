@@ -65,14 +65,14 @@ export function AdvancedLesson28Part2() {
               ru: "Не хотел бы ты представить свою точку зрения?",
               en: "{{Won't you present your point of view, please?}}",
             },
-            { ru: "Ты останешься дома.", en: "{{You shall stay at home.}}" },
+            { ru: "Ты останешься дома.", en: "{{You will stay at home.}}" },
             {
               ru: "После того, как я уеду, они все разрушат.",
               en: "{{By the time I leave, they'll have destroyed everything.}}",
             },
             {
               ru: "Эти факты будут открыты (преданы гласности) после смерти короля.",
-              en: "{{The facts shall be revealed after the king dies.}}",
+              en: "{{The facts will be revealed after the king dies.}}",
             },
             {
               ru: "Посмотри, как холодно на улице. Ты простудишься.",

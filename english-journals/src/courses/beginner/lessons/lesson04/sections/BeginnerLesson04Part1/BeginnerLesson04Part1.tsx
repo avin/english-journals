@@ -225,13 +225,13 @@ export function BeginnerLesson04Part1() {
         <p>
           <em>
             Во втором и третьем предложении глагол употребляется в будущем времени, то есть со
-            вспомогательными глаголами <strong>shall, will</strong>, в сокращенной форме{" "}
+            вспомогательным глаголом <strong>will</strong>, в сокращенной форме{" "}
             <strong>’ll</strong>.
           </em>
         </p>
         <p>
           При образовании будущего времени (<strong>Future Indefinite Tense</strong>) в английском
-          языке часто используется вспомогательный глагол <strong>shall (will)</strong>, часто
+          языке используется вспомогательный глагол <strong>will</strong>, часто
           сокращаемый до <strong>’ll</strong>:
         </p>
         <p>

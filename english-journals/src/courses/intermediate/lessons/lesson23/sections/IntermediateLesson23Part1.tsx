@@ -279,7 +279,7 @@ export function IntermediateLesson23Part1() {
               ru: "Сколько стоит отправить письмо в Англию? (досл.: Какая почтовая оплата за письмо в Англию?)",
             },
             {
-              en: "I shall send you a postcard when I get there.",
+              en: "I will send you a postcard when I get there.",
               ru: "Я вышлю тебе открытку, когда туда доеду.",
             },
             {
@@ -397,7 +397,7 @@ export function IntermediateLesson23Part1() {
               ru: "Приклейте, пожалуйста, марку на тот конверт.",
             },
             {
-              en: "I shall mail it on my way to the office.",
+              en: "I will mail it on my way to the office.",
               ru: "Я вышлю это по дороге в офис.",
             },
             {
@@ -455,7 +455,7 @@ export function IntermediateLesson23Part1() {
             },
             {
               ru: "Мы вышлем Вам бумаги почтой.",
-              en: "We shall {{mail}} the papers to you.",
+              en: "We will {{mail}} the papers to you.",
             },
             { ru: "Эта марка не приклеится.", en: "This stamp will not {{stick}}." },
             {
@@ -591,7 +591,7 @@ export function IntermediateLesson23Part1() {
             },
             {
               ru: "Я перестану работать в конце этого года.",
-              en: "{{I shall quit working at the end of this year.}}",
+              en: "{{I will quit working at the end of this year.}}",
             },
           ]}
         />
@@ -658,7 +658,7 @@ export function IntermediateLesson23Part1() {
         <VocabList
           items={[
             { en: "It’s all the same to me.", ru: "Мне все равно." },
-            { en: "I shan’t be a minute.", ru: "Сейчас вернусь." },
+            { en: "I won’t be a minute.", ru: "Сейчас вернусь." },
             { en: "Is that so?", ru: "В самом деле?" },
             { en: "For some reason or other.", ru: "По какой-то (неизвестной) причине." },
             { en: "This way, please.", ru: "Сюда, пожалуйста." },

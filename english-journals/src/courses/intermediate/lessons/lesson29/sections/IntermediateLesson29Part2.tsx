@@ -96,7 +96,7 @@ export function IntermediateLesson29Part2() {
               },
               {
                 ru: "Мы начнем ровно в три.",
-                en: "We shall start at 3 p.m. {{sharp}}.",
+                en: "We will start at 3 p.m. {{sharp}}.",
               },
               {
                 ru: "Я боюсь, что это невозможно исправить.",

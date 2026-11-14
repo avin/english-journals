@@ -329,7 +329,7 @@ export function BeginnerLesson21Part1() {
               ru: "Ты когда-нибудь видела дешевле?",
             },
             { en: "I like these black ones.", ru: "Мне нравятся эти чёрные." },
-            { en: "I shall wrap up the green ones.", ru: "Я упакую те зелёные." },
+            { en: "I will wrap up the green ones.", ru: "Я упакую те зелёные." },
             {
               en: "Please return the empty ones.",
               ru: "Пожалуйста, верните те пустые.",
@@ -369,7 +369,7 @@ export function BeginnerLesson21Part1() {
             },
             {
               ru: "У меня немного журналов, я вышлю тот старый.",
-              en: "I haven’t many magazines; I shall send the old {{one}}.",
+              en: "I haven’t got many magazines; I will send the old {{one}}.",
             },
             {
               ru: "Я знаю, что очки дорогие. Сколько ты заплатил за эти новые?",

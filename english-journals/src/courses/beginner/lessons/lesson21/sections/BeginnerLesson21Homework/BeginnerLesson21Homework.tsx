@@ -12,7 +12,7 @@ export function BeginnerLesson21Homework() {
           <li>Which is the more exciting of these two films?</li>
           <li>The fast ones are very expensive.</li>
           <li>The scene was very moving.</li>
-          <li>I shall do this job for you.</li>
+          <li>I will do this job for you.</li>
           <li>We smoke as little as they do.</li>
           <li>It is getting more and more cloudy.</li>
         </ol>

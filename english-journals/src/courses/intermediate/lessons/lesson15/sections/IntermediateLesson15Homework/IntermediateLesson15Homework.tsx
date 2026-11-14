@@ -13,7 +13,7 @@ export function IntermediateLesson15Homework() {
             <li>Who delivered this merchandise?</li>
             <li>Not until yesterday did she tell me the news.</li>
             <li>How am I to do all that in one hour?</li>
-            <li>I shall have him return it.</li>
+            <li>I will have him return it.</li>
             <li>He will have his car repaired.</li>
           </ol>
         </Group>

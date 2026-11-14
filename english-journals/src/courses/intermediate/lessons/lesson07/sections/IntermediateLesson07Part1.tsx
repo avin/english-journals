@@ -701,7 +701,7 @@ export function IntermediateLesson07Part1() {
             },
             {
               ru: "Мы пойдем ради моей матери.",
-              en: "{{We shall go for my mother’s sake.}}",
+              en: "{{We will go for my mother’s sake.}}",
             },
           ]}
         />

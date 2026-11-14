@@ -91,7 +91,7 @@ export function IntermediateLesson08Part2() {
             },
             {
               ru: "Я расскажу тебе об этой ящерице позже.",
-              en: "{{I shall tell you about this lizard later.}}",
+              en: "{{I will tell you about this lizard later.}}",
             },
             { ru: "То были её последние слова.", en: "{{Those were her last words.}}" },
             {

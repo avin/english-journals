@@ -66,7 +66,7 @@ export function BeginnerLesson0506Vocabulary() {
               { en: "post office", ru: "почта" },
               { en: "question", ru: "вопрос" },
               { en: "(to) read", ru: "читать" },
-              { en: "shall", ru: "вспомогательный глагол буд. времени" },
+              { en: "shall", ru: "формальный вспомогательный глагол буд. времени с I и we" },
               { en: "should", ru: "вспомогательный глагол в сослагат. накл." },
               { en: "sister", ru: "сестра" },
               { en: "(to) smile", ru: "улыбаться" },

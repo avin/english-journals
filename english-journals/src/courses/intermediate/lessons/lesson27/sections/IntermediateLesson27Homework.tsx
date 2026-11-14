@@ -8,7 +8,7 @@ export function IntermediateLesson27Homework() {
         <Group>
           <p>Переведите на русский язык:</p>
           <ol>
-            <li>I shall help you provided you stop criticizing me.</li>
+            <li>I will help you provided you stop criticizing me.</li>
             <li>He waited till after dark lest he should be seen.</li>
             <li>Then he died, so that his book was never finished.</li>
             <li>It seemed as though they would never stop asking questions.</li>

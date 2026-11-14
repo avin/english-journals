@@ -111,9 +111,9 @@ export function IntermediateLesson18Part2() {
               en: "Have they taken any notice of your words?",
               en2: "{{Has any notice been taken of your words?}}",
             },
-            { en: "We shall set fire to it.", en2: "{{It will be set fire to.}}" },
+            { en: "We will set fire to it.", en2: "{{It will be set fire to.}}" },
             {
-              en: "I shall take good care of it.",
+              en: "I will take good care of it.",
               en2: "{{It will be taken good care of.}}",
             },
             {

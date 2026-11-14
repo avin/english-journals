@@ -86,7 +86,7 @@ export function IntermediateLesson31Part2() {
               { ru: "Это тактическое оружие.", en: "These are {{tactical}} weapons." },
               {
                 ru: "Мы должны будем потопить больше их кораблей.",
-                en: "We shall have to {{sink}} more of their ships.",
+                en: "We will have to {{sink}} more of their ships.",
               },
               {
                 ru: "Ядерная энергия совершенно безопасна?",
@@ -608,7 +608,7 @@ export function IntermediateLesson31Part2() {
               ru: "Не обращай внимание на того глупого человека.",
               en: "Don’t {{pay attention}} to that silly man.",
             },
-            { ru: "Я сразу же займусь этим.", en: "I shall {{see}} to it at once." },
+            { ru: "Я сразу же займусь этим.", en: "I will {{see}} to it at once." },
             {
               ru: "Я с самого начала был против этого.",
               en: "I have been {{opposed}} to it from the beginning.",

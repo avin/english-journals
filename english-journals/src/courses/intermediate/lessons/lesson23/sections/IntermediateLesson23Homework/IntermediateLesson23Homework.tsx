@@ -11,7 +11,7 @@ export function IntermediateLesson23Homework() {
           <ol>
             <li>My wife suggested going by train.</li>
             <li>He will put off paying as long as he can.</li>
-            <li>If it’s all the same to you I shall continue seeing her.</li>
+            <li>If it’s all the same to you I will continue seeing her.</li>
             <li>They prefer to stay at home, so I’ll come with you.</li>
             <li>Have you tried going to bed a little earlier?</li>
             <li>I want to know if they are on the phone.</li>

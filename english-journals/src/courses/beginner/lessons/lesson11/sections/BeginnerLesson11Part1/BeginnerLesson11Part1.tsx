@@ -271,7 +271,7 @@ export function BeginnerLesson11Part1() {
             { en: "We went __by car__.", ru: "Мы поехали *на машине*." },
             { en: "He will go __by bicycle__.", ru: "Он поедет *на велосипеде*." },
             { en: "They are still __at work__.", ru: "Они еще *на работе*." },
-            { en: "We shall __drive East__.", ru: "Мы поедем *на восток*." },
+            { en: "We will __drive East__.", ru: "Мы поедем *на восток*." },
             {
               en: "They were __at table__ when we entered.",
               ru: "Они были *за столом*, когда мы вошли.",

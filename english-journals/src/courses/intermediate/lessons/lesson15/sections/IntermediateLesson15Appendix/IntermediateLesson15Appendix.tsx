@@ -71,7 +71,7 @@ export function IntermediateLesson15Appendix() {
           выражает <em>приказание или пожелание</em>:
         </p>
         <p>
-          I shall <strong>have my son go</strong> to the greengrocer’s.
+          I will <strong>have my son go</strong> to the greengrocer’s.
         </p>
       </Group>
       <Group>

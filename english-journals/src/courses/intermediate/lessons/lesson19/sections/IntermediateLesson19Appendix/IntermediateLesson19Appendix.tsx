@@ -70,7 +70,7 @@ export function IntermediateLesson19Appendix() {
         </p>
         <p>
           I <strong>heard</strong> <u>it sung</u> a long time ago.
-          <br />I shall <strong>have</strong> <u>it repaired</u>.
+          <br />I will <strong>have</strong> <u>it repaired</u>.
         </p>
       </Group>
       <Group>

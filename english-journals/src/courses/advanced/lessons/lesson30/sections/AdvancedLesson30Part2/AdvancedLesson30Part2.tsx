@@ -258,7 +258,7 @@ export function AdvancedLesson30Part2() {
             },
             {
               ru: "Ты будешь уволен, если по-прежнему будешь опаздывать на работу.",
-              en: "{{You shall be discharged if you keep coming late to work.}}",
+              en: "{{You will be discharged if you keep coming late to work.}}",
             },
             {
               ru: "Я не этого мужчину имел в виду.",

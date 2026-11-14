@@ -108,7 +108,7 @@ export function AdvancedLesson16Part1() {
           items={[
             {
               ru: "Я сделаю это на протяжении следующих трех недель.",
-              en: "{{I shall do it within the next three weeks.}}",
+              en: "{{I will do it within the next three weeks.}}",
             },
             {
               ru: "Должен ли я сегодня после полудня помочь тебе с домашней работой?",
@@ -118,11 +118,11 @@ export function AdvancedLesson16Part1() {
             { ru: "Мы должны ему позвонить?", en: "{{Shall we phone him?}}" },
             {
               ru: "Они должны написать ему письмо?",
-              en: "{{Shall they write a letter to him?}}",
+              en: "{{Should they write a letter to him?}}",
             },
             {
               ru: "Я позвонил бы ему, если бы я знал о его присутствии.",
-              en: "{{I should phone him if I knew about his presence.}}",
+              en: "{{I would phone him if I knew about his presence.}}",
             },
             {
               ru: "Мы не должны выезжать в течение следующего часа.",

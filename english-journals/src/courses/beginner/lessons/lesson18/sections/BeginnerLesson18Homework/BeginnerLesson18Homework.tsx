@@ -42,7 +42,7 @@ export function BeginnerLesson18Homework() {
           </p>
           <ol>
             <li>She were given a radio.</li>
-            <li>We shall go more early.</li>
+            <li>We will go more early.</li>
             <li>I haven’t seen it somewhere.</li>
             <li>It is usualy out of order.</li>
             <li>He bought it most cheap.</li>

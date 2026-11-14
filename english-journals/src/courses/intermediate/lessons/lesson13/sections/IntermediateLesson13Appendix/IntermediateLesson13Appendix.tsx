@@ -102,7 +102,7 @@ export function IntermediateLesson13Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "We shall have to be careful.",
+              en: "We will have to be careful.",
               ru: "Нам придется быть осторожными.",
             },
             {

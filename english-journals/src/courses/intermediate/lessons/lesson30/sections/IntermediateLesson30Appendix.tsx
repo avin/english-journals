@@ -85,7 +85,7 @@ export function IntermediateLesson30Appendix() {
               ru: "*К* вечеру начался дождь.",
             },
             {
-              en: "I shall be ready **by** Thursday.",
+              en: "I will be ready **by** Thursday.",
               ru: "*К* четвергу я буду готов.",
             },
           ]}

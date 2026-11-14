@@ -51,7 +51,7 @@ export function IntermediateLesson05Part2() {
               },
               {
                 ru: "Остальное мы сделаем завтра.",
-                en: "We shall do the rest {{tomorrow}}.",
+                en: "We will do the rest {{tomorrow}}.",
               },
               {
                 ru: "Каждое воскресенье мы ходим в церковь.",
@@ -121,7 +121,7 @@ export function IntermediateLesson05Part2() {
               },
               {
                 ru: "Мы будем *лететь* через океан.",
-                en: "We shall {{fly}} across the ocean.",
+                en: "We will {{fly}} across the ocean.",
               },
             ]}
           />
@@ -196,7 +196,7 @@ export function IntermediateLesson05Part2() {
             },
             {
               ru: "Мы все будем водить свои собственные машины.",
-              en: "{{We shall all drive our own cars.}}",
+              en: "{{We will all drive our own cars.}}",
             },
             {
               ru: "Все люди должны были оставаться в своих домах.",
@@ -541,7 +541,7 @@ export function IntermediateLesson05Part2() {
           direction="en-ru"
           items={[
             {
-              en: "We shall have to find another **means** of doing it.",
+              en: "We will have to find another **means** of doing it.",
               ru: "Нам придется найти другой способ, чтобы сделать это.",
             },
             {

@@ -276,7 +276,7 @@ export function IntermediateLesson27Part1() {
               ru: "Было ли ваше детство счастливым?",
             },
             {
-              en: "Without an **alarm-clock** I should not wake up in time.",
+              en: "Without an **alarm-clock** I won’t wake up in time.",
               ru: "Без будильника я не проснусь вовремя.",
             },
             {
@@ -507,7 +507,7 @@ export function IntermediateLesson27Part1() {
           direction="en-ru"
           items={[
             {
-              en: "We shall have lunch in the garden **unless** it rains.",
+              en: "We will have lunch in the garden **unless** it rains.",
               ru: "Мы будем обедать в саду, *если* не будет дождя.",
             },
             {
@@ -515,7 +515,7 @@ export function IntermediateLesson27Part1() {
               ru: "Они получат это вовремя, *если* ты отправишь это сейчас.",
             },
             {
-              en: "I shall call them **in case** they have forgotten.",
+              en: "I will call them **in case** they have forgotten.",
               ru: "Я позвоню им *в том случае*, если они забыли.",
             },
             {
@@ -545,7 +545,7 @@ export function IntermediateLesson27Part1() {
           direction="en-ru"
           items={[
             {
-              en: "I shall buy it **if** it is not too expensive.",
+              en: "I will buy it **if** it is not too expensive.",
               ru: "Я куплю это, если оно не очень дорогое.",
             },
             {
@@ -573,7 +573,7 @@ export function IntermediateLesson27Part1() {
           items={[
             {
               ru: "Мы вернемся последним поездом, если ты не захочешь уехать раньше.",
-              en: "{{We shall return by the last train unless you want to leave earlier.}}",
+              en: "{{We will return by the last train unless you want to leave earlier.}}",
             },
             {
               ru: "Они бы поняли, если бы всё знали.",
@@ -585,7 +585,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Мы поможем тебе при условии, что ты скажешь все, что мы должны знать.",
-              en: "{{We shall help you provided we are told everything we need to know.}}",
+              en: "{{We will help you provided we are told everything we need to know.}}",
             },
             {
               ru: "А если они не могут отремонтировать автомобиль, то как мы попадем туда вовремя?",
@@ -615,9 +615,9 @@ export function IntermediateLesson27Part1() {
       <Group>
         <p>
           <em>
-            Еще одно замечание: в разговорной речи используются{" "}
-            <strong>can, could, will, would</strong>, в то время как в литературном языке -{" "}
-            <strong>may, might.</strong>
+            В обычной речи после <strong>so that</strong> часто употребляются{" "}
+            <strong>can, could, will</strong> и <strong>would</strong>. В этом значении{" "}
+            <strong>may</strong> и <strong>might</strong> звучат более формально.
           </em>
         </p>
 
@@ -647,8 +647,9 @@ export function IntermediateLesson27Part1() {
       <Group>
         <p>
           <em>
-            В литературном языке возможно употребление конструкции{" "}
-            <strong>(in order) that + may/shall</strong> или <strong>might/should.</strong>
+            Союз <strong>in order that</strong> выражает цель и звучит более формально, чем{" "}
+            <strong>so that</strong>. После него могут употребляться, например, <strong>can</strong>,{" "}
+            <strong>could</strong>, <strong>may</strong> или <strong>might</strong>.
           </em>
         </p>
         <p>
@@ -667,7 +668,7 @@ export function IntermediateLesson27Part1() {
               ru: "Возьми этот нож, чтобы ты мог защитить себя.",
             },
             {
-              en: "We left the room **that** she **might** sleep for a couple of hours.",
+              en: "We left the room **so that** she **could** sleep for a couple of hours.",
               ru: "Мы вышли из комнаты, чтобы она могла поспать пару часов.",
             },
             {

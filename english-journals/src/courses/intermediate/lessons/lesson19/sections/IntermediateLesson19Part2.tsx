@@ -431,7 +431,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               ru: "Мне сказали, что я выздоровею в течение двух недель.",
-              en: "I was told that I should {{recover}} within a fortnight.",
+              en: "I was told that I would {{recover}} within a fortnight.",
             },
             {
               ru: "Ту болезнь пока еще нельзя вылечить.",

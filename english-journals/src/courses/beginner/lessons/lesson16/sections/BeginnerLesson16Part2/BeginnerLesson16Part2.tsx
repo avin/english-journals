@@ -112,7 +112,7 @@ export function BeginnerLesson16Part2() {
               en: "{{I always use little salt.}}",
             },
             { ru: "Он разменял (эту) банкноту.", en: "{{He changed the bill.}}" },
-            { ru: "Кому ты это вернул?", en: "{{Whom have you returned it to?}}" },
+            { ru: "Кому ты это вернул?", en: "{{Who have you returned it to?}}" },
             {
               ru: "Она потеряла это по дороге в аэропорт.",
               en: "{{She lost it on the way to the airport.}}",

@@ -538,7 +538,7 @@ export function IntermediateLesson27Part2() {
               ru: "Он хороший парень, *пусть и* довольно неуклюжий.",
             },
             {
-              en: "I shall stop at ten o’clock, **though** I may regret it later.",
+              en: "I will stop at ten o’clock, **though** I may regret it later.",
               ru: "Я остановлюсь в десять часов, *хотя* могу пожалеть об этом позже.",
             },
             {
@@ -676,7 +676,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               ru: "Казалось, что я снова буду должен начать с самого начала.",
-              en: "{{It seemed as though I should have to start from scratch again.}}",
+              en: "{{It seemed as though I would have to start from scratch again.}}",
             },
             {
               ru: "Этот роман лучше, чем я думал.",

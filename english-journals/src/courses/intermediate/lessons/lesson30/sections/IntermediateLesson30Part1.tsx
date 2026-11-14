@@ -92,7 +92,7 @@ export function IntermediateLesson30Part1() {
               },
               {
                 ru: "Я тем временем приготовлю обед.",
-                en: "{{In the meantime}} I shall prepare dinner.",
+                en: "{{In the meantime}} I will prepare dinner.",
               },
               {
                 ru: "Мы не можем продолжать загрязнять наши реки.",
@@ -108,7 +108,7 @@ export function IntermediateLesson30Part1() {
               },
               {
                 ru: "Вскоре я тебе это покажу.",
-                en: "I shall {{presently}} show it to you.",
+                en: "I’ll show it to you {{soon}}.",
               },
               {
                 ru: "Пожалуйста, обещай, что в будущем будешь вести себя лучше.",
@@ -577,7 +577,7 @@ export function IntermediateLesson30Part1() {
               ru: "Она начала идти *по направлению* ко мне.",
             },
             {
-              en: "I shall be ready **by** Thursday.",
+              en: "I will be ready **by** Thursday.",
               ru: "К четвергу я буду готов.",
             },
           ]}

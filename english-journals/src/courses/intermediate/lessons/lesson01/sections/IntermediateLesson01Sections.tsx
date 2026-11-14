@@ -81,7 +81,7 @@ export function IntermediateLesson01Part1() {
                 ru: "Магазины открываются в девять часов.",
                 en: "The shops {{open}} at nine.",
               },
-              { ru: "Мы уедем вместе.", en: "{{We}} shall leave together." },
+              { ru: "Мы уедем вместе.", en: "{{We}} will leave together." },
               {
                 ru: "Они думают, что это трудно.",
                 en: "{{They}} think it is difficult.",

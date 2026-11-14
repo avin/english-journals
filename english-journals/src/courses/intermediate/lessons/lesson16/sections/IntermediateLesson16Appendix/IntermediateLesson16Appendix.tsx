@@ -6,14 +6,14 @@ export function IntermediateLesson16Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 16</h2>
       <Group>
         <p>
-          16.1. Вспомогательный глагол <strong>shall</strong> употребляется во всех лицах в вопросах
-          о желании собеседника сделать что-либо:
+          16.1. В вопросах с <strong>I</strong> и <strong>we</strong> глагол <strong>shall</strong>
+          употребляется, чтобы предложить что-то сделать или спросить совета:
         </p>
         <p>
           <strong>Shall</strong> I <u>pour</u> you another cup of tea?
         </p>
         <p>
-          <strong>Shall</strong> Anna <u>write</u> it down for you?
+          <strong>Shall</strong> we <u>write</u> it down for you?
         </p>
       </Group>
       <Group>

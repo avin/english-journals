@@ -51,11 +51,11 @@ export function IntermediateLesson16Part2() {
             { ru: "Пусть он закроет дверь!", en: "{{Have}} him shut the door." },
             {
               ru: "Я отдам гладить свои рубашки.",
-              en: "I shall {{have}} my shirts ironed.",
+              en: "I will {{have}} my shirts ironed.",
             },
             {
               ru: "Я сделаю все, что необходимо.",
-              en: "I {{shall}} do whatever is necessary.",
+              en: "I {{will}} do whatever is necessary.",
             },
             { ru: "Мне сказать ей?", en: "{{Shall}} I tell her?" },
             {
@@ -108,10 +108,10 @@ export function IntermediateLesson16Part2() {
               en: "{{Neighbours should help each other.}}",
             },
             { ru: "Мне стереть эту пленку?", en: "{{Shall I erase this tape?}}" },
-            { ru: "Ему взвесить яблоки?", en: "{{Shall he weigh the apples?}}" },
+            { ru: "Ему взвесить яблоки?", en: "{{Should he weigh the apples?}}" },
             {
               ru: "Я никогда не забуду того, что Вы сделали для меня.",
-              en: "{{I shall never forget the things you did for me.}}",
+              en: "{{I will never forget the things you did for me.}}",
             },
             {
               ru: "Нам починили это на прошлой неделе.",
@@ -119,7 +119,7 @@ export function IntermediateLesson16Part2() {
             },
             {
               ru: "Я попрошу дочь взять их к вам.",
-              en: "{{I shall have my daughter take them to you.}}",
+              en: "{{I will have my daughter take them to you.}}",
             },
             {
               ru: "Механик должен знать, как заменить двигатель.",

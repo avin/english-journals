@@ -204,7 +204,7 @@ export function AdvancedLesson23Part1() {
             excludeFromPractice
             items={[
               { ru: "Мне все равно.", en: "{{It's all the same to me.}}" },
-              { ru: "Я сейчас вернусь.", en: "{{I shan't be a minute.}}" },
+              { ru: "Я сейчас вернусь.", en: "{{I won't be a minute.}}" },
               { ru: "Правда?", en: "{{Is that so?}}" },
               {
                 ru: "По какой-то причине. По неизвестной причине.",

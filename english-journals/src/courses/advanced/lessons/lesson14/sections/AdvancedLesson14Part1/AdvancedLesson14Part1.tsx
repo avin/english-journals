@@ -102,7 +102,8 @@ export function AdvancedLesson14Part1() {
       <Group>
         <p>
           <strong>B.</strong> В грамматическом упражнении Вы повторите глаголы <strong>need</strong>
-          , <strong>dare</strong> и <strong>used to</strong>. Переведите на английский язык:
+          , <strong>dare</strong> и <strong>used to</strong>. В вопросах и отрицаниях с dare чаще
+          используют do. Переведите на английский язык:
         </p>
         <TransExercise
           direction="ru-en"

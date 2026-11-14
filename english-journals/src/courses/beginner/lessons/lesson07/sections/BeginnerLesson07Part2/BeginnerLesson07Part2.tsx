@@ -22,7 +22,7 @@ export function BeginnerLesson07Part2() {
             { en: "I was in Kiev **long ago**.", ru: "Я *давно* был в Киеве." },
             { en: "Is a **cat** a nice animal?", ru: "*Кот* милое животное?" },
             {
-              en: "We shall visit her **tonight**.",
+              en: "We will visit her **tonight**.",
               ru: "Мы посетим её *сегодня вечером*.",
             },
             {
@@ -57,7 +57,7 @@ export function BeginnerLesson07Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Я приду *сегодня вечером*.", en: "I shall come {{tonight}}." },
+            { ru: "Я приду *сегодня вечером*.", en: "I will come {{tonight}}." },
             {
               ru: "Она *давно* была на почте.",
               en: "She was at the post office {{long ago}}.",
@@ -366,7 +366,7 @@ export function BeginnerLesson07Part2() {
             { en: "He cannot stop here.", ru: "{{Он не может остановиться здесь.}}" },
             { en: "Can we open the door?", ru: "{{Мы можем открыть (эту) дверь?}}" },
             {
-              en: "I shall not forget this great song.",
+              en: "I will not forget this great song.",
               ru: "{{Я не забуду эту замечательную песню.}}",
             },
             {
@@ -531,7 +531,7 @@ export function BeginnerLesson07Part2() {
             { ru: "Я любил её *давно*.", en: "I loved her {{long ago}}." },
             {
               ru: "Я не *забуду* твоего письма.",
-              en: "I shall not {{forget}} your letter.",
+              en: "I will not {{forget}} your letter.",
             },
             { ru: "Ты его не *слушаешь*.", en: "You don’t {{listen}} to him." },
             {

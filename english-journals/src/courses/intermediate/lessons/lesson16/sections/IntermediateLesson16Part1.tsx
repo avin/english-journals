@@ -169,7 +169,7 @@ export function IntermediateLesson16Part1() {
             { ru: "Мы не получили денег.", en: "We {{haven’t got}} the money." },
             {
               ru: "Я помогу Вам, как только (я) почищу этот картофель.",
-              en: "I shall help you as soon as I {{have peeled}} these potatoes.",
+              en: "I will help you as soon as I {{have peeled}} these potatoes.",
             },
             {
               ru: "Многие цены поднялись за этот год.",
@@ -474,7 +474,7 @@ export function IntermediateLesson16Part1() {
             },
             {
               ru: "Мы создадим вам иную возможность.",
-              en: "We shall {{create}} another opportunity for you.",
+              en: "We will {{create}} another opportunity for you.",
             },
           ]}
         />
@@ -482,20 +482,20 @@ export function IntermediateLesson16Part1() {
       <Group>
         <p>
           <em>
-            Вы уже знаете, что вспомогательный глагол <strong>shall</strong> употребляется для
-            образования будущего времени (<strong>Future Indefinite Tense</strong>) в 1 лице
-            единственного и множественного числа:
+            Для образования будущего времени (<strong>Future Indefinite Tense</strong>) во всех
+            лицах употребляется <strong>will</strong>. С <strong>I</strong> и <strong>we</strong>
+            также возможно более формальное <strong>shall</strong>:
           </em>
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "I **shall do** it as soon as possible.",
+              en: "I **will do** it as soon as possible.",
               ru: "Я *сделаю* это, как только смогу.",
             },
             {
-              en: "We **shall go** there tomorrow.",
+              en: "We **will go** there tomorrow.",
               ru: "Мы *пойдем* туда завтра.",
             },
           ]}
@@ -504,8 +504,8 @@ export function IntermediateLesson16Part1() {
       <Group>
         <p>
           <em>
-            Как вспомогательный глагол <strong>shall</strong> употребляется также в вопросительных
-            предложениях о желании сделать что-то:
+            В вопросах с <strong>I</strong> и <strong>we</strong> глагол <strong>shall</strong>
+            употребляется, чтобы предложить что-то сделать или спросить совета:
           </em>
         </p>
         <TransExercise
@@ -523,22 +523,22 @@ export function IntermediateLesson16Part1() {
               en: "**Shall we** write a letter to him?",
               ru: "Нам написать ему письмо?",
             },
-            { en: "**Shall they** check it?", ru: "Им проверить это?" },
+            { en: "**Shall we** check it?", ru: "Нам проверить это?" },
           ]}
         />
       </Group>
       <Group>
         <p>
           <em>
-            Вы уже познакомились со вспомогательным глаголом <strong>should</strong> в предложениях
-            сослагательного наклонения:
+            Чтобы сказать, что произошло бы при определённом условии, употребляют{" "}
+            <strong>would</strong>:
           </em>
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "I **should buy** it if I had more money.",
+              en: "I **would buy** it if I had more money.",
               ru: "Я *бы купил* это, если бы у меня было больше денег.",
             },
           ]}
@@ -639,18 +639,18 @@ export function IntermediateLesson16Part1() {
           items={[
             {
               ru: "Я буду проверять твою работу ежедневно.",
-              en: "{{I shall check your work daily.}}",
+              en: "{{I will check your work daily.}}",
             },
             {
               ru: "Мы будем поддерживать тебя, сколько сможем.",
-              en: "{{We shall support you as much as we can.}}",
+              en: "{{We will support you as much as we can.}}",
             },
             {
               ru: "Мне пойти и принести это Вам?",
               en: "{{Shall I go and get it for you?}}",
             },
             { ru: "Нам поднести Ваш багаж?", en: "{{Shall we carry your luggage?}}" },
-            { ru: "Им подождать на улице?", en: "{{Shall they wait outside?}}" },
+            { ru: "Им подождать на улице?", en: "{{Should they wait outside?}}" },
             {
               ru: "Вам следует научить этому своих детей.",
               en: "{{You should teach that to your children.}}",
@@ -687,9 +687,8 @@ export function IntermediateLesson16Part1() {
       <Group>
         <p>
           <em>
-            Вспомогательный глагол <strong>will</strong> также употребляется при образовании
-            простого будущего времени (<strong>Future Indefinite Tense</strong>) во всех лицах,
-            кроме 1 лица:
+            Вспомогательный глагол <strong>will</strong> употребляется при образовании
+            простого будущего времени (<strong>Future Indefinite Tense</strong>) во всех лицах:
           </em>
         </p>
         <TransExercise
@@ -816,7 +815,7 @@ export function IntermediateLesson16Part1() {
             },
             {
               ru: "Я посмотрю, что в том письме.",
-              en: "{{I shall see what is in that letter.}}",
+              en: "{{I will see what is in that letter.}}",
             },
             {
               ru: "Зачем нам ждать еще неделю?",
