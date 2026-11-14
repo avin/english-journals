@@ -107,7 +107,7 @@ export function TranslationPractice({ speech, headerHeight }: Props) {
   };
 
   const reveal = () => {
-    if (!current || revealed) {
+    if (!current) {
       return;
     }
     setRevealed(true);

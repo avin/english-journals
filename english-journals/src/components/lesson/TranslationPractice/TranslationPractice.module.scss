@@ -143,6 +143,7 @@
   border: 0;
   border-radius: 6px;
   font: inherit;
+  cursor: pointer;
 }
 
 .answer {
@@ -152,7 +153,6 @@
 
 .mask {
   background: #ad3e3a;
-  cursor: pointer;
 }
 
 .hiddenAnswer {
