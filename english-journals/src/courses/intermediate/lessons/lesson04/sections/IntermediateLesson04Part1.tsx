@@ -123,7 +123,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Солнце *восходит* на востоке.",
-              en: "The sun {{rises}} in the East.",
+              en: "The sun {{rises}} in the east.",
             },
             {
               ru: "Он всегда *завтракает* в восемь.",
@@ -199,7 +199,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Он *удобряет* землю дважды в год.",
-              en: "He {{fertilizes}} the soil twice a year.",
+              en: "He {{fertilises}} the soil twice a year.",
             },
             {
               ru: "Они *предпочитают* другую комнату.",
@@ -222,7 +222,7 @@ export function IntermediateLesson04Part1() {
           items={[
             { en: "customs", ru: "таможня" },
             { en: "customs officer", ru: "таможенник" },
-            { en: "take-off", ru: "взлет, взлетать" },
+            { en: "take-off", ru: "взлет" },
             { en: "helicopter", ru: "вертолет" },
             { en: "flight", ru: "полет, рейс" },
             { en: "visibility", ru: "видимость" },
@@ -244,7 +244,7 @@ export function IntermediateLesson04Part1() {
             { en: "customs officer", ru: "таможенник" },
             { en: "fear", ru: "страх" },
             { en: "flight", ru: "полет, рейс" },
-            { en: "take-off", ru: "взлет, взлетать" },
+            { en: "take-off", ru: "взлет" },
             { en: "customs", ru: "таможня" },
             { en: "instruments", ru: "инструменты, приборы" },
             { en: "Atlantic Ocean", ru: "Атлантический океан" },
@@ -380,7 +380,7 @@ export function IntermediateLesson04Part1() {
             { en: "to change course", ru: "изменить курс" },
             { en: "intense", ru: "интенсивный" },
             { en: "to navigate", ru: "вести корабль (самолет)" },
-            { en: "strict", ru: "прямой, прямолинейный, строгий, четкий" },
+            { en: "strict", ru: "строгий" },
             { en: "to collide", ru: "сталкиваться" },
           ]}
         />
@@ -389,7 +389,7 @@ export function IntermediateLesson04Part1() {
         <p>Теперь те же самые слова, но в другом порядке:</p>
         <VocabList
           items={[
-            { en: "strict", ru: "прямой, прямолинейный, строгий, четкий" },
+            { en: "strict", ru: "строгий" },
             { en: "single-engined", ru: "с одним мотором" },
             { en: "to fail", ru: "терпеть неудачу, выйти из строя, отказать в работе" },
             { en: "to collide", ru: "сталкиваться" },
@@ -523,8 +523,8 @@ export function IntermediateLesson04Part1() {
       <Group>
         <p>
           <em>
-            Зачастую, говоря о корабле, самолете или другом транспортном средстве, необходимо
-            употребить личное местоимение <strong>she, her</strong>.
+            О корабле или другом транспортном средстве обычно говорят <strong>it</strong>. В
+            традиционном употреблении иногда встречается <strong>she</strong>.
           </em>
         </p>
         <TransExercise
@@ -547,8 +547,9 @@ export function IntermediateLesson04Part1() {
       </Group>
       <Group>
         <p>
-          После слов <strong>and, as, than, except, like, but</strong> могут употребляться как
-          личные, так и возвратные местоимения.
+          После слов <strong>and, as, than, except, like, but</strong> обычно употребляются
+          личные местоимения. Возвратные местоимения иногда используются для вежливости или
+          выделения, но не вместо подлежащего.
         </p>
         <VocabList
           items={[
@@ -566,7 +567,7 @@ export function IntermediateLesson04Part1() {
               ru: "Те слова были адресованы тебе и мне.",
             },
             {
-              en: "My son and **myself/I** saw the match yesterday.",
+              en: "My son and **I** saw the match yesterday.",
               ru: "Мой сын и я смотрели матч вчера.",
             },
             {
@@ -669,7 +670,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Он не смог уйти так же рано, как я.",
-              en: "{{He could not leave as early as myself.}}",
+              en: "{{He could not leave as early as me.}}",
             },
             {
               ru: "Мы смотрели на то, что было перед нами.",
@@ -707,7 +708,7 @@ export function IntermediateLesson04Part1() {
       <Group>
         <p>
           <em>
-            Личное местоимение <strong>it</strong> обозначает одного человека или предмет.
+            <strong>It</strong> может указывать на предмет или использоваться, когда мы называем человека.
           </em>
         </p>
         <TransExercise
@@ -735,7 +736,8 @@ export function IntermediateLesson04Part1() {
       <Group>
         <p>
           <em>
-            <strong>They они</strong> употребляется для обозначения нескольких людей или предметов,
+            <strong>They они</strong> употребляется для обозначения нескольких людей или предметов, а также одного человека,
+            когда его пол неизвестен или не важен,
             например:
           </em>
         </p>
@@ -869,7 +871,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Что это? Это (они есть) серьги.",
-              en: "What are these? {{They}} are ear-rings.",
+              en: "What are these? {{They}} are earrings.",
             },
           ]}
         />
@@ -892,7 +894,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Мы с женой едем в Италию.",
-              en: "{{My wife and myself (I) are going to Italy.}}",
+              en: "{{My wife and I are going to Italy.}}",
             },
             {
               ru: "Ограничьтесь фактами, пожалуйста.",

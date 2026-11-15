@@ -7,8 +7,8 @@ export function BeginnerLesson09Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 9</h2>
       <Group>
         <p>
-          9.1. Определенный артикль <strong>the</strong> не употребляется перед названиями приёмов
-          пищи.
+          9.1. Определенный артикль <strong>the</strong> обычно не употребляется перед названиями приёмов
+          пищи, когда речь идёт о них в общем смысле.
         </p>
         <TransExercise
           direction="en-ru"
@@ -22,7 +22,7 @@ export function BeginnerLesson09Appendix() {
         />
       </Group>
       <Group>
-        <p>9.2. То же самое правило касается времен года:</p>
+        <p>9.2. Названия времен года могут употребляться без артикля или с the:</p>
         <TransExercise
           direction="en-ru"
           items={[
@@ -33,8 +33,7 @@ export function BeginnerLesson09Appendix() {
       </Group>
       <Group>
         <p>
-          9.3. Артикль <strong>the</strong> пропускается перед названиями зданий и общественных
-          учреждений.
+          9.3. В выражениях in prison и in hospital артикль обычно опускается, когда речь идёт о заключённом или пациенте. Для самого здания употребляется the.
         </p>
         <TransExercise
           direction="en-ru"
@@ -128,7 +127,7 @@ export function BeginnerLesson09Appendix() {
       </Group>
       <Group>
         <p>
-          9.8. <strong>Too</strong> в значении <em>тоже, также</em> ставится в конце предложения:
+          9.8. <strong>Too</strong> в значении <em>тоже, также</em> ставится обычно в конце предложения:
           <br />
           We read these books <strong>too</strong>.
         </p>

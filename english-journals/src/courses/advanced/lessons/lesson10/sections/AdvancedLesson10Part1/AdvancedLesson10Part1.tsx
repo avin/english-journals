@@ -19,7 +19,7 @@ export function AdvancedLesson10Part1() {
               en: "He drives too fast. {{So he does.}}",
             },
             {
-              ru: "Мы тратим слишком много денег. / Мы тоже.",
+              ru: "Мы тратим слишком много денег. / Да, действительно.",
               en: "We spend too much money. {{So we do.}}",
             },
             {
@@ -562,7 +562,7 @@ export function AdvancedLesson10Part1() {
           </p>
         </div>
         <p>
-          There must be a reason why he resigned. — Должна быть причина, из-за которой он отказался.
+          There must be a reason why he resigned. — Должна быть причина, по которой он ушел в отставку.
         </p>
         <p>There may have been about a hundred people there. — Там могло быть около ста человек.</p>
         <p>
@@ -693,7 +693,7 @@ export function AdvancedLesson10Part1() {
             Who ate this fr<u>ui</u>t?
           </p>
           <p>
-            Where did y<u>ou</u> l<u>oo</u>se that b<u>eau</u>tiful g<u>oo</u>se?
+            Where did y<u>ou</u> l<u>o</u>se that b<u>eau</u>tiful g<u>oo</u>se?
           </p>
           <p>
             How do y<u>ou</u> like the n<u>ew</u> sch<u>oo</u>l?
@@ -702,7 +702,7 @@ export function AdvancedLesson10Part1() {
       </Group>
       <Group>
         <p>
-          Теперь сравните звуки <span data-transcription>[u]</span> и{" "}
+          Теперь сравните звуки <span data-transcription>[ʊ]</span> и{" "}
           <span data-transcription>[u:]</span>:
         </p>
         <p>

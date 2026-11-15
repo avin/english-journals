@@ -29,7 +29,7 @@ export function AdvancedLesson04Part2() {
               en: "{{Why did you overlook such important evidence?}}",
             },
             {
-              ru: "Я начинаю тебя любить, хоть и едва знаю тебя.",
+              ru: "Ты начинаешь мне нравиться, хоть я едва тебя знаю.",
               en: "{{I'm beginning to like you although I hardly know you.}}",
             },
             {
@@ -57,7 +57,7 @@ export function AdvancedLesson04Part2() {
               en: "{{I'll teach you to steal other people's belongings!}}",
             },
             {
-              ru: "Если ты будешь упорно работать, в конце концов тебе повезет.",
+              ru: "Если ты будешь упорно работать, в конце концов ты разбогатеешь.",
               en: "{{If you keep working hard you will eventually make a fortune.}}",
             },
             {

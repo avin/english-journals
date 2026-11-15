@@ -51,7 +51,7 @@ export function BeginnerLesson12Part2() {
           <strong>easy chair</strong>?<br />
           From my <strong>chair I look</strong> at the <strong>picture</strong> across the room.
           <br />
-          It <strong>is</strong> on the <strong>wall</strong> without wall-paper.
+          It <strong>is</strong> on the <strong>wall</strong> without wallpaper.
           <br />I <strong>see</strong> there is an <strong>expensive carpet</strong> under my{" "}
           <strong>feet</strong>.<br />
           <strong>Who</strong> has <strong>put</strong> it <strong>there</strong>?<br />
@@ -84,7 +84,7 @@ export function BeginnerLesson12Part2() {
           <br />
           <strong>I</strong> have <strong>put</strong> them in the <strong>living-room</strong>.
           <br />
-          An <strong>easy chair</strong> and a <strong>table-lamp</strong> are{" "}
+          An <strong>easy chair</strong> and a <strong>table lamp</strong> are{" "}
           <strong>there too</strong>.<br />
           <strong>I always drink</strong> a <strong>cup</strong> of <strong>tea</strong> when I{" "}
           <strong>read</strong>.<br />
@@ -222,7 +222,7 @@ export function BeginnerLesson12Part2() {
               ru: "Я давно не пил кофе.",
               en: "{{I haven’t drunk coffee for a long time.}}",
             },
-            { ru: "Разрежь для меня те обои.", en: "{{Cut that wall-paper for me.}}" },
+            { ru: "Разрежь для меня те обои.", en: "{{Cut that wallpaper for me.}}" },
             {
               ru: "Я не могу курить, когда я на работе.",
               en: "{{I can’t smoke when I am at work.}}",

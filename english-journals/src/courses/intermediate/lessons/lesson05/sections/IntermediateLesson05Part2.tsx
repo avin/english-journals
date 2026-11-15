@@ -47,7 +47,7 @@ export function IntermediateLesson05Part2() {
               },
               {
                 ru: "У нашей дочери уже есть приятель.",
-                en: "Our {{daughter}} has a boy-friend already.",
+                en: "Our {{daughter}} has a boyfriend already.",
               },
               {
                 ru: "Остальное мы сделаем завтра.",
@@ -361,8 +361,8 @@ export function IntermediateLesson05Part2() {
               en: "The first {{stars}} were already visible in the sky.",
             },
             {
-              ru: "Все виды излучений идут с Солнца.",
-              en: "All kinds of {{radiation}} are coming from the Sun.",
+              ru: "С Солнца идёт излучение.",
+              en: "{{Radiation}} comes from the Sun.",
             },
             {
               ru: "После обнаружения золота многие люди пришли в (этот) город.",
@@ -717,7 +717,7 @@ export function IntermediateLesson05Part2() {
             },
             {
               ru: "В этой школе есть учителя - женщины?",
-              en: "{{Are there any women-teachers at this school?}}",
+              en: "{{Are there any women teachers at this school?}}",
             },
             {
               ru: "Его братья - женоненавистники.",

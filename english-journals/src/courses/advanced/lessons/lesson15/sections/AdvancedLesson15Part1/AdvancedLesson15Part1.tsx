@@ -124,7 +124,7 @@ export function AdvancedLesson15Part1() {
             },
             { ru: "Не будь таким глупым.", en: "{{Don't}} be so stupid." },
             {
-              ru: "Вы не должны были звонить ему вчера вечером.",
+              ru: "Вам не нужно было звонить ему вчера вечером.",
               en: "You {{didn't}} have to phone him last night.",
             },
             {
@@ -566,7 +566,7 @@ export function AdvancedLesson15Part1() {
         <p>
           <strong>bored — boring</strong>
         </p>
-        <p>bored (to death/with) — скучный, скучающий</p>
+        <p>bored (to death/with) — скучающий</p>
         <TransExercise
           direction="en-ru"
           items={[

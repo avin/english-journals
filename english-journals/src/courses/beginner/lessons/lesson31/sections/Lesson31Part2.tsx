@@ -22,7 +22,7 @@ export function BeginnerLesson31Part2() {
             { en: "enemy", ru: "враг, неприятель" },
             { en: "ally", ru: "союзник" },
             { en: "cartridge", ru: "патрон" },
-            { en: "atom-bomb", ru: "атомная бомба" },
+            { en: "atomic bomb", ru: "атомная бомба" },
             { en: "battle", ru: "битва, борьба" },
             { en: "submarine", ru: "подводная лодка" },
           ]}
@@ -42,7 +42,7 @@ export function BeginnerLesson31Part2() {
             { en: "cartridge", ru: "патрон" },
             { en: "submarine", ru: "подводная лодка" },
             { en: "army", ru: "армия, войско" },
-            { en: "atom-bomb", ru: "атомная бомба" },
+            { en: "atomic bomb", ru: "атомная бомба" },
             { en: "air force", ru: "военно-воздушные силы" },
             { en: "weapon", ru: "оружие" },
             { en: "trench", ru: "окоп" },
@@ -88,7 +88,7 @@ export function BeginnerLesson31Part2() {
             },
             { en: "These are bad **cartridges**.", ru: "Это плохие патроны." },
             {
-              en: "Was it necessary to use the **atom-bomb**?",
+              en: "Was it necessary to use the **atomic bomb**?",
               ru: "Было ли необходимо использовать атомную бомбу?",
             },
             { en: "The **battle** started at night.", ru: "Битва началась ночью." },
@@ -132,7 +132,7 @@ export function BeginnerLesson31Part2() {
             },
             {
               ru: "Атомная бомба была использована нашим союзником.",
-              en: "The {{atom-bomb}} was used by our ally.",
+              en: "The {{atomic bomb}} was used by our ally.",
             },
             {
               ru: "Мой брат (служит) в военно-воздушных силах.",
@@ -166,7 +166,7 @@ export function BeginnerLesson31Part2() {
             { ru: "союзник", en: "{{ally}}" },
             { ru: "гражданский", en: "{{civilian}}" },
             { ru: "военно-морской флот", en: "{{navy}}" },
-            { ru: "атомная бомба", en: "{{atom-bomb}}" },
+            { ru: "атомная бомба", en: "{{atomic bomb}}" },
             { ru: "войско, армия", en: "{{army}}" },
             { ru: "окоп", en: "{{trench}}" },
             { ru: "враг, неприятель", en: "{{enemy}}" },
@@ -528,9 +528,8 @@ export function BeginnerLesson31Part2() {
       <Group>
         <p>
           <em>
-            Конструкция родительного падежа с предлогом <strong>of</strong> используется вместо{" "}
-            <strong>-’s</strong> в тех случаях, когда ’s не дает понять, в каком числе употребляется
-            существительное, например:
+            Конструкция с предлогом <strong>of</strong> иногда помогает избежать неоднозначности
+            на слух: формы boy’s и boys’ произносятся одинаково. Например:
           </em>
         </p>
         <TransExercise
@@ -548,8 +547,8 @@ export function BeginnerLesson31Part2() {
       <Group>
         <p>
           <em>
-            С так называемыми собирательными существительными лучше использовать описательную форму
-            притяжательного падежа с <strong>of:</strong>
+            С собирательными существительными возможны как конструкция с <strong>of</strong>, так и
+            притяжательная форма, например <strong>the police’s attempts</strong>:
           </em>
         </p>
         <TransExercise
@@ -656,7 +655,7 @@ export function BeginnerLesson31Part2() {
             },
             {
               ru: "Они решили использовать атомную бомбу.",
-              en: "{{They have decided to use the atom-bomb.}}",
+              en: "{{They have decided to use the atomic bomb.}}",
             },
           ]}
         />

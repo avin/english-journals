@@ -65,8 +65,8 @@ export function AdvancedLesson05Part2() {
               en: "Has this country got guided {{missiles}}?",
             },
             {
-              ru: "В космическом пространстве все тела находятся в состоянии невесомости.",
-              en: "In outer space all bodies are {{weightless}}.",
+              ru: "На орбите космонавты находятся в состоянии невесомости.",
+              en: "Astronauts in orbit are {{weightless}}.",
             },
             {
               ru: "Кто изобрел электрическую лампочку?",
@@ -564,7 +564,7 @@ export function AdvancedLesson05Part2() {
             },
             {
               ru: "Вам не следовало прибегать к насилию.",
-              en: "{{You needn't have resorted to violence.}}",
+              en: "{{You shouldn't have resorted to violence.}}",
             },
             {
               ru: "Почему ты не хочешь признать это поражение?",
@@ -574,7 +574,7 @@ export function AdvancedLesson05Part2() {
               ru: "Твои шутки обидны для нас обоих.",
               en: "{{Your jokes are offensive to both of us.}}",
             },
-            { ru: "Это литературный герой.", en: "{{This is a fictional character.}}" },
+            { ru: "Это вымышленный персонаж.", en: "{{This is a fictional character.}}" },
             {
               ru: "Мы попробуем получить как можно больше информации о его соучастнике.",
               en: "{{We'll try to get as much information about his accomplice as possible.}}",

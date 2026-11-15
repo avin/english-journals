@@ -42,7 +42,7 @@ export function IntermediateLesson32Part1() {
                 en: "A large number of {{fighters}} protected the bombers.",
               },
               {
-                ru: "Тысячи раненых были в городе, который подвергся бомбардировке.",
+                ru: "В городе, который подвергся бомбардировке, были тысячи погибших и раненых.",
                 en: "There were thousands of {{casualties}} in the bombed city.",
               },
               {
@@ -144,7 +144,7 @@ export function IntermediateLesson32Part1() {
             },
             {
               ru: "Не забудь послать то письмо.",
-              en: "{{Don’t forget to mail that letter.}}",
+              en: "{{Don’t forget to post that letter.}}",
             },
             {
               ru: "Она сожалеет, что не написала ему.",
@@ -306,7 +306,7 @@ export function IntermediateLesson32Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Разве ты не видишь несправедливости в ее освобождении?",
+              ru: "Разве ты не видишь несправедливости в ее увольнении?",
               en: "Don’t you see the {{injustice}} of dismissing her?",
             },
             {

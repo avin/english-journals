@@ -161,7 +161,7 @@ export function IntermediateLesson03Part1() {
             { en: "inquiry office", ru: "справочное бюро" },
             { en: "route", ru: "дорога, маршрут" },
             { en: "bookstall", ru: "книжный ларёк" },
-            { en: "refreshment-room", ru: "комната отдыха, буфет" },
+            { en: "station café", ru: "кафе на вокзале" },
             { en: "slow train", ru: "медленный (пассажирский) поезд" },
           ]}
         />
@@ -177,7 +177,7 @@ export function IntermediateLesson03Part1() {
             { en: "platform", ru: "платформа" },
             { en: "inquiry office", ru: "справочное бюро" },
             { en: "single journey", ru: "дорога в один конец" },
-            { en: "refreshment-room", ru: "комната отдыха, буфет" },
+            { en: "station café", ru: "кафе на вокзале" },
             { en: "second class", ru: "второй класс" },
             { en: "route", ru: "маршрут" },
             { en: "inquiries", ru: "справочное бюро, справки" },
@@ -229,8 +229,8 @@ export function IntermediateLesson03Part1() {
               ru: "Она наведет справки.",
             },
             {
-              en: "Let’s go to the **refreshment-room**.",
-              ru: "Идем в комнату отдыха.",
+              en: "Let’s go to the **station café**.",
+              ru: "Идем в кафе на вокзале.",
             },
             {
               en: "It is safer to use **traveller’s cheques**.",
@@ -261,8 +261,8 @@ export function IntermediateLesson03Part1() {
               en: "There was no railway {{connection}} at that time.",
             },
             {
-              ru: "В (этой) комнате отдыха слишком много людей.",
-              en: "It is too crowded in the {{refreshment-room}}.",
+              ru: "В кафе на вокзале слишком много людей.",
+              en: "It is too crowded in the {{station café}}.",
             },
             {
               ru: "Путешествовать вторым классом дешевле.",
@@ -298,7 +298,7 @@ export function IntermediateLesson03Part1() {
             { en: "to stay with", ru: "оставаться с..., жить у..." },
             { en: "in advance", ru: "заранее, заблаговременно" },
             { en: "to pack", ru: "собираться, паковать вещи" },
-            { en: "in due time", ru: "в положенное время" },
+            { en: "on time", ru: "вовремя" },
             { en: "to break", ru: "нарушить, расстроить, прервать, поломать" },
             { en: "to connect with", ru: "соединять с ..." },
             { en: "to see to", ru: "позаботиться, проследить" },
@@ -320,7 +320,7 @@ export function IntermediateLesson03Part1() {
             { en: "on my way home", ru: "по (моей) дороге домой" },
             { en: "to stay with", ru: "оставаться с..., жить у..." },
             { en: "to break", ru: "нарушить, расстроить, прервать, поломать" },
-            { en: "in due time", ru: "в положенное время" },
+            { en: "on time", ru: "вовремя" },
             { en: "to go abroad", ru: "ехать за границу" },
             { en: "to be about to", ru: "собираться что-то сделать (в ближайшее время)" },
           ]}
@@ -379,7 +379,7 @@ export function IntermediateLesson03Part1() {
               ru: "По дороге домой я попал в аварию.",
             },
             {
-              en: "The train arrived **in due time**.",
+              en: "The train arrived **on time**.",
               ru: "Поезд прибыл в положенное (по расписанию) время.",
             },
           ]}
@@ -432,7 +432,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               ru: "Письмо пришло к нам вовремя.",
-              en: "The letter reached us {{in due time}}.",
+              en: "The letter reached us {{on time}}.",
             },
             {
               ru: "Он уехал за границу неделю назад.",
@@ -556,9 +556,8 @@ export function IntermediateLesson03Part1() {
         <p>
           <em>
             Местоимения <strong>it</strong> - <strong>он, она, оно</strong> и <strong>its</strong> -{" "}
-            <strong>его, её</strong> употребляются для обозначения предметов, животных или, иногда,
-            детей. Существительные, которые могут быть заменены этими местоимениями, - это
-            существительные среднего рода. По отношению к животным эти местоимения используются,
+            <strong>его, её</strong> употребляются для обозначения предметов и животных. О ребенке обычно говорят, используя местоимение
+            he, she или they, если пол неизвестен или не важен. По отношению к животным эти местоимения используются,
             когда пол животного неизвестен или не имеет большого значения.
           </em>
         </p>
@@ -579,7 +578,7 @@ export function IntermediateLesson03Part1() {
               ru: "Я знаю (эту) деревню и *ее* жителей.",
             },
             {
-              en: "Look at that **child**! **It** is trying to walk.",
+              en: "Look at that **child**! **They** are trying to walk.",
               ru: "Посмотри на этого *ребенка*! *Он* пытается ходить.",
             },
             {
@@ -595,7 +594,7 @@ export function IntermediateLesson03Part1() {
               ru: "Этот *пол* должен быть вымыт. *Он* очень грязный.",
             },
             {
-              en: "That **child** is looking for **its** mother.",
+              en: "That **child** is looking for **their** mother.",
               ru: "Тот *ребенок* ищет *свою* мать.",
             },
             {

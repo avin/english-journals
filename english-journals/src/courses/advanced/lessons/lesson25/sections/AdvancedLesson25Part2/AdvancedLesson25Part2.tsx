@@ -510,7 +510,7 @@ export function AdvancedLesson25Part2() {
             ru: "Они основали фонд на случай стихийных бедствий.",
           },
           {
-            en: "The government wants to cut back the funds for the program.",
+            en: "The government wants to cut back the funds for the programme.",
             ru: "Правительство хочет уменьшить финансирование этой программы.",
           },
         ]}

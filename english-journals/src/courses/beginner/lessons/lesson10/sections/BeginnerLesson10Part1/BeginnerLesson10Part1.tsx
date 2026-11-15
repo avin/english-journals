@@ -150,7 +150,7 @@ export function BeginnerLesson10Part1() {
           <tbody>
             <tr>
               <td>to be - быть</td>
-              <td>was (ед. число), were (мн. число)</td>
+              <td>was (I, he, she, it), were (you, we, they)</td>
               <td>been</td>
             </tr>
             <tr>
@@ -238,17 +238,14 @@ export function BeginnerLesson10Part1() {
         </p>
         <p>
           <em>
-            Такое сочетание не соответствует правилам английской грамматики. Прошедшее время в
-            главном предложении <strong>I thought</strong> требует изменения времени глагола в
-            придаточном предложении. В этом случае - на простое прошедшее время{" "}
-            <strong>he was here</strong>. В следующих уроках мы вернёмся к этому правилу.
+            После прошедшего времени в главном предложении время в придаточном часто сдвигается назад: здесь употреблено <strong>he was here</strong>. Настоящее время тоже возможно, если говорящий считает утверждение актуальным сейчас. В следующих уроках мы вернёмся к этому правилу.
           </em>
         </p>
       </Group>
       <p>
         <em>
           Другое дело - выяснение разницы между простым прошедшим (
-          <strong>Past Indefinite Tense</strong>) временем и настоящим завершенным (
+          <strong>Past Simple</strong>) временем и настоящим завершенным (
           <strong>Present Perfect Tense</strong>).
         </em>
       </p>
@@ -384,7 +381,7 @@ export function BeginnerLesson10Part1() {
       <Group>
         <p>
           <em>
-            Вместо названий предметов и животных употребляется личное местоимение{" "}
+            Вместо названий предметов и животных может употребляться личное местоимение{" "}
             <strong>it</strong>:
           </em>
         </p>
@@ -597,7 +594,7 @@ export function BeginnerLesson10Part1() {
             { en: "April", ru: "апрель" },
             { en: "May", ru: "май" },
             { en: "June", ru: "июнь" },
-            { en: "Jule", ru: "июль" },
+            { en: "July", ru: "июль" },
             { en: "August", ru: "август" },
             { en: "September", ru: "сентябрь" },
             { en: "October", ru: "октябрь" },

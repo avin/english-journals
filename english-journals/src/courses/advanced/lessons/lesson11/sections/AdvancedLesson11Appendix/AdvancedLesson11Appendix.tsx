@@ -22,15 +22,13 @@ export function AdvancedLesson11Appendix() {
         <p>He told me he was leaving soon.</p>
         <p>He told a funny story.</p>
         <p>He told us to leave.</p>
+        <p>"I am leaving soon," he told me.</p>
         <p>Неправильные предложения:</p>
         <p>
           <s>He said me he was leaving soon.</s>
         </p>
         <p>
           <s>He told he was leaving soon.</s>
-        </p>
-        <p>
-          <s>He told me, "I am leaving soon."</s>
         </p>
       </Group>
       <Group>

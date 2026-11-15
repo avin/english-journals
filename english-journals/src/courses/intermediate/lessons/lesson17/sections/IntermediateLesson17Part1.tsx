@@ -417,7 +417,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               en: "We will have it **enlarged**.",
-              ru: "Мы велели это увеличить.",
+              ru: "Мы попросим это увеличить.",
             },
             {
               en: "She is a **talented** writer.",
@@ -574,7 +574,7 @@ export function IntermediateLesson17Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я обычно работаю в течение часа, а потом выпиваю чашку кофе.",
+              ru: "Я обычно работал в течение часа, а потом выпивал чашку кофе.",
               en: "{{I would work for an hour and then have a cup of coffee.}}",
             },
             {

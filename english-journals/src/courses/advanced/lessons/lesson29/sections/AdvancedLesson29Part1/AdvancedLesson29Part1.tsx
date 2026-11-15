@@ -27,7 +27,7 @@ export function AdvancedLesson29Part1() {
               },
               {
                 ru: "Они записали это в тетрадях.",
-                en: "They wrote it down in their {{exercise-books.}}",
+                en: "They wrote it down in their {{exercise books.}}",
               },
               {
                 ru: "(Этот) абзац (параграф) следует сократить.",
@@ -123,7 +123,7 @@ export function AdvancedLesson29Part1() {
               },
               {
                 ru: "Эта деревня расположена ниже уровня моря.",
-                en: "{{This village is below sea-level.}}",
+                en: "{{This village is below sea level.}}",
               },
               {
                 ru: "Я не имею понятия, упадет ли температура ниже нуля.",
@@ -143,11 +143,11 @@ export function AdvancedLesson29Part1() {
               },
               {
                 ru: "Это озеро расположено на высоте 500 метров над уровнем моря.",
-                en: "{{This lake is 500 metres above sea-level.}}",
+                en: "{{This lake is 500 metres above sea level.}}",
               },
               {
                 ru: "Дети младше 15 лет не должны смотреть тот фильм.",
-                en: "{{Children below 15 shouldn't watch that film.}}",
+                en: "{{Children under 15 shouldn't watch that film.}}",
               },
             ]}
           />
@@ -161,17 +161,17 @@ export function AdvancedLesson29Part1() {
         <VocabList
           items={[
             { en: "caesarean section", ru: "кесарево сечение" },
-            { en: "crib", ru: "детская кроватка" },
+            { en: "cot", ru: "детская кроватка" },
             { en: "pram", ru: "детская коляска" },
-            { en: "bathtub", ru: "детская ванночка" },
+            { en: "baby bath", ru: "детская ванночка" },
             { en: "nappy", ru: "подгузник" },
             { en: "bib", ru: "детский нагрудник" },
-            { en: "to breast feed", ru: "кормить грудью" },
+            { en: "to breastfeed", ru: "кормить грудью" },
             { en: "nutritious", ru: "питательный" },
             { en: "immunity", ru: "иммунитет" },
             { en: "would-be", ru: "предполагаемый, потенциальный, будущий" },
             { en: "midwife", ru: "акушерка" },
-            { en: "to sterilize", ru: "стерилизовать" },
+            { en: "to sterilise", ru: "стерилизовать" },
             { en: "teat", ru: "соска (для бутылки)" },
           ]}
         />
@@ -186,7 +186,7 @@ export function AdvancedLesson29Part1() {
               ru: "Для рождения ребенка потребовалась операция *кесарево сечение*. (досл.: Их ребенок родился в результате кесарева сечения.)",
             },
             {
-              en: "This **crib** will soon be too small for our baby.",
+              en: "This **cot** will soon be too small for our baby.",
               ru: "Эта *кроватка* скоро будет маленькой для нашего ребенка.",
             },
             {
@@ -194,7 +194,7 @@ export function AdvancedLesson29Part1() {
               ru: "Какая *коляска* нравится тебе больше всего?",
             },
             {
-              en: "This shop has a wide variety of baby **bathtubs**.",
+              en: "This shop has a wide variety of baby **baths**.",
               ru: "В этом магазине большой выбор *ванночек* для детей.",
             },
             {
@@ -202,7 +202,7 @@ export function AdvancedLesson29Part1() {
               ru: "Сколько *подгузников* ты должен купить?",
             },
             {
-              en: "My wife will be **breast feeding**.",
+              en: "My wife will be **breastfeeding**.",
               ru: "Моя жена будет *кормить грудью*.",
             },
             {
@@ -226,8 +226,8 @@ export function AdvancedLesson29Part1() {
               ru: "*Акушерка* дала нам несколько ценных советов.",
             },
             {
-              en: "The needle must be **sterilized** before it is reused.",
-              ru: "Эта игла должна быть *продезинфицирована* перед повторным использованием.",
+              en: "The surgical instruments have to be **sterilised**.",
+              ru: "Хирургические инструменты нужно *простерилизовать*.",
             },
             {
               en: "The **teat** is too big for this bottle.",
@@ -251,12 +251,12 @@ export function AdvancedLesson29Part1() {
             },
             {
               ru: "Эту бутылку нужно стерилизовать перед использованием.",
-              en: "This bottle needs to be {{sterilized}} before use.",
+              en: "This bottle needs to be {{sterilised}} before use.",
             },
             { ru: "Все нагрудники грязные.", en: "All the {{bibs}} are dirty." },
             {
               ru: "Детей следует кормить грудью.",
-              en: "Babies should be {{breast fed.}}",
+              en: "Babies should be {{breastfed.}}",
             },
             {
               ru: "Это руководство для будущих учителей.",
@@ -268,7 +268,7 @@ export function AdvancedLesson29Part1() {
             },
             {
               ru: "Кроватка не должна стоять возле окна.",
-              en: "The {{crib}} shouldn't be near the window.",
+              en: "The {{cot}} shouldn't be near the window.",
             },
             {
               ru: "Не оставляй коляску перед магазином.",
@@ -284,7 +284,7 @@ export function AdvancedLesson29Part1() {
             },
             {
               ru: "Ни одна из этих ванночек не подойдет.",
-              en: "Neither of these {{bathtubs}} will be suitable.",
+              en: "Neither of these {{baby baths}} will be suitable.",
             },
             {
               ru: "Акушерка вымоет ребенка.",
@@ -305,7 +305,7 @@ export function AdvancedLesson29Part1() {
           новорожденном ребенке Тома. Прочтите его внимательно:
         </p>
         <div>
-          <h3>Robert and Tom are talking about Tom’s new-born baby.</h3>
+          <h3>Robert and Tom are talking about Tom’s newborn baby.</h3>
           <p>
             <strong>R:</strong> Is it true that your wife gave birth to a baby boy a fortnight ago?
           </p>
@@ -325,22 +325,20 @@ export function AdvancedLesson29Part1() {
             Everything is new and exciting with the first baby.
           </p>
           <p>
-            <strong>T:</strong> It sure is. A month ago I was very busy buying things like the crib,
-            the pram and the bathtub. Now I help Kate wash and iron nappies and bibs. She is still
-            weak and quite busy breast feeding. I must tell you our baby has a hearty appetite.
+            <strong>T:</strong> It sure is. A month ago I was very busy buying things like the cot,
+            the pram and the baby bath. Now I help Kate wash and iron nappies and bibs. She is still
+            weak and quite busy breastfeeding. I must tell you our baby has a hearty appetite.
           </p>
           <p>
-            <strong>R:</strong> Kate's breast feeding? That's great! Breast milk is the most
-            nutritious food for an infant and it provides immunity to many diseases.
+            <strong>R:</strong> Kate's breastfeeding? That's great! Breast milk is nutritious and can help protect babies against some infections.
           </p>
           <p>
-            <strong>T:</strong> We've read a lot about that in medical guides for would-be parents.
+            <strong>T:</strong> We've read a lot about that in medical guides for expectant parents.
             When Kate was still in hospital after the birth she was given a lot of advice by a
-            midwife. Now she knows what to do. For example, between his main meals she gives him
-            weak tea to drink.
+            midwife. Now she feels more confident about feeding him.
           </p>
           <p>
-            <strong>R:</strong> You must remember to sterilize all the bottles and teats.
+            <strong>R:</strong> You must remember to sterilise all the bottles and teats.
           </p>
           <p>
             <strong>T:</strong> Thanks, we will, but I've got to run. You and Betty must come and
@@ -365,7 +363,7 @@ export function AdvancedLesson29Part1() {
               ru: "{{Они чувствуют себя хорошо, но Кэйт должна была перенести кесарево сечение.}}",
             },
             {
-              en: "A month ago I was very busy buying things like the crib, the pram and the bathtub.",
+              en: "A month ago I was very busy buying things like the cot, the pram and the baby bath.",
               ru: "{{Месяц тому назад я был очень занят покупкой таких вещей, как кроватка, коляска и ванночка.}}",
             },
             {
@@ -373,15 +371,15 @@ export function AdvancedLesson29Part1() {
               ru: "{{Теперь я помогаю Кэйт стирать и гладить пеленки и нагрудники.}}",
             },
             {
-              en: "She is still weak and quite busy breast feeding.",
+              en: "She is still weak and quite busy breastfeeding.",
               ru: "{{Она еще слабая и полностью занята кормлением грудью.}}",
             },
             {
-              en: "Breast milk is the most nutritious food for an infant and it provides immunity to many diseases.",
-              ru: "{{Грудное молоко матери - самая питательная пища для новорожденного и оно обеспечивает иммунитет против многих болезней.}}",
+              en: "Breast milk is nutritious and can help protect babies against some infections.",
+              ru: "{{Грудное молоко питательно и может помочь защитить ребёнка от некоторых инфекций.}}",
             },
             {
-              en: "We've read a lot about that in medical guides for would-be parents.",
+              en: "We've read a lot about that in medical guides for expectant parents.",
               ru: "{{Мы прочитали много на эту тему в медицинских справочниках для будущих родителей.}}",
             },
             {
@@ -389,7 +387,7 @@ export function AdvancedLesson29Part1() {
               ru: "{{Когда Кэйт еще была в больнице после родов, акушерка дала ей много советов.}}",
             },
             {
-              en: "You must remember to sterilize all the bottles and teats.",
+              en: "You must remember to sterilise all the bottles and teats.",
               ru: "{{Вы не должны забывать стерилизовать все бутылочки и соски.}}",
             },
           ]}
@@ -408,32 +406,32 @@ export function AdvancedLesson29Part1() {
             },
             {
               en: "Why was Tom busy a month ago?",
-              en2: "{{Because he had to buy the crib, the pram and the bathtub.}}",
+              en2: "{{Because he had to buy the cot, the pram and the baby bath.}}",
             },
             {
               en: "How does Tom help Kate?",
               en2: "{{He helps her wash and iron nappies and bibs.}}",
             },
-            { en: "Why is Kate busy?", en2: "{{She is busy breast feeding.}}" },
+            { en: "Why is Kate busy?", en2: "{{She is busy breastfeeding.}}" },
             {
-              en: "What are the properties of breast milk?",
-              en2: "{{Breast milk is the most nutritious food for an infant and it provides immunity to many diseases.}}",
+              en: "What does Robert say about breast milk?",
+              en2: "{{Breast milk is nutritious and can help protect babies against some infections.}}",
             },
             {
               en: "Where have Tom and Kate read a lot about that?",
-              en2: "{{They've read a lot about that in medical guides for would-be parents.}}",
+              en2: "{{They've read a lot about that in medical guides for expectant parents.}}",
             },
             {
               en: "Who was Kate given advice by in hospital?",
               en2: "{{She was given advice by a midwife.}}",
             },
             {
-              en: "What does she give her son between his main meals?",
-              en2: "{{She gives him weak tea to drink.}}",
+              en: "How does Kate feel about feeding her son now?",
+              en2: "{{She feels more confident about feeding him.}}",
             },
             {
               en: "What must Tom and Kate remember?",
-              en2: "{{They must remember to sterilize all the bottles and teats.}}",
+              en2: "{{They must remember to sterilise all the bottles and teats.}}",
             },
             {
               en: "Will Robert and Betty come to see the baby?",
@@ -449,16 +447,16 @@ export function AdvancedLesson29Part1() {
           excludeFromPractice
           items={[
             { ru: "родить ребенка", en: "{{to give birth to a baby}}" },
-            { ru: "кормить грудью", en: "{{to breast feed}}" },
+            { ru: "кормить грудью", en: "{{to breastfeed}}" },
             { ru: "питательная пища", en: "{{nutritious food}}" },
             {
-              ru: "обеспечивать иммунитет против многих болезней",
-              en: "{{to provide immunity to many diseases}}",
+              ru: "помогать защищать детей от некоторых инфекций",
+              en: "{{to help protect babies against some infections}}",
             },
-            { ru: "будущие родители", en: "{{would-be parents}}" },
+            { ru: "будущие родители", en: "{{expectant parents}}" },
             {
               ru: "стерилизовать бутылки и соски",
-              en: "{{to sterilize bottles and teats}}",
+              en: "{{to sterilise bottles and teats}}",
             },
           ]}
         />
@@ -548,8 +546,7 @@ export function AdvancedLesson29Part1() {
         />
 
         <p>
-          В AE конструкция to have got может быть использована в разговорном языке и при этом обычно
-          опускают to have:
+          В неформальном разговоре в начале вопроса можно опустить have you. Это встречается в обоих вариантах:
         </p>
         <TransExercise
           direction="en-ru"
@@ -653,7 +650,7 @@ export function AdvancedLesson29Part1() {
             </tr>
           </tbody>
         </table>
-        <p>BE: dive - dived - dived; AE: dive - dove - dived.</p>
+        <p>BE: dive — dived — dived. В AE в прошедшем времени встречается также dove.</p>
         <table>
           <thead>
             <tr>
@@ -776,7 +773,7 @@ export function AdvancedLesson29Part1() {
             </tr>
           </tbody>
         </table>
-        <p>6. В AE используется like вместо as или as if (в разговорном языке):</p>
+        <p>6. В разговорном английском like может заменять as или as if. Это встречается и в AE, и в BE:</p>
         <table>
           <thead>
             <tr>

@@ -230,9 +230,8 @@ export function BeginnerLesson04Part1() {
           </em>
         </p>
         <p>
-          При образовании будущего времени (<strong>Future Indefinite Tense</strong>) в английском
-          языке используется вспомогательный глагол <strong>will</strong>, часто
-          сокращаемый до <strong>’ll</strong>:
+          В <strong>Future Simple</strong> используется вспомогательный глагол <strong>will</strong>,
+          который в разговоре часто сокращают до <strong>’ll</strong>:
         </p>
         <p>
           <strong>I’ll</strong> <u>go</u>... — Я <em>пойду</em>...
@@ -280,7 +279,7 @@ export function BeginnerLesson04Part1() {
             },
             {
               ru: "Через 10 минут половина седьмого.",
-              en: "{{In ten minutes it’s half past six (o’clock).}}",
+              en: "{{In ten minutes it’s half past six.}}",
             },
             {
               ru: "Я думаю, что сейчас три часа.",
@@ -321,8 +320,7 @@ export function BeginnerLesson04Part1() {
       </Group>
       <Group>
         <p>
-          <strong>Into</strong> стоит в предложении непосредственно после глагола, который выражает
-          описываемое действие:
+          <strong>Into</strong> может следовать за глаголом движения, например:
         </p>
         <p>
           to <u>go</u> <strong>into</strong> — входить в ...
@@ -596,7 +594,7 @@ export function BeginnerLesson04Part1() {
               en: "**I’ll take the bus** to her office.",
               ru: "Я *поеду* (этим) автобусом к ее офису.",
             },
-            { en: "It **takes** some time.", ru: "Это *занимает* какое-то времени." },
+            { en: "It **takes** some time.", ru: "Это *занимает* какое-то время." },
             {
               en: "He **takes** you for a driver.",
               ru: "Он *принимает* тебя за шофера.",

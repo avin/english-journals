@@ -155,12 +155,12 @@ export function BeginnerLesson14Part2() {
               en: "{{Yesterday she left as early as eight.}}",
             },
             {
-              ru: "Почему некоторые люди толстые?",
-              en: "{{Why are some people fat?}}",
+              ru: "Почему ты хочешь есть?",
+              en: "{{Why do you want to eat?}}",
             },
             {
-              ru: "Потому что они едят много жира.",
-              en: "{{Because they eat a lot of fat.}}",
+              ru: "Потому что я голоден.",
+              en: "{{Because I am hungry.}}",
             },
             {
               ru: "Ты умеешь ходить на цыпочках (досл.: на пальцах)?",
@@ -246,7 +246,7 @@ export function BeginnerLesson14Part2() {
             { ru: "Надень чистую сорочку.", en: "{{Put on a clean shirt.}}" },
             {
               ru: "Они когда-либо продавали обои?",
-              en: "{{Have they ever sold wall-paper?}}",
+              en: "{{Have they ever sold wallpaper?}}",
             },
             {
               ru: "Он ничего не сказал, когда уходил.",

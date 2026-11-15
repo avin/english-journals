@@ -18,7 +18,7 @@ export function AdvancedLesson30Part2() {
             },
             {
               ru: "Как долго мать должна кормить грудью?",
-              en: "{{How long should the mother breast feed?}}",
+              en: "{{How long should the mother breastfeed?}}",
             },
             {
               ru: "Кто может прибить эти полки к стене?",
@@ -72,15 +72,15 @@ export function AdvancedLesson30Part2() {
               ru: "Он только что поранил свою руку.",
               en: "{{He just hurt his hand.}}",
             },
-            { ru: "Сколько стоит бензин?", en: "{{How much is the gas?}}" },
-            { ru: "Я обожаю путешествовать.", en: "{{I love travelling.}}" },
+            { ru: "Сколько стоит бензин?", en: "{{How much is gas?}}" },
+            { ru: "Я обожаю путешествовать.", en: "{{I love traveling.}}" },
             {
               ru: "Они протестуют против строительства новой атомной электростанции в их стране.",
-              en: "{{They are protesting the construction of a new nuclear power station in their country.}}",
+              en: "{{They are protesting the construction of a new nuclear power plant in their country.}}",
             },
             { ru: "Он обжег свою руку.", en: "{{He burned his hand.}}" },
             { ru: "Она как раз бросила работу.", en: "{{She just quit her job.}}" },
-            { ru: "Он где-то здесь.", en: "{{He is someplace here.}}" },
+            { ru: "Он где-то здесь.", en: "{{He’s someplace around here.}}" },
             {
               ru: "Вчера вечером наши дети оставались сами дома.",
               en: "{{Yesterday evening our children stayed home alone.}}",
@@ -118,8 +118,8 @@ export function AdvancedLesson30Part2() {
               en: "{{It goes without saying that you must go to see a doctor.}}",
             },
             {
-              ru: "Его обвиняли в сексуальном использовании детей.",
-              en: "{{He was charged with child abuse.}}",
+              ru: "Его обвиняли в сексуальном насилии над детьми.",
+              en: "{{He was charged with child sexual abuse.}}",
             },
             {
               ru: "Говори что хочешь, но я думаю, что он невиновен.",
@@ -127,7 +127,7 @@ export function AdvancedLesson30Part2() {
             },
             {
               ru: "Если ты его увидишь, позвони мне.",
-              en: "{{In case you see him, phone me.}}",
+              en: "{{If you see him, phone me.}}",
             },
             {
               ru: "Увидев его, она рассмеялась.",
@@ -167,7 +167,7 @@ export function AdvancedLesson30Part2() {
             },
             {
               ru: "Когда ты заболел гриппом?",
-              en: "{{When did you go down with flu?}}",
+              en: "{{When did you come down with flu?}}",
             },
             {
               ru: "Втирай мазь два раза в день.",
@@ -258,7 +258,7 @@ export function AdvancedLesson30Part2() {
             },
             {
               ru: "Ты будешь уволен, если по-прежнему будешь опаздывать на работу.",
-              en: "{{You will be discharged if you keep coming late to work.}}",
+              en: "{{You’ll be dismissed if you keep turning up late for work.}}",
             },
             {
               ru: "Я не этого мужчину имел в виду.",

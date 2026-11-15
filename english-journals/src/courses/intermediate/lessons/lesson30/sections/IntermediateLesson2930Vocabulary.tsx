@@ -56,7 +56,7 @@ export function IntermediateLesson2930Vocabulary() {
               { en: "exclamation mark", ru: "восклицательный знак" },
               { en: "exercise", ru: "упражнение" },
               { en: "to exercise", ru: "упражняться, тренироваться" },
-              { en: "exercise-book", ru: "тетрадь" },
+              { en: "exercise book", ru: "тетрадь" },
               { en: "even", ru: "четный" },
               { en: "eventful", ru: "бурный, богатый событиями" },
               { en: "eventually", ru: "в конце концов" },

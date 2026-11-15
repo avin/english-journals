@@ -40,13 +40,10 @@ export function AdvancedLesson02Appendix() {
       </Group>
       <Group>
         <p>
-          <strong>2.3.</strong> Нельзя использовать герундий с глаголом в форме длительного времени:
+          <strong>2.3.</strong> После begin и start в форме длительного времени обычно употребляют инфинитив:
         </p>
         <p>
-          He&apos;s <strong>beginning</strong> <em>swimming</em>. <em>(ошибочное предложение)</em>
-        </p>
-        <p>
-          He&apos;s <strong>beginning</strong> <em>to swim</em>. <em>(правильное предложение)</em>
+          He&apos;s <strong>beginning</strong> <em>to swim</em>.
         </p>
       </Group>
     </>

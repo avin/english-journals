@@ -39,7 +39,7 @@ export function BeginnerLesson23Homework() {
           <li>What an impressive mountains!</li>
           <li>I will bring them as soon as I will buy them.</li>
           <li>
-            He saw many slums today. <em>(День еще продолжается)</em>
+            He has saw many slums today.
           </li>
           <li>Is it dangerous to cross the throughfare?</li>
         </ol>

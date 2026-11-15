@@ -230,7 +230,7 @@ export function IntermediateLesson09Part1() {
             },
             {
               ru: "*Кого* из людей на этой фотографии ты узнаёшь?",
-              en: "{{Which}} person in this photograph do you recognize?",
+              en: "{{Which}} person in this photograph do you recognise?",
             },
           ]}
         />
@@ -306,7 +306,7 @@ export function IntermediateLesson09Part1() {
               ru: "В котором часу приходит почтальон?",
             },
             {
-              en: "After his **discharge** he was at his wit’s end.",
+              en: "After his **discharge** he was at his wits’ end.",
               ru: "После увольнения он был в тупике.",
             },
             {
@@ -521,8 +521,8 @@ export function IntermediateLesson09Part1() {
           ]}
         />
         <p>
-          Если же подлежащее в данном предложении обозначает другого человека, вместо
-          притяжательного местоимения употребляется определенный артикль:
+          В некоторых конструкциях, описывающих прикосновение или удар, перед частью тела
+          употребляется определенный артикль:
         </p>
         <TransExercise
           direction="en-ru"
@@ -597,28 +597,28 @@ export function IntermediateLesson09Part1() {
       </Group>
       <Group>
         <p>
-          Вопросительные местоимения <strong>who, what, which</strong> в сочетании со словом{" "}
-          <strong>ever</strong> образуют составные вопросительные местоимения, выражающие чувства
-          удивления, раздражения, сомнения и т. д.:
+          В начале вопроса <strong>whoever</strong> и <strong>whatever</strong> могут выражать
+          удивление или раздражение. При выборе из нескольких вариантов обычно спрашивают с{" "}
+          <strong>which</strong>. <strong>Whichever</strong> часто означает «любой из вариантов».
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "**Whichever** shall I choose?",
-              ru: "*Что* же мне выбрать?",
+              en: "**Which** one should I choose?",
+              ru: "*Какой* из них мне выбрать?",
             },
             {
               en: "**Whatever** are you talking about?",
               ru: "О *чем* это ты говоришь?",
             },
             {
-              en: "**Whoever** has told you so?",
+              en: "**Whoever** told you that?",
               ru: "*Кто* же тебе такое сказал?",
             },
             {
-              en: "**Whichever** school shall we send the children to?",
-              ru: "В *какую* же школу нам отдать детей?",
+              en: "Choose **whichever** school suits the children best.",
+              ru: "Выберите школу, которая лучше всего подходит детям.",
             },
           ]}
         />
@@ -665,7 +665,7 @@ export function IntermediateLesson09Part1() {
             },
             {
               ru: "Какие часы выбрать, цифровые или те золотые?",
-              en: "{{Whichever watch shall I choose, the digital one or that gold one?}}",
+              en: "{{Which watch should I choose, the digital one or that gold one?}}",
             },
           ]}
         />

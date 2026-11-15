@@ -35,7 +35,7 @@ export function IntermediateLesson03Homework() {
         <Group>
           <p>Исправьте ошибку в каждом из следующих предложений:</p>
           <ol>
-            <li>He is going to ask it.</li>
+            <li>She told that he was late.</li>
             <li>Is that a weasel? They is even smaller than I expected.</li>
             <li>I am going to sell this chair; he is too big for my room.</li>
             <li>Have you seen our father? We haven’t seen it for weeks.</li>

@@ -268,8 +268,8 @@ export function AdvancedLesson24Part1() {
               ru: "Этим двум партиям следует объединиться ради *благосостояния* страны.",
             },
             {
-              en: "Any social benefit will be a **disincentive** to work.",
-              ru: "Любая социальная помощь будет *препятствием* для работы.",
+              en: "This social benefit may be a **disincentive** to work.",
+              ru: "Такая социальная помощь может *снижать стимул* к работе.",
             },
             {
               en: "We need to talk to these **entrepreneurs** about their plans.",
@@ -685,11 +685,11 @@ export function AdvancedLesson24Part1() {
           items={[
             {
               en: "by the sea",
-              ru: "у моря (возле самого моря, так близко, что море можно увидеть)",
+              ru: "у самого моря",
             },
             {
               en: "near the sea",
-              ru: "у (около) моря (вблизи моря, но его нельзя увидеть невооруженным глазом)",
+              ru: "недалеко от моря",
             },
           ]}
         />

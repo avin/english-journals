@@ -186,7 +186,7 @@ export function AdvancedLesson31Part1() {
             { en: "empire", ru: "империя" },
             { en: "affluence", ru: "богатство, благосостояние" },
             { en: "budding", ru: "начинающий" },
-            { en: "to day-dream", ru: "видеть сны наяву; мечтать" },
+            { en: "to daydream", ru: "видеть сны наяву; мечтать" },
             { en: "destiny", ru: "судьба, предназначение" },
             { en: "to destine (for/to)", ru: "предназначать (для чего-то)" },
             { en: "to pave", ru: "мостить, замащивать, вымостить" },
@@ -197,7 +197,7 @@ export function AdvancedLesson31Part1() {
             { en: "slim", ru: "маленький; незначительный" },
             { en: "basically", ru: "прежде всего, главным образом, в основном" },
             { en: "to surge up", ru: "наполнять(ся), охватывать (об ощущениях, чувствах)" },
-            { en: "resort", ru: "прибежище; надежда, утешение" },
+            { en: "resort", ru: "крайняя мера (в выражении last resort); курорт" },
             { en: "as a last resort", ru: "в крайнем случае" },
             { en: "epitome", ru: "конспект, сокращение; типичный пример; воплощение" },
             { en: "self-made man", ru: "человек, который сделал себя сам" },
@@ -227,7 +227,7 @@ export function AdvancedLesson31Part1() {
               ru: "Он *начинающий* художник.",
             },
             {
-              en: "What **are you day-dreaming** about again?",
+              en: "What **are you daydreaming** about again?",
               ru: "О чем ты опять *мечтаешь*?",
             },
             {
@@ -239,7 +239,7 @@ export function AdvancedLesson31Part1() {
               ru: "Ей была *предназначена* актерская карьера.",
             },
             {
-              en: "Hell **is paved** with good intentions. (proverb)",
+              en: "The road to hell **is paved** with good intentions. (proverb)",
               ru: "Дорога в ад *вымощена* благими намерениями. (поговорка)",
             },
             {
@@ -267,12 +267,12 @@ export function AdvancedLesson31Part1() {
               ru: "Его *охватила* злость.",
             },
             {
-              en: "An operation was the only **resort**.",
-              ru: "Операция была единственной *надеждой*.",
+              en: "An operation was our **last resort**.",
+              ru: "Операция оставалась *крайней мерой*.",
             },
             {
               en: "**As a last resort** you can buy that model.",
-              ru: "*В качестве последнего утешения* ты можешь купить ту модель.",
+              ru: "*В крайнем случае* ты можешь купить ту модель.",
             },
             {
               en: "She is the **epitome** of a good wife.",
@@ -315,7 +315,7 @@ export function AdvancedLesson31Part1() {
               ru: "Он не заслуживает того, чтобы называться человеком, который сделал себя сам.",
               en: "He doesn’t deserve to be called a {{self-made}} man.",
             },
-            { ru: "Я люблю мечтать (фантазировать).", en: "I love {{day-dreaming.}}" },
+            { ru: "Я люблю мечтать (фантазировать).", en: "I love {{daydreaming.}}" },
             {
               ru: "Будучи бизнесменом, он испытал много взлетов и падений.",
               en: "As a businessman he experienced many {{ups and downs.}}",
@@ -342,7 +342,7 @@ export function AdvancedLesson31Part1() {
               en: "All the paths in my garden are paved with stone.",
             },
             {
-              ru: "В качестве последнего убежища мы поедем на юг Польши.",
+              ru: "В крайнем случае мы поедем на юг Польши.",
               en: "{{As a last resort}} we’ll go to the south of Poland.",
             },
             {
@@ -377,7 +377,7 @@ export function AdvancedLesson31Part1() {
             up. As for myself, I was born into a very poor family. My parents had to work very hard
             from ten to twelve hours a day just to make ends meet. I could never come to terms with
             the way they had to live. Most probably, they never thought of changing it. What I
-            remember is that I used to day-dream a lot. I couldn’t resist the overwhelming
+            remember is that I used to daydream a lot. I couldn’t resist the overwhelming
             impression that I deserved a better life. Some people would call it destiny.
           </p>
           <p>
@@ -388,7 +388,7 @@ export function AdvancedLesson31Part1() {
           </p>
           <p>
             <strong>J:</strong> And your road to success wasn’t paved with good intentions only. I
-            mean, you didn’t only day-dream, but above all you tried to do as much as possible to
+            mean, you didn’t only daydream, but above all you tried to do as much as possible to
             make your dreams come true. You started with a small restaurant on the outskirts of
             Hollywood and you became the owner of one of the largest chains of restaurants in our
             country and probably in the entire world.
@@ -400,7 +400,7 @@ export function AdvancedLesson31Part1() {
             months. I couldn’t afford to employ any more people. I couldn’t lure them with the
             promise of high wages because our income was small and the threat of bankruptcy was
             growing. I must tell you that during that time I managed to get a very favourable loan.
-            But the loan was running out very quickly and so the chance of paying it back was very
+            But the money from the loan was running out very quickly and so the chance of paying it back was very
             slim.
           </p>
           <p>
@@ -419,7 +419,7 @@ export function AdvancedLesson31Part1() {
             a big advertising campaign.
           </p>
           <p>
-            <strong>J:</strong> And you became a man of success. Now you’re the epitome of a
+            <strong>J:</strong> And you became a successful man. Now you’re the epitome of a
             self-made man. Everyone knows you. People admire and respect you. You claim you’re an
             honest man and that you have very few if any enemies. It sounds rather strange if a
             millionaire says that, doesn’t it?
@@ -449,7 +449,7 @@ export function AdvancedLesson31Part1() {
               ru: "{{И какой совет Вы бы дали будущим капиталистам или бизнесменам?}}",
             },
             {
-              en: "What I remember is that I used to day-dream a lot.",
+              en: "What I remember is that I used to daydream a lot.",
               ru: "{{Насколько я помню, я много мечтал.}}",
             },
             {
@@ -473,8 +473,8 @@ export function AdvancedLesson31Part1() {
               ru: "{{Я не мог позволить себе нанять больше людей, я не мог соблазнить их обещаниями высоких заработков, так как наш доход был маленьким, а угроза банкротства становилась все более реальной.}}",
             },
             {
-              en: "But the loan was running out very quickly and so the chance of paying it back was very slim.",
-              ru: "{{Но займ расходился очень быстро, таким образом, шансы его возврата были ничтожны.}}",
+              en: "But the money from the loan was running out very quickly and so the chance of paying it back was very slim.",
+              ru: "{{Но деньги, взятые взаймы, быстро заканчивались, таким образом, шансы его возврата были ничтожны.}}",
             },
             {
               en: "Yes, basically I felt lonely and helpless.",
@@ -581,9 +581,9 @@ export function AdvancedLesson31Part1() {
               ru: "сопротивляться переполняющему ощущению",
               en: "{{to resist the overwhelming impression}}",
             },
-            { ru: "человек успеха", en: "{{a man of success}}" },
+            { ru: "успешный человек", en: "{{a successful man}}" },
             { ru: "без оплаты", en: "{{without pay}}" },
-            { ru: "сводить концы с концами", en: "{{to make (both) ends meet}}" },
+            { ru: "сводить концы с концами", en: "{{to make ends meet}}" },
             { ru: "угроза банкротства", en: "{{threat of bankruptcy}}" },
             { ru: "сеть ресторанов", en: "{{chain of restaurants}}" },
             { ru: "на окраине", en: "{{on the outskirts}}" },
@@ -767,16 +767,16 @@ export function AdvancedLesson31Part1() {
               en2: "{{The book has been talked about many times.}}",
             },
             {
-              en: "We don’t know why we didn’t take the least notice of the problem.",
-              en2: "{{We don’t know why the problem wasn’t taken the least notice of.}}",
+              en: "You must not tamper with the equipment.",
+              en2: "{{The equipment must not be tampered with.}}",
             },
             {
               en: "We will deal with the matter soon.",
               en2: "{{The matter will be dealt with soon.}}",
             },
             {
-              en: "They hinted at the problem at the beginning of the discussion.",
-              en2: "{{The problem was hinted at at the beginning of the discussion.}}",
+              en: "They hinted at the problem early in the discussion.",
+              en2: "{{The problem was hinted at early in the discussion.}}",
             },
             {
               en: "Everybody looks upon him as a remarkable poet.",

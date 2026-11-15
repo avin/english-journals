@@ -215,7 +215,7 @@ export function IntermediateLesson11Part1() {
             { en: "loudspeaker", ru: "динамик; громкоговоритель" },
             { en: "set", ru: "приемник, аппарат, прибор" },
             { en: "amplifier", ru: "усилитель" },
-            { en: "telecast", ru: "телевизионная передача, трансляция" },
+            { en: "broadcast", ru: "телевизионная передача, трансляция" },
             { en: "interference", ru: "помеха, помехи" },
             { en: "reception", ru: "прием" },
             { en: "picture", ru: "картина, изображение" },
@@ -234,7 +234,7 @@ export function IntermediateLesson11Part1() {
             { en: "screen", ru: "экран" },
             { en: "station", ru: "станция" },
             { en: "picture", ru: "картина, изображение" },
-            { en: "telecast", ru: "телевизионная передача, трансляция" },
+            { en: "broadcast", ru: "телевизионная передача, трансляция" },
             { en: "loudspeaker", ru: "динамик; громкоговоритель" },
             { en: "programme", ru: "программа" },
             { en: "amplifier", ru: "усилитель" },
@@ -291,7 +291,7 @@ export function IntermediateLesson11Part1() {
               ru: "У него мощный усилитель.",
             },
             {
-              en: "Did you see the **telecast** of the match?",
+              en: "Did you see the **broadcast** of the match?",
               ru: "Ты видел трансляцию этого матча?",
             },
             {
@@ -340,7 +340,7 @@ export function IntermediateLesson11Part1() {
             },
             {
               ru: "(Эту) Трансляцию смотрели миллионы людей.",
-              en: "The {{telecast}} was watched by millions of people.",
+              en: "The {{broadcast}} was watched by millions of people.",
             },
             {
               ru: "Что-то не так: экран остается темным.",
@@ -421,7 +421,7 @@ export function IntermediateLesson11Part1() {
               ru: "Мы настроились на австрийскую станцию.",
             },
             {
-              en: "There will be **a live telecast** of the match.",
+              en: "There will be **a live broadcast** of the match.",
               ru: "Будет прямая трансляция (этого) матча.",
             },
             {
@@ -626,8 +626,7 @@ export function IntermediateLesson11Part1() {
         </p>
         <p>
           <em>
-            Неопределенное местоимение <strong>each</strong> обозначает ограниченное число лиц или
-            предметов. Оно употребляется:
+            Неопределенное местоимение <strong>each</strong> выделяет каждого из двух или более лиц или предметов. Оно употребляется:
           </em>
         </p>
         <p>
@@ -667,8 +666,8 @@ export function IntermediateLesson11Part1() {
         <p>
           <em>
             Неопределенное местоимение <strong>every каждый, всякий</strong>, в отличие от{" "}
-            <strong>each</strong>, употребляется лишь как определение существительного, когда не
-            имеется в виду ограниченное количество лиц или предметов. <strong>Every</strong>{" "}
+            <strong>each</strong>, обычно употребляется перед существительным и обозначает каждого члена группы
+            из трёх или более лиц или предметов. <strong>Every</strong>{" "}
             употребляется перед существительным и исключает после себя употребление артикля:
           </em>
         </p>

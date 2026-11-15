@@ -15,9 +15,9 @@ export function BeginnerLesson27Part2() {
           items={[
             { en: "sentence", ru: "приговор" },
             { en: "remorse", ru: "угрызения совести, раскаяние" },
-            { en: "police-station", ru: "комиссариат, полицейский участок" },
+            { en: "police station", ru: "комиссариат, полицейский участок" },
             { en: "ticket", ru: "квитанция (здесь: штрафная)" },
-            { en: "speeding", ru: "езда с максимальной скоростью, превышение скорости" },
+            { en: "speeding", ru: "превышение скорости" },
             { en: "murder", ru: "убийство" },
             { en: "murderer", ru: "убийца" },
             { en: "evidence", ru: "доказательство, свидетельство" },
@@ -33,7 +33,7 @@ export function BeginnerLesson27Part2() {
         <VocabList
           items={[
             { en: "murderer", ru: "убийца" },
-            { en: "speeding", ru: "езда с максимальной скоростью, превышение скорости" },
+            { en: "speeding", ru: "превышение скорости" },
             { en: "sentence", ru: "приговор" },
             { en: "capital punishment", ru: "смертная казнь" },
             { en: "remorse", ru: "угрызения совести, раскаяние" },
@@ -42,7 +42,7 @@ export function BeginnerLesson27Part2() {
             { en: "murder", ru: "убийство" },
             { en: "evidence", ru: "доказательство, свидетельство" },
             { en: "death sentence", ru: "смертный приговор" },
-            { en: "police-station", ru: "комиссариат, полицейский участок" },
+            { en: "police station", ru: "комиссариат, полицейский участок" },
             { en: "behaviour", ru: "поведение" },
           ]}
         />
@@ -61,7 +61,7 @@ export function BeginnerLesson27Part2() {
               ru: "Он чувствует какие-нибудь угрызения совести?",
             },
             {
-              en: "They were taken to the **police-station**.",
+              en: "They were taken to the **police station**.",
               ru: "Их отвели в полицейский участок.",
             },
             {
@@ -111,7 +111,7 @@ export function BeginnerLesson27Part2() {
             },
             {
               ru: "Полицейский участок находится возле гостиницы.",
-              en: "The {{police-station}} is next to the hotel.",
+              en: "The {{police station}} is next to the hotel.",
             },
             { ru: "Доказательств мало.", en: "There is little {{evidence}}." },
             {
@@ -164,7 +164,7 @@ export function BeginnerLesson27Part2() {
             { ru: "превышение скорости", en: "{{speeding}}" },
             { ru: "смертная казнь", en: "{{capital punishment}}" },
             { ru: "квитанция", en: "{{ticket}}" },
-            { ru: "полицейский участок", en: "{{police-station}}" },
+            { ru: "полицейский участок", en: "{{police station}}" },
             { ru: "убийство", en: "{{murder}}" },
             { ru: "поведение", en: "{{behaviour}}" },
             { ru: "угрызения совести", en: "{{remorse}}" },
@@ -176,8 +176,9 @@ export function BeginnerLesson27Part2() {
         <p>
           <em>
             Прошедшее завершённое время употребляется также для описания события, которое имело
-            место, или действия, которое состоялось в прошлом прежде, чем окончился определённый
-            отрезок времени в прошлом, например:
+            место, или действия, которое состоялось до определённого момента в прошлом. Упоминание
+            завершённого отрезка времени само по себе не требует Past Perfect: нужен более поздний
+            момент в прошлом, который ясен из контекста, например:
           </em>
         </p>
         <TransExercise
@@ -313,7 +314,7 @@ export function BeginnerLesson27Part2() {
             { ru: "облегчённый, чувствующий облегчение", en: "{{relieved}}" },
             { ru: "милый", en: "{{gentle}}" },
             { ru: "сильный, жестокий", en: "{{violent}}" },
-            { ru: "достаточный, настоящий", en: "{{sufficient}}" },
+            { ru: "достаточный", en: "{{sufficient}}" },
           ]}
         />
       </Group>
@@ -436,10 +437,9 @@ export function BeginnerLesson27Part2() {
         </p>
         <p>
           <em>
-            если сказуемое главного предложения выражено глаголом в одной из форм прошедшего времени
-            (обычно в <strong>Past Indefinite</strong>), то глагол-сказуемое придаточного
-            предложения не может употребляться в форме настоящего или будущего времени и имеет одну
-            из форм прошедшего или будущего в прошедшем (<strong>Future in the Past</strong>).
+            если сказуемое главного предложения стоит в прошедшем времени (обычно в{" "}
+            <strong>Past Simple</strong>), время придаточного часто сдвигается назад. Однако настоящее
+            время может сохраняться, если сказанное по-прежнему актуально или является общим фактом.
           </em>
         </p>
         <p>Например:</p>
@@ -516,7 +516,7 @@ export function BeginnerLesson27Part2() {
         </p>
         <VocabList
           items={[
-            { en: "to accuse (of) — accused — accused", ru: "обвинять, осуждать" },
+            { en: "to accuse (of) — accused — accused", ru: "обвинять" },
             { en: "to release — released — released", ru: "освобождать" },
             { en: "to murder — murdered — murdered", ru: "убивать" },
             { en: "to report — reported — reported", ru: "доносить, сообщать" },
@@ -588,7 +588,7 @@ export function BeginnerLesson27Part2() {
           items={[
             {
               ru: "Мы сообщили в полицейском участке о краже.",
-              en: "We {{reported}} the theft at the police-station.",
+              en: "We {{reported}} the theft at the police station.",
             },
             {
               ru: "Почему они его освободили?",
@@ -736,7 +736,7 @@ export function BeginnerLesson27Part2() {
         <p>
           theft — death — envious — gentle — arrest
           <br />
-          relived — decent — thief — release
+          relieved — decent — thief — release
           <br />
           fine — crime — time — rise — child
           <br />

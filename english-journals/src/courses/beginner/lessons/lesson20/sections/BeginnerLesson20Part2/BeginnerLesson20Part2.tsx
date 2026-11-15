@@ -21,7 +21,7 @@ export function BeginnerLesson20Part2() {
           But a <strong>cab did not stop</strong> in time.
           <br />
           My <strong>brother</strong> was <strong>hit</strong> by it on a{" "}
-          <strong>zebra-crossing</strong>.<br />
+          <strong>zebra crossing</strong>.<br />
           We were <strong>glad</strong> that he was <strong>not</strong> seriously{" "}
           <strong>injured</strong>.<br />
           There were <strong>many onlookers</strong>.<br />
@@ -36,7 +36,7 @@ export function BeginnerLesson20Part2() {
           .
           <br />
           <strong>Policemen cannot do everything</strong>.<br />
-          It is <strong>better</strong> when there are <strong>also traffic-lights</strong>.
+          It is <strong>better</strong> when there are <strong>also traffic lights</strong>.
         </p>
         <p>
           You <strong>travel fast</strong> and <strong>easily</strong> by{" "}
@@ -44,7 +44,7 @@ export function BeginnerLesson20Part2() {
           <br />
           But it has <strong>become very expensive</strong>.<br />
           There are <strong>so many underground trains</strong> that you <strong>don’t need</strong>{" "}
-          a <strong>time-table</strong>.<br />A <strong>modern underground</strong> is{" "}
+          a <strong>timetable</strong>.<br />A <strong>modern underground</strong> is{" "}
           <strong>not noisy</strong> or <strong>dirty</strong>.<br />
           But <strong>sometimes</strong> there is <strong>not enough money</strong>.
         </p>
@@ -58,7 +58,7 @@ export function BeginnerLesson20Part2() {
           <br />
           It is <strong>much better</strong> to have <strong>nice dreams</strong>.<br />
           But when you <strong>have</strong> a <strong>nightmare</strong> you are{" "}
-          <strong>glad</strong> when you <strong>hear</strong> the <strong>alarm-clock</strong>.
+          <strong>glad</strong> when you <strong>hear</strong> the <strong>alarm clock</strong>.
         </p>
       </Group>
       <Group>
@@ -77,7 +77,7 @@ export function BeginnerLesson20Part2() {
             },
             {
               ru: "Пять человек утонуло в тот ураган.",
-              en: "{{Five people were drowned in that hurricane.}}",
+              en: "{{Five people drowned in that hurricane.}}",
             },
             {
               ru: "Много кораблей потерпело крушение.",
@@ -126,7 +126,7 @@ export function BeginnerLesson20Part2() {
             },
             {
               ru: "Какой из этих халатов самый красивый?",
-              en: "{{Which of these dressing-gowns is the most beautiful one?}}",
+              en: "{{Which of these dressing gowns is the most beautiful one?}}",
             },
             {
               ru: "Мы продали десять пар обуви.",
@@ -138,7 +138,7 @@ export function BeginnerLesson20Part2() {
             },
             {
               ru: "Это покрывало на односпальную кровать.",
-              en: "{{This is a bed-spread for a single bed.}}",
+              en: "{{This is a bedspread for a single bed.}}",
             },
             {
               ru: "Тот платяной шкаф сделан из дерева?",
@@ -154,7 +154,7 @@ export function BeginnerLesson20Part2() {
             },
             {
               ru: "Сколько стоят эти будильники?",
-              en: "{{How much are these alarm-clocks?}}",
+              en: "{{How much are these alarm clocks?}}",
             },
             {
               ru: "После солнечного периода была гроза.",

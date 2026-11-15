@@ -16,7 +16,7 @@ export function BeginnerLesson29Part2() {
             { en: "trip", ru: "путешествие" },
             { en: "number", ru: "количество, число" },
             { en: "display", ru: "экран" },
-            { en: "second-hand", ru: "секундная стрелка" },
+            { en: "second hand", ru: "секундная стрелка" },
             { en: "delay", ru: "опоздание" },
             { en: "occasion", ru: "случай" },
             { en: "birthday", ru: "день рождения" },
@@ -33,7 +33,7 @@ export function BeginnerLesson29Part2() {
         <VocabList
           items={[
             { en: "patience", ru: "терпение" },
-            { en: "second-hand", ru: "секундная стрелка" },
+            { en: "second hand", ru: "секундная стрелка" },
             { en: "holidays", ru: "отпуск" },
             { en: "delay", ru: "опоздание" },
             { en: "presence", ru: "присутствие" },
@@ -61,7 +61,7 @@ export function BeginnerLesson29Part2() {
             },
             { en: "My watch has a **display**.", ru: "На моих часах есть табло." },
             {
-              en: "This clock has a **second-hand**.",
+              en: "This clock has a **second hand**.",
               ru: "У этих часов есть секундная стрелка.",
             },
             { en: "Can I have a **word** with you?", ru: "Я могу с Вами поговорить?" },
@@ -109,7 +109,7 @@ export function BeginnerLesson29Part2() {
             },
             {
               ru: "Секундная стрелка длиннее, чем другие.",
-              en: "The {{second-hand}} is longer than the others.",
+              en: "The {{second hand}} is longer than the others.",
             },
             { ru: "Он не сказал ни слова.", en: "He didn’t say a {{word}}." },
             {
@@ -160,7 +160,7 @@ export function BeginnerLesson29Part2() {
             { ru: "шанс, возможность", en: "{{opportunity}}" },
             { ru: "путешествие", en: "{{trip}}" },
             { ru: "экран", en: "{{display}}" },
-            { ru: "секундная стрелка", en: "{{second-hand}}" },
+            { ru: "секундная стрелка", en: "{{second hand}}" },
             { ru: "число, количество", en: "{{number}}" },
             { ru: "случай", en: "{{occasion}}" },
           ]}
@@ -223,7 +223,7 @@ export function BeginnerLesson29Part2() {
         <VocabList
           items={[
             { en: "second-hand", ru: "из вторых рук (бывший в употреблении), подержанный" },
-            { en: "occasionally", ru: "случайно; время от времени" },
+            { en: "occasionally", ru: "время от времени" },
             { en: "sharp", ru: "острый; пунктуальный" },
             { en: "digital", ru: "цифровой" },
             { en: "to be fast", ru: "спешить (о часах)" },
@@ -300,7 +300,7 @@ export function BeginnerLesson29Part2() {
           items={[
             { ru: "отставать", en: "{{to be slow}}" },
             { ru: "из вторых рук (бывший в употреблении)", en: "{{second-hand}}" },
-            { ru: "время от времени, случайно", en: "{{occasionally}}" },
+            { ru: "время от времени", en: "{{occasionally}}" },
             { ru: "цифровой", en: "{{digital}}" },
             { ru: "спешить", en: "{{to be fast}}" },
             { ru: "острый, пунктуальный", en: "{{sharp}}" },

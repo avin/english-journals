@@ -92,8 +92,8 @@ export function AdvancedLesson16Part1() {
               en: "I don't know whether we deserve such a {{reward}}.",
             },
             {
-              ru: "Создание мира длилось семь дней.",
-              en: "The {{creation}} of the world took seven days.",
+              ru: "Согласно библейскому рассказу, создание мира длилось семь дней.",
+              en: "According to the biblical account, the {{creation}} of the world took seven days.",
             },
           ]}
         />
@@ -142,7 +142,7 @@ export function AdvancedLesson16Part1() {
             },
             {
               ru: "Если бы это произошло, лучше было бы, чтобы ты оставался здесь.",
-              en: "{{If that should happen, I'd better stay here.}}",
+              en: "{{If that should happen, you'd better stay here.}}",
             },
             {
               ru: "Почему я должен противостоять его идеям?",

@@ -18,7 +18,7 @@ export function IntermediateLesson14Part2() {
             { ru: "Возможно, они ещё не знают.", en: "{{They may not know yet.}}" },
             { ru: "Да сопутствует тебе успех!", en: "{{May you be successful!}}" },
             {
-              ru: "Он сказал, что не может ни с кем разговаривать.",
+              ru: "Он сказал, что нам нельзя ни с кем разговаривать.",
               en: "{{He said we might not speak to anybody.}}",
             },
             {
@@ -74,7 +74,7 @@ export function IntermediateLesson14Part2() {
               en: "{{We have had to do that for years.}}",
             },
             {
-              ru: "Ты не должен тратить столько воды.",
+              ru: "Тебе не нужно тратить столько воды.",
               en: "{{You need not waste so much water.}}",
             },
             { ru: "Он должен им это отдать.", en: "{{He must return it to them.}}" },
@@ -99,7 +99,7 @@ export function IntermediateLesson14Part2() {
             },
             { ru: "Мне нужно это сказать ещё раз?", en: "{{Need}} I say that again?" },
             {
-              ru: "Тебе не нужно удивляться.",
+              ru: "Тебе не нужно ходить туда так часто.",
               en: "You {{needn’t}} go there so often.",
             },
             {
@@ -156,12 +156,12 @@ export function IntermediateLesson14Part2() {
               en: "I {{used to}} go to the office by bicycle.",
             },
             {
-              ru: "Они много жаловались?",
-              en: "{{Used}} they {{to}} complain a lot?",
+              ru: "Они раньше много жаловались?",
+              en: "{{Did}} they {{use to}} complain a lot?",
             },
             {
-              ru: "Она не смотрит эту программу.",
-              en: "She {{usen’t to}} watch that programme.",
+              ru: "Она раньше не смотрела эту программу.",
+              en: "She {{didn’t use to}} watch that programme.",
             },
 
             {

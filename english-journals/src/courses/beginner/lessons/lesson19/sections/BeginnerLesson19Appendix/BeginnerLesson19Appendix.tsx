@@ -17,7 +17,7 @@ export function BeginnerLesson19Appendix() {
       <Group>
         <p>
           19.2. <strong>Порядковые числительные</strong> отвечают на вопрос <em>который?</em> Перед
-          ними всегда стоит определенный артикль <strong>the</strong>.
+          ними часто стоит определенный артикль <strong>the</strong>.
         </p>
         <p>
           first — fifth — twenty-first

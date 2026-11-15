@@ -8,7 +8,7 @@ export function BeginnerLesson13Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 13</h2>
       <Group>
         <p>
-          13.1. <strong>Простое настоящее время</strong> (Present Indefinite) используется для:
+          13.1. <strong>Простое настоящее время</strong> (Present Simple) используется для:
         </p>
         <p>a) выражения привычного, обычного, регулярного действия, например:</p>
         <p>
@@ -23,17 +23,16 @@ export function BeginnerLesson13Appendix() {
           We <strong>live</strong> next to the post-office.
         </p>
         <p>
-          c) выражения действия, которое происходит в данный момент, но только с глаголами мысли,
-          речи, чувства, например:
+          c) описания восприятия в данный момент, например:
         </p>
         <p>
           We <strong>hear</strong> the plane.
           <br />
           We <strong>see</strong> him through the window.
         </p>
-        <p>d) выражения действия в недалёком будущем (с глаголами движения), например:</p>
+        <p>d) выражения будущего действия по расписанию, например:</p>
         <p>
-          In an hour I <strong>take</strong> a plane to London.
+          The plane <strong>leaves</strong> in an hour.
           <br />
           He <strong>starts</strong> his new work on Friday.
         </p>
@@ -46,7 +45,7 @@ export function BeginnerLesson13Appendix() {
           a) <em>толстый</em>　Have you seen that <strong>fat</strong> man?
         </p>
         <p>
-          b) <em>жир, жирный</em>　Isn’t this cheese too <strong>fat</strong> for you?
+          b) <em>жир, жирный</em>　Isn’t this cheese too <strong>fatty</strong> for you?
           <br />
           Too much <strong>fat</strong> is not good for us.
         </p>

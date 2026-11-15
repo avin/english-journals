@@ -82,7 +82,7 @@ export function AdvancedLesson04Part1() {
           items={[
             {
               ru: "Вам следует использовать любую возможность, чтобы упражняться в английской разговорной речи.",
-              en: "You should {{avail yourself of}} every opportunity to practice speaking English.",
+              en: "You should {{avail yourself of}} every opportunity to practise speaking English.",
             },
             {
               ru: "Почему мы ограничиваемся дискуссиями о политике?",

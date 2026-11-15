@@ -88,7 +88,7 @@ export function AdvancedLesson26Part1() {
                 en: "You should immediately {{apologize}} to him.",
               },
               {
-                ru: "Те глупые парни не хотят ходить в школу.",
+                ru: "Те тщеславные парни не хотят ходить в школу.",
                 en: "Those {{vain}} boys don't want to go to school.",
               },
               {
@@ -319,6 +319,7 @@ export function AdvancedLesson26Part1() {
       </Group>
       <Group>
         <p>Познакомимся с последней частью нашего текста:</p>
+        <p>Это учебный текст с устаревшими медицинскими советами. При диарее важно восполнять потерю жидкости и солей; при тяжелых симптомах обратитесь за медицинской помощью.</p>
         <div>
           <h3>Advice for stomach upsets</h3>
           <p>
@@ -470,10 +471,9 @@ export function AdvancedLesson26Part1() {
             { en: "mothers-in-law", ru: "тещи" },
             { en: "notary public", ru: "нотариус" },
             { en: "notaries public", ru: "нотариусы" },
-            { en: "spoonful", ru: "ложка (полная)" },
-            { en: "spoonfuls", ru: "ложки (полные)" },
           ]}
         />
+        <p>Слово spoonful обычно образует множественное число с окончанием в конце: spoonfuls.</p>
       </Group>
       <Group>
         <p>Поупражняемся в использовании этих правил. Переведите предложения на английский:</p>

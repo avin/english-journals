@@ -30,8 +30,8 @@ export function BeginnerLesson30Appendix() {
       </Group>
       <Group>
         <p>
-          <strong>30.3.</strong> После некоторых <strong>глаголов</strong> в роли наречия
-          употребляется <strong>прилагательное:</strong>
+          <strong>30.3.</strong> После некоторых <strong>глаголов-связок</strong> употребляется
+          <strong>прилагательное</strong>, описывающее подлежащее:
         </p>
         <p>
           It <strong>smells</strong> good.

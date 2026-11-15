@@ -122,7 +122,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               ru: "Тот ребенок сам научился ходить.",
-              en: "That child taught {{itself}} to walk.",
+              en: "That child taught {{themselves}} to walk.",
             },
             {
               ru: "После несчастного случая мы вскоре пришли в себя.",
@@ -162,7 +162,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               ru: "В нашем распоряжении была вся квартира.",
-              en: "We had all the apartment to {{ourselves}}.",
+              en: "We had the whole flat to {{ourselves}}.",
             },
             {
               ru: "Они могут это сами сделать?",
@@ -482,7 +482,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               ru: "Ребенок махал отцу с платформы.",
-              en: "The child {{waved}} to its father from the platform.",
+              en: "The child {{waved}} to their father from the platform.",
             },
           ]}
         />

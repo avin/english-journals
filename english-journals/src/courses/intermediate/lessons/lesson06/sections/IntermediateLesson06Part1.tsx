@@ -526,13 +526,13 @@ export function IntermediateLesson06Part1() {
         <div>
           <p>
             Неисчисляемые существительные <strong>furniture</strong> и <strong>information</strong>{" "}
-            в сочетании с некоторыми другими словами также могут становиться исчисляемыми. Такими
-            словами являются слова, обозначающие отдельный предмет или часть предмета:
+            остаются неисчисляемыми. Чтобы обозначить отдельный предмет или порцию информации,
+            можно использовать исчисляемые слова piece или bit:
           </p>
           <p>
-            a piece of information　　информация (одна)
+            a piece of information　　один факт, одно сообщение
             <br />
-            two pieces of information　　две информации (мн.ч.)
+            two pieces of information　　два факта, два сообщения
           </p>
         </div>
         <p>Например:</p>
@@ -801,7 +801,7 @@ export function IntermediateLesson06Part1() {
       <Group>
         <p>
           <em>
-            Слово <strong>million миллион</strong> всегда употребляется в форме множественного
+            Слово <strong>million миллион</strong> обычно употребляется в форме множественного
             числа, если после него стоит предлог <strong>of</strong>:
           </em>
         </p>
@@ -825,7 +825,7 @@ export function IntermediateLesson06Part1() {
           excludeFromPractice
           items={[
             { en: "ten million buses", ru: "десять миллионов автобусов" },
-            { en: "some million children", ru: "несколько миллионов детей" },
+            { en: "some million children", ru: "около миллиона детей" },
           ]}
         />
       </Group>
@@ -844,7 +844,7 @@ export function IntermediateLesson06Part1() {
             { en: "Romania", ru: "Румыния" },
             { en: "Hungary", ru: "Венгрия" },
             { en: "Bulgaria", ru: "Болгария" },
-            { en: "Yugoslavia", ru: "Югославия" },
+            { en: "Croatia", ru: "Хорватия" },
           ]}
         />
       </Group>

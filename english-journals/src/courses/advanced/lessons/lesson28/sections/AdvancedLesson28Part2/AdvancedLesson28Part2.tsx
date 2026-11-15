@@ -28,7 +28,7 @@ export function AdvancedLesson28Part2() {
               ru: "Сколько ты весил три года тому назад?",
               en: "{{How much did you weigh three years ago?}}",
             },
-            { ru: "Почему его тошнит?", en: "{{Why is he being sick?}}" },
+            { ru: "Почему его рвёт?", en: "{{Why is he being sick?}}" },
             {
               ru: "В этом году я несколько раз болел.",
               en: "{{This year I've been sick several times.}}",
@@ -67,7 +67,7 @@ export function AdvancedLesson28Part2() {
             },
             { ru: "Ты останешься дома.", en: "{{You will stay at home.}}" },
             {
-              ru: "После того, как я уеду, они все разрушат.",
+              ru: "К тому времени, как я уеду, они уже всё разрушат.",
               en: "{{By the time I leave, they'll have destroyed everything.}}",
             },
             {
@@ -126,7 +126,7 @@ export function AdvancedLesson28Part2() {
             },
             {
               ru: "Если ты не станешь экономным человеком, ты потеряешь свое состояние очень быстро и другие люди начнут тебя использовать.",
-              en: "{{If you don't become an economical person, you'll lose your fortune very quickly and other people will start taking advantage of you.}}",
+              en: "{{If you don't become more careful with money, you'll lose your fortune very quickly and other people will start taking advantage of you.}}",
             },
             {
               ru: "Что заставило Вас отклонить их заявления?",
@@ -165,7 +165,7 @@ export function AdvancedLesson28Part2() {
               en: "{{I won't send the letter until tomorrow.}}",
             },
             {
-              ru: "Дойдя до перекрестка, она остановилась у светофора, а затем повернула направо.",
+              ru: "Доехав до перекрёстка, она остановилась у светофора, а затем повернула направо.",
               en: "{{After reaching the junction she pulled up at the traffic lights and then turned right.}}",
             },
             {
@@ -192,8 +192,8 @@ export function AdvancedLesson28Part2() {
               en: "{{The man whose car had been stolen reported the theft immediately.}}",
             },
             {
-              ru: "Если ты не выпьешь таблетку, то будешь страдать морской болезнью.",
-              en: "{{If you don't take a pill, you'll be seasick.}}",
+              ru: "Если ты не примешь таблетку, тебя может укачать.",
+              en: "{{If you don't take a tablet, you might get seasick.}}",
             },
             {
               ru: "Ничего не может оправдать твое отсутствие на нашем собрании.",
@@ -229,7 +229,7 @@ export function AdvancedLesson28Part2() {
             },
             {
               ru: "То, что он сказал, не убедило никого, за исключением его самого.",
-              en: "{{What he said didn't convince anybody except him.}}",
+              en: "{{What he said didn't convince anyone except the speaker himself.}}",
             },
             {
               ru: "Закрытие этой фабрики означает увольнение с работы двух тысяч человек.",

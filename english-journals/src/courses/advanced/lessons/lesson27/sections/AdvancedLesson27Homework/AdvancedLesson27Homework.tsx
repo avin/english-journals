@@ -56,7 +56,7 @@ export function AdvancedLesson27Homework() {
       </ExerciseSection>
       <ExerciseSection title="C.">
         <Group>
-          <p>Выберите правильный вариант:</p>
+          <p>Выберите подходящий вариант; в некоторых предложениях возможны оба:</p>
           <ol>
             <li>
               He is being _____.

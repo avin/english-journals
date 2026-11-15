@@ -46,7 +46,7 @@ export function IntermediateLesson0910Vocabulary() {
               { en: "to employ", ru: "принимать на работу" },
               { en: "employer", ru: "работодатель" },
               { en: "factory worker", ru: "рабочий на фабрике" },
-              { en: "family allowance", ru: "деньги на содержание семьи" },
+              { en: "child benefit", ru: "пособие на ребёнка" },
               { en: "Good Friday", ru: "Страстная Пятница" },
               { en: "to go shopping", ru: "ходить за покупками, ходить по магазинам" },
               { en: "gross", ru: "валовой, общий" },

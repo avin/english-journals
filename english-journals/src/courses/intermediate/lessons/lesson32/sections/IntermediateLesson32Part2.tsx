@@ -99,11 +99,11 @@ export function IntermediateLesson32Part2() {
               en: "{{What does the following chapter deal with?}}",
             },
             {
-              ru: "Мы снабдим тебя всеми печатными материалами, в которых ты нуждаешься.",
+              ru: "Мы снабдим тебя всеми письменными принадлежностями, в которых ты нуждаешься.",
               en: "{{We shall supply you with all the writing materials you need.}}",
             },
             {
-              ru: "Дети скучают по рождественским каникулам.",
+              ru: "Дети с нетерпением ждут рождественских каникул.",
               en: "{{The children are longing for the Christmas holidays.}}",
             },
             {

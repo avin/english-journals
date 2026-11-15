@@ -70,7 +70,7 @@ export function AdvancedLesson0910Vocabulary() {
               { en: "junction", ru: "перекресток, соединение дорог, развязка (дорог), развилка" },
               { en: "lengthy", ru: "длинный, растянутый; подробный; мелочный" },
               { en: "nasty", ru: "отвратительный, неприятный, злой" },
-              { en: "nightstand", ru: "ночной столик, ночной шкафчик" },
+              { en: "nightstand (AmE); bedside table (BrE)", ru: "прикроватный столик" },
               { en: "partially", ru: "частично" },
               { en: "passage", ru: "фрагмент, отрывок" },
               { en: "pistol", ru: "пистолет, револьвер" },

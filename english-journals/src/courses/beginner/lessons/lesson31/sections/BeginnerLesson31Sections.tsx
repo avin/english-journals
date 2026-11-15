@@ -53,7 +53,7 @@ export function BeginnerLesson31Part1() {
           items={[
             {
               en: "We don’t know everything about the **matter** yet.",
-              ru: "Мы еще не всё знаем о материи.",
+              ru: "Мы ещё не всё знаем об этом деле.",
             },
             { en: "The **facts** are alarming.", ru: "(Эти) Факты тревожны." },
             {
@@ -109,7 +109,7 @@ export function BeginnerLesson31Part1() {
             },
             {
               ru: "Наша цель - как можно быстрее получить повышение (надбавку).",
-              en: "Our {{object}} is to get a raise as soon as possible.",
+              en: "Our {{object}} is to get a pay rise as soon as possible.",
             },
             {
               ru: "Постарайся раздобыть (получить) все факты.",
@@ -235,7 +235,7 @@ export function BeginnerLesson31Part1() {
             },
             {
               ru: "Поскольку переговоры продолжались, мы еще не получили надбавку.",
-              en: "{{The negotiations still continuing, we haven’t got a raise yet.}}",
+              en: "{{The negotiations still continuing, we haven’t got a pay rise yet.}}",
             },
           ]}
         />
@@ -375,7 +375,7 @@ export function BeginnerLesson31Part1() {
             },
             {
               ru: "Когда позвонил будильник, он был голоден.",
-              en: "{{The alarm-clock ringing, he was hungry.}}",
+              en: "{{The alarm clock ringing, he was hungry.}}",
             },
             {
               ru: "Когда моя сестра сообщила нам новость, мы выбежали из дому.",

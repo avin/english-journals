@@ -340,8 +340,8 @@ export function IntermediateLesson07Part1() {
               en: "The {{vulture}} is one of the ugliest birds.",
             },
             {
-              ru: "Акулы практически никогда не нападают, если вести себя спокойно.",
-              en: "{{Sharks}} hardly ever attack if you keep calm.",
+              ru: "Акулы редко нападают на людей.",
+              en: "{{Sharks}} rarely attack people.",
             },
             {
               ru: "Какой медведь (досл.: вид медведя) полностью белый?",
@@ -445,8 +445,8 @@ export function IntermediateLesson07Part1() {
               ru: "Я не люблю смотреть на (наблюдать) зверя в клетке.",
             },
             {
-              en: "The cheetah can **outrun** any other animal.",
-              ru: "Гепард может обогнать любое другое животное.",
+              en: "The cheetah can **outrun** any other land animal.",
+              ru: "Гепард может обогнать любое другое наземное животное.",
             },
             {
               en: "Most whales live in the **polar** regions.",
@@ -551,7 +551,7 @@ export function IntermediateLesson07Part1() {
         </p>
         <VocabList
           items={[
-            { en: "to be at one’s wit’s (wits’) end", ru: "быть в тупике" },
+            { en: "to be at one’s wits’ end", ru: "быть в тупике" },
             { en: "to keep out of harm’s way", ru: "держаться от греха подальше" },
             { en: "to enjoy oneself to one’s heart’s (hearts’) content", ru: "веселиться от души" },
             { en: "to keep somebody at arm’s length", ru: "держать кого-то на расстоянии" },
@@ -568,7 +568,7 @@ export function IntermediateLesson07Part1() {
           direction="en-ru"
           items={[
             {
-              en: "He **is at his wit’s end** after losing his job.",
+              en: "He **is at his wits’ end** after losing his job.",
               ru: "После потери работы он оказался в тупике.",
             },
             {
@@ -602,7 +602,7 @@ export function IntermediateLesson07Part1() {
       <Group>
         <p>
           В притяжательном падеже с названиями животных иногда употребляется <strong>-’s</strong>.
-          Однако чаще используется конструкция родительного падежа с предлогом <strong>of</strong>:
+          Для названий животных также возможна конструкция с предлогом <strong>of</strong>:
         </p>
         <TransExercise
           direction="en-ru"

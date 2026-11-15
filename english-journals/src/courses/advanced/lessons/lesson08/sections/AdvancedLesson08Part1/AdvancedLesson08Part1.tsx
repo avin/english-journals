@@ -79,7 +79,7 @@ export function AdvancedLesson08Part1() {
               en: "The cat {{licked the plate clean}}.",
             },
             {
-              ru: "Наш кот начал фыркать, когда увидел собаку.",
+              ru: "Наш кот начал мурлыкать, когда увидел собаку.",
               en: "Our cat began to {{purr}} when it saw a dog.",
             },
             {
@@ -489,8 +489,7 @@ export function AdvancedLesson08Part1() {
           ]}
         />
         <p>
-          От большинства приведенных выше прилагательных можно образовать наречия, добавляя к ним
-          слово <strong>way</strong>, <strong>fashion</strong> или <strong>manner</strong>,
+          Некоторые из этих прилагательных можно использовать в обстоятельственных оборотах со словом <strong>way</strong>, <strong>fashion</strong> или <strong>manner</strong>,
           например:
         </p>
         <TransExercise

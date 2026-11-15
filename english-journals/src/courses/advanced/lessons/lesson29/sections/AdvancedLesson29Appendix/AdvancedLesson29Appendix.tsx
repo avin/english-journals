@@ -65,8 +65,7 @@ export function AdvancedLesson29Appendix() {
         />
 
         <p>
-          В AE конструкция to have got может быть использована в разговорном языке, и при этом
-          обычно опускают to have:
+          В неформальном разговоре в начале вопроса можно опустить have you. Это встречается в обоих вариантах:
         </p>
         <TransExercise
           direction="en-ru"
@@ -147,7 +146,7 @@ export function AdvancedLesson29Appendix() {
         <p>
           BE и AE: quit - quit - quit (форма quitted встречается редко).
           <br />
-          BE: dive - dived - dived; AE: dive - dove - dived.
+          BE: dive — dived — dived. В AE в прошедшем времени встречается также dove.
         </p>
         <p>
           в) глаголы to burn, to dream, to learn, to smell, to spell, to spill, to spoil являются
@@ -204,7 +203,7 @@ export function AdvancedLesson29Appendix() {
             </tr>
           </tbody>
         </table>
-        <p>6. В AE используется like вместо as или as if (в разговорном языке):</p>
+        <p>6. В разговорном английском like может заменять as или as if. Это встречается и в AE, и в BE:</p>
         <table>
           <thead>
             <tr>
@@ -260,7 +259,7 @@ export function AdvancedLesson29Appendix() {
             <tr>
               <td>cooker</td>
               <td>stove</td>
-              <td>кухня</td>
+              <td>кухонная плита</td>
             </tr>
             <tr>
               <td>dustbin</td>

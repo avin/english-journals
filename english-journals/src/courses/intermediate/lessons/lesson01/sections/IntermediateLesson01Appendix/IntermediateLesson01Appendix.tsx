@@ -6,8 +6,8 @@ export function IntermediateLesson01Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 1</h2>
       <Group>
         <p>
-          <strong>1.1.</strong> Неопределенный артикль употребляется после <strong>as</strong> и{" "}
-          <strong>for</strong> перед существительными в единственном числе:
+          <strong>1.1.</strong> Неопределенный артикль может употребляться после <strong>as</strong> и{" "}
+          <strong>for</strong> перед исчисляемыми существительными в единственном числе:
         </p>
         <p>
           My brother worked there <u>as</u> a farmer.
@@ -17,8 +17,8 @@ export function IntermediateLesson01Appendix() {
       </Group>
       <Group>
         <p>
-          <strong>1.2.</strong> Неопределенный артикль употребляется после <strong>with</strong> и{" "}
-          <strong>without</strong> перед существительными в единственном числе:
+          <strong>1.2.</strong> Неопределенный артикль может употребляться после <strong>with</strong> и{" "}
+          <strong>without</strong> перед исчисляемыми существительными в единственном числе:
         </p>
         <p>
           What do they call a plane <u>without</u> an engine?
@@ -29,7 +29,7 @@ export function IntermediateLesson01Appendix() {
       <Group>
         <p>
           <strong>1.3.</strong> Неопределенный артикль употребляется в восклицаниях, начинающихся на{" "}
-          <strong>what</strong> или <strong>such</strong>, перед существительными в единственном
+          <strong>what</strong> или <strong>such</strong>, перед исчисляемыми существительными в единственном
           числе:
         </p>
         <p>

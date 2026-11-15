@@ -124,8 +124,8 @@ export function Lesson21Continuation() {
           direction="en-ru"
           items={[
             {
-              en: "You have to have a **spare** tyre.",
-              ru: "Ты должен иметь запасную покрышку.",
+              en: "You need a **spare** tyre.",
+              ru: "Тебе нужна запасная покрышка.",
             },
             {
               en: "The **left** indicator is out of order.",
@@ -233,7 +233,7 @@ export function Lesson21Continuation() {
         </p>
         <VocabList
           items={[
-            { en: "to fill up — filled — filled", ru: "наполнять (напр., бак)" },
+            { en: "to fill up — filled up — filled up", ru: "наполнять (напр., бак)" },
             { en: "to check — checked — checked", ru: "контролировать, проверять" },
             { en: "to repair — repaired — repaired", ru: "ремонтировать, налаживать" },
             { en: "to brake — braked — braked", ru: "тормозить" },
@@ -464,7 +464,7 @@ export function Lesson21Continuation() {
             { ru: "То изобретение впечатляет.", en: "{{That invention is exciting.}}" },
             { ru: "Это задание трудное.", en: "{{This task is a difficult one.}}" },
             {
-              ru: "(Этот) Фильм был очень печальным.",
+              ru: "(Этот) Фильм очень разочаровал.",
               en: "{{The film was very disappointing.}}",
             },
             {

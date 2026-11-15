@@ -59,13 +59,13 @@ export function AdvancedLesson31Appendix() {
               ru: "По мере того как он богател, он встречал все больше и больше людей.",
             },
             {
-              en: "When I’ve graduated from the university I’ll get a well-paid job at this lawyer’s office.",
+              en: "When I’ve graduated from university, I’ll get a well-paid job at this law firm.",
               ru: "После окончания университета я получу хорошо оплачиваемую работу в этом юридическом офисе.",
             },
             { en: "He won’t come until tomorrow.", ru: "Он приедет только завтра." },
             {
               en: "Whenever I am at his place there’s always an accident.",
-              ru: "Когда бы я не был у него в квартире, всегда случается какое-то происшествие.",
+              ru: "Когда бы я ни был у него в квартире, всегда случается какое-то происшествие.",
             },
           ]}
         />

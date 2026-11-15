@@ -59,7 +59,7 @@ export function AdvancedLesson19Part1() {
             },
             {
               ru: "В этом скелете не хватает нескольких костей.",
-              en: "This {{skeleton}} hasn't got a few bones.",
+              en: "This {{skeleton}} is missing a few bones.",
             },
             { ru: "Из чего состоит мозг?", en: "What does the {{brain}} consist of?" },
             {
@@ -269,7 +269,7 @@ export function AdvancedLesson19Part1() {
             },
             {
               en: "Who **sorted out** this **squabble**?",
-              ru: "Кто предотвратил эту ссору?",
+              ru: "Кто уладил эту ссору?",
             },
           ]}
         />
@@ -405,7 +405,7 @@ export function AdvancedLesson19Part1() {
             },
             {
               en: "Our Chappy has caused havoc in their garden, and now it looks like a heap of weeds.",
-              ru: "{{Наш Чаппи устроил переполох в их саду, и сейчас он выглядит как куча мусора.}}",
+              ru: "{{Наш Чаппи устроил переполох в их саду, и сейчас он выглядит как куча сорняков.}}",
             },
             {
               en: "But it has always been weedy.",
@@ -421,7 +421,7 @@ export function AdvancedLesson19Part1() {
             },
             {
               en: "She sorted out the squabble between him and me.",
-              ru: "{{Она предотвратила ссору между ним и мной.}}",
+              ru: "{{Она уладила ссору между ним и мной.}}",
             },
           ]}
         />

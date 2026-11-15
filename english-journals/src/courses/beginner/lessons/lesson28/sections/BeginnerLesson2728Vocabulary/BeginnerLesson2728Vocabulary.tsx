@@ -9,7 +9,7 @@ export function BeginnerLesson2728Vocabulary() {
         <div>
           <VocabList
             items={[
-              { en: "to accuse (of)", ru: "обвинять, осуждать" },
+              { en: "to accuse (of)", ru: "обвинять" },
               { en: "to arrest", ru: "арестовать" },
               { en: "to attend", ru: "посещать, присутствовать" },
               { en: "bachelor", ru: "холостяк" },
@@ -54,7 +54,7 @@ export function BeginnerLesson2728Vocabulary() {
               { en: "obviously", ru: "очевидно, явно" },
               { en: "outrageous", ru: "1) неистовый; 2) оскорбительный, возмутительный" },
               { en: "pickpocket", ru: "карманный вор, карманник" },
-              { en: "police-station", ru: "комиссариат, полицейский участок" },
+              { en: "police station", ru: "комиссариат, полицейский участок" },
               { en: "prisoner", ru: "заключенный, узник, арестант" },
               { en: "to prosecute", ru: "преследовать судебным порядком" },
               { en: "to punish", ru: "наказывать" },
@@ -71,7 +71,7 @@ export function BeginnerLesson2728Vocabulary() {
               { en: "service", ru: "служба (здесь: церковная)" },
               { en: "shoplifter", ru: "магазинный вор" },
               { en: "single", ru: "одинокий (холостой, незамужняя)" },
-              { en: "speeding", ru: "превышение скорости, езда с максимальной скоростью" },
+              { en: "speeding", ru: "превышение скорости" },
               { en: "sufficient", ru: "достаточный" },
               { en: "to swear", ru: "клясться, присягать" },
               { en: "swore", ru: "клялся (прош.вр.)" },
@@ -81,8 +81,8 @@ export function BeginnerLesson2728Vocabulary() {
               { en: "ticket", ru: "квитанция (здесь штрафная)" },
               { en: "violent", ru: "сильный, жестокий" },
               { en: "wedding", ru: "брак, бракосочетание" },
-              { en: "wedding-day", ru: "день бракосочетания" },
-              { en: "wedding-ring", ru: "обручальное кольцо" },
+              { en: "wedding day", ru: "день бракосочетания" },
+              { en: "wedding ring", ru: "обручальное кольцо" },
             ]}
           />
         </div>

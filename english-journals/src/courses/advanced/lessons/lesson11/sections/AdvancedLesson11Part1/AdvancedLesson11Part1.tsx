@@ -477,10 +477,10 @@ export function AdvancedLesson11Part1() {
         <p>
           It's hot. It's Thursday. It's ten miles from X to Z. How's it going? It's fun being here.
         </p>
-        <p>It's no use doing that.</p>
+        <p>It's no use doing that. Также возможно: There's no use (in) doing that.</p>
         <p>
           <s>There is hot.</s> <s>There is Thursday.</s> <s>There's ten miles from X to Z.</s>{" "}
-          <s>How's there going?</s> <s>There's fun being here.</s> <s>There's no use doing that.</s>
+          <s>How's there going?</s> <s>There's fun being here.</s>
         </p>
       </Group>
 

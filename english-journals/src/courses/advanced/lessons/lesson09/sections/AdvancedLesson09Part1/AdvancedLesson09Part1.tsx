@@ -315,7 +315,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               en: "Did they take a bus to the theatre?",
-              en2: "{{No, they didn't. They took a taxi.}}",
+              en2: "{{No. They agreed to take a taxi.}}",
             },
             {
               en: "How long was the performance?",
@@ -514,7 +514,7 @@ export function AdvancedLesson09Part1() {
               en: "I had to spit it out because I couldn't {{get it down}}.",
             },
             {
-              ru: "Эта работа меня огорчает.",
+              ru: "Не работа меня огорчает.",
               en: "It is not my work that {{gets me down}}.",
             },
             {

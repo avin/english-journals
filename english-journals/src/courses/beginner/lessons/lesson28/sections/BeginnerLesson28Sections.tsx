@@ -14,8 +14,8 @@ export function BeginnerLesson28Part1() {
         <VocabList
           items={[
             { en: "wedding", ru: "брак, бракосочетание" },
-            { en: "wedding-day", ru: "день бракосочетания" },
-            { en: "wedding-ring", ru: "обручальное кольцо" },
+            { en: "wedding day", ru: "день бракосочетания" },
+            { en: "wedding ring", ru: "обручальное кольцо" },
             { en: "God", ru: "бог" },
             { en: "bride", ru: "невеста" },
             { en: "bridegroom", ru: "жених" },
@@ -37,11 +37,11 @@ export function BeginnerLesson28Part1() {
             { en: "God", ru: "бог" },
             { en: "guest", ru: "гость" },
             { en: "service", ru: "служба (здесь: церковная)" },
-            { en: "wedding-ring", ru: "обручальное кольцо" },
+            { en: "wedding ring", ru: "обручальное кольцо" },
             { en: "divorce", ru: "развод" },
             { en: "wedding", ru: "брак, бракосочетание" },
             { en: "marriage", ru: "супружество, союз" },
-            { en: "wedding-day", ru: "день бракосочетания" },
+            { en: "wedding day", ru: "день бракосочетания" },
             { en: "bridegroom", ru: "жених" },
             { en: "relatives", ru: "родственники, семья" },
           ]}
@@ -56,7 +56,7 @@ export function BeginnerLesson28Part1() {
           direction="en-ru"
           items={[
             {
-              en: "When is their **wedding-day**?",
+              en: "When is their **wedding day**?",
               ru: "Когда у них бракосочетание (свадьба)?",
             },
             {
@@ -64,7 +64,7 @@ export function BeginnerLesson28Part1() {
               ru: "Какое то было прекрасное венчание!",
             },
             {
-              en: "He bought expensive **wedding-rings**.",
+              en: "He bought expensive **wedding rings**.",
               ru: "Он купил дорогие обручальные кольца.",
             },
             {
@@ -120,11 +120,11 @@ export function BeginnerLesson28Part1() {
             },
             {
               ru: "Ты уже купил обручальные кольца?",
-              en: "Have you bought the {{wedding-rings}} yet?",
+              en: "Have you bought the {{wedding rings}} yet?",
             },
             {
               ru: "Он сказал, что никогда не забудет дня своего бракосочетания.",
-              en: "He said he would never forget his {{wedding-day}}.",
+              en: "He said he would never forget his {{wedding day}}.",
             },
             {
               ru: "Они опоздали (досл.: были опоздавшими) на службу в церковь.",
@@ -153,12 +153,12 @@ export function BeginnerLesson28Part1() {
             { ru: "жених", en: "{{bridegroom}}" },
             { ru: "развод", en: "{{divorce}}" },
             { ru: "гость", en: "{{guest}}" },
-            { ru: "обручальное кольцо", en: "{{wedding-ring}}" },
+            { ru: "обручальное кольцо", en: "{{wedding ring}}" },
             { ru: "невеста", en: "{{bride}}" },
             { ru: "служба (в церкви)", en: "{{service}}" },
             { ru: "бог", en: "{{God}}" },
             { ru: "родственники, семья", en: "{{relatives}}" },
-            { ru: "день бракосочетания", en: "{{wedding-day}}" },
+            { ru: "день бракосочетания", en: "{{wedding day}}" },
             { ru: "брак", en: "{{wedding}}" },
             { ru: "холостяк", en: "{{bachelor}}" },
             { ru: "супружество", en: "{{marriage}}" },
@@ -329,7 +329,7 @@ export function BeginnerLesson28Part1() {
               ru: "Большинство людей религиозно?",
               en: "Are most people {{religious}}?",
             },
-            { ru: "Ты радовалась, как ребенок?", en: "Were you {{happy}} as a child?" },
+            { ru: "Ты была счастлива в детстве?", en: "Were you {{happy}} as a child?" },
           ]}
         />
       </Group>
@@ -394,8 +394,8 @@ export function BeginnerLesson28Part1() {
         <p>
           <u>Примечание 1:</u>{" "}
           <em>
-            глагол <strong>to be</strong> в придаточных нереального условия имеет форму{" "}
-            <strong>were</strong> для единственного и множественного числа. Например:
+            глагол <strong>to be</strong> в придаточных нереального условия может иметь форму{" "}
+            <strong>were</strong> для единственного и множественного числа; с I, he, she и it также употребляется was. Например:
           </em>
         </p>
         <p>
@@ -420,7 +420,7 @@ export function BeginnerLesson28Part1() {
         </p>
         <p>
           А: прошедшее — <strong>If +</strong> заверш. прош. вр.　,　Б: прошедшее —{" "}
-          <strong>would +</strong> наст. заверш. вр.
+          <strong>would + have +</strong> причастие прошедшего времени
           <br />
           <strong>If I had had money, I would have bought a car.</strong>
           <br />
@@ -527,7 +527,7 @@ export function BeginnerLesson28Part1() {
             },
             { en: "Why have you **divorced** her?", ru: "Почему ты с ней развёлся?" },
             {
-              en: "We **attended** the wedding-service.",
+              en: "We **attended** the wedding service.",
               ru: "Мы присутствовали на венчании в церкви (досл.: на брачной церковной службе).",
             },
             {
@@ -581,7 +581,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               ru: "Ты когда-нибудь был на венчании в церкви?",
-              en: "{{Have}} you ever {{attended}} a wedding-service?",
+              en: "{{Have}} you ever {{attended}} a wedding service?",
             },
             {
               ru: "Они верили тому, что люди говорят.",
@@ -798,7 +798,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               ru: "Она уже больше не та счастливая женщина, какой она была в день своего бракосочетания.",
-              en: "{{She is no longer the happy woman she was on her wedding-day.}}",
+              en: "{{She is no longer the happy woman she was on her wedding day.}}",
             },
             {
               ru: "Жених знал невесту очень долгое время.",
@@ -806,7 +806,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               ru: "На этой неделе было много венчаний в церкви.",
-              en: "{{There have been many wedding-services this week.}}",
+              en: "{{There have been many wedding services this week.}}",
             },
             {
               ru: "Почему он поклялся остаться холостяком?",
@@ -814,7 +814,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               ru: "Обручальные кольца, которые нам показали, были невероятно дорогими.",
-              en: "{{The wedding-rings we were shown were outrageously expensive.}}",
+              en: "{{The wedding rings we were shown were outrageously expensive.}}",
             },
           ]}
         />

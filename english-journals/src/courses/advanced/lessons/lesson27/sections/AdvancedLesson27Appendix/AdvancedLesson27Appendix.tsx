@@ -38,7 +38,7 @@ export function AdvancedLesson27Appendix() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "He is being sick.", ru: "Его тошнит." },
+            { en: "He is being sick.", ru: "Его рвет." },
             { en: "He is sick.", ru: "Он болен." },
           ]}
         />
@@ -46,7 +46,7 @@ export function AdvancedLesson27Appendix() {
       <Group>
         <p>
           27.2. Глаголы, значение которых в длительной форме несколько отличается от их значения в
-          простой форме:
+          приведенных примерах с простой формой. Некоторые из этих значений возможны в обеих формах:
         </p>
         <table>
           <thead>
@@ -243,7 +243,7 @@ export function AdvancedLesson27Appendix() {
           items={[
             {
               en: "I'll be working tomorrow.",
-              ru: "Завтра я буду работать. (это нейтральное утверждение о завтрашнем дне, лишенное каких-либо эмоций или пожеланий)",
+              ru: "Завтра я буду работать. (это может быть нейтральное утверждение о завтрашнем дне)",
             },
             {
               en: "I'll work tomorrow.",

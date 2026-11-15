@@ -527,7 +527,7 @@ export function IntermediateLesson11Part2() {
           direction="en-ru"
           items={[
             {
-              en: "There is **every chance** that there will be a live telecast.",
+              en: "There is **every chance** that there will be a live broadcast.",
               ru: "(Есть) Большая вероятность, что будет прямая трансляция.",
             },
             {

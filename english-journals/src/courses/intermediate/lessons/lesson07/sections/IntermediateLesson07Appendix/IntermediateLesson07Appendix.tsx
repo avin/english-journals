@@ -69,8 +69,8 @@ export function IntermediateLesson07Appendix() {
         </p>
         <p>
           The <strong>sick woman</strong> was taken to hospital.
-          <br />В роли именной части составного сказуемого слово <strong>sick</strong> имеет другое
-          значение:
+          <br />После глагола <strong>sick</strong> может также означать плохое самочувствие; в
+          британском английском <strong>feel sick</strong> означает и тошноту:
           <br />
           Going by car made me <strong>feel sick</strong>.
         </p>

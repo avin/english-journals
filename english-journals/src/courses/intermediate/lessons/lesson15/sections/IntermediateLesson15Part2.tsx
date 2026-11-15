@@ -35,7 +35,7 @@ export function IntermediateLesson15Part2() {
                 en: "A {{grocer}} sells all kinds of food.",
               },
               {
-                ru: "Автобус был заполнен только наполовину.",
+                ru: "Фургон был заполнен только наполовину.",
                 en: "The {{van}} was only half full.",
               },
               { ru: "Мясник продает мясо.", en: "A {{butcher}} sells meat." },
@@ -110,7 +110,7 @@ export function IntermediateLesson15Part2() {
       <Group>
         <p>
           Теперь повторим употребление простого прошедшего времени (
-          <strong>Past Indefinite Tense</strong>) и формы некоторых глаголов в этом времени.
+          <strong>Past Simple</strong>) и формы некоторых глаголов в этом времени.
           Заполните пропуски в английских предложениях соответствующей формой глаголов в простом
           прошедшем времени:
         </p>
@@ -515,7 +515,7 @@ export function IntermediateLesson15Part2() {
           items={[
             {
               en: "We **are to meet** in front of the hotel.",
-              ru: "Мы *должны встретиться* напротив the гостиницы.",
+              ru: "Мы *должны встретиться* напротив гостиницы.",
             },
             {
               en: "He **is to appear** on television tonight.",
@@ -632,7 +632,7 @@ export function IntermediateLesson15Part2() {
               ru: "Мы не желаем делать это снова.",
               en: "{{We are not eager to do it again.}}",
             },
-            { ru: "Мне не нужно было ждать этого.", en: "{{I needn’t wait for it.}}" },
+            { ru: "Мне не нужно ждать этого.", en: "{{I needn’t wait for it.}}" },
             { ru: "Не злитесь так!", en: "{{Don’t be so angry!}}" },
             {
               ru: "Вам нет необходимости доставлять это сегодня.",

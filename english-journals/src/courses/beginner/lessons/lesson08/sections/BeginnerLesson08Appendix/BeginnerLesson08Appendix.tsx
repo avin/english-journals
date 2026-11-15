@@ -15,8 +15,7 @@ export function BeginnerLesson08Appendix() {
           wom<u>a</u>n - wom<u>e</u>n
         </p>
         <p>
-          <strong>People</strong> не имеет формы единственного числа, так как является собирательным
-          существительным.
+          <strong>People</strong> в значении «люди» употребляется с глаголом во множественном числе; для одного человека используется <strong>person</strong>.
         </p>
         <TransExercise
           direction="en-ru"
@@ -24,7 +23,7 @@ export function BeginnerLesson08Appendix() {
         />
       </Group>
       <Group>
-        <p>8.2. Общее правило образования степеней сравнения прилагательных:</p>
+        <p>8.2. Степени сравнения некоторых коротких прилагательных:</p>
         <table>
           <tbody>
             <tr>
@@ -125,8 +124,7 @@ export function BeginnerLesson08Appendix() {
       <Group>
         <p>
           8.6. Настоящее завершенное время образуется с помощью глагола <strong>to have</strong>,
-          изменяющегося по лицам, и смыслового глагола в форме причастия совершенного вида (прош.
-          времени).
+          изменяющегося по лицам, и смыслового глагола в форме причастия прошедшего времени.
         </p>
         <TransExercise
           direction="en-ru"

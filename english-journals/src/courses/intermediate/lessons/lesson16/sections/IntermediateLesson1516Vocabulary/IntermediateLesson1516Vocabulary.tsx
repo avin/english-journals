@@ -46,7 +46,7 @@ export function IntermediateLesson1516Vocabulary() {
               { en: "faithful", ru: "верный, преданный" },
               { en: "Gospel", ru: "Евангелие" },
               { en: "grace", ru: "милость" },
-              { en: "graceful", ru: "милостивый" },
+              { en: "graceful", ru: "грациозный, изящный" },
               { en: "grave", ru: "могила" },
               { en: "heaven", ru: "небеса" },
               { en: "hell", ru: "ад" },

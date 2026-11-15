@@ -155,7 +155,7 @@ export function AdvancedLesson05Part1() {
               ru: "забота, беспокойство, огорчение, проблема; касаться, иметь отношение",
             },
             { en: "to claim", ru: "утверждать, требовать" },
-            { en: "fictional", ru: "литературный" },
+            { en: "fictional", ru: "вымышленный" },
             { en: "provable", ru: "доказуемый" },
             { en: "effect", ru: "эффект, влияние" },
             { en: "simulation", ru: "симуляция, моделирование" },
@@ -370,7 +370,7 @@ export function AdvancedLesson05Part1() {
               ru: "Перестань! Ты нанес достаточно вреда!",
               en: "{{Stop it! You've done enough damage!}}",
             },
-            { ru: "Ты сделал много работы!", en: "{{You did a good job.}}" },
+            { ru: "Ты хорошо поработал!", en: "{{You did a good job.}}" },
             {
               ru: "Это лекарство тебе поможет. Проглоти его!",
               en: "{{This medicine will do you good. Swallow it!}}",

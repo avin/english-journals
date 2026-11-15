@@ -54,7 +54,7 @@ export function IntermediateLesson26Appendix() {
             },
             {
               en: "Do it **whenever** there’s an opportunity.",
-              ru: "Сделай это, как только будет возможность.",
+              ru: "Делай это всякий раз, когда есть возможность.",
             },
           ]}
         />

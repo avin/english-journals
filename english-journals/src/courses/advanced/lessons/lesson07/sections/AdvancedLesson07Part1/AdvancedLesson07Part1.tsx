@@ -123,7 +123,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               ru: "Я просто не знаю, что делать с моим сыном.",
-              en: "I'm {{at my wit's end}} what to do with my son.",
+              en: "I'm {{at my wits' end}} what to do with my son.",
             },
             {
               ru: "Видишь ли ты зубы этой собаки?",
@@ -694,7 +694,7 @@ export function AdvancedLesson07Part1() {
         />
         <p>
           <em>
-            <strong>might have</strong> означает большую степень неуверенности. Иногда выражение{" "}
+            <strong>might have</strong> выражает возможность в прошлом. Иногда выражение{" "}
             <strong>might have</strong> можно заменить выражением{" "}
             <strong>it is possible that</strong>, например: It is possible that he missed the train.
           </em>
@@ -726,7 +726,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "I didn't need to work so hard.",
-              ru: "Мне не нужно было так много работать. (и не работал)",
+              ru: "Мне не нужно было так много работать. (из этой фразы неясно, работал ли я)",
             },
             {
               en: "6. I should (ought to) have opened the window.",

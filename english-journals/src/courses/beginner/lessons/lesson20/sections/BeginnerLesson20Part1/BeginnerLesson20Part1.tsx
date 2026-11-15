@@ -10,11 +10,11 @@ export function BeginnerLesson20Part1() {
         <p>Познакомьтесь с новыми словами на тему "Уличное движение":</p>
         <VocabList
           items={[
-            { en: "zebra-crossing", ru: "переход («зебра»)" },
-            { en: "traffic-lights", ru: "светофор" },
+            { en: "zebra crossing", ru: "переход («зебра»)" },
+            { en: "traffic lights", ru: "светофор" },
             { en: "pedestrian", ru: "пешеход" },
             { en: "right of way", ru: "преимущество проезда (в дорожном движении)" },
-            { en: "time-table", ru: "расписание" },
+            { en: "timetable", ru: "расписание" },
             { en: "cab", ru: "такси" },
             { en: "destination", ru: "цель путешествия, место назначения" },
             { en: "underground", ru: "метро" },
@@ -34,10 +34,10 @@ export function BeginnerLesson20Part1() {
             { en: "destination", ru: "цель путешествия, место назначения" },
             { en: "pedestrian", ru: "пешеход" },
             { en: "witness", ru: "свидетель, очевидец" },
-            { en: "zebra-crossing", ru: "переход («зебра»)" },
+            { en: "zebra crossing", ru: "переход («зебра»)" },
             { en: "underground", ru: "метро" },
-            { en: "time-table", ru: "расписание" },
-            { en: "traffic-lights", ru: "светофор" },
+            { en: "timetable", ru: "расписание" },
+            { en: "traffic lights", ru: "светофор" },
             { en: "onlookers", ru: "наблюдатель, зритель" },
             { en: "ambulance", ru: "скорая помощь, машина скорой помощи" },
             { en: "cab", ru: "такси" },
@@ -63,10 +63,10 @@ export function BeginnerLesson20Part1() {
               ru: "Зрители хотели всё видеть.",
             },
             {
-              en: "Even a zebra-crossing can be dangerous.",
+              en: "Even a zebra crossing can be dangerous.",
               ru: "Даже пешеходный переход может быть опасным.",
             },
-            { en: "Aren’t there any traffic-lights there?", ru: "Там нет светофора?" },
+            { en: "Aren’t there any traffic lights there?", ru: "Там нет светофора?" },
             {
               en: "Some pedestrians do not look well enough.",
               ru: "Некоторые пешеходы недостаточно хорошо смотрят.",
@@ -76,7 +76,7 @@ export function BeginnerLesson20Part1() {
               ru: "Иногда мы должны уступить дорогу.",
             },
             {
-              en: "Where can I get a time-table?",
+              en: "Where can I get a timetable?",
               ru: "Где я могу получить расписание?",
             },
             {
@@ -94,16 +94,16 @@ export function BeginnerLesson20Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Это старое расписание занятий.", en: "This {{time-table}} is old." },
+            { ru: "Это старое расписание занятий.", en: "This {{timetable}} is old." },
             { ru: "Было мало пешеходов.", en: "There were few {{pedestrians}}." },
             { ru: "Зрители быстро разошлись.", en: "The {{onlookers}} soon left." },
             {
               ru: "Пешеходные переходы используются не всеми.",
-              en: "The {{zebra-crossings}} are not used by everybody.",
+              en: "The {{zebra crossings}} are not used by everybody.",
             },
             {
               ru: "Светофоры были неисправны.",
-              en: "The {{traffic-lights}} were out of order.",
+              en: "The {{traffic lights}} were out of order.",
             },
             {
               ru: "Машина скорой помощи приехала слишком поздно.",
@@ -127,15 +127,15 @@ export function BeginnerLesson20Part1() {
           items={[
             { ru: "такси", en: "{{cab}}" },
             { ru: "наблюдатель, зритель", en: "{{onlooker}}" },
-            { ru: "расписание движения", en: "{{time-table}}" },
+            { ru: "расписание движения", en: "{{timetable}}" },
             { ru: "метро", en: "{{underground}}" },
             { ru: "преимущество проезда", en: "{{right of way}}" },
             { ru: "цель путешествия", en: "{{destination}}" },
-            { ru: "пешеходный переход", en: "{{zebra-crossing}}" },
+            { ru: "пешеходный переход", en: "{{zebra crossing}}" },
             { ru: "скорая помощь, машина скорой помощи", en: "{{ambulance}}" },
             { ru: "пешеход", en: "{{pedestrian}}" },
             { ru: "свидетель", en: "{{witness}}" },
-            { ru: "светофор", en: "{{traffic-lights}}" },
+            { ru: "светофор", en: "{{traffic lights}}" },
           ]}
         />
       </Group>
@@ -154,7 +154,7 @@ export function BeginnerLesson20Part1() {
         />
         <p>
           <em>
-            С существительными, обозначающими предметы, употребляется оборот с предлогом{" "}
+            С существительными, обозначающими предметы, также возможен оборот с предлогом{" "}
             <strong>of</strong>, например:
           </em>
         </p>
@@ -408,8 +408,8 @@ export function BeginnerLesson20Part1() {
           <tbody>
             <tr>
               <td>to run over — переехать</td>
-              <td>ran</td>
-              <td>run</td>
+              <td>ran over</td>
+              <td>run over</td>
             </tr>
             <tr>
               <td>to hit — ударять, попадать</td>
@@ -433,7 +433,7 @@ export function BeginnerLesson20Part1() {
               ru: "На мальчика наехал автомобиль.",
             },
             {
-              en: "The car hit him on a zebra-crossing.",
+              en: "The car hit him on a zebra crossing.",
               ru: "Машина ударила его на переходе («зебре»).",
             },
             {
@@ -555,7 +555,7 @@ export function BeginnerLesson20Part1() {
         </p>
         <p>
           Если нужно поставить вопрос к подлежащему, то вопросительное слово ставится на первое
-          место, а глагол-сказуемое без вспомогательного глагола - на второе.
+          место, а глагол следует за ним без вспомогательного do; другие вспомогательные глаголы сохраняются.
         </p>
         <TransExercise
           direction="en-ru"
@@ -675,10 +675,10 @@ export function BeginnerLesson20Part1() {
           <em>Возвратимся к теме страдательного залога. Вот примеры, в которых конструкция:</em>
         </p>
         <p>
-          форма <strong>to be</strong> + причастие совершенного вида
+          форма <strong>to be</strong> + причастие прошедшего времени
         </p>
         <p>
-          <em>не может рассматриваться как страдательный залог.</em>
+          <em>может описывать состояние.</em>
         </p>
         <TransExercise
           direction="en-ru"
@@ -692,10 +692,7 @@ export function BeginnerLesson20Part1() {
         />
         <p>
           <em>
-            Во всех этих случаях предложение выражает состояние. Причастие совершенного вида
-            выполняет в них функцию прилагательного, а форма <strong>to be</strong> здесь - связка.
-            О страдательном залоге можно говорить лишь в тех случаях, когда упомянутая конструкция
-            описывает действие.
+            В этих примерах конструкция описывает состояние; причастие может выполнять функцию прилагательного. В другом контексте подобная форма может описывать действие в страдательном залоге.
           </em>
         </p>
       </Group>
@@ -755,7 +752,7 @@ export function BeginnerLesson20Part1() {
             },
             {
               ru: "Кто сделал это расписание?",
-              en: "{{Who has made this time-table?}}",
+              en: "{{Who has made this timetable?}}",
             },
             {
               ru: "Какими людьми это было вызвано?",

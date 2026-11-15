@@ -56,7 +56,7 @@ export function AdvancedLesson17Part2() {
               en: "{{I would rather she stopped coming to see you.}}",
             },
             {
-              ru: "Если бы только он послушал тогда моего совета, он был бы сейчас жив.",
+              ru: "Если бы только он послушал тогда моего совета, он, возможно, был бы сейчас жив.",
               en: "{{If only he had taken my advice then, he might be alive now.}}",
             },
             {
@@ -566,7 +566,7 @@ export function AdvancedLesson17Part2() {
             },
             {
               ru: "находиться по соседству с чем-либо",
-              en: "{{to be in the vicinity of/to}}",
+              en: "{{to be in the vicinity of}}",
             },
             { ru: "брать иностранных студентов", en: "{{to take foreign students}}" },
             { ru: "доставлять беспокойство", en: "{{to make trouble}}" },

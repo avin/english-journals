@@ -13,7 +13,7 @@ export function IntermediateLesson16Part1() {
           <p>
             Вставьте в английские предложения одно из следующих слов: 1. clothes　2. buttons　3.
             hat　4. collar　5. sleeves　6. pocket　7. skirt　8. blouse　9. handbag　10.
-            necklace　11. ear-ring　12. jersey
+            necklace　11. earring　12. jersey
           </p>
           <TransExercise
             direction="ru-en"
@@ -40,7 +40,7 @@ export function IntermediateLesson16Part1() {
               },
               {
                 ru: "Она носила серебряные серьги.",
-                en: "She was wearing silver {{ear-rings}}.",
+                en: "She was wearing silver {{earrings}}.",
               },
               {
                 ru: "Вам не нужно носить свитер летом.",
@@ -482,7 +482,7 @@ export function IntermediateLesson16Part1() {
       <Group>
         <p>
           <em>
-            Для образования будущего времени (<strong>Future Indefinite Tense</strong>) во всех
+            Для образования будущего времени (<strong>Future Simple</strong>) во всех
             лицах употребляется <strong>will</strong>. С <strong>I</strong> и <strong>we</strong>
             также возможно более формальное <strong>shall</strong>:
           </em>
@@ -688,7 +688,7 @@ export function IntermediateLesson16Part1() {
         <p>
           <em>
             Вспомогательный глагол <strong>will</strong> употребляется при образовании
-            простого будущего времени (<strong>Future Indefinite Tense</strong>) во всех лицах:
+            простого будущего времени (<strong>Future Simple</strong>) во всех лицах:
           </em>
         </p>
         <TransExercise
@@ -747,7 +747,7 @@ export function IntermediateLesson16Part1() {
           items={[
             {
               en: "You **will** clean it before you leave.",
-              ru: "Вы уберете это, прежде чем Вы уйти.",
+              ru: "Вы уберете это, прежде чем уйдете.",
             },
             {
               en: "You **will** wait here.",

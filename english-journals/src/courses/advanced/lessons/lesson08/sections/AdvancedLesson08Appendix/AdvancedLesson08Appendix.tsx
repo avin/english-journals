@@ -14,7 +14,7 @@ export function AdvancedLesson08Appendix() {
           <li>It was a lively discussion.</li>
         </ul>
         <p>
-          Некоторые прилагательные образуют наречия путем добавления слова <strong>way</strong>,{" "}
+          Некоторые прилагательные используются в обстоятельственных оборотах со словом <strong>way</strong>,{" "}
           <strong>fashion</strong> или <strong>manner</strong>, например:
         </p>
         <ul>

@@ -119,7 +119,7 @@ export function BeginnerLesson09Part1() {
       </Group>
       <Group>
         <p>
-          <em>Определенный артикль не употребляется:</em>
+          <em>Определенный артикль часто не употребляется:</em>
         </p>
         <p>
           <em>1) перед названиями приёмов пищи в их общем значении, например:</em>
@@ -130,7 +130,7 @@ export function BeginnerLesson09Part1() {
           She always makes <strong>breakfast</strong>.
         </p>
         <p>
-          <em>2) перед названиями времен года в их общем значении, например:</em>
+          <em>2) перед названиями времен года в их общем значении; также возможно употребление the, например:</em>
         </p>
         <p>
           Do you like <strong>summer</strong>?<br />
@@ -142,7 +142,7 @@ export function BeginnerLesson09Part1() {
         <VocabList
           items={[
             { en: "to park", ru: "парковать (машину)" },
-            { en: "to get up", ru: "вставать (просыпаться)" },
+            { en: "to get up", ru: "вставать (с постели)" },
             { en: "to put on", ru: "надевать на себя" },
             { en: "to stay", ru: "оставаться, пребывать" },
             { en: "to have breakfast", ru: "завтракать" },
@@ -247,7 +247,7 @@ export function BeginnerLesson09Part1() {
         />
         <p>
           <em>
-            Имена существительные, оканчивающиеся на <strong>-f</strong> или <strong>-fe</strong>,
+            Некоторые существительные, оканчивающиеся на <strong>-f</strong> или <strong>-fe</strong>,
             образуют множественное число путем изменения <strong>-f</strong> и <strong>-fe</strong>{" "}
             на <strong>-ves</strong>:
           </em>

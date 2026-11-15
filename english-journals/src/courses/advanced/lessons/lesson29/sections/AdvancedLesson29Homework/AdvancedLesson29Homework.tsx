@@ -9,7 +9,7 @@ export function AdvancedLesson29Homework() {
           <p>Переведите предложения на русский язык:</p>
           <ol>
             <li>
-              When he was introduced to me many years ago, I didn't know I was talking to a would-be
+              When he was introduced to me many years ago, I didn't know I was talking to a future
               Nobel Prize winner.
             </li>
             <li>
@@ -61,11 +61,11 @@ export function AdvancedLesson29Homework() {
       <ExerciseSection title="C.">
         <Group>
           <p>В приведенные ниже предложения следует вставить одно из следующих слов:</p>
-          <p>a. cookies　b. ball　c. garbage collectors　d. intersection　e. freeway　f. meet</p>
+          <p>a. cookies　b. fall　c. garbage collectors　d. intersection　e. freeway　f. meet</p>
           <ol>
             <li>What is the speed limit on this _____?</li>
             <li>The prime minister is scheduled to _____ with the president in two days' time.</li>
-            <li>You're a model. You mustn't eat so many _____.</li>
+            <li>I baked a batch of chocolate chip _____.</li>
             <li>In _____ I enjoy going to the mountains.</li>
             <li>The trash will soon be removed by _____.</li>
             <li>

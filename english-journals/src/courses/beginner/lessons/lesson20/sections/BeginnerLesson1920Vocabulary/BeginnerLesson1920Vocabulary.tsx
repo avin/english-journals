@@ -9,7 +9,7 @@ export function BeginnerLesson1920Vocabulary() {
         <div>
           <VocabList
             items={[
-              { en: "alarm-clock", ru: "будильник" },
+              { en: "alarm clock", ru: "будильник" },
               { en: "ambulance", ru: "карета (машина) скорой помощи" },
               { en: "bedspread", ru: "покрывало" },
               { en: "below", ru: "ниже, под, внизу" },
@@ -35,10 +35,10 @@ export function BeginnerLesson1920Vocabulary() {
               { en: "dream", ru: "сон" },
               { en: "to dream", ru: "сниться" },
               { en: "dreamt", ru: "снился (также с have или has)" },
-              { en: "dressing-gown", ru: "халат" },
+              { en: "dressing gown", ru: "халат" },
               { en: "to drizzle", ru: "моросить" },
               { en: "to drop", ru: "капать, литься, падать" },
-              { en: "to drown", ru: "топить" },
+              { en: "to drown", ru: "тонуть, топить" },
               { en: "fire", ru: "огонь, пожар" },
               { en: "to freeze", ru: "замерзать, замораживать" },
               { en: "gale", ru: "шторм, буря" },
@@ -95,8 +95,8 @@ export function BeginnerLesson1920Vocabulary() {
               { en: "spell", ru: "период времени" },
               { en: "thaw", ru: "оттепель" },
               { en: "thunderstorm", ru: "гроза" },
-              { en: "time-table", ru: "расписание" },
-              { en: "traffic-lights", ru: "светофор" },
+              { en: "timetable", ru: "расписание" },
+              { en: "traffic lights", ru: "светофор" },
               { en: "to travel", ru: "путешествовать" },
               { en: "trousers", ru: "брюки" },
               { en: "umbrella", ru: "зонт" },
@@ -110,7 +110,7 @@ export function BeginnerLesson1920Vocabulary() {
               { en: "woke up", ru: "проснулся" },
               { en: "woken up", ru: "разбуженный, проснулся (с have или has)" },
               { en: "to wreck", ru: "уничтожить, разрушить" },
-              { en: "zebra-crossing", ru: "пешеходный переход, «зебра»" },
+              { en: "zebra crossing", ru: "пешеходный переход, «зебра»" },
               { en: "zero", ru: "нуль" },
             ]}
           />

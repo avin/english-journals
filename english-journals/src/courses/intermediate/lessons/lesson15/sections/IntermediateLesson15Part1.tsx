@@ -114,7 +114,7 @@ export function IntermediateLesson15Part1() {
       <Group>
         <p>
           Следующее упражнение закрепит употребление глагола <strong>to do</strong> в качестве
-          модального и смыслового. Переведите предложения на английский язык, обращая особое
+          вспомогательного и смыслового. Переведите предложения на английский язык, обращая особое
           внимание на значение глагола <strong>to do</strong>:
         </p>
         <TransExercise
@@ -369,7 +369,7 @@ export function IntermediateLesson15Part1() {
             { en: "to preach", ru: "проповедовать" },
             { en: "divine", ru: "божественный" },
             { en: "to sin", ru: "грешить" },
-            { en: "graceful", ru: "милостивый, грациозный" },
+            { en: "graceful", ru: "грациозный, изящный" },
             { en: "to pray", ru: "молиться" },
             { en: "sinful", ru: "грешный" },
             { en: "to repent of", ru: "раскаяться" },
@@ -485,8 +485,8 @@ export function IntermediateLesson15Part1() {
       </Group>
       <Group>
         <p>
-          Теперь займемся грамматикой. Нам предстоит изучить новые правила, касающиеся модального
-          значения глагола <strong>to do</strong>.
+          Теперь займемся грамматикой. Нам предстоит изучить новые правила, касающиеся вспомогательного
+          употребления глагола <strong>to do</strong>.
         </p>
         <p>
           <em>
@@ -643,11 +643,11 @@ export function IntermediateLesson15Part1() {
             },
             {
               en: "**Hardly had** the boy seen me when he ran away.",
-              ru: "Едва ли мальчик видел меня, когда убегал.",
+              ru: "Едва мальчик увидел меня, как убежал.",
             },
             {
               en: "**Little does** he know how hard we tried.",
-              ru: "Немного он знает о том, как мы старались.",
+              ru: "Он и не подозревает, как мы старались.",
             },
             {
               en: "**Only** yesterday **did** she tell me.",

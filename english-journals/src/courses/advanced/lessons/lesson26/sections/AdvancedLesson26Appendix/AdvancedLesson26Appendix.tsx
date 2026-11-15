@@ -51,10 +51,9 @@ export function AdvancedLesson26Appendix() {
             { en: "mothers-in-law", ru: "тещи" },
             { en: "notary public", ru: "нотариус" },
             { en: "notaries public", ru: "нотариусы" },
-            { en: "spoonful", ru: "ложка (полная)" },
-            { en: "spoonfuls", ru: "ложки (полные)" },
           ]}
         />
+        <p>Слово spoonful обычно образует множественное число с окончанием в конце: spoonfuls.</p>
         <TransExercise
           direction="en-ru"
           items={[

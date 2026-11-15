@@ -51,7 +51,7 @@ export function BeginnerLesson12Homework() {
             <li>Has he cutted his hand?</li>
             <li>Have they came by bus?</li>
             <li>This is a high ceeling.</li>
-            <li>The sun shined for a day.</li>
+            <li>The sun shines yesterday.</li>
           </ol>
         </Group>
       </ExerciseSection>

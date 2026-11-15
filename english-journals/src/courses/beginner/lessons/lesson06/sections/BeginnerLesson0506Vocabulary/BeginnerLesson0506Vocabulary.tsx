@@ -67,7 +67,7 @@ export function BeginnerLesson0506Vocabulary() {
               { en: "question", ru: "вопрос" },
               { en: "(to) read", ru: "читать" },
               { en: "shall", ru: "формальный вспомогательный глагол буд. времени с I и we" },
-              { en: "should", ru: "вспомогательный глагол в сослагат. накл." },
+              { en: "should", ru: "модальный глагол: следовало бы" },
               { en: "sister", ru: "сестра" },
               { en: "(to) smile", ru: "улыбаться" },
               { en: "sometimes", ru: "временами, иногда" },
@@ -95,7 +95,7 @@ export function BeginnerLesson0506Vocabulary() {
               { en: "went", ru: "форма прост. прош. вр. глагола to go" },
               {
                 en: "were",
-                ru: "форма мн. ч. прост. прош. вр. глагола to be (для остальных лиц см. was)",
+                ru: "форма прост. прош. вр. глагола to be с you, we, they",
               },
               { en: "what?", ru: "что, какой" },
               { en: "What time?", ru: "Который час?" },

@@ -20,8 +20,7 @@ export function IntermediateLesson12Appendix() {
       </Group>
       <Group>
         <p>
-          12.2. <strong>Nothing much</strong> как наречие в значении{" "}
-          <em>совсем не(т), нисколько, немногое</em>:
+          12.2. <strong>Nothing much</strong> в значении <em>немногое, ничего особенного</em>:
         </p>
         <p>
           There was <strong>nothing much</strong> we could do.
@@ -46,8 +45,7 @@ export function IntermediateLesson12Appendix() {
       </Group>
       <Group>
         <p>
-          12.5. Вспомогательные глаголы не могут самостоятельно образовать сказуемое. Для этого за
-          ними должен стоять смысловой глагол:
+          12.5. Вспомогательные глаголы помогают образовать форму смыслового глагола:
         </p>
         <p>
           We <strong>have brought</strong> it with us.

@@ -26,7 +26,7 @@ export function AdvancedLesson02Part2() {
             },
             {
               ru: "Мы устали от постоянного изучения одних и тех же выражений.",
-              en: "{{We're tired of teaching the same expressions over and over again.}}",
+              en: "{{We're tired of learning the same expressions over and over again.}}",
             },
             {
               ru: "Я сомневаюсь, что привыкну работать ночью.",
@@ -160,7 +160,7 @@ export function AdvancedLesson02Part2() {
             },
             {
               ru: "Исследования, которые Вы проводите, очень дорогие.",
-              en: "The {{research}} you're conducting is too expensive.",
+              en: "The {{research}} you're conducting is very expensive.",
             },
             {
               ru: "Я руковожу этим проектом и не позволю никому ничего здесь менять.",

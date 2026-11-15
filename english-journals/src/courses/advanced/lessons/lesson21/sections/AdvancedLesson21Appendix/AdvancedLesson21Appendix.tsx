@@ -204,7 +204,7 @@ export function AdvancedLesson21Appendix() {
       <Group>
         <p>
           6. Инверсия (без <strong>do/does/did</strong>) может также использоваться после прямой
-          речи, в словах автора, если в них нет косвенного дополнения, наречия или местоимения.
+          речи, в словах автора с подлежащим-существительным.
         </p>
         <TransExercise
           direction="en-ru"
@@ -229,7 +229,7 @@ export function AdvancedLesson21Appendix() {
           ]}
         />
         <p>
-          Инверсия не употребляется, так как в словах автора есть косвенное дополнение (
+          В этом примере используется прямой порядок слов с дополнением (
           <strong>to me</strong>).
         </p>
         <TransExercise
@@ -242,7 +242,7 @@ export function AdvancedLesson21Appendix() {
           ]}
         />
         <p>
-          Инверсия не употребляется, так как в словах автора есть наречие (<strong>loudly</strong>).
+          В этом примере используется прямой порядок слов с наречием (<strong>loudly</strong>).
         </p>
         <TransExercise
           direction="en-ru"

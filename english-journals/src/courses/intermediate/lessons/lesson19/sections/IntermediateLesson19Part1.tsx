@@ -30,7 +30,7 @@ export function IntermediateLesson19Part1() {
                 en: "During the {{sunny spells}} the temperature was quite pleasant.",
               },
               {
-                ru: "Метель затрудняла ходьбу.",
+                ru: "Сильный ветер затруднял ходьбу.",
                 en: "The {{gale}} made it difficult to walk.",
               },
               {
@@ -283,8 +283,8 @@ export function IntermediateLesson19Part1() {
               ru: "Как называется эта кость?",
             },
             {
-              en: "The **brain** consists of grey matter.",
-              ru: "Мозг состоит из серого вещества.",
+              en: "The **brain** contains grey matter.",
+              ru: "Мозг содержит серое вещество.",
             },
             {
               en: "Can you work with a full **stomach**?",
@@ -389,7 +389,7 @@ export function IntermediateLesson19Part1() {
             },
             {
               en: "**Protect** yourself from the cold.",
-              ru: "Защитите себя от простуды.",
+              ru: "Защитите себя от холода.",
             },
             {
               en: "The seventy-year-old man still had **sound** teeth.",

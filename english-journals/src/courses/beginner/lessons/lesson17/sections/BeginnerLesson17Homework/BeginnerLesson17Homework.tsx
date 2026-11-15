@@ -41,10 +41,10 @@ export function BeginnerLesson17Homework() {
             <em>Исправьте ошибки в каждом предложении:</em>
           </p>
           <ol>
-            <li>I haven’t seen somebody.</li>
+            <li>I haven’t saw anybody.</li>
             <li>Their wages is raising.</li>
             <li>The employes were fired.</li>
-            <li>There is anything I want to show to you.</li>
+            <li>There are something I want to show you.</li>
             <li>It is reduced yesterday.</li>
           </ol>
         </Group>

@@ -13,7 +13,7 @@ export function IntermediateLesson05Part1() {
           <p>
             1. man　2. son　3. Ukraine　4. England　5. night
             <br />
-            6. what time　7. letter　8. book　9. pen　10. post-office
+            6. what time　7. letter　8. book　9. pen　10. post office
             <br />
             11. week　12. Monday　13. kitchen
           </p>
@@ -26,7 +26,7 @@ export function IntermediateLesson05Part1() {
               },
               {
                 ru: "Почтовое отделение закрывается в шесть.",
-                en: "The {{post-office}} closes at six.",
+                en: "The {{post office}} closes at six.",
               },
               {
                 ru: "В котором часу он просыпается?",
@@ -592,15 +592,15 @@ export function IntermediateLesson05Part1() {
           direction="en-ru"
           items={[
             {
-              en: "This is my **girl-friend**.",
+              en: "This is my **female friend**.",
               ru: "Это моя подруга.",
             },
             {
-              en: "Come and have a look at our **baby-boy**.",
+              en: "Come and have a look at our **baby boy**.",
               ru: "Приходите и посмотрите на нашего малыша.",
             },
             {
-              en: "There are many **women-workers** in this factory.",
+              en: "There are many **women workers** in this factory.",
               ru: "На этой фабрике много работниц.",
             },
             {
@@ -608,15 +608,15 @@ export function IntermediateLesson05Part1() {
               ru: "Среди гостей почти не было мужчин.",
             },
             {
-              en: "He has a **man-servant**.",
-              ru: "У него есть слуга.",
+              en: "He is a **male nurse**.",
+              ru: "Он работает медбратом.",
             },
             {
-              en: "This book is by a **woman-writer**.",
+              en: "This book is by a **woman writer**.",
               ru: "Это книга одной писательницы.",
             },
             {
-              en: "I was helped by a **woman-nurse**.",
+              en: "I was helped by a **female nurse**.",
               ru: "Мне помогла медсестра.",
             },
             {
@@ -624,7 +624,7 @@ export function IntermediateLesson05Part1() {
               ru: "У него есть самец канарейки (кенар).",
             },
             {
-              en: "His **female-cousin** has a **hen-canary**.",
+              en: "His **female cousin** has a **hen-canary**.",
               ru: "У его кузины есть самка канарейки.",
             },
           ]}
@@ -644,11 +644,11 @@ export function IntermediateLesson05Part1() {
           excludeFromPractice
           items={[
             {
-              en: "a **man**-servant　　three **men**-servants",
-              ru: "слуга - три слуги",
+              en: "a **man** doctor　　three **men** doctors",
+              ru: "врач-мужчина - три врача-мужчины",
             },
             {
-              en: "a **woman**-teacher　　these **women**-teachers",
+              en: "a **woman** teacher　　these **women** teachers",
               ru: "учительница - эти учительницы",
             },
           ]}
@@ -681,7 +681,7 @@ export function IntermediateLesson05Part1() {
             },
             {
               ru: "Многие работницы были уволены.",
-              en: "{{Many women-workers have been fired.}}",
+              en: "{{Many women workers have been fired.}}",
             },
             {
               ru: "Моя кузина вышла замуж за булочника на прошлой неделе.",

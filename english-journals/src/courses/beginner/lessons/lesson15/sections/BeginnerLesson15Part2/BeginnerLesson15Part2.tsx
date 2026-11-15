@@ -17,7 +17,7 @@ export function BeginnerLesson15Part2() {
             { en: "grocer", ru: "бакалейщик" },
             { en: "greengrocer", ru: "владелец овощного магазина" },
             { en: "beard", ru: "борода" },
-            { en: "van", ru: "микроавтобус" },
+            { en: "van", ru: "фургон" },
             { en: "airport", ru: "аэропорт" },
             { en: "homework", ru: "домашняя работа" },
             { en: "arrival", ru: "прибытие, прилёт" },
@@ -29,7 +29,7 @@ export function BeginnerLesson15Part2() {
         <p>Теперь прочтите их в другой последовательности:</p>
         <VocabList
           items={[
-            { en: "van", ru: "микроавтобус" },
+            { en: "van", ru: "фургон" },
             { en: "butcher", ru: "мясник" },
             { en: "meeting", ru: "встреча, собрание" },
             { en: "departure", ru: "вылет, отъезд" },
@@ -62,7 +62,7 @@ export function BeginnerLesson15Part2() {
             { en: "What time is their departure?", ru: "В котором часу их вылет?" },
             { en: "Our town has an airport.", ru: "В нашем городе есть аэропорт." },
             { en: "We were watching the sunrise.", ru: "Мы наблюдали восход солнца." },
-            { en: "She drives a van.", ru: "Она водит микроавтобус." },
+            { en: "She drives a van.", ru: "Она водит фургон." },
             {
               en: "You buy meat at the butcher’s.",
               ru: "Ты покупаешь мясо в (этой) мясной лавке.",
@@ -92,7 +92,7 @@ export function BeginnerLesson15Part2() {
               ru: "Мы живем возле мясного магазина.",
               en: "We live next to the {{butcher’s}}.",
             },
-            { ru: "Это твой микроавтобус?", en: "Is this your {{van}}?" },
+            { ru: "Это твой фургон?", en: "Is this your {{van}}?" },
             {
               ru: "Он беспокоится о своей потере.",
               en: "He worries about his {{loss}}.",
@@ -134,7 +134,7 @@ export function BeginnerLesson15Part2() {
             { ru: "аэропорт", en: "{{airport}}" },
             { ru: "собрание", en: "{{meeting}}" },
             { ru: "прилет, прибытие", en: "{{arrival}}" },
-            { ru: "микроавтобус", en: "{{van}}" },
+            { ru: "фургон", en: "{{van}}" },
             { ru: "борода", en: "{{beard}}" },
             { ru: "домашняя работа", en: "{{homework}}" },
             { ru: "восход солнца", en: "{{sunrise}}" },
@@ -152,7 +152,7 @@ export function BeginnerLesson15Part2() {
         </p>
         <p>
           <em>
-            а) конечная согласная прилагательного удваивается, если ей предшествует ударная гласная,
+            а) в односложных прилагательных одна конечная согласная после одной краткой гласной обычно удваивается,
             например:
           </em>
           <br />
@@ -305,9 +305,7 @@ export function BeginnerLesson15Part2() {
             Двусложные прилагательные составляют промежуточную группу. Некоторые из них образуют
             степени сравнения с помощью суффиксов -er и -est, другие - с помощью вспомогательных
             слов <strong>more</strong> и <strong>the most</strong>. Понаблюдаем за прилагательными,
-            образующими степени сравнения с помощью суффиксов. В эту группу входят прилагательные,
-            оканчивающиеся на согласную + -le, -er, -ow, -ure, -te, -y, или прилагательные с
-            ударением на втором слоге.
+            образующими степени сравнения с помощью суффиксов. Например, суффиксы часто используются с прилагательными на согласную + -y; у некоторых слов возможны оба способа.
           </em>
         </p>
         <p>Проанализируйте примеры и одновременно выучите новые прилагательные:</p>
@@ -584,7 +582,7 @@ export function BeginnerLesson15Part2() {
               ru: "Я буду очень рад, если это случится.",
               en: "{{I will be glad if it happens.}}",
             },
-            { ru: "Микроавтобус кондитера шире.", en: "{{The baker’s van is wider.}}" },
+            { ru: "Фургон кондитера шире.", en: "{{The baker’s van is wider.}}" },
             {
               ru: "Тебе понравился матч вчера?",
               en: "{{Did you enjoy the match yesterday?}}",

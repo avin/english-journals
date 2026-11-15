@@ -15,7 +15,7 @@ export function IntermediateLesson24Part1() {
           <p>Вставьте данные слова в английские предложения:</p>
           <p>
             1. village　2. farmers　3. crops　4. meadow　5. produce　6. river　7. fields　8.
-            fertilizer　9. soil　10. rye　11. wheat
+            fertiliser　9. soil　10. rye　11. wheat
           </p>
           <TransExercise
             direction="ru-en"
@@ -42,7 +42,7 @@ export function IntermediateLesson24Part1() {
               },
               {
                 ru: "Мой дядя предложил использовать больше удобрений.",
-                en: "My uncle suggested using more {{fertilizer}}.",
+                en: "My uncle suggested using more {{fertiliser}}.",
               },
               {
                 ru: "Значительная часть нашей продукции продается в другие страны.",
@@ -76,7 +76,7 @@ export function IntermediateLesson24Part1() {
               },
               {
                 ru: "Я думаю, вам не нужно удобрять эту прекрасную почву.",
-                en: "I think you needn’t {{fertilize}} this excellent soil.",
+                en: "I think you needn’t {{fertilise}} this excellent soil.",
               },
               {
                 ru: "Погода была благоприятной.",
@@ -187,7 +187,7 @@ export function IntermediateLesson24Part1() {
               en: "{{Loudly screaming, the audience welcomed the pop group.}}",
             },
             {
-              ru: "Наигрывая мелодию, он записал имена музыкантов.",
+              ru: "Записывая музыку, он записал имена музыкантов.",
               en: "{{Taping the music, he wrote down the names of the musicians.}}",
             },
           ]}
@@ -487,7 +487,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               en: "She **remembered** __to phone__ him before she left.",
-              ru: "Она помнила, что должна позвонить ему перед уходом.",
+              ru: "Она не забыла позвонить ему перед уходом.",
             },
           ]}
         />
@@ -613,7 +613,7 @@ export function IntermediateLesson24Part1() {
             },
             { en: "Let me have a shot at it.", ru: "Разреши мне попробовать." },
             { en: "You must wait your turn, sir.", ru: "Вы должны подождать своей очереди." },
-            { en: "You needn’t have bothered.", ru: "Вам не стоит беспокоиться." },
+            { en: "You needn’t have bothered.", ru: "Вам не стоило беспокоиться." },
             { en: "I’m inclined to believe you.", ru: "Я склонен этому верить." },
             { en: "As far as I’m concerned ...", ru: "Если это касается меня..." },
             { en: "I ran into her the other day.", ru: "Я встретил ее несколько дней назад." },

@@ -22,8 +22,8 @@ export function AdvancedLesson01Part2() {
                 en: "I want to travel in a first-class {{compartment}}.",
               },
               {
-                ru: "Это купе для курящих. Тебе можно здесь курить.",
-                en: "This is a {{smoker}}. You're allowed to smoke in here.",
+                ru: "Давай подождём на платформе.",
+                en: "Let’s wait on the {{platform}}.",
               },
               {
                 ru: "Кондуктор находится в следующем купе.",
@@ -127,7 +127,7 @@ export function AdvancedLesson01Part2() {
             { en: "to graduate (from)", ru: "закончить (учебу), быть выпускником" },
             { en: "considerable", ru: "значительный, важный" },
             { en: "to deal with", ru: "иметь дело с, заниматься (чем-либо)" },
-            { en: "handicapped", ru: "страдающий каким-то физическим недостатком, неполноценный" },
+            { en: "disabled", ru: "с инвалидностью" },
             { en: "to establish", ru: "основывать, создавать, учреждать" },
           ]}
         />
@@ -182,8 +182,8 @@ export function AdvancedLesson01Part2() {
               ru: "Есть ли кто-либо в этой фирме, кто занимается рекламациями?",
             },
             {
-              en: "A friend of mine has a **handicapped** son.",
-              ru: "У одного из моих друзей сын страдает физическими недостатками.",
+              en: "A friend of mine has a **disabled** son.",
+              ru: "У одного из моих друзей сын с инвалидностью.",
             },
             {
               en: "This company **was established** many years ago.",
@@ -200,7 +200,7 @@ export function AdvancedLesson01Part2() {
         <VocabList
           items={[
             { en: "to cater for the needs of", ru: "удовлетворять запросам, служить помощью" },
-            { en: "mentally and physically disabled", ru: "ущербный душевно и физически" },
+            { en: "access needs", ru: "потребности, связанные с доступностью" },
             { en: "to gain", ru: "добывать, зарабатывать" },
             { en: "to furnish", ru: "снабжать, предоставлять" },
             { en: "insight (into)", ru: "понимание, взгляд (на что-либо)" },
@@ -230,8 +230,8 @@ export function AdvancedLesson01Part2() {
               ru: "В этой стране не делается ничего, чтобы *удовлетворить потребности* престарелых.",
             },
             {
-              en: "Why are you afraid of the **mentally and physically disabled**?",
-              ru: "Почему ты боишься людей, *ущербных душевно и физически*?",
+              en: "Please let us know if you have any **access needs**.",
+              ru: "Пожалуйста, сообщите нам, если у вас есть *особые требования к доступности*.",
             },
             {
               en: "You'll **gain** nothing by joining them.",
@@ -311,11 +311,10 @@ export function AdvancedLesson01Part2() {
             from the University of Cambridge, where I read the social sciences.
           </p>
           <p>
-            Since graduating I have had considerable practical training in dealing with handicapped
-            children of all ages. During the two years in which I was employed as a teacher in
-            Paris, I spent my vacations in a holiday centre which had been established especially to
-            cater for the needs of the mentally and physically disabled. I feel that the experience
-            I gained there has furnished me with an insight into the problems such people face.
+            Since graduating I have gained considerable practical experience working with disabled
+            children of all ages. During my two years as a teacher in Paris, I spent my holidays
+            working at a holiday centre that caters for a range of access needs. That experience
+            gave me an insight into the barriers these children face.
           </p>
           <p>
             Since returning to England I have been engaged in doing voluntary social work at local
@@ -348,11 +347,10 @@ export function AdvancedLesson01Part2() {
           </p>
 
           <p>
-            После окончания учебы я получил большой практический опыт в работе с неполноценными
-            детьми разных возрастов. В течение двух лет, работая учителем в Париже, свой отпуск я
-            проводил в лагере отдыха, созданном для удовлетворения нужд детей, ущербных душевно и
-            физически. Я думаю, что опыт, который я там получил, позволяет мне лучше понять
-            проблемы, с которыми сталкиваются такие люди.
+            После окончания учёбы я получил большой практический опыт работы с детьми с инвалидностью
+            разных возрастов. За два года работы учителем в Париже я проводил каникулы, работая
+            в лагере, где учитывали разные потребности детей, связанные с доступностью. Этот опыт
+            помог мне понять, с какими трудностями сталкиваются эти дети.
           </p>
           <p>
             После возвращения в Англию я занимался общественной работой на добровольных началах в
@@ -423,8 +421,8 @@ export function AdvancedLesson01Part2() {
               en: "This problem should be {{dealt with}} by John.",
             },
             {
-              ru: "Знаешь ли ты каких-нибудь людей, страдающих физическими недостатками?",
-              en: "Do you know any {{handicapped}} people?",
+              ru: "Ты знаешь кого-нибудь с инвалидностью?",
+              en: "Do you know anyone who’s {{disabled}}?",
             },
             {
               ru: "Эта фирма основана давно.",
@@ -444,8 +442,8 @@ export function AdvancedLesson01Part2() {
               en: "The centre {{caters for}} the needs of the poor.",
             },
             {
-              ru: "Вы хотели бы заниматься людьми, ущербными духовно и физически?",
-              en: "Would you like to deal with the {{mentally and physically disabled}}?",
+              ru: "Мы спросили участников об их требованиях к доступности.",
+              en: "We asked the participants about their {{access needs}}.",
             },
             { ru: "Ты не получишь здесь много.", en: "You won't {{gain}} much here." },
             {
@@ -576,9 +574,9 @@ export function AdvancedLesson01Part2() {
         />
         <div>
           <p>
-            Запомните, что после глаголов <strong>let</strong> и <strong>make</strong> не
-            используется частица <strong>to</strong>, как это происходит с другими глаголами, с
-            которыми она сохраняется.
+            В действительном залоге после дополнения при <strong>let</strong> и <strong>make</strong>
+            используется инфинитив без <strong>to</strong>. В страдательном залоге после
+            <strong> make</strong> употребляется инфинитив с <strong>to</strong>.
           </p>
         </div>
       </Group>
@@ -612,7 +610,7 @@ export function AdvancedLesson01Part2() {
       <Group>
         <p>
           Инфинитив можно использовать после союзных слов{" "}
-          <strong>whether, why, how, what, who, whom</strong>, например:
+          <strong>whether, how, what, who, whom</strong>, например:
         </p>
         <TransExercise
           direction="en-ru"
@@ -733,7 +731,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               ru: "Если мы опоздаем на поезд, мы не сможем приехать в Лондон к десяти часам.",
-              en: "{{If we miss the train, we'll be unable to reach London before ten o'clock.}}",
+              en: "{{If we miss the train, we'll be unable to reach London by ten o'clock.}}",
             },
             {
               ru: "Я уверен, что директор выберет нас, чтобы мы представляли школу.",

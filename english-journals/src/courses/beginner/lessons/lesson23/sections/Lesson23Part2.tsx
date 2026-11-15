@@ -68,7 +68,7 @@ export function BeginnerLesson23Part2() {
               ru: "Какая столица твоей страны?",
             },
             {
-              en: "Many people live in the **outskirts** of big cities.",
+              en: "Many people live on the **outskirts** of big cities.",
               ru: "Многие люди живут на окраинах больших городов.",
             },
             {
@@ -156,7 +156,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               ru: "В *окрестностях* есть много деревьев.",
-              en: "There are many trees in the {{outskirts}}.",
+              en: "There are many trees on the {{outskirts}}.",
             },
           ]}
         />
@@ -202,7 +202,7 @@ export function BeginnerLesson23Part2() {
             2. Если действие завершится к определенному моменту в будущем и об этом сообщается в
             придаточном предложении времени или условия (вводится союзами{" "}
             <strong>if, when, till, as soon as</strong> и др.), то в таком придаточном предложении
-            употребляется настоящее завершенное время (<strong>Present Perfect</strong>). (2)
+            может употребляться настоящее завершенное время (<strong>Present Perfect</strong>). (2)
           </em>
         </p>
         <p>Примеры:</p>
@@ -262,7 +262,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               ru: "Сегодня ты *сделал* немного.",
-              en: "You {{haven't done}} much today.",
+              en: "You {{have done}} a little today.",
             },
             {
               ru: "Удивительные вещи *происходили* в этом году.",
@@ -411,7 +411,7 @@ export function BeginnerLesson23Part2() {
         </p>
         <p>
           В конструкциях такого типа неопределённый артикль <strong>a (an)</strong> употребляется
-          только перед существительным в единственном числе.
+          перед исчисляемым существительным в единственном числе.
         </p>
       </Group>
       <Group>

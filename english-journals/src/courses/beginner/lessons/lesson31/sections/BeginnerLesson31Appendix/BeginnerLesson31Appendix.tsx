@@ -76,8 +76,8 @@ export function BeginnerLesson31Appendix() {
       </Group>
       <Group>
         <p>
-          <strong>31.4.</strong> Эта форма не употребляется для собирательных существительных.
-          Вместо этого используется конструкция родительного падежа с <strong>of:</strong>
+          <strong>31.4.</strong> С собирательными существительными возможны притяжательная форма и конструкция
+          с <strong>of:</strong>
         </p>
         <p>
           <strong>The attempts of the police</strong> were in vain. — <em>Попытки полиции</em>{" "}

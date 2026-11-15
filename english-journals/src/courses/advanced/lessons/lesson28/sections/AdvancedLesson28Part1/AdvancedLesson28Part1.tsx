@@ -131,7 +131,7 @@ export function AdvancedLesson28Part1() {
                 en: "{{We were discussing what we had been shown.}}",
               },
               {
-                ru: "Я надеюсь, что он приедет заранее.",
+                ru: "Я ожидаю, что он приедет заранее.",
                 en: "{{I expect that he'll arrive ahead of time.}}",
               },
               {
@@ -179,13 +179,13 @@ export function AdvancedLesson28Part1() {
             { en: "to boost", ru: "увеличивать" },
             { en: "crime rate", ru: "преступность, уровень преступности" },
             { en: "extortion", ru: "вымогательство (денег)" },
-            { en: "merely", ru: "почти, едва, только" },
+            { en: "merely", ru: "всего лишь, только" },
             { en: "juvenile delinquency", ru: "преступность несовершеннолетних" },
             { en: "to contend (with)", ru: "решить, справиться" },
             { en: "tangible", ru: "конкретный, ощутимый" },
             { en: "charges", ru: "обвинения" },
             { en: "to bail out", ru: "заплатить залог, взять на поруки" },
-            { en: "parole", ru: "условное освобождение" },
+            { en: "parole", ru: "условно-досрочное освобождение" },
             { en: "to dispel", ru: "рассеять (сомнения)" },
           ]}
         />
@@ -386,7 +386,7 @@ export function AdvancedLesson28Part1() {
             },
             {
               en: "As you know, scores of primary school children begin a life of crime by shoplifting to join established gangs after gaining a little criminal experience.",
-              ru: "{{Как вы знаете, множество детей средних школ начинают свои криминальные карьеры с краж в магазинах, чтобы после получения некоторого криминального опыта присоединиться к организованным бандам.}}",
+              ru: "{{Как вы знаете, множество детей из начальных школ начинают свои криминальные карьеры с краж в магазинах, чтобы после получения некоторого криминального опыта присоединиться к организованным бандам.}}",
             },
             {
               en: "Aside from that, extortion is a regular practice.",
@@ -394,7 +394,7 @@ export function AdvancedLesson28Part1() {
             },
             {
               en: "No entrepreneurs or shop owners dare to refuse to pay protection money if they want to keep their businesses going.",
-              ru: "{{Никакие предприниматели или владельцы магазинов не смеют отказать в уплате денег за охрану, если они хотят, чтобы их бизнес продолжался.}}",
+              ru: "{{Никакие предприниматели или владельцы магазинов не смеют отказать в выплате денег вымогателям, если они хотят, чтобы их бизнес продолжался.}}",
             },
             {
               en: "Juvenile delinquency and extortion are merely two on a long list of crime-related problems.",
@@ -471,7 +471,7 @@ export function AdvancedLesson28Part1() {
             },
             { ru: "увеличить производство", en: "{{to boost production}}" },
             {
-              ru: "множество детей из средних школ",
+              ru: "множество детей из начальных школ",
               en: "{{scores of primary school children}}",
             },
             { ru: "предпринять конкретные шаги", en: "{{to take tangible steps}}" },
@@ -492,11 +492,9 @@ export function AdvancedLesson28Part1() {
       </p>
       <Group>
         <p>
-          Время Future Perfect служит для выражения действия, которое будет закончено до какого-то
-          момента в будущем. Оно часто используется с глаголами, предполагающими окончание (build,
-          complete, finish) и предлогами типа by, not...till/until + обстоятельство времени. Часто к
-          нему добавляются такие глаголы как to believe, to expect, to hope или to suppose. В этом
-          времени используется также глагол to be, выражающий длительность некоторого состояния.
+          Future Perfect (will have + причастие прошедшего времени) описывает результат к будущему
+          моменту или показывает, как долго к тому моменту продлится состояние. Момент часто задают
+          оборотами с by, by the time или in.
         </p>
 
         <p>Познакомимся с несколькими примерами:</p>
@@ -517,7 +515,7 @@ export function AdvancedLesson28Part1() {
             },
             {
               en: "I expect the research will have been completed by next Monday.",
-              ru: "Я надеюсь, что эти исследования будут закончены к следующему понедельнику.",
+              ru: "Я ожидаю, что исследования завершатся к следующему понедельнику.",
             },
             {
               en: "In five days they'll have been married for 10 years.",
@@ -528,8 +526,8 @@ export function AdvancedLesson28Part1() {
       </Group>
       <Group>
         <p>
-          Длительная форма этого времени выражает незаконченность и длительность какого-то действия
-          или состояния до определенного момента во времени:
+          Future Perfect Continuous (will have been + форма на -ing) подчёркивает длительность
+          действия к определённому моменту в будущем:
         </p>
         <TransExercise
           direction="en-ru"
@@ -557,7 +555,7 @@ export function AdvancedLesson28Part1() {
               en: "{{Tomorrow two years will have passed since we established the company.}}",
             },
             {
-              ru: "Я надеюсь, что до завтра ты изменишь свое мнение.",
+              ru: "Я думаю, что к завтрашнему дню ты изменишь своё мнение.",
               en: "{{I expect you'll have changed your mind by tomorrow.}}",
             },
             {
@@ -594,8 +592,7 @@ export function AdvancedLesson28Part1() {
         </p>
 
         <p>
-          1) обещаний и угроз, следующих неизбежно из определенных обстоятельств или являющихся
-          чьим-то решением:
+          1) категоричные обещания, угрозы или решения говорящего:
         </p>
         <TransExercise
           direction="en-ru"
@@ -633,7 +630,7 @@ export function AdvancedLesson28Part1() {
 
         <p>
           б. форма to be going to (относящаяся ко всем лицам), которая в связи с настоящими
-          событиями выражает неизбежность, относящуюся к будущему:
+          признаками выражает прогноз на будущее:
         </p>
         <TransExercise
           direction="en-ru"
@@ -653,7 +650,7 @@ export function AdvancedLesson28Part1() {
           ]}
         />
 
-        <p>2) всякого рода формальных или юридических утверждений (главным образом, в 3 лице):</p>
+        <p>2) требования и запреты в формальных правилах или юридических текстах:</p>
         <TransExercise
           direction="en-ru"
           items={[
@@ -691,7 +688,7 @@ export function AdvancedLesson28Part1() {
           items={[
             {
               ru: "Ты потеряешь эти деньги, если не положишь их в карман.",
-              en: "{{You're going to lose the money if you don't put it in the pocket.}}",
+              en: "{{You're going to lose the money if you don't put it in your pocket.}}",
             },
             {
               ru: "На нижнем этаже не будет шума после восьми часов вечера.",
@@ -767,7 +764,7 @@ export function AdvancedLesson28Part1() {
           имеем дело с редукцией их гласных или дифтонгов до <span data-transcription>[ə]</span> или
           в некоторых случаях до <span data-transcription>[ɪ]</span>: -able{" "}
           <span data-transcription>[əbl]</span>, -age <span data-transcription>[ɪdʒ]</span>, -board{" "}
-          <span data-transcription>[bəd]</span>, -full <span data-transcription>[fəl]</span>, -ford{" "}
+          <span data-transcription>[bəd]</span>, -ful <span data-transcription>[fəl]</span>, -ford{" "}
           <span data-transcription>[fəd]</span>, -ward <span data-transcription>[wəd]</span>.
         </p>
         <p>Поупражняемся с примерами вслух: -able: comfortable, eatable, drinkable.</p>

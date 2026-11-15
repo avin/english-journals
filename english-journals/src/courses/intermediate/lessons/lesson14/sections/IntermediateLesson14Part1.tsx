@@ -129,7 +129,7 @@ export function IntermediateLesson14Part1() {
             { ru: "В году 12 месяцев.", en: "There are {{twelve}} months in a year." },
             {
               ru: "Он поменял работу, когда ему было 35.",
-              en: "He changed his job after {{thirty-five}} years.",
+              en: "He changed his job at the age of {{thirty-five}}.",
             },
             { ru: "Четыре дюжины-это 48.", en: "Four dozen is {{forty-eight}}." },
             {
@@ -169,8 +169,8 @@ export function IntermediateLesson14Part1() {
               en: "The {{twenty-second}} of December is the shortest day of the year.",
             },
             {
-              ru: "Каждый четвертый год в феврале 29 дней.",
-              en: "Every {{fourth}} year February has twenty-nine days.",
+              ru: "В четвёртый раз она ответила правильно.",
+              en: "She answered correctly on the {{fourth}} attempt.",
             },
             { ru: "Мы посетили их 5 раз.", en: "We visited them {{five}} times." },
             { ru: "Результат был 2:0.", en: "The result was two to {{nil}}." },
@@ -279,7 +279,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "Most modern groups have one or more keyboards.",
-              ru: "У каждой современной группы есть один или несколько синтезаторов.",
+              ru: "У большинства современных групп есть один или несколько синтезаторов.",
             },
           ]}
         />
@@ -515,9 +515,8 @@ export function IntermediateLesson14Part1() {
       </Group>
       <Group>
         <p>
-          «<u>Need</u>» выполняет функцию модального глагола, когда за ним следует глагол. «Need»
-          обозначает обязательство. Значение «need» в этом случае приближается к «must» или «have
-          to».
+          «<u>Need</u>» может быть модальным глаголом перед инфинитивом без to.
+          Форма needn’t обозначает отсутствие необходимости; вопросительная форма более формальна.
         </p>
         <p>Примеры:</p>
         <TransExercise
@@ -752,8 +751,8 @@ export function IntermediateLesson14Part1() {
       <Group>
         <p>
           <em>
-            В <u>вопросительном</u> предложении перед подлежащим ставим «used», отрицательная форма
-            образуется при помощи «<u>used not</u>» или короткой формы «<u>usen’t</u>», например:
+            В формальном стиле встречаются вопросительная форма с «used» перед подлежащим и
+            отрицательная «<u>used not</u>», например:
           </em>
         </p>
         <TransExercise
@@ -773,8 +772,8 @@ export function IntermediateLesson14Part1() {
       <Group>
         <p>
           <em>
-            В <u>разговорном</u> английском языке отрицательные и вопросительные предложения
-            образуются с помощью глаголов «<u>did</u>» и «<u>use</u>»:
+            Обычно отрицательные и вопросительные предложения образуются с помощью
+            «<u>did</u>» и «<u>use</u>»:
           </em>
         </p>
         <TransExercise

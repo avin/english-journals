@@ -18,7 +18,7 @@ export function BeginnerLesson09Part2() {
             { en: "child", ru: "ребёнок" },
             { en: "thing", ru: "вещь" },
             { en: "cinema", ru: "кинотеатр" },
-            { en: "shed", ru: "гараж, сарай" },
+            { en: "shed", ru: "сарай" },
             { en: "sock", ru: "носок" },
             { en: "living-room", ru: "жилая комната, гостиная" },
             { en: "seat", ru: "сиденье, место для сидения" },
@@ -33,7 +33,7 @@ export function BeginnerLesson09Part2() {
         <VocabList
           items={[
             { en: "television set", ru: "телевизор" },
-            { en: "shed", ru: "гараж, сарай" },
+            { en: "shed", ru: "сарай" },
             { en: "bird", ru: "птица" },
             { en: "seat", ru: "сиденье, место для сидения" },
             { en: "child", ru: "ребёнок" },
@@ -71,7 +71,7 @@ export function BeginnerLesson09Part2() {
               en: "I like a large **living-room**.",
               ru: "Мне нравится большая гостиная.",
             },
-            { en: "Your bicycle is in the **shed**.", ru: "Твой велосипед в гараже." },
+            { en: "Your bicycle is in the **shed**.", ru: "Твой велосипед в сарае." },
             { en: "I’m at the **corner** of the street.", ru: "Я на углу улицы." },
           ]}
         />
@@ -112,7 +112,7 @@ export function BeginnerLesson09Part2() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "гараж, сарай", en: "{{shed}}" },
+            { ru: "сарай", en: "{{shed}}" },
             { ru: "птица", en: "{{bird}}" },
             { ru: "сиденье", en: "{{seat}}" },
             { ru: "Луна, спутник", en: "{{moon}}" },
@@ -130,8 +130,7 @@ export function BeginnerLesson09Part2() {
       <Group>
         <p>
           <em>
-            Определенный артикль <strong>the</strong> не ставится перед названиями зданий и
-            общественных учреждений. Это такие слова, как:
+            В некоторых выражениях с названиями учреждений артикль <strong>the</strong> опускается, когда говорится об их основном назначении. Например:
           </em>
         </p>
         <VocabList
@@ -247,11 +246,14 @@ export function BeginnerLesson09Part2() {
           items={[
             { en: "postman — postmen", ru: "почтальон(ы)" },
             { en: "policeman — policemen", ru: "полицейский(ие)" },
-            { en: "fireman — firemen", ru: "пожарник(и)" },
+            { en: "fireman — firemen", ru: "пожарный (мужчина) — пожарные" },
             { en: "policewoman — policewomen", ru: "женщина(ы)-полицейский(ие)" },
           ]}
         />
-        <p>Для обозначения профессии независимо от пола также употребляется <strong>firefighter</strong>.</p>
+        <p>
+          Нейтральные названия профессий независимо от пола — <strong>firefighter</strong> и{" "}
+          <strong>police officer</strong>.
+        </p>
         <p>
           <em>
             Ко второй группе относятся некоторые существительные, оканчивающиеся в единственном
@@ -299,7 +301,7 @@ export function BeginnerLesson09Part2() {
               ru: "Эти почтальоны приходят каждый день.",
             },
             { en: "My brother is a **policeman**.", ru: "Мой брат - полицейский." },
-            { en: "Those **firemen** are tall.", ru: "Те пожарники высокие." },
+            { en: "Those **firemen** are tall.", ru: "Те пожарные высокие." },
             { en: "Her sister is a **policewoman**.", ru: "Её сестра - полицейский." },
             { en: "Do you like **potatoes**?", ru: "Ты любишь картофель?" },
             { en: "**Tomatoes** are red.", ru: "Помидоры красные." },
@@ -413,7 +415,7 @@ export function BeginnerLesson09Part2() {
         <p>
           <em>
             Слова <strong>тоже, также</strong> можно перевести на английский как{" "}
-            <strong>also</strong> или как <strong>too</strong>. <strong>Too</strong> всегда стоит в
+            <strong>also</strong> или как <strong>too</strong>. <strong>Too</strong> обычно стоит в
             конце предложения:
           </em>
         </p>
@@ -448,7 +450,7 @@ export function BeginnerLesson09Part2() {
             },
             { ru: "Пожалуйста, навести меня снова!", en: "{{Please visit me again!}}" },
             {
-              ru: "Мы знали, что он в (этом) гараже.",
+              ru: "Мы знали, что он в (этом) сарае.",
               en: "{{We knew he was in the shed.}}",
             },
             { ru: "Это Ваш телевизор?", en: "{{Is this your television set?}}" },
@@ -459,7 +461,7 @@ export function BeginnerLesson09Part2() {
             },
             { ru: "Он видел когда-нибудь оленей?", en: "{{Has he ever seen deer?}}" },
             { ru: "Они в тюрьме.", en: "{{They are in prison.}}" },
-            { ru: "У всех детей есть зубы?", en: "{{Have all children teeth?}}" },
+            { ru: "У всех детей есть зубы?", en: "{{Do all children have teeth?}}" },
             {
               ru: "Луна светит каждый вечер?",
               en: "{{Does the Moon shine every evening?}}",

@@ -140,7 +140,7 @@ export function IntermediateLesson13Part1() {
             },
             {
               ru: "Мы встретимся здесь сегодня вечером в восемь.",
-              en: "{{We will meet here at night tonight.}}",
+              en: "{{We will meet here at eight tonight.}}",
             },
             {
               ru: "Этот матч начнется днем в половине третьего.",
@@ -274,7 +274,7 @@ export function IntermediateLesson13Part1() {
               ru: "Ты чувствуешь ритм музыки?",
             },
             {
-              en: "How much does an electric guitar",
+              en: "How much does an electric guitar cost?",
               ru: "Сколько стоит электрогитара?",
             },
             {
@@ -332,7 +332,7 @@ export function IntermediateLesson13Part1() {
             },
             {
               ru: "Тот гитарист поранил пальцы.",
-              en: "That {{guitarist}} has insured his fingers.",
+              en: "That {{guitarist}} has injured his fingers.",
             },
             {
               ru: "Поп-музыку может исполнять большой оркестр.",
@@ -569,8 +569,7 @@ export function IntermediateLesson13Part1() {
       <Group>
         <p>
           <em>
-            Иногда «might» употребляется вместо глаголов «may» и «could» для обозначения очень
-            слабой вероятности:
+            «Might» употребляется для обозначения возможности:
           </em>
         </p>
         <TransExercise
@@ -618,7 +617,7 @@ export function IntermediateLesson13Part1() {
               ru: "Нам разрешили вернуться последним поездом.",
               en: "{{We were allowed to return by the last train.}}",
             },
-            { ru: "Ты должен работать больше.", en: "{{You might work harder.}}" },
+            { ru: "Мог бы работать больше.", en: "{{You might work harder.}}" },
             {
               ru: "Возможно, они это сделают, если ты попросишь их об этом.",
               en: "{{They might do it if you ask them to.}}",

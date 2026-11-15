@@ -7,7 +7,7 @@ export function BeginnerLesson15Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 15</h2>
       <Group>
         <p>
-          15.1. Варианты образования <strong>Past Indefinite Tense</strong> с помощью окончания{" "}
+          15.1. Варианты образования <strong>Past Simple</strong> с помощью окончания{" "}
           <strong>-ed</strong>:<br />
           to walk — walked
           <br />
@@ -29,8 +29,7 @@ export function BeginnerLesson15Appendix() {
       </Group>
       <Group>
         <p>
-          15.3. Простое прошедшее время не связано с настоящим. Оно точно обозначает момент действия
-          в прошлом:
+          15.3. Простое прошедшее время описывает действие в завершённом прошлом; время может быть указано или понятно из контекста:
         </p>
         <TransExercise
           direction="en-ru"
@@ -70,7 +69,7 @@ export function BeginnerLesson15Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "We bought this at Harrod’s yesterday.",
+              en: "We bought this at Harrods yesterday.",
               ru: "Вчера мы купили это в магазине Хэррода.",
             },
             {
@@ -82,8 +81,7 @@ export function BeginnerLesson15Appendix() {
       </Group>
       <Group>
         <p>
-          15.6. Притяжательный падеж существительных во множественном числе обозначается одним
-          только знаком апострофа:
+          15.6. У существительных во множественном числе на -s притяжательная форма обозначается апострофом; у остальных добавляется -’s, например children’s books:
         </p>
         <TransExercise
           direction="en-ru"
@@ -99,10 +97,10 @@ export function BeginnerLesson15Appendix() {
           15.7. Окончание <strong>-s</strong> существительных в притяжательном падеже обычно
           произносится так же, как и окончание существительных множественного числа:
           <br />
-          а) как <span data-transcription>[s]</span> после глухих согласных, например: Jack’s books
+          а) как <span data-transcription>[s]</span> после глухих согласных, кроме свистящих и шипящих, например: Jack’s books
           <br />
-          б) как <span data-transcription>[z]</span> после гласных и двойных согласных, например: my
-          sister’s husband, Jane’s garden.
+          б) как <span data-transcription>[z]</span> после гласных и остальных звонких согласных, например: my
+          sister’s husband, Jane’s garden; после свистящих и шипящих — [ɪz], например: the horse’s owner.
         </p>
       </Group>
       <Group>
@@ -110,7 +108,7 @@ export function BeginnerLesson15Appendix() {
           15.8. При образовании сравнительной и превосходной степени сравнения прилагательных на
           письме происходят следующие изменения:
           <br />
-          а) конечная согласная прилагательного удваивается, если ей предшествует ударная гласная:
+          а) в односложных прилагательных с одной конечной согласной после одной краткой гласной согласная обычно удваивается:
           <br />
           big — bigger — the biggest
           <br />
@@ -145,8 +143,7 @@ export function BeginnerLesson15Appendix() {
           <br />
           beautiful — more beautiful — the most beautiful
           <br />
-          3. Двусложные прилагательные с конечной согласной + -le, -er, -ow, -ure или -y, а также
-          прилагательные с ударением на втором слоге образуют степени сравнения с помощью суффиксов:
+          3. Некоторые двусложные прилагательные образуют степени сравнения с помощью суффиксов; для других употребляются more и most:
           <br />
           clever — cleverer — the cleverest
           <br />

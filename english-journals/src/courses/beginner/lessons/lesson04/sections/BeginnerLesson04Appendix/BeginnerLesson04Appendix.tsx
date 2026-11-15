@@ -38,9 +38,7 @@ export function BeginnerLesson04Appendix() {
       </Group>
       <Group>
         <p>
-          4.4. Предлог <strong>into</strong> <em>в, в середину</em> ставится в предложении
-          непосредственно за глаголом, характеризующим действие, на которое указывает слово{" "}
-          <strong>into</strong>:
+          4.4. Предлог <strong>into</strong> <em>в, в середину</em> обозначает движение внутрь чего-либо, например:
         </p>
         <VocabList
           items={[
@@ -51,7 +49,7 @@ export function BeginnerLesson04Appendix() {
       </Group>
       <Group>
         <p>
-          4.5. В английском языке есть четыре указательных местоимения для определения лиц, о
+          4.5. В английском языке есть четыре указательных местоимения для указания на лица и предметы, о
           которых идет речь:
         </p>
         <table>
@@ -132,9 +130,8 @@ export function BeginnerLesson04Appendix() {
       </Group>
       <Group>
         <p>
-          4.9. При образовании будущего времени (<strong>Future Indefinite Tense</strong>) в
-          английском языке употребляется глагол <strong>will</strong>, который имеет краткую
-          форму <strong>’ll</strong>:
+          4.9. В <strong>Future Simple</strong> глагол <strong>will</strong> употребляется со всеми
+          лицами. В разговоре его часто сокращают до <strong>’ll</strong>:
         </p>
         <TransExercise
           direction="en-ru"

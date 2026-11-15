@@ -289,9 +289,9 @@ export function BeginnerLesson32Part1() {
         </p>
         <p>
           <em>
-            Слово <strong>one</strong> не употребляется для замены ранее упомянутого
-            существительного после местоимений <strong>some, any, these</strong> и{" "}
-            <strong>those</strong>, например:
+            Вместо повторения существительного можно употребить <strong>some, any, these</strong>
+            или <strong>those</strong> самостоятельно. После <strong>these</strong> и{" "}
+            <strong>those</strong> также возможно <strong>ones</strong>, например these ones:
           </em>
         </p>
         <TransExercise
@@ -446,7 +446,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               ru: "Они всегда стараются не бомбить гражданские объекты.",
-              en: "They always try not to {{bomb}} any civilians.",
+              en: "They always try not to {{bomb}} civilian targets.",
             },
             {
               ru: "Они уничтожили все суда?",
@@ -647,7 +647,7 @@ export function BeginnerLesson32Part1() {
             { en: "Greece — Greek", ru: "Греция — греческий" },
             { en: "Italy — Italian", ru: "Италия — итальянский" },
             { en: "Poland — Polish", ru: "Польша — польский" },
-            { en: "Holland — Dutch", ru: "Голландия — голландский" },
+            { en: "the Netherlands — Dutch", ru: "Нидерланды — нидерландский" },
             { en: "England — English", ru: "Англия — английский" },
             { en: "France — French", ru: "Франция — французский" },
             { en: "Germany — German", ru: "Германия — немецкий" },

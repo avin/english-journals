@@ -47,7 +47,7 @@ export function AdvancedLesson1920Vocabulary() {
                 ru: "делиться (чем-то с кем-то), разделять (например, чье-либо мнение), вместе пользоваться",
               },
               { en: "to sneak in/into", ru: "подкрадываться, входить украдкой" },
-              { en: "to sort out", ru: "здесь: предупредить, предотвратить, решить" },
+              { en: "to sort out", ru: "здесь: уладить, решить" },
               { en: "squabble", ru: "ссора, перебранка" },
               {
                 en: "studio apartment",
@@ -59,7 +59,7 @@ export function AdvancedLesson1920Vocabulary() {
               },
               { en: "to sue", ru: "подать в суд" },
               {
-                en: "terrace house",
+                en: "terraced house",
                 ru: "одноквартирный дом террасного типа (в ряду других и имеющий с ними общие стены)",
               },
               { en: "thermal", ru: "утепленный, теплый" },

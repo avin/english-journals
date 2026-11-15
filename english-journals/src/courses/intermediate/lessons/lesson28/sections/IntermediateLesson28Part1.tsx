@@ -9,8 +9,8 @@ export function IntermediateLesson28Part1() {
       <ExerciseSection title="A.">
         <Group>
           <p>
-            Дополните английские предложения одним из следующих слов: 1. wedding　2. wedding-day　3.
-            wedding-ring　4. God　5. bride　6. bridegroom　7. guests　8. bachelor　9. marriage　10.
+            Дополните английские предложения одним из следующих слов: 1. wedding　2. wedding day　3.
+            wedding ring　4. God　5. bride　6. bridegroom　7. guests　8. bachelor　9. marriage　10.
             divorce　11. relatives　12. service
           </p>
           <TransExercise
@@ -22,7 +22,7 @@ export function IntermediateLesson28Part1() {
               },
               {
                 ru: "В день их свадьбы была прекрасная погода.",
-                en: "The weather was fine on their {{wedding-day}}.",
+                en: "The weather was fine on their {{wedding day}}.",
               },
               {
                 ru: "Были приглашены все их родственники.",
@@ -46,7 +46,7 @@ export function IntermediateLesson28Part1() {
               },
               {
                 ru: "Обручальные кольца невозможно было найти.",
-                en: "The {{wedding-rings}} could not be found.",
+                en: "The {{wedding rings}} could not be found.",
               },
               { ru: "Их брак счастливый?", en: "Is their {{marriage}} a happy one?" },
               {
@@ -308,7 +308,7 @@ export function IntermediateLesson28Part1() {
               en: "It took him only an {{instant}} to reach the door.",
             },
             {
-              ru: "Вам остался только один выбор.",
+              ru: "Нам остался только один выбор.",
               en: "This is the only {{option}} left for us.",
             },
             {
@@ -332,7 +332,7 @@ export function IntermediateLesson28Part1() {
               en: "Will you be strong enough to resist {{corruption}}?",
             },
             {
-              ru: "Он завидует мне с тех пор, как мне предоставили эту работу.",
+              ru: "Он затаил на меня обиду с тех пор, как мне дали эту работу.",
               en: "He has had this {{grudge}} against me since this job was given to me.",
             },
             {

@@ -194,7 +194,7 @@ export function AdvancedLesson14Part1() {
               en: "{{Did he use to work for this company?}}",
             },
             {
-              ru: "Он не привык много говорить, когда работал у нас.",
+              ru: "Он обычно мало говорил, когда работал у нас.",
               en: "{{He didn't use to speak much when he was our employee.}}",
             },
             {
@@ -228,7 +228,7 @@ export function AdvancedLesson14Part1() {
             { en: "serenity", ru: "ясность, безмятежность" },
             { en: "combination", ru: "объединение, комбинация, сочетание" },
             { en: "inner", ru: "внутренний" },
-            { en: "tranquility", ru: "спокойствие" },
+            { en: "tranquillity", ru: "спокойствие" },
             { en: "to link", ru: "соединить" },
             { en: "concept", ru: "понятие, концепция" },
             { en: "to ascend", ru: "войти (на что-то), подниматься, восходить" },
@@ -262,7 +262,7 @@ export function AdvancedLesson14Part1() {
               ru: "Я завидую твоему энтузиазму и ясности мысли.",
             },
             {
-              en: "She needs **inner** tranquility.",
+              en: "She needs **inner** tranquillity.",
               ru: "Ей нужно внутреннее спокойствие.",
             },
             {
@@ -270,7 +270,7 @@ export function AdvancedLesson14Part1() {
               ru: "Это редкое сочетание тяжёлых металлов.",
             },
             {
-              en: "There is a relative political **tranquility** in this country.",
+              en: "There is a relative political **tranquillity** in this country.",
               ru: "В этой стране царит относительное политическое спокойствие.",
             },
             {
@@ -363,7 +363,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               ru: "Это период относительного политического спокойствия.",
-              en: "This is a period of relative political tranquility.",
+              en: "This is a period of relative political tranquillity.",
             },
             {
               ru: "Ты должен мне обещать, что никогда не будешь пробовать подняться на ту гору.",
@@ -392,7 +392,7 @@ export function AdvancedLesson14Part1() {
           </p>
           <p>
             In China the ideogram for a man who has attained wisdom and serenity is a combination of
-            the word for "man" and "mountain". Inner tranquility and the knowledge of self are
+            the word for "man" and "mountain". Inner tranquillity and the knowledge of self are
             linked to the concept of a mountain. Ascending a mountain is not only a physical feat;
             it is, above all, a spiritual attainment as man spiritually unites with nature.
           </p>
@@ -412,8 +412,8 @@ export function AdvancedLesson14Part1() {
               en2: '{{In China the ideogram for a man who has attained wisdom and serenity is a combination of the word for "man" and "mountain".}}',
             },
             {
-              en: "What is inner tranquility and the knowledge of self linked to?",
-              en2: "{{Inner tranquility and the knowledge of self are linked to the concept of a mountain.}}",
+              en: "What is inner tranquillity and the knowledge of self linked to?",
+              en2: "{{Inner tranquillity and the knowledge of self are linked to the concept of a mountain.}}",
             },
             {
               en: "What does ascending a mountain mean?",
@@ -436,7 +436,7 @@ export function AdvancedLesson14Part1() {
               ru: 'В Китае идеограмма, обозначающая человека, который достиг мудрости и спокойствия духа, является сочетанием слов, обозначающих "человек" и "гора".',
             },
             {
-              en: "Inner tranquility and the knowledge of self are linked to the concept of a mountain.",
+              en: "Inner tranquillity and the knowledge of self are linked to the concept of a mountain.",
               ru: "Внутренний покой и знание самого себя связано с понятием горы.",
             },
             {
@@ -469,7 +469,7 @@ export function AdvancedLesson14Part1() {
               en: "{{to attain wisdom and serenity}}",
             },
             { ru: "знание самого себя", en: "{{the knowledge of self}}" },
-            { ru: "внутренний покой", en: "{{inner tranquility}}" },
+            { ru: "внутренний покой", en: "{{inner tranquillity}}" },
             {
               ru: "восхождение на гору / завоевание горы",
               en: "{{ascending a mountain}}",
@@ -562,7 +562,7 @@ export function AdvancedLesson14Part1() {
       <Group>
         <p>
           <strong>in time</strong> — вовремя (перед каким-то моментом времени);{" "}
-          <strong>on time</strong> — в назначенное время, пунктуально (не заранее)
+          <strong>on time</strong> — в назначенное время, пунктуально
         </p>
         <p>We arrived there in time. — Мы прибыли туда вовремя.</p>
         <p>We arrived there on time. — Мы прибыли туда пунктуально.</p>

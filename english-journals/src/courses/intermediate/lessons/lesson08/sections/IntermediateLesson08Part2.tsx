@@ -66,9 +66,9 @@ export function IntermediateLesson08Part2() {
             },
             {
               ru: "У нее глубокие знания о земноводных.",
-              en: "{{She has a profound knowledge of reptiles.}}",
+              en: "{{She has a profound knowledge of amphibians.}}",
             },
-            { ru: "Его левая задняя лапа болит.", en: "{{Its left hind-leg hurts.}}" },
+            { ru: "Его левая задняя лапа болит.", en: "{{Its left hind leg hurts.}}" },
             {
               ru: "(Этот) Автомобиль принадлежал моей бывшей жене.",
               en: "{{The car belonged to my former wife.}}",

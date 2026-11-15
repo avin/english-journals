@@ -164,7 +164,7 @@ export function AdvancedLesson27Part2() {
             { en: "tribe", ru: "племя" },
             {
               en: "to drop out of school",
-              ru: "быть выброшенным из школы, отказаться от учебы в школе",
+              ru: "бросить учебу в школе",
             },
             { en: "long hours", ru: "долго, много часов" },
             { en: "to bring oneself", ru: "заставить себя" },
@@ -200,7 +200,7 @@ export function AdvancedLesson27Part2() {
               en: "How many Indian tribes used to live in Canada?",
               ru: "Сколько индейских племен жило когда-то в Канаде?",
             },
-            { en: "Why did he drop out of school?", ru: "Почему он вылетел из школы?" },
+            { en: "Why did he drop out of school?", ru: "Почему он бросил школу?" },
             {
               en: "He always works long hours.",
               ru: "Он всегда очень много работает.",
@@ -237,7 +237,7 @@ export function AdvancedLesson27Part2() {
               en: "What {{commitments}} do you have?",
             },
             {
-              ru: "Трудно сказать, почему он вылетел из школы.",
+              ru: "Трудно сказать, почему он бросил школу.",
               en: "It's hard to say why he {{dropped out of school.}}",
             },
             { ru: "Он любит долго работать.", en: "He enjoys working {{long hours.}}" },
@@ -342,7 +342,7 @@ export function AdvancedLesson27Part2() {
             },
             {
               en: "She keeps telling him what a cute guy he is.",
-              ru: "{{Она по-прежнему говорит ему, какой он сообразительный парень.}}",
+              ru: "{{Она постоянно говорит ему, какой он симпатичный парень.}}",
             },
           ]}
         />
@@ -411,7 +411,7 @@ export function AdvancedLesson27Part2() {
             { ru: "обманывать себя; обольщаться", en: "{{to kid oneself}}" },
             { ru: "беззаботный человек", en: "{{a happy-go-lucky type}}" },
             { ru: "бросить школу", en: "{{to drop out of school}}" },
-            { ru: "умный парень", en: "{{a cute guy}}" },
+            { ru: "симпатичный парень", en: "{{a cute guy}}" },
             { ru: "практичный склад ума", en: "{{practical mind}}" },
             {
               ru: "долго сидеть в библиотеках",
@@ -498,14 +498,14 @@ export function AdvancedLesson27Part2() {
         <p>
           4) будущих действий, которые являются чем-то обычным, не вызывающим у рассказчика никаких
           необычных эмоций. Обратите внимание на то, что то же самое предложение будет выражать
-          другую мысль, если используется The Future Simple Tense:
+          другой оттенок смысла в зависимости от контекста, если используется The Future Simple Tense:
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
               en: "I'll be working tomorrow.",
-              ru: "Завтра я буду работать. (это нейтральное утверждение о завтрашнем дне, лишенное каких-либо эмоций или пожеланий)",
+              ru: "Завтра я буду работать. (это может быть нейтральное утверждение о завтрашнем дне)",
             },
             {
               en: "I'll work tomorrow.",
@@ -513,11 +513,11 @@ export function AdvancedLesson27Part2() {
             },
             {
               en: "I won't be doing that.",
-              ru: "Я не буду этого делать. (простое утверждение, относящееся к будущему без каких-либо подтекстов)",
+              ru: "Я не буду этого делать. (простое утверждение, относящееся к будущему как нейтральное сообщение)",
             },
             {
               en: "I won't do that.",
-              ru: "Я не сделаю это. (эта фраза выражает отказ)",
+              ru: "Я не сделаю это. (эта фраза может выражать отказ)",
             },
             {
               en: "I'll be talking to the president tomorrow.",
@@ -525,7 +525,7 @@ export function AdvancedLesson27Part2() {
             },
             {
               en: "I'll talk to the president tomorrow.",
-              ru: "Завтра я буду разговаривать с президентом. (предложение, выражающее мысль говорящего о том, что встреча с президентом для него - неординарное событие)",
+              ru: "Завтра я буду разговаривать с президентом. (в зависимости от контекста это может быть обещание или решение поговорить с президентом)",
             },
             {
               en: "Will you be joining us for lunch?",
@@ -616,7 +616,7 @@ export function AdvancedLesson27Part2() {
               en: "{{It's hard to share a room with such a moody man.}}",
             },
             {
-              ru: "Меня не касаются твои обязательства.",
+              ru: "Мне безразличны твои обязательства.",
               en: "{{I don't care about your commitments.}}",
             },
             {
@@ -632,8 +632,8 @@ export function AdvancedLesson27Part2() {
               en: "{{I'm fed up with your constant questions.}}",
             },
             {
-              ru: "Он вылетел из университета.",
-              en: "{{He dropped out of the university.}}",
+              ru: "Он бросил учебу в университете.",
+              en: "{{He dropped out of university.}}",
             },
           ]}
         />
@@ -652,7 +652,7 @@ export function AdvancedLesson27Part2() {
         <p>
           Примеров слов, произношение которых основано на приведенном выше правиле, можно привести
           достаточно много. Заметьте, что звуки <span data-transcription>[ə]</span> или{" "}
-          <span data-transcription>[ɪ]</span> также встречаются в каждом безударном слоге в
+          <span data-transcription>[ɪ]</span> могут встречаться в безударных слогах в
           зависимости от его местоположения, то есть независимо от того, находится ли он в начале,
           середине или конце слова.
         </p>

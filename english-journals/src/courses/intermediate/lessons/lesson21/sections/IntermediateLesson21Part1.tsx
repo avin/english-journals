@@ -214,11 +214,11 @@ export function IntermediateLesson21Part1() {
             { en: "youth", ru: "молодежь, юноша" },
             { en: "resignation", ru: "отказ, отречение, покорность" },
             { en: "minor", ru: "малолетний, несовершеннолетний" },
-            { en: "infant", ru: "новорождённый" },
+            { en: "infant", ru: "младенец" },
             { en: "cradle", ru: "колыбель" },
             { en: "honeymoon", ru: "медовый месяц" },
             { en: "twins", ru: "близнецы" },
-            { en: "infant mortality", ru: "смертность среди новорождённых" },
+            { en: "infant mortality", ru: "младенческая смертность" },
           ]}
         />
       </Group>
@@ -230,12 +230,12 @@ export function IntermediateLesson21Part1() {
             { en: "youth", ru: "молодежь, юноша" },
             { en: "twins", ru: "близнецы" },
             { en: "friendship", ru: "дружба" },
-            { en: "infant mortality", ru: "смертность среди новорождённых" },
+            { en: "infant mortality", ru: "младенческая смертность" },
             { en: "enmity", ru: "вражда" },
             { en: "the Middle Ages", ru: "Средневековье" },
             { en: "minor", ru: "малолетний, несовершеннолетний" },
             { en: "cradle", ru: "колыбель" },
-            { en: "infant", ru: "новорождённый" },
+            { en: "infant", ru: "младенец" },
             { en: "honeymoon", ru: "медовый месяц" },
           ]}
         />
@@ -250,8 +250,8 @@ export function IntermediateLesson21Part1() {
               ru: "В семнадцать лет ты все еще несовершеннолетний.",
             },
             {
-              en: "**Infants** haven’t got teeth.",
-              ru: "У новорождённых нет зубов. (досл.: Новорожденные не имеют зубов.)",
+              en: "**Infants** need plenty of sleep.",
+              ru: "Младенцам нужно много сна.",
             },
             {
               en: "When were **the Middle Ages**?",
@@ -283,7 +283,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "**Infant mortality** is very high in that country.",
-              ru: "Смертность среди новорождённых в той стране очень высокая.",
+              ru: "Младенческая смертность в той стране очень высокая.",
             },
             {
               en: "Their **enmity** makes things very difficult.",
@@ -331,7 +331,7 @@ export function IntermediateLesson21Part1() {
               en: "Where have you bought this beautiful {{cradle}}?",
             },
             {
-              ru: "Смертность среди новорождённых постепенно падает.",
+              ru: "Младенческая смертность постепенно падает.",
               en: "{{Infant mortality}} is steadily decreasing.",
             },
             {
@@ -374,8 +374,8 @@ export function IntermediateLesson21Part1() {
               ru: "Она родила здоровую дочь.",
             },
             {
-              en: "The Earth is only a **minor** planet.",
-              ru: "Земля - это только маленькая планета.",
+              en: "The accident caused **minor** damage.",
+              ru: "Авария причинила незначительный ущерб.",
             },
             {
               en: "You haven’t **aged** at all.",
@@ -462,7 +462,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "He is __anxious__ **for me to get** the information.",
-              ru: "Он очень хочет получить от меня информацию.",
+              ru: "Он очень хочет, чтобы я получил информацию.",
             },
             {
               en: "I am still __waiting__ **for you to tell** me.",

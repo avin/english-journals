@@ -23,12 +23,12 @@ export function IntermediateLesson06Part2() {
             },
             {
               ru: "Я еще не встречалась с девушкой моего сына.",
-              en: "{{I haven’t met my son’s girl-friend yet.}}",
+              en: "{{I haven’t met my son’s girlfriend yet.}}",
             },
             { ru: "Ее племянница живет в Киеве.", en: "{{Her niece lives in Kiev.}}" },
             {
               ru: "Среди сотрудников той газеты есть женщины-журналистки?",
-              en: "{{Has that newspaper any women-journalists among its employees?}}",
+              en: "{{Has that newspaper any women journalists among its employees?}}",
             },
             {
               ru: "Моя учительница одолжит мне одну из своих книг.",
@@ -166,8 +166,8 @@ export function IntermediateLesson06Part2() {
             },
             { ru: "Где находится Красное море?", en: "Where is the {{Red Sea}}?" },
             {
-              ru: "В Югославии живет много народов.",
-              en: "Many peoples live in {{Yugoslavia}}.",
+              ru: "В Хорватии живет много народов.",
+              en: "Many peoples live in {{Croatia}}.",
             },
             {
               ru: "Радар может их увидеть на расстоянии в пять сотен миль.",

@@ -164,7 +164,6 @@ export function BeginnerLesson23Part1() {
         <VocabList
           items={[
             { en: "to hate — hated — hated", ru: "ненавидеть" },
-            { en: "to go on — went on — gone on", ru: "идти дальше, продолжать" },
             { en: "to finish — finished — finished", ru: "кончить, закончить" },
             { en: "to prefer — preferred — preferred", ru: "предпочитать" },
             { en: "to continue — continued — continued", ru: "продолжать" },
@@ -175,6 +174,7 @@ export function BeginnerLesson23Part1() {
         </p>
         <VocabList
           items={[
+            { en: "to go on — went on — gone on", ru: "идти дальше, продолжать" },
             { en: "to give up — gave up — given up", ru: "бросить, прекратить (делать что-либо)" },
           ]}
         />
@@ -342,15 +342,13 @@ export function BeginnerLesson23Part1() {
           <em>
             В английском языке часто употребляется словосочетание <strong>have got</strong> вместо{" "}
             <strong>have</strong> в основном значении этого глагола, то есть{" "}
-            <strong>иметь, располагать.</strong> Здесь мы имеем дело с формой завершённого времени.
-            Употребление этой формы характерно для тех случаев, когда речь идёт о результатах
-            совершившегося в прошлом действия, ощутимых в настоящем.
+            <strong>иметь, располагать.</strong> В этом значении выражение обозначает обладание в настоящем.
           </em>
         </p>
         <p>
           <strong>I have got</strong>{" "}
           <em>
-            означает дословно <strong>я получил</strong>, то есть получил в прошлом и имею сейчас,
+            означает <strong>у меня есть</strong>,
             например:
           </em>
         </p>

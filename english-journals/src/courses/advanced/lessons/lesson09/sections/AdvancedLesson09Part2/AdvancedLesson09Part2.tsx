@@ -49,8 +49,8 @@ export function AdvancedLesson09Part2() {
               en: "He is in trouble with his new {{employer}}.",
             },
             {
-              ru: "Вскоре я буду получать пособие для семейных.",
-              en: "I'll soon be receiving {{family allowance}}.",
+              ru: "Вскоре я буду получать пособие на ребёнка.",
+              en: "I'll soon be receiving {{child benefit}}.",
             },
             {
               ru: "В прошлом году он получил чистую прибыль в тридцать тысяч долларов.",
@@ -192,7 +192,7 @@ export function AdvancedLesson09Part2() {
             { en: "partially", ru: "частично" },
             { en: "to grab", ru: "захватывать, присваивать" },
             { en: "pistol", ru: "пистолет, револьвер" },
-            { en: "nightstand", ru: "ночной столик, ночной шкафчик" },
+            { en: "nightstand (AmE); bedside table (BrE)", ru: "прикроватный столик" },
             { en: "at gunpoint", ru: "держать (кого-то) на мушке, под дулом пистолета" },
             { en: "assailant", ru: "противник, нападающий" },
             { en: "jewels", ru: "драгоценности, ювелирные изделия" },
@@ -639,7 +639,7 @@ export function AdvancedLesson09Part2() {
       <Group>
         <p>
           И, наконец, фонетическое упражнение. Займемся английским{" "}
-          <span data-transcription>[u]</span>, который похож на русский звук
+          <span data-transcription>[ʊ]</span>, который похож на русский звук
           <span data-transcription>[u]</span>. Прочтите слова вслух:
         </p>
         <p>

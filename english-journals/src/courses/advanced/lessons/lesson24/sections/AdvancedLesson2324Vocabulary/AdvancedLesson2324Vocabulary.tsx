@@ -12,7 +12,7 @@ export function AdvancedLesson2324Vocabulary() {
               { en: "alliance", ru: "альянс, союз" },
               {
                 en: "to assassinate",
-                ru: "выполнить покушение на жизнь, убить по политическим мотивам",
+                ru: "убить известного человека, часто по политическим мотивам",
               },
               { en: "authority", ru: "авторитет, власть" },
               { en: "to beset", ru: "окружать, осаждать (о неприятностях), не давать покоя" },
@@ -37,7 +37,7 @@ export function AdvancedLesson2324Vocabulary() {
               { en: "issue", ru: "вопрос, дело, проблема" },
               { en: "joblessness", ru: "безработица" },
               { en: "mutual", ru: "взаимный" },
-              { en: "non-alignment", ru: "нейтралитет (политический)" },
+              { en: "non-alignment", ru: "неприсоединение (политическое)" },
               { en: "notably", ru: "исключительно, особенно" },
               { en: "to nurture", ru: "воспитывать, обучать; вынашивать (план)" },
               { en: "to be in office", ru: "быть у власти" },

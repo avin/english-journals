@@ -189,8 +189,8 @@ export function IntermediateLesson25Part2() {
         <p>Прочтите вслух новые слова, особое внимание уделяя произношению:</p>
         <VocabList
           items={[
-            { en: "mental home", ru: "дом для душевнобольных" },
-            { en: "mental patient", ru: "душевнобольной пациент" },
+            { en: "psychiatric hospital", ru: "психиатрическая больница" },
+            { en: "psychiatric patient", ru: "пациент психиатрической больницы" },
             { en: "insanity", ru: "умопомешательство, безумие" },
             { en: "reason", ru: "разум, рассудок" },
             { en: "consciousness", ru: "сознание" },
@@ -208,14 +208,14 @@ export function IntermediateLesson25Part2() {
         <VocabList
           items={[
             { en: "reason", ru: "разум, рассудок" },
-            { en: "mental home", ru: "дом для душевнобольных" },
+            { en: "psychiatric hospital", ru: "психиатрическая больница" },
             { en: "allusion", ru: "упоминание, намек" },
             { en: "common sense", ru: "здравый смысл" },
             { en: "insanity", ru: "умопомешательство, безумие" },
             { en: "presence of mind", ru: "присутствие духа, полное сознание, вменяемость" },
             { en: "hint", ru: "подсказка, совет" },
             { en: "memory", ru: "память" },
-            { en: "mental patient", ru: "душевнобольной пациент" },
+            { en: "psychiatric patient", ru: "пациент психиатрической больницы" },
             { en: "consciousness", ru: "сознание" },
             { en: "reminder", ru: "напоминание, предупреждение" },
           ]}
@@ -247,20 +247,20 @@ export function IntermediateLesson25Part2() {
               ru: "Это вопрос использования вашего здравого смысла.",
             },
             {
-              en: "My uncle has been in **a mental home** for years.",
-              ru: "Мой дядя многие годы находится в доме для душевнобольных.",
+              en: "My uncle has been in **a psychiatric hospital** for years.",
+              ru: "Мой дядя многие годы находится в психиатрической больнице.",
             },
             {
               en: "Let us send them another **reminder**.",
               ru: "Давайте вышлем им очередное напоминание.",
             },
             {
-              en: "**Insanity** is a disease of the mind.",
-              ru: "Безумие — это душевная болезнь.",
+              en: "The decision was sheer **insanity**.",
+              ru: "Это решение было чистым безумием.",
             },
             {
-              en: "The **mental patients** may not leave the building.",
-              ru: "Душевнобольные пациенты не могут покидать это здание.",
+              en: "The **psychiatric patients** may not leave the building.",
+              ru: "Пациенты психиатрической больницы не могут покидать это здание.",
             },
             {
               en: "He showed great **presence of mind** when his house was on fire.",
@@ -291,8 +291,8 @@ export function IntermediateLesson25Part2() {
               en: "A gentle {{reminder}} will make them pay.",
             },
             {
-              ru: "Этот дом для душевнобольных примет восемьдесят пациентов.",
-              en: "This {{mental home}} can accommodate eighty patients.",
+              ru: "Этот психиатрическая больница примет восемьдесят пациентов.",
+              en: "This {{psychiatric hospital}} can accommodate eighty patients.",
             },
             {
               ru: "Украсть те деньги было чистым сумасшествием.",
@@ -303,8 +303,8 @@ export function IntermediateLesson25Part2() {
               en: "Your {{presence of mind}} in that emergency is much talked about.",
             },
             {
-              ru: "Душевнобольные пациенты имеют здесь прекрасный уход. (страдательный залог)",
-              en: "The {{mental patients}} are taken excellent care of here.",
+              ru: "Пациенты психиатрической больницы имеют здесь прекрасный уход. (страдательный залог)",
+              en: "The {{psychiatric patients}} are taken excellent care of here.",
             },
             {
               ru: "Руководствуйся своим здравым смыслом! (досл.: Используй свой здравый смысл.)",

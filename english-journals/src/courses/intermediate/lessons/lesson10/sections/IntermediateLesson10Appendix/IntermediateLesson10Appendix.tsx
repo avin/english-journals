@@ -73,13 +73,13 @@ export function IntermediateLesson10Appendix() {
       </Group>
       <Group>
         <p>
-          10.6. Если и предложение, и вопрос - оба положительные или отрицательные, то они выражают
+          10.6. Если и предложение, и вопрос утвердительные, они могут выражать
           чувства говорящего, например: сомнение, недоверие, сарказм, раздражение:
         </p>
         <p>
           You think you have worked hard, do you?
           <br />
-          You couldn’t find it, couldn’t you?
+          You were late, were you?
         </p>
       </Group>
     </>

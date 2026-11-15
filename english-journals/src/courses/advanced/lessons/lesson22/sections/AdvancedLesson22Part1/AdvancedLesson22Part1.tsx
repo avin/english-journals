@@ -54,7 +54,7 @@ export function AdvancedLesson22Part1() {
                 en: "He offered her his {{condolences.}}",
               },
               {
-                ru: "Сотни людей следовали за процессией по пути на кладбище.",
+                ru: "Сотни людей следовали за катафалком по пути на кладбище.",
                 en: "Hundreds of people followed the {{hearse}} on the way to the cemetery.",
               },
               {
@@ -236,7 +236,7 @@ export function AdvancedLesson22Part1() {
             },
             {
               en: "He is an **allusive** writer.",
-              ru: "Он писатель-*символист*.",
+              ru: "Он писатель, часто использующий *аллюзии*.",
             },
             {
               en: "His fiction is **inaccessible**.",
@@ -291,7 +291,7 @@ export function AdvancedLesson22Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я не люблю писателей-символистов.",
+              ru: "Я не люблю писателей, часто использующих аллюзии.",
               en: "I don't like {{allusive}} writers.",
             },
             { ru: "Он известный ученый.", en: "He is a {{renowned}} scholar." },
@@ -306,7 +306,7 @@ export function AdvancedLesson22Part1() {
             },
             {
               ru: "Бьюсь об заклад, что он будет выбран председателем.",
-              en: "I {{bet}} he will be elected the chairman.",
+              en: "I {{bet}} he’ll be elected chair.",
             },
             {
               ru: "Он обычно преувеличивает (такие случаи).",
@@ -617,10 +617,8 @@ export function AdvancedLesson22Part1() {
         />
         <p>
           <em>
-            Конструкция <strong>split infinitive</strong> довольно часто используется в английском
-            языке, особенно в разговорной речи. Это конструкция до такой степени разговорная, что
-            некоторые языковеды даже считают ее абсолютно неправильной, утверждая, что наречие не
-            может находиться между частицей <strong>to</strong> и глаголом.
+            Конструкция <strong>split infinitive</strong> используется как в разговорной, так и
+            в письменной речи. Она допустима, когда помогает точнее выразить мысль.
           </em>
         </p>
         <p>

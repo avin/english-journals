@@ -98,7 +98,7 @@ export function AdvancedLesson26Part2() {
               en: "{{He suffered from dehydration after the race.}}",
             },
             {
-              ru: "Меня не касаются их внутренние проблемы.",
+              ru: "Мне безразличны их внутренние проблемы.",
               en: "{{I don't care about their internal problems.}}",
             },
             {

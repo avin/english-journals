@@ -19,7 +19,7 @@ export function BeginnerLesson17Part1() {
             { en: "labourer", ru: "рабочий (неквалифицированный)" },
             { en: "unemployment", ru: "безработица" },
             { en: "colleague", ru: "коллега" },
-            { en: "trade-union", ru: "профсоюз" },
+            { en: "trade union", ru: "профсоюз" },
             { en: "member", ru: "член" },
             { en: "negotiation(s)", ru: "переговоры, обсуждение условий" },
             { en: "employee", ru: "служащий" },
@@ -39,7 +39,7 @@ export function BeginnerLesson17Part1() {
             { en: "wages", ru: "зарплата, заработок" },
             { en: "job", ru: "работа" },
             { en: "management", ru: "дирекция" },
-            { en: "trade-union", ru: "профсоюз" },
+            { en: "trade union", ru: "профсоюз" },
             { en: "employee", ru: "служащий" },
             { en: "labourer", ru: "рабочий (неквалифицированный)" },
             { en: "negotiation(s)", ru: "переговоры, обсуждение условий" },
@@ -76,7 +76,7 @@ export function BeginnerLesson17Part1() {
               ru: "Мы будем говорить о наших заработках.",
             },
             {
-              en: "He will write to his trade-union.",
+              en: "He will write to his trade union.",
               ru: "Он напишет в свой профсоюз.",
             },
           ]}
@@ -124,7 +124,7 @@ export function BeginnerLesson17Part1() {
             },
             {
               ru: "Профсоюзы много работают.",
-              en: "The {{trade-unions}} do a lot of work.",
+              en: "The {{trade unions}} do a lot of work.",
             },
           ]}
         />
@@ -143,7 +143,7 @@ export function BeginnerLesson17Part1() {
             { ru: "член", en: "{{member}}" },
             { ru: "рабочий", en: "{{labourer}}" },
             { ru: "безработица", en: "{{unemployment}}" },
-            { ru: "профсоюз", en: "{{trade-union}}" },
+            { ru: "профсоюз", en: "{{trade union}}" },
             { ru: "заработки", en: "{{wages}}" },
             { ru: "переговоры", en: "{{negotiation(s)}}" },
             { ru: "забастовка", en: "{{strike}}" },
@@ -155,7 +155,7 @@ export function BeginnerLesson17Part1() {
       <Group>
         <p>
           <em>
-            В любом предложении имеют место: <strong>действие</strong> (сказуемое) (⇒);{" "}
+            В следующем предложении можно выделить: <strong>действие</strong> (сказуемое) (⇒);{" "}
             <strong>тот, кто выполняет действие</strong>, то есть <strong>субъект действия</strong>{" "}
             (подлежащее) (Сд), и <strong>то, на что направлено действие</strong>, то есть{" "}
             <strong>объект действия</strong> (прямое дополнение) (Од).
@@ -193,7 +193,7 @@ export function BeginnerLesson17Part1() {
         </p>
         <p>
           форма <strong>to be</strong> +{" "}
-          <strong>причастие совершенного вида основного глагола</strong>
+          <strong>причастие прошедшего времени основного глагола</strong>
         </p>
         <p>
           <em>
@@ -339,7 +339,7 @@ export function BeginnerLesson17Part1() {
               ru: "Они сократили (срезали) наши заработки.",
             },
             {
-              en: "The trade-union negotiated for us.",
+              en: "The trade union negotiated for us.",
               ru: "Профсоюз вёл переговоры вместо нас.",
             },
             {
@@ -498,7 +498,7 @@ export function BeginnerLesson17Part1() {
           items={[
             {
               en: "There are some tools in the shed.",
-              ru: "В гараже есть кое-какие инструменты.",
+              ru: "В сарае есть кое-какие инструменты.",
             },
           ]}
         />
@@ -513,11 +513,11 @@ export function BeginnerLesson17Part1() {
           items={[
             {
               en: "Are there any tools in the shed?",
-              ru: "В гараже есть какие-нибудь инструменты?",
+              ru: "В сарае есть какие-нибудь инструменты?",
             },
             {
               en: "There are not any tools in the shed.",
-              ru: "В гараже нет никаких инструментов.",
+              ru: "В сарае нет никаких инструментов.",
             },
           ]}
         />
@@ -532,7 +532,7 @@ export function BeginnerLesson17Part1() {
           items={[
             {
               en: "There are no tools in the shed.",
-              ru: "В гараже нет никаких инструментов.",
+              ru: "В сарае нет никаких инструментов.",
             },
           ]}
         />

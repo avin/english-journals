@@ -49,8 +49,8 @@ export function AdvancedLesson19Part2() {
               en: "I've never seen such a bad {{inflammation}}.",
             },
             {
-              ru: "Тебе не следует есть яйца, если у тебя повышенное давление.",
-              en: "You shouldn't eat eggs if you have {{hypertension}}.",
+              ru: "Тебе следует регулярно проверять давление, если у тебя гипертония.",
+              en: "You should check your blood pressure regularly if you have {{hypertension}}.",
             },
             { ru: "Как долго это кровоточило?", en: "How long did it {{bleed}}?" },
             { ru: "Он должен вскоре выздороветь.", en: "He should soon {{recover}}." },
@@ -349,7 +349,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               en: "We don't need to pay up front.",
-              ru: "{{Мы не должны платить вперед.}}",
+              ru: "{{Нам не нужно платить вперед.}}",
             },
             {
               en: "We could arrange a mortgage from our bank.",
@@ -439,7 +439,7 @@ export function AdvancedLesson19Part2() {
           items={[
             { en: "detached house", ru: "отдельно стоящий дом" },
             {
-              en: "terrace house",
+              en: "terraced house",
               ru: "одноквартирный дом террасного типа (в ряду других и имеющий с ними общие стены)",
             },
             {
@@ -512,7 +512,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               en: "The plan succeeded **beyond our expectation**.",
-              ru: "*Вопреки нашим ожиданиям*, план увенчался успехом.",
+              ru: "*Превзойдя наши ожидания*, план увенчался успехом.",
             },
             {
               en: "They are **beyond any hope** of being saved.",
@@ -766,7 +766,7 @@ export function AdvancedLesson19Part2() {
               en: "{{I must move out of this dreary house as quickly as possible.}}",
             },
             {
-              ru: "Кто может предотвратить эту ссору?",
+              ru: "Кто может уладить эту ссору?",
               en: "{{Who can sort out this squabble?}}",
             },
             {
@@ -783,7 +783,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               ru: "Что бы ты сказал по поводу покупки одноквартирного дома террасного типа?",
-              en: "{{What would you say to buying a terrace house?}}",
+              en: "{{What would you say to buying a terraced house?}}",
             },
           ]}
         />

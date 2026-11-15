@@ -127,7 +127,7 @@ export function BeginnerLesson06Part1() {
         <p>
           <em>
             Глагол <strong>to be</strong> - <strong>быть</strong> в настоящем завершённом времени
-            имеет форму <strong>have been</strong>. Глагол в этом времени обозначает действие,
+            имеет форму <strong>have been</strong> или <strong>has been</strong>. Глагол в этом времени обозначает действие,
             которое началось в прошлом, но результат его связан с моментом речи. Подробнее о
             настоящем завершённом времени читайте в следующих уроках.
           </em>
@@ -161,7 +161,7 @@ export function BeginnerLesson06Part1() {
           ]}
         />
         <p>Соединенные друг с другом, они образуют новое слово:</p>
-        <VocabList items={[{ en: "sometimes", ru: "временами, иногда, неоднократно" }]} />
+        <VocabList items={[{ en: "sometimes", ru: "временами, иногда" }]} />
         <p>
           <em>Это слово часто стоит в начале или конце предложения.</em>
         </p>
@@ -247,7 +247,7 @@ export function BeginnerLesson06Part1() {
       <Group>
         <p>
           <em>
-            К существительным во мн. числе, оканчивающимся на глухие согласные{" "}
+            К существительным в ед. числе, оканчивающимся на{" "}
             <strong>s, sh</strong> или <strong>ch</strong>, добавляется окончание{" "}
             <strong>-es</strong> или <strong>-s</strong>, если слово оканчивается на{" "}
             <strong>-e</strong>:
@@ -263,8 +263,8 @@ export function BeginnerLesson06Part1() {
           office - offices
         </p>
         <p>
-          Это правило относится и к глаголам 3 л. ед. ч. наст. вр.: в этой форме они имеют окончание{" "}
-          <strong>-s</strong>:
+          Аналогично у глагола teach в 3 л. ед. ч. Present Simple добавляется окончание{" "}
+          <strong>-es</strong>:
         </p>
         <VocabList
           items={[
@@ -492,7 +492,7 @@ export function BeginnerLesson06Part1() {
         <p>
           <em>
             Глагол <strong>to be</strong> в простом прошедшем времени имеет формы{" "}
-            <strong>was</strong> (ед. ч.) и <strong>were</strong> (мн. ч.) и соответствует в русском
+            <strong>was</strong> (с I, he, she, it) и <strong>were</strong> (с you, we, they) и соответствует в русском
             языке глаголам <strong>был, находился</strong>.
           </em>
         </p>
@@ -638,7 +638,7 @@ export function BeginnerLesson06Part1() {
       <Group>
         <p>
           <em>
-            Простое будущее время <strong>Future Indefinite Tense</strong> образуется при помощи
+            Простое будущее время <strong>Future Simple</strong> образуется при помощи
             вспомогательного глагола <strong>will</strong> для всех лиц.
           </em>
         </p>
@@ -728,7 +728,7 @@ export function BeginnerLesson06Part1() {
               en: "{{I have no money to pay you.}}",
             },
             { ru: "Кто был здесь во вторник?", en: "{{Who was here on Tuesday?}}" },
-            { ru: "Животные не имеют рук.", en: "{{Animals have no hands.}}" },
+            { ru: "У собаки нет рук.", en: "{{The dog has no hands.}}" },
             {
               ru: "Я много раз был в Париже.",
               en: "{{I have been to Paris many times.}}",

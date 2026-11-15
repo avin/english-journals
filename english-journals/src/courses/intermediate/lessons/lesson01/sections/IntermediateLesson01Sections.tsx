@@ -68,7 +68,7 @@ export function IntermediateLesson01Part1() {
       </ExerciseSection>
       <ExerciseSection title="B.">
         <Group>
-          <p>Вставьте пропущенные слова, пропущенное в английские предложения:</p>
+          <p>Вставьте слова, пропущенные в английских предложениях:</p>
 
           <TransExercise
             direction="ru-en"
@@ -334,8 +334,8 @@ export function IntermediateLesson01Part1() {
               en: "They are busy making {{preparations}}.",
             },
             {
-              ru: "Если Вы возвращаетесь в тот же день, Вы покупаете билет в оба конца.",
-              en: "If you return on the same day you buy a {{return ticket}}.",
+              ru: "Если Вы собираетесь вернуться, можно купить билет в оба конца.",
+              en: "If you plan to return, you can buy a {{return ticket}}.",
             },
           ]}
         />
@@ -502,8 +502,8 @@ export function IntermediateLesson01Part1() {
       <Group>
         <p>
           <em>
-            Неопределенный артикль <strong>a(an)</strong> употребляется после <strong>as</strong> и{" "}
-            <strong>for</strong> перед существительными в единственном числе:
+            Неопределенный артикль <strong>a(an)</strong> может употребляться после <strong>as</strong> и{" "}
+            <strong>for</strong> перед исчисляемыми существительными в единственном числе:
           </em>
         </p>
         <TransExercise
@@ -539,8 +539,8 @@ export function IntermediateLesson01Part1() {
       <Group>
         <p>
           <em>
-            Неопределенный артикль также употребляется после <strong>with</strong> и{" "}
-            <strong>without</strong> перед существительными в единственном числе.
+            Неопределенный артикль также может употребляться после <strong>with</strong> и{" "}
+            <strong>without</strong> перед исчисляемыми существительными в единственном числе.
           </em>
         </p>
         <TransExercise
@@ -572,7 +572,7 @@ export function IntermediateLesson01Part1() {
       <Group>
         <p>
           <em>
-            Неопределенный артикль также употребляется перед существительными в единственном числе в
+            Неопределенный артикль также употребляется перед исчисляемыми существительными в единственном числе в
             восклицаниях, начинающихся с <strong>what</strong> или <strong>such.</strong>
           </em>
         </p>

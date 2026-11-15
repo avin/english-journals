@@ -499,7 +499,7 @@ export function AdvancedLesson20Part1() {
             },
             {
               en: "You may offer an essay **in lieu of** part of the final examination.",
-              ru: "Вместо того, чтобы сдавать выпускной экзамен, ты можешь написать сочинение.",
+              ru: "Вместо части выпускного экзамена ты можешь написать сочинение.",
             },
             {
               en: "They did it **in obedience to** her wishes.",
@@ -535,7 +535,7 @@ export function AdvancedLesson20Part1() {
             },
             {
               en: "I am an object of interest **by virtue of** being an aristocrat.",
-              ru: "Я представляю интерес *с точки зрения* жизни аристократа.",
+              ru: "Я представляю интерес *потому, что* я аристократ.",
             },
             {
               en: "**In the wake of** the flood many people lost their homes.",

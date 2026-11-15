@@ -22,7 +22,7 @@ export function BeginnerLesson18Appendix() {
       </Group>
       <Group>
         <p>
-          18.2. <strong>Somewhere</strong> употребляется в утвердительных предложениях,{" "}
+          18.2. <strong>Somewhere</strong> обычно употребляется в утвердительных предложениях,{" "}
           <strong>anywhere</strong> - в вопросительных и отрицательных.{" "}
           <strong>Not anywhere</strong> часто заменяется <strong>nowhere</strong>.
         </p>
@@ -46,7 +46,7 @@ export function BeginnerLesson18Appendix() {
       </Group>
       <Group>
         <p>
-          18.4. Наречие <strong>well</strong> образовано от прилагательного <strong>good</strong>.
+          18.4. Наречию <strong>well</strong> соответствует прилагательное <strong>good</strong>.
         </p>
       </Group>
       <Group>

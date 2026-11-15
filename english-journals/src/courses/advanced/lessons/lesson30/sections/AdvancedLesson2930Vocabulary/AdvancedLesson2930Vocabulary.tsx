@@ -7,16 +7,16 @@ export function AdvancedLesson2930Vocabulary() {
       <Group>
         <div>
           <p>
-            Для слов, характерных для американского языка, приводится американское произношение:
+            Пометы BE и AE указывают на британское и американское употребление.
           </p>
           <VocabList
             items={[
-              { en: "bathtub", ru: "детская ванночка" },
+              { en: "baby bath", ru: "детская ванночка" },
               { en: "bib", ru: "детский нагрудник" },
               { en: "to blush", ru: "краснеть, разрумяниться, смутиться" },
               { en: "boot", ru: "багажник (BE)" },
               { en: "braces", ru: "лямки, подтяжки (BE)" },
-              { en: "to breast feed", ru: "кормить грудью" },
+              { en: "to breastfeed", ru: "кормить грудью" },
               { en: "baby carriage", ru: "коляска (глубокая) для детей (AE)" },
               { en: "buggy", ru: "детская прогулочная коляска" },
               { en: "by letter", ru: "письмом, по переписке" },
@@ -24,7 +24,7 @@ export function AdvancedLesson2930Vocabulary() {
               { en: "candy", ru: "сладости (AE)" },
               { en: "classmate", ru: "одноклассник(-ца)" },
               { en: "convent", ru: "женский монастырь" },
-              { en: "crib", ru: "детская кроватка" },
+              { en: "cot (BE), crib (AE)", ru: "детская кроватка" },
               { en: "diaper", ru: "подгузник (AE)" },
               { en: "to drill", ru: "сверлить (дрелью)" },
               { en: "to fix", ru: "устанавливать, закреплять" },
@@ -32,7 +32,7 @@ export function AdvancedLesson2930Vocabulary() {
               { en: "garbage", ru: "мусор (AE)" },
               { en: "gasoline", ru: "бензин (AE)" },
               { en: "to have an affair", ru: "иметь роман, быть в любовной связи с кем-либо" },
-              { en: "hobby horse", ru: "любимая тема, которую часто обсуждают" },
+              { en: "hobbyhorse", ru: "любимая тема, которую часто обсуждают" },
               { en: "home-made", ru: "кустарный, домашнего изготовления" },
               { en: "immunity", ru: "иммунитет" },
               { en: "janitor", ru: "дворник, сторож (AE)" },
@@ -49,7 +49,7 @@ export function AdvancedLesson2930Vocabulary() {
               { en: "pants", ru: "брюки (AE)" },
               { en: "pram", ru: "детская коляска" },
               { en: "redundant", ru: "излишний, чрезмерный" },
-              { en: "to be made redundant", ru: "быть уволенным" },
+              { en: "to be made redundant", ru: "попасть под сокращение" },
               { en: "rigid", ru: "строгий, жесткий" },
               { en: "rumour", ru: "слух, молва, толки" },
               { en: "rumour has it...", ru: "ходят слухи, что..." },

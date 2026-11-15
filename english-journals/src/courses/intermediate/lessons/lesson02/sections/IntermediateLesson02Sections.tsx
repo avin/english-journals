@@ -55,7 +55,7 @@ export function IntermediateLesson02Part1() {
               },
               {
                 ru: "Самолеты делают на заводе.",
-                en: "Aircraft is made at the {{factory}}.",
+                en: "Aircraft are made at the {{factory}}.",
               },
               {
                 ru: "Этот офис приятен и прохладен летом.",
@@ -366,7 +366,7 @@ export function IntermediateLesson02Part1() {
               en: "We cannot have a look in the {{cockpit}}.",
             },
             {
-              ru: "Во время приземления она чувствовала себя встревоженно.",
+              ru: "Во время приземления она чувствовала волнение.",
               en: "During the {{landing}} she felt excited.",
             },
             {
@@ -678,7 +678,7 @@ export function IntermediateLesson02Part1() {
         <VocabList
           items={[
             { en: "Irish", ru: "ирландский" },
-            { en: "Australian", ru: "австралийский" },
+            { en: "Austrian", ru: "австрийский" },
             { en: "Spanish", ru: "испанский" },
             { en: "German", ru: "немецкий" },
             { en: "Swedish", ru: "шведский" },
@@ -816,7 +816,7 @@ export function IntermediateLesson02Part1() {
         <p>Теперь посмотрим, как называют жителей тех стран, названия которых мы уже знаем:</p>
         <VocabList
           items={[
-            { en: "an Irishman/woman", ru: "ирландец, ирландка" },
+            { en: "an Irishman / an Irishwoman", ru: "ирландец, ирландка" },
             { en: "an Austrian", ru: "австриец, австрийка" },
             { en: "a Spaniard", ru: "испанец, испанка" },
             { en: "a German", ru: "немец, немка" },
@@ -827,11 +827,11 @@ export function IntermediateLesson02Part1() {
             { en: "a Portuguese", ru: "португалец, португалка" },
             { en: "a Dane", ru: "датчанин, датчанка" },
             { en: "a Belgian", ru: "бельгиец, бельгийка" },
-            { en: "a Frenchman", ru: "француз, француженка" },
+            { en: "a Frenchman / a Frenchwoman", ru: "француз, француженка" },
             { en: "a Norwegian", ru: "норвежец, норвежка" },
             { en: "a Swiss", ru: "швейцарец, швейцарка" },
-            { en: "a Dutchman", ru: "голландец, голландка" },
-            { en: "an Englishman", ru: "англичанин, англичанка" },
+            { en: "a Dutchman / a Dutchwoman", ru: "голландец, голландка" },
+            { en: "an Englishman / an Englishwoman", ru: "англичанин, англичанка" },
             { en: "a Pole", ru: "поляк, полька" },
           ]}
         />

@@ -36,7 +36,7 @@ export function AdvancedLesson30Part1() {
               },
               {
                 ru: "Я должен проанализировать эти цифры.",
-                en: "I’ve got to analyze these {{figures.}}",
+                en: "I’ve got to analyse these {{figures.}}",
               },
               { ru: "Я увидел его случайно.", en: "I saw him by {{chance.}}" },
               {
@@ -77,7 +77,7 @@ export function AdvancedLesson30Part1() {
               { ru: "Это четные числа?", en: "Are these {{even}} numbers?" },
               {
                 ru: "Можно привести много таких примеров.",
-                en: "The examples can be {{multiplied.}}",
+                en: "We could {{multiply}} these examples.",
               },
               {
                 ru: "Какой же он вульгарный человек!",
@@ -156,10 +156,10 @@ export function AdvancedLesson30Part1() {
         <VocabList
           items={[
             { en: "rigid", ru: "строгий, жесткий" },
-            { en: "to be made redundant", ru: "быть уволенным" },
+            { en: "to be made redundant", ru: "попасть под сокращение" },
             { en: "rumour", ru: "слух, молва, толки" },
             { en: "to have an affair", ru: "иметь роман, быть в любовной связи с кем-либо" },
-            { en: "convent", ru: "церковный, монастырский; монастырь" },
+            { en: "convent", ru: "женский монастырь" },
             { en: "classmate", ru: "одноклассник(-ца)" },
             { en: "by letter", ru: "письмом, по переписке" },
             { en: "to keep to oneself", ru: "держаться самому по себе, быть некомпанейским" },
@@ -180,7 +180,7 @@ export function AdvancedLesson30Part1() {
             },
             {
               en: "When **was he made redundant**?",
-              ru: "Когда он был *уволен* с работы?",
+              ru: "Когда его *сократили*?",
             },
             {
               en: "**Rumour has it** they are engaged.",
@@ -192,7 +192,7 @@ export function AdvancedLesson30Part1() {
             },
             {
               en: "The **convent** school was founded in the eleventh century.",
-              ru: "*Церковная* школа была основана в одиннадцатом веке.",
+              ru: "Школа *при женском монастыре* была основана в одиннадцатом веке.",
             },
             {
               en: "I haven’t seen any of my **classmates** since I left school.",
@@ -242,13 +242,13 @@ export function AdvancedLesson30Part1() {
               ru: "Он покраснел, потому что снова не знал ответа.",
               en: "He {{blushed}} because he didn’t know the answer again.",
             },
-            { ru: "Почему он был уволен?", en: "Why was he {{made redundant?}}" },
+            { ru: "Почему его сократили?", en: "Why was he {{made redundant?}}" },
             {
               ru: "У ее мужа снова роман со своей служащей.",
               en: "Her husband is {{having an affair}} with an employee of his again.",
             },
             {
-              ru: "Мы посещали известную церковную школу.",
+              ru: "Мы учились в известной школе при женском монастыре.",
               en: "We attended a famous {{convent}} school.",
             },
             {
@@ -286,8 +286,7 @@ export function AdvancedLesson30Part1() {
             <strong>R:</strong> Do you remember our school?
           </p>
           <p>
-            <strong>T:</strong> Perfectly. Although it’s been over thirty years since we left, isn’t
-            it?
+            <strong>T:</strong> Perfectly. It’s been over thirty years since we left, hasn’t it?
           </p>
           <p>
             <strong>R:</strong> That’s right. Do you still remember the strict teachers?
@@ -307,7 +306,7 @@ export function AdvancedLesson30Part1() {
           </p>
           <p>
             <strong>R:</strong> Oh, yes. I remember hearing something about that. Are you in touch
-            with any other of our classmates?
+            with any of our other classmates?
           </p>
           <p>
             <strong>T:</strong> Not really. I can hardly remember any of them. And you?
@@ -339,7 +338,7 @@ export function AdvancedLesson30Part1() {
             { en: "They were very rigid.", ru: "{{Они были очень строгие.}}" },
             {
               en: "But he was suddenly made redundant.",
-              ru: "{{Но он был неожиданно уволен.}}",
+              ru: "{{Но его неожиданно сократили.}}",
             },
             {
               en: "There was a rumour that he had an affair with the headmaster’s eldest daughter.",
@@ -347,10 +346,10 @@ export function AdvancedLesson30Part1() {
             },
             {
               en: "She was even sent by her father to a convent school for some time to forget him.",
-              ru: "{{Ее даже послали на некоторое время в монастырь (церковную школу), чтобы она его забыла.}}",
+              ru: "{{Её даже отправили на некоторое время в школу при женском монастыре, чтобы она его забыла.}}",
             },
             {
-              en: "Are you in touch with any other of our classmates?",
+              en: "Are you in touch with any of our other classmates?",
               ru: "{{Ты поддерживаешь контакты с кем-нибудь из наших одноклассников?}}",
             },
             {
@@ -410,10 +409,10 @@ export function AdvancedLesson30Part1() {
           items={[
             { ru: "строгие учителя", en: "{{strict teachers}}" },
             { ru: "учитель литературы", en: "{{literature teacher}}" },
-            { ru: "быть уволенным", en: "{{to be made redundant}}" },
+            { ru: "попасть под сокращение", en: "{{to be made redundant}}" },
             { ru: "иметь роман", en: "{{to have an affair}}" },
             {
-              ru: "быть высланным в монастырь (церковную школу)",
+              ru: "быть отправленным в школу при женском монастыре",
               en: "{{to be sent to a convent school}}",
             },
             { ru: "перепиской", en: "{{by letter}}" },
@@ -438,12 +437,12 @@ export function AdvancedLesson30Part1() {
           </em>
         </p>
         <p>
-          1. Глаголы, заканчивающиеся на -ize или -ise в BE, в AE имеют только окончание -ize: to
-          realize/realise — to realize — представлять себе.
+          1. У некоторых глаголов в BE есть варианты на -ize и -ise, а в AE обычно пишут -ize.
+          Например, realize/realise — realize (осознавать).
         </p>
         <p>
-          2. Удвоенное -l (-ll) в безударном слоге заменяется одним -l в AE: traveller — traveler —
-          путешественник.
+          2. В BE конечное l в ряде слов удваивается при добавлении суффикса даже после безударной
+          гласной. Например, traveller в BE и traveler в AE (путешественник).
         </p>
         <p>3. Окончание -our в BE изменяется на -or в AE: honour — honor — честь.</p>
         <p>4. Некоторые слова на -ogue имеют в AE вариант на -og: dialogue — dialogue/dialog — диалог.</p>
@@ -474,7 +473,7 @@ export function AdvancedLesson30Part1() {
               <td>драгоценности, ювелирные изделия</td>
             </tr>
             <tr>
-              <td>licence</td>
+              <td>licence (noun)</td>
               <td>license</td>
               <td>лицензия, водительские права</td>
             </tr>
@@ -495,7 +494,7 @@ export function AdvancedLesson30Part1() {
             </tr>
             <tr>
               <td>to practise</td>
-              <td>practice</td>
+              <td>to practice</td>
               <td>упражняться, практиковаться</td>
             </tr>
             <tr>
@@ -578,14 +577,14 @@ export function AdvancedLesson30Part1() {
       <Group>
         <p>
           <em>
-            Наша традиционная фонетическая часть посвящена отличиям в произношении между standard
-            British English и standard American English:
+            Наша традиционная фонетическая часть посвящена отличиям в произношении между типичным южноанглийским и американским словарным произношением. В обоих вариантах есть
+            региональные различия:
           </em>
         </p>
         <p>
           <EnLine
             text={
-              "1. Британское долгое [a:] в американском варианте часто заменяется на [æ], например:"
+              "1. В этих словах на юге Англии обычно звучит [ɑː], а в американском и многих североанглийских акцентах — краткая гласная."
             }
           />
         </p>
@@ -593,10 +592,10 @@ export function AdvancedLesson30Part1() {
         <TransExercise
           direction="en-en2"
           items={[
-            { en: "can’t", en2: "[ka:nt] — [kænt]" },
-            { en: "grass", en2: "[gra:s] — [græs]" },
-            { en: "after", en2: "[ˈa:ftə] — [ˈæftə]" },
-            { en: "castle", en2: "[ka:sl] — [kæsl]" },
+            { en: "can’t", en2: "[kɑːnt] — [kænt]" },
+            { en: "grass", en2: "[ɡrɑːs] — [ɡræs]" },
+            { en: "after", en2: "[ˈɑːftə] — [ˈæftə]" },
+            { en: "castle", en2: "[ˈkɑːsəl] — [ˈkæsəl]" },
           ]}
         />
       </Group>
@@ -604,17 +603,17 @@ export function AdvancedLesson30Part1() {
         <p>
           <EnLine
             text={
-              "2. Британская гласная [ɔ] в американских словах часто похожа на [a:] или [a], например:"
+              "2. В этих словах британскому [ɒ] обычно соответствует американское [ɑː]."
             }
           />
         </p>
         <TransExercise
           direction="en-en2"
           items={[
-            { en: "pot", en2: "[pɔt] — [pat]" },
-            { en: "not", en2: "[nɔt] — [nat]" },
-            { en: "cod", en2: "[kɔd] — [ka:d]" },
-            { en: "rotten", en2: "[rɔtn] — [ratn]" },
+            { en: "pot", en2: "[pɒt] — [pɑːt]" },
+            { en: "not", en2: "[nɒt] — [nɑːt]" },
+            { en: "cod", en2: "[kɒd] — [kɑːd]" },
+            { en: "rotten", en2: "[ˈrɒtən] — [ˈrɑːtən]" },
           ]}
         />
       </Group>
@@ -622,30 +621,31 @@ export function AdvancedLesson30Part1() {
         <p>
           <EnLine
             text={
-              "3. Британский дифтонг [əu] в американском произношении изменяется на [ɔu], например:"
+              "3. Британскому дифтонгу [əʊ] в этих примерах соответствует американский [oʊ]."
             }
           />
         </p>
         <TransExercise
           direction="en-en2"
           items={[
-            { en: "no", en2: "[nəu] — [nɔu]" },
-            { en: "go", en2: "[gəu] — [gɔu]" },
-            { en: "home", en2: "[həum] — [hɔum]" },
+            { en: "no", en2: "[nəʊ] — [noʊ]" },
+            { en: "go", en2: "[ɡəʊ] — [ɡoʊ]" },
+            { en: "home", en2: "[həʊm] — [hoʊm]" },
           ]}
         />
       </Group>
       <Group>
         <p>
-          4. В нормативном британском произношении r часто произносится только в начале слова и
-          перед гласной. В AE r произносится в любом месте в слове, например:
+          4. В типичном южноанглийском произношении r после гласной звучит, если за ним идёт другая
+          гласная. В большинстве американских, а также в некоторых британских акцентах, например
+          во многих шотландских, r произносится и перед согласной, и в конце слова.
         </p>
         <TransExercise
           direction="en-en2"
           items={[
-            { en: "work", en2: "[wə:k] — [wə:rk]" },
-            { en: "part", en2: "[pa:t] — [pa:rt]" },
-            { en: "car", en2: "[ka:] — [ka:r]" },
+            { en: "work", en2: "[wɜːk] — [wɝːk]" },
+            { en: "part", en2: "[pɑːt] — [pɑːrt]" },
+            { en: "car", en2: "[kɑː] — [kɑːr]" },
           ]}
         />
       </Group>
@@ -653,15 +653,15 @@ export function AdvancedLesson30Part1() {
         <p>
           <EnLine
             text={
-              "5. В AE t и d, расположенные между гласными, произносятся почти так, как [d], например:"
+              "5. В американской речи t и d между ударной и безударной гласными часто звучат как короткий одноударный [ɾ]."
             }
           />
         </p>
         <TransExercise
           direction="en-en2"
           items={[
-            { en: "water", en2: "[ˈwɔ:tə] — [ˈwɔ:dər]" },
-            { en: "writer", en2: "[ˈraitə] — [ˈraidər]" },
+            { en: "water", en2: "[ˈwɔːtə] — [ˈwɑːɾɚ]" },
+            { en: "writer", en2: "[ˈraɪtə] — [ˈraɪɾɚ]" },
           ]}
         />
       </Group>
@@ -669,31 +669,31 @@ export function AdvancedLesson30Part1() {
         <p>
           <EnLine
             text={
-              "6. Британский дифтонг [ai] в некоторых контекстах заменяется кратким [i] в AE, например:"
+              "6. У отдельных слов есть несколько вариантов произношения. В director оба варианта первой гласной встречаются и в BE, и в AE."
             }
           />
         </p>
         <TransExercise
           direction="en-en2"
           items={[
-            { en: "director", en2: "[ˌdaiˈrəktə] — [ˌdiˈrektər]" },
-            { en: "fertile", en2: "[ˈfə:tail] — [ˈfə:til]" },
+            { en: "director", en2: "[daɪˈrektə] / [dɪˈrektə] — [daɪˈrektɚ] / [dɪˈrektɚ]" },
+            { en: "fertile", en2: "[ˈfɜːtaɪl] — [ˈfɝːɾəl]" },
           ]}
         />
       </Group>
       <Group>
         <p>
           <EnLine
-            text={"7. В таких словах, как new, duke, в BE произносится [ju:], а в AE - звук [u:]:"}
+            text={"7. В таких словах, как new и duke, в британском произношении сохраняется [j] перед [uː], а в американском оно обычно выпадает."}
           />
         </p>
         <TransExercise
           direction="en-en2"
           items={[
-            { en: "new", en2: "[nju:] — [nu:]" },
-            { en: "duke", en2: "[dju:k] — [du:k]" },
-            { en: "dew", en2: "[dju:] — [du:]" },
-            { en: "reduce", en2: "[riˈdju:s] — [riˈdu:s]" },
+            { en: "new", en2: "[njuː] — [nuː]" },
+            { en: "duke", en2: "[djuːk] — [duːk]" },
+            { en: "dew", en2: "[djuː] — [duː]" },
+            { en: "reduce", en2: "[rɪˈdjuːs] — [rɪˈduːs]" },
           ]}
         />
       </Group>

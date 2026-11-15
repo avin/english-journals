@@ -94,8 +94,8 @@ export function AdvancedLesson15Part2() {
               en: "He was {{eager}} to help us.",
             },
             {
-              ru: "Создание мира длилось семь дней.",
-              en: "The {{creation}} of the world took seven days.",
+              ru: "Согласно библейскому рассказу, создание мира длилось семь дней.",
+              en: "According to the biblical account, the {{creation}} of the world took seven days.",
             },
           ]}
         />
@@ -622,7 +622,7 @@ export function AdvancedLesson15Part2() {
           items={[
             {
               en: "It'll take nearly two weeks to write the report.",
-              ru: "Написание этого отчета займет около двух недель.",
+              ru: "Написание этого отчета займет почти две недели.",
             },
           ]}
         />

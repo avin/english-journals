@@ -57,7 +57,7 @@ export function BeginnerLesson2930Vocabulary() {
               { en: "noon", ru: "полдень" },
               { en: "number", ru: "номер, количество" },
               { en: "occasion", ru: "случай" },
-              { en: "occasionally", ru: "случайно, время от времени" },
+              { en: "occasionally", ru: "время от времени" },
               { en: "once", ru: "один раз" },
               { en: "one day", ru: "однажды" },
               { en: "opportunity", ru: "возможность, шанс" },

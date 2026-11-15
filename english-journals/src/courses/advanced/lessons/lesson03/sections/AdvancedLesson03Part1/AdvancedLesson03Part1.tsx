@@ -54,8 +54,8 @@ export function AdvancedLesson03Part1() {
               en: "The {{inquiry office}} is closed. What shall we do now?",
             },
             {
-              ru: "Я голоден. Пойдем в буфет.",
-              en: "I'm starving. Let's go to the {{refreshment-room}}.",
+              ru: "Я очень голоден. Пойдём в кафе.",
+              en: "I'm starving. Let's go to the {{café}}.",
             },
             {
               ru: "Как насчет более короткого пути в Лондон?",
@@ -393,8 +393,7 @@ export function AdvancedLesson03Part1() {
           ошибкам. Проанализируем наиболее характерные.
         </p>
         <p>
-          <strong>Actually</strong> в английском языке означает фактически, в действительности, в
-          настоящее время, в самом деле.
+          <strong>Actually</strong> в английском языке означает фактически, в действительности, в самом деле.
         </p>
         <p>
           <strong>Ошибки в использовании actually</strong>
@@ -463,7 +462,7 @@ export function AdvancedLesson03Part1() {
           items={[
             {
               en: "The car didn't want to start, but **eventually** I managed to get it going.",
-              ru: "Автомобиль не заводился, но *в конце концов* мне удалось заставить его двигаться.",
+              ru: "Автомобиль не заводился, но *в конце концов* мне удалось завести его.",
             },
             {
               en: "After many attempts **eventually** she managed to pass the driving test.",

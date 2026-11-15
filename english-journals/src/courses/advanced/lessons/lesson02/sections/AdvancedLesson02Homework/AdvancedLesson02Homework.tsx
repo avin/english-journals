@@ -38,7 +38,7 @@ export function AdvancedLesson02Homework() {
           <li>He used playing the piano when he was a child.</li>
           <li>My socks need to mend.</li>
           <li>Would you like to playing bridge?</li>
-          <li>I&apos;m just starting writing a letter to him.</li>
+          <li>I&apos;m just starting write a letter to him.</li>
         </ol>
       </Group>
     </>

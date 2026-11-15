@@ -59,7 +59,7 @@ export function IntermediateLesson18Part2() {
             { ru: "Кому это приписывается?", en: "{{Who is it ascribed to?}}" },
             {
               ru: "Она доверила свой багаж мне.",
-              en: "{{She confided her luggage to me.}}",
+              en: "{{She entrusted her luggage to me.}}",
             },
             {
               ru: "Меня не заботит, кто будет декламировать.",

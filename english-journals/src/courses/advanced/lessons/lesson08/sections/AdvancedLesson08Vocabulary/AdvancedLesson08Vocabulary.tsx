@@ -48,7 +48,7 @@ export function AdvancedLesson08Vocabulary() {
               { en: "How come?", ru: "Как (это) получается?" },
               { en: "to indicate", ru: "здесь: включить указатель поворота" },
               { en: "It's the pits.", ru: "Это ужасно." },
-              { en: "jaywalker", ru: "неосторожный/невнимательный пешеход" },
+              { en: "jaywalker", ru: "пешеход, переходящий дорогу в неположенном месте" },
               {
                 en: "to keep a watch out for",
                 ru: "остерегаться чего-то, наблюдать, обращать внимание на",

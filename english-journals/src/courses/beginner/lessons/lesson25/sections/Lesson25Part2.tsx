@@ -421,7 +421,6 @@ export function BeginnerLesson25Part2() {
         <VocabList
           items={[
             { en: "to scare — scared — scared", ru: "пугать" },
-            { en: "to shear — sheared — shorn", ru: "стричь" },
             { en: "to plant — planted — planted", ru: "садить, сеять" },
             { en: "to dry — dried — dried", ru: "сушить, сохнуть" },
             { en: "to yield — yielded — yielded", ru: "производить, уступать" },
@@ -431,7 +430,10 @@ export function BeginnerLesson25Part2() {
           <em>б) неправильный:</em>
         </p>
         <VocabList
-          items={[{ en: "to set — set — set", ru: "ставить, помещать, заходить (о солнце)" }]}
+          items={[
+            { en: "to shear — sheared — shorn", ru: "стричь" },
+            { en: "to set — set — set", ru: "ставить, помещать, заходить (о солнце)" },
+          ]}
         />
       </Group>
       <Group>

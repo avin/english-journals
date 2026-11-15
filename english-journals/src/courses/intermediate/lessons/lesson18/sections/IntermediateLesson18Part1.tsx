@@ -15,7 +15,7 @@ export function IntermediateLesson18Part1() {
         <Group>
           <p>
             Заполните пропуски, используя данные ниже слова: 1. mop　2. towel　3. bucket　4.
-            bridge　5. sink　6. tiles　7. gas-cooker　8. tap　9. cupboard　10. rubbish-bin　11.
+            fridge　5. sink　6. tiles　7. gas-cooker　8. tap　9. cupboard　10. rubbish-bin　11.
             saucepan　12. oven
           </p>
           <TransExercise
@@ -703,12 +703,9 @@ export function IntermediateLesson18Part1() {
       <Group>
         <p>
           <em>
-            Итак, только переходные глаголы имеют формы страдательного залога. Однако есть
-            исключения из этого правила. В целом, образование страдательных форм возможно от
-            переходных глаголов со значением действия или результата. “Статичные” переходные
-            глаголы, обозначающие скорее состояние, чем действие, не образуют страдательных форм. К
-            таким глаголам среди прочих относятся{" "}
-            <strong>have, resemble, contain, consist of, fit.</strong>
+            Итак, некоторые глаголы состояния обычно не употребляются в страдательном залоге
+            в указанных ниже значениях. К ним относятся{" "}
+            <strong>have, resemble, consist of, fit.</strong>
           </em>
         </p>
         <p>
@@ -787,7 +784,7 @@ export function IntermediateLesson18Part1() {
             },
             {
               ru: "Этот ребёнок очень похож на своих родителей.",
-              en: "{{That child resembles its parents very much.}}",
+              en: "{{That child resembles their parents very much.}}",
             },
             {
               ru: "Тому, что перевод так плох, уже ничем не поможешь.",

@@ -20,7 +20,7 @@ export function BeginnerLesson3132Vocabulary() {
               { en: "to arm", ru: "вооружать(ся)" },
               { en: "armoured", ru: "бронированный" },
               { en: "army", ru: "армия, войско" },
-              { en: "atom-bomb", ru: "атомная бомба" },
+              { en: "atomic bomb", ru: "атомная бомба" },
               { en: "attack", ru: "атака" },
               { en: "to attack", ru: "атаковать" },
               { en: "battle", ru: "битва, бой" },

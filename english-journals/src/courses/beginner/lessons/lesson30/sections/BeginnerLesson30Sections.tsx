@@ -68,7 +68,7 @@ export function BeginnerLesson30Part1() {
               ru: "Мы должны очистить нашу среду.",
             },
             {
-              en: "Would you like to see my stamp-**collection**?",
+              en: "Would you like to see my stamp **collection**?",
               ru: "Ты хочешь увидеть мою коллекцию марок?",
             },
             {
@@ -80,7 +80,7 @@ export function BeginnerLesson30Part1() {
               ru: "Ты должен сдержать своё обещание.",
             },
             {
-              en: "The news is in the **morning-papers**.",
+              en: "The news is in the **morning papers**.",
               ru: "Новости в утренних газетах.",
             },
             { en: "I read only the **headlines**.", ru: "Я читаю только заголовки." },
@@ -113,7 +113,7 @@ export function BeginnerLesson30Part1() {
             { ru: "Подписка дешевле.", en: "The {{subscription}} is cheaper." },
             {
               ru: "Я всегда читаю утреннюю газету.",
-              en: "I always read a {{morning-paper}}.",
+              en: "I always read a {{morning paper}}.",
             },
             {
               ru: "У них есть впечатляющая коллекция.",
@@ -139,7 +139,7 @@ export function BeginnerLesson30Part1() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "утренняя газета", en: "{{morning-paper}}" },
+            { ru: "утренняя газета", en: "{{morning paper}}" },
             { ru: "проба, попытка", en: "{{attempt}}" },
             { ru: "внешний вид", en: "{{appearance}}" },
             { ru: "заголовок", en: "{{headline}}" },
@@ -326,7 +326,7 @@ export function BeginnerLesson30Part1() {
               ru: "Новость звучала очень тревожно.",
             },
             {
-              en: "I **have subscribed** to a morning-paper.",
+              en: "I **have subscribed** to a morning paper.",
               ru: "Я подписался на утреннюю газету.",
             },
             { en: "It **smells** of spring.", ru: "Пахнет весной." },
@@ -429,8 +429,8 @@ export function BeginnerLesson30Part1() {
       <Group>
         <p>
           <em>
-            Некоторые глаголы в английском языке употребляются с прилагательным, выступающем в этом
-            случае в роли наречия, являющегося в предложении обстоятельством. Запомните эти глаголы:
+            После некоторых глаголов-связок в английском языке употребляется прилагательное,
+            которое описывает подлежащее. Запомните эти глаголы:
           </em>
         </p>
         <TransExercise

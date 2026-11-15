@@ -156,7 +156,7 @@ export function AdvancedLesson18Part1() {
         <p>Познакомьтесь с последним набором новых слов:</p>
         <VocabList
           items={[
-            { en: "to come about", ru: "приходить по делу, по поводу" },
+            { en: "to come about", ru: "случаться, происходить" },
             { en: "to ring up", ru: "звонить" },
             { en: "to presume", ru: "предполагать" },
             { en: "spacious", ru: "просторный" },
@@ -377,7 +377,7 @@ export function AdvancedLesson18Part1() {
             },
             { en: "Is the fridge old?", en2: "{{No, it's brand-new.}}" },
             {
-              en: "Does John have to buy any furniture or equipment?",
+              en: "Does Robert have to buy any furniture or equipment?",
               en2: "{{No, he doesn't.}}",
             },
             {
@@ -447,7 +447,7 @@ export function AdvancedLesson18Part1() {
               en: "{{In spring and summer the room gets a lot of sunshine.}}",
             },
             {
-              ru: "Вы не должны покупать мебель или оборудование.",
+              ru: "Вам не нужно покупать мебель или оборудование.",
               en: "{{You don't have to buy any furniture or equipment.}}",
             },
             { ru: "на случай повреждений", en: "{{in case of damage}}" },

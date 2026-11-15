@@ -169,8 +169,8 @@ export function AdvancedLesson20Part2() {
               en: "{{The prices are expected to go down next week.}}",
             },
             {
-              ru: "Было доказано, что на Луне нет жизни.",
-              en: "{{It has been proved that there is no life on the Moon.}}",
+              ru: "Пока на Луне не обнаружено признаков жизни.",
+              en: "{{No signs of life have yet been found on the Moon.}}",
             },
             {
               ru: "Я предпочел бы, чтобы Вы поехали на более позднем поезде.",

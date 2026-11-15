@@ -176,15 +176,15 @@ export function IntermediateLesson30Part1() {
             },
             {
               ru: "Я предполагаю, что несложно будет найти место для парковки.",
-              en: "{{I suppose it won’t be difficult to find a parking-space.}}",
+              en: "{{I suppose it won’t be difficult to find a parking space.}}",
             },
             {
               ru: "Я думаю, что снотворная таблетка очень хорошо поможет тебе.",
-              en: "{{I think that a sleeping-pill will do you a lot of good.}}",
+              en: "{{I think that a sleeping pill will do you a lot of good.}}",
             },
             {
               ru: "Она ненавидит, когда приходится сидеть в приемной.",
-              en: "{{She hates having to sit in a waiting-room.}}",
+              en: "{{She hates having to sit in a waiting room.}}",
             },
             {
               ru: "Прошлой ночью он видел много падающих звезд.",
@@ -196,15 +196,15 @@ export function IntermediateLesson30Part1() {
             },
             {
               ru: "Большинству моих друзей нравится новый торговый центр.",
-              en: "{{Most of my friends like the new shopping-centre.}}",
+              en: "{{Most of my friends like the new shopping centre.}}",
             },
             {
               ru: "Мы считаем, что настольная лампа будет приятным подарком.",
-              en: "{{We believe that a reading-lamp will be a welcome present.}}",
+              en: "{{We believe that a reading lamp will be a welcome present.}}",
             },
             {
               ru: "Она думает, что лучше всего было бы вызвать мебельный фургон.",
-              en: "{{She thinks it would be best to send for a moving-van.}}",
+              en: "{{She thinks it would be best to send for a removal van.}}",
             },
           ]}
         />
@@ -360,8 +360,8 @@ export function IntermediateLesson30Part1() {
 
             { ru: "Это сложение правильно?", en: "Is this {{addition}} correct?" },
             {
-              ru: "Существует два вида дробей.",
-              en: "There are two kinds of {{fractions}}.",
+              ru: "В этом уроке мы рассмотрим два вида дробей.",
+              en: "In this lesson we will look at two kinds of {{fractions}}.",
             },
             {
               ru: "Мне нравится подрабатывать во время отпуска.",
@@ -616,7 +616,7 @@ export function IntermediateLesson30Part1() {
               en: "{{I did it against his will.}}",
             },
             {
-              ru: "Это будет решено *к* концу года.",
+              ru: "Это будет решено *ближе к* концу года.",
               en: "{{It will be decided towards the end of the year.}}",
             },
             {
@@ -911,7 +911,7 @@ export function IntermediateLesson30Part1() {
             },
             {
               ru: "Они танцевали в гостиной.",
-              en: "{{They were dancing in the sitting-room.}}",
+              en: "{{They were dancing in the sitting room.}}",
             },
             {
               ru: "Ближе к концу путешествия я становился все более нетерпеливым.",

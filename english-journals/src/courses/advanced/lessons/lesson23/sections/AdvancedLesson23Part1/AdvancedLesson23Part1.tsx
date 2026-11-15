@@ -18,7 +18,7 @@ export function AdvancedLesson23Part1() {
             items={[
               {
                 ru: "Где находится эта утренняя почта?",
-                en: "Where's this morning {{post?}}",
+                en: "Where's this morning's {{post?}}",
               },
               {
                 ru: "Сколько раз в течение дня вынимаются письма?",
@@ -222,7 +222,7 @@ export function AdvancedLesson23Part1() {
           items={[
             { en: "summit", ru: "вершина; дипломатия на высшем уровне" },
             { en: "to be held", ru: "проходить, состояться" },
-            { en: "non-alignment", ru: "нейтралитет (политический)" },
+            { en: "non-alignment", ru: "неприсоединение (политическое)" },
             { en: "cause", ru: "здесь: дело (например, мира)" },
             { en: "domestic", ru: "внутренний, относящийся к своей стране" },
             { en: "harmony", ru: "гармония, спокойствие" },
@@ -290,7 +290,7 @@ export function AdvancedLesson23Part1() {
               ru: "Он всегда был нашим *противником*.",
             },
             {
-              en: "My **former** student is the chairman of that organization.",
+              en: "My **former** student is the chair of that organisation.",
               ru: "Мой *бывший* студент - председатель той организации.",
             },
             {
@@ -310,7 +310,7 @@ export function AdvancedLesson23Part1() {
               en: "The conference {{was held}} last week.",
             },
             {
-              ru: "Никто на встрече не голосовал за политику нейтралитета.",
+              ru: "Никто на встрече не голосовал за политику неприсоединения.",
               en: "At the meeting nobody voted in favour of the policy of {{non-alignment.}}",
             },
             { ru: "Они поддерживают наше дело.", en: "They support our {{cause.}}" },
@@ -430,7 +430,7 @@ export function AdvancedLesson23Part1() {
             },
             {
               en: "Over the last few years Broland's policy of non-alignment has served the cause of domestic harmony.",
-              ru: "{{В течение последних нескольких лет броландская политика нейтралитета служила делу внутреннего спокойствия в стране.}}",
+              ru: "{{В течение последних нескольких лет броландская политика неприсоединения служила делу внутреннего спокойствия в стране.}}",
             },
             {
               en: "Now that all the old alliances have broken down throughout the region, Broland feels obliged to take a more active role in nurturing the regional stability that it needs.",
@@ -463,7 +463,7 @@ export function AdvancedLesson23Part1() {
               ru: "экономическая конференция на высшем уровне",
               en: "{{economic summit conference}}",
             },
-            { ru: "политика нейтралитета", en: "{{policy of non-alignment}}" },
+            { ru: "политика неприсоединения", en: "{{policy of non-alignment}}" },
             {
               ru: "служить делу внутреннего мира в стране",
               en: "{{to serve the cause of domestic harmony}}",
@@ -615,8 +615,7 @@ export function AdvancedLesson23Part1() {
 
         <p>
           <em>
-            Обратите внимание, что мы не используем в таких случаях глагол <strong>to want</strong>,
-            хотя в русском переводе звучит <strong>хотеть</strong>.
+            В этих примерах отказ выражен через <strong>won’t</strong> или <strong>wouldn’t</strong>.
           </em>
         </p>
 

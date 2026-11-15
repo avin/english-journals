@@ -26,7 +26,7 @@ export function AdvancedLesson12Part2() {
             },
             {
               ru: "Я говорю тебе, тебе не следовало делать это.",
-              en: "{{You shouldn't do that, I tell you.}}",
+              en: "{{You shouldn't have done that, I tell you.}}",
             },
             {
               ru: "Почему ему нельзя держать животных?",
@@ -82,7 +82,7 @@ export function AdvancedLesson12Part2() {
               en: "{{You're late again! What can you say for yourself?}}",
             },
             {
-              ru: "Сексуальное издевательство над детьми — одна из самых плохих вещей, которая может с ними произойти.",
+              ru: "Жестокое обращение с детьми — одно из худших событий, которые могут с ними произойти.",
               en: "{{Child abuse is one of the worst things that can happen to children.}}",
             },
             {

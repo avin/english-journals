@@ -202,7 +202,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "This is a **rubbishy** love story.",
-              ru: "Это дешевая любовная интрижка.",
+              ru: "Это низкопробная история о любви.",
             },
             {
               en: "I hate watching **commercials**.",
@@ -267,7 +267,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "Television appeals to literate and illiterate viewers.",
-              ru: "Оно обращается как к грамотным, так и к неграмотным зрителям.",
+              ru: "Оно привлекает как грамотных, так и неграмотных зрителей.",
             },
             {
               en: 'Some people claim that it is, however, detrimental, calling it "a one-eyed monster".',
@@ -325,7 +325,7 @@ export function AdvancedLesson06Part1() {
               en: "Television is one of the most popular {{mass media}}.",
             },
             {
-              ru: "Телевидение обращается как к грамотным, так и к неграмотным зрителям.",
+              ru: "Телевидение привлекает как грамотных, так и неграмотных зрителей.",
               en: "Television {{appeals to}} literate and illiterate viewers.",
             },
             {
@@ -503,7 +503,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "When will your M.A. theses be completed?",
-              ru: "Когда ты закончишь свою работу (для получения степени) магистра?",
+              ru: "Когда будут закончены ваши магистерские работы?",
             },
             {
               en: "The mass media are powerful these days.",

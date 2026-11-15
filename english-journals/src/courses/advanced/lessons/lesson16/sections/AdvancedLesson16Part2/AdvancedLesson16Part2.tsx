@@ -39,7 +39,7 @@ export function AdvancedLesson16Part2() {
               en: "{{I've never used this lotion.}}",
             },
             {
-              ru: "Передавай мои поздравления своим родителям.",
+              ru: "Передавай привет своим родителям от меня.",
               en: "{{Give my best regards to your parents.}}",
             },
             {
@@ -163,7 +163,7 @@ export function AdvancedLesson16Part2() {
             },
             {
               ru: "Он единственный, с кем следует разговаривать.",
-              en: "{{He's the only one who knows who to talk to.}}",
+              en: "{{He's the only one to talk to.}}",
             },
             {
               ru: "Он сделал много фильмов, но я не видел ни одного из них.",

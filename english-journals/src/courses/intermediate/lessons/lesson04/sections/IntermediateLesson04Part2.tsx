@@ -26,7 +26,7 @@ export function IntermediateLesson04Part2() {
             },
             {
               ru: "Он не любит кроликов, как и я.",
-              en: "{{He doesn’t like rabbits as much as myself.}}",
+              en: "{{He doesn’t like rabbits, and neither do I.}}",
             },
             {
               ru: "Что это за птица? - Это воробей.",
@@ -127,7 +127,7 @@ export function IntermediateLesson04Part2() {
             },
             {
               ru: "Я узнаю тех животных. Это - барсуки.",
-              en: "I recognize those animals. {{They}} are {{badgers}}.",
+              en: "I recognise those animals. {{They}} are {{badgers}}.",
             },
             {
               ru: "Я летаю на этом вертолете каждый день. Он очень быстрый.",

@@ -11,7 +11,7 @@ export function IntermediateLesson12Part1() {
         <Group>
           <p>Дополните предложения одним из следующих слов:</p>
           <p>
-            1. floor　2. carpet　3. curtains　4. ceiling　5. fireplace　6. wall-paper　7.
+            1. floor　2. carpet　3. curtains　4. ceiling　5. fireplace　6. wallpaper　7.
             ashtray　8. socket　9. picture　10. table-lamp　11. easy chair　12. settee
           </p>
           <TransExercise
@@ -47,7 +47,7 @@ export function IntermediateLesson12Part1() {
               },
               {
                 ru: "Эти обои сделают (эту) комнату слишком темной.",
-                en: "This {{wall-paper}} will make the room too dark.",
+                en: "This {{wallpaper}} will make the room too dark.",
               },
               {
                 ru: "В (этой) комнате всего одна розетка?",
@@ -470,8 +470,8 @@ export function IntermediateLesson12Part1() {
       <Group>
         <p>
           Слово <strong>none</strong> — это отрицательное местоимение, обозначающее{" "}
-          <em>никто, ничто, ни один, никакой</em>. Следующий за ним глагол обычно стоит во
-          множественном числе:
+          <em>никто, ничто, ни один, никакой</em>. После неисчисляемого существительного глагол стоит в единственном числе; после
+          существительного во множественном числе возможны обе формы:
         </p>
         <TransExercise
           direction="en-ru"
@@ -553,8 +553,7 @@ export function IntermediateLesson12Part1() {
       <Group>
         <p>
           <em>
-            Выражение <strong>nothing much</strong> также часто используется как наречие в значении{" "}
-            <strong>совсем нет, нисколько</strong>:
+            Выражение <strong>nothing much</strong> означает <strong>немногое, ничего особенного</strong>:
           </em>
         </p>
         <TransExercise
@@ -604,7 +603,7 @@ export function IntermediateLesson12Part1() {
         />
         <p>
           Заметьте, что в данных предложениях <strong>one</strong> не переводится, а глаголы после
-          него всегда стоят в 3 лице ед. ч., т. е. имеют окончание <strong>-s</strong>.
+          него стоят в 3 лице ед. ч.; формы глагола зависят от времени и типа глагола.
         </p>
       </Group>
       <Group>
@@ -891,8 +890,8 @@ export function IntermediateLesson12Part1() {
         <p>
           <em>
             Конструкция <strong>could have + причастие прошедшего времени</strong> (3-я форма
-            глагола) используется для выражения действия, совершение которого было возможным в
-            прошлом, но фактически не имело места.
+            глагола) может обозначать действие, которое было возможно в прошлом, но не произошло.
+            Она также может выражать предположение о прошлом.
           </em>
         </p>
         <TransExercise

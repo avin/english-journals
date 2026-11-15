@@ -49,7 +49,7 @@ export function IntermediateLesson04Appendix() {
       </Group>
       <Group>
         <p>
-          4.5. Личное местоимение <strong>it</strong> обозначает одного человека или предмет:
+          4.5. <strong>It</strong> обозначает предмет или используется, когда мы называем человека:
         </p>
         <p>
           Who is that <strong>boy</strong>?<br />
@@ -59,7 +59,7 @@ export function IntermediateLesson04Appendix() {
       <Group>
         <p>
           4.6. Личное местоимение <strong>they</strong> используется для обозначения нескольких
-          людей или предметов:
+          людей или предметов, а также одного человека, если его пол неизвестен или не важен:
         </p>
         <p>
           Who are those <strong>people</strong>?<br />

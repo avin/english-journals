@@ -18,7 +18,7 @@ export function BeginnerLesson03Part1() {
             { en: "day", ru: "день" },
             { en: "girl", ru: "девушка" },
             { en: "time", ru: "время" },
-            { en: "afternoon", ru: "полдень" },
+            { en: "afternoon", ru: "время после полудня" },
             { en: "in the afternoon", ru: "после полудня (днем)" },
             { en: "mother", ru: "мать" },
           ]}
@@ -74,7 +74,7 @@ export function BeginnerLesson03Part1() {
         <p>
           <em>
             Если из контекста ясно, о каком предмете или понятии идет речь, то перед этим словом
-            ставится определенный артикль <strong>the</strong>. Проследите это на примерах данного
+            часто ставится определенный артикль <strong>the</strong>. Проследите это на примерах данного
             урока.
           </em>
         </p>

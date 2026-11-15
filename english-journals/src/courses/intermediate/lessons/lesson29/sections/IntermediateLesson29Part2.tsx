@@ -50,7 +50,7 @@ export function IntermediateLesson29Part2() {
               },
               {
                 ru: "В витрине магазина была привлекательная выставка.",
-                en: "There was an attractive {{display}} in the shop-window.",
+                en: "There was an attractive {{display}} in the shop window.",
               },
               {
                 ru: "Задержка сделала их раздражительными.",
@@ -725,7 +725,7 @@ export function IntermediateLesson29Part2() {
               en: "{{There have been frequent meetings this month.}}",
             },
             {
-              ru: "Известным людям нравится некоторое уединение.",
+              ru: "У известных людей мало личного пространства.",
               en: "{{Famous people enjoy little privacy.}}",
             },
             {

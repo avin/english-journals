@@ -18,7 +18,7 @@ export function IntermediateLesson06Appendix() {
       <Group>
         <p>
           6.2. Неисчисляемые существительные <strong>furniture</strong> и{" "}
-          <strong>information</strong> могут быть исчисляемыми в сочетании с некоторыми словами:
+          <strong>information</strong> остаются неисчисляемыми; для счёта используются слова piece и bit:
         </p>
         <p>
           He needs a few more <strong>pieces of furniture</strong>.<br />
@@ -71,12 +71,11 @@ export function IntermediateLesson06Appendix() {
       </Group>
       <Group>
         <p>
-          Слово <strong>million</strong> стоит в форме множественного числа, если за ним следует
-          предлог <strong>of</strong>.
+          В выражении <strong>millions of</strong> слово <strong>million</strong> стоит во
+          множественном числе, когда речь идёт о неопределённом количестве.
         </p>
         <p>
-          Если предлога <strong>of</strong> нет, то слово <strong>million</strong> стоит в форме
-          единственного числа.
+          После числительного используется единственное число: <strong>two million</strong>.
         </p>
       </Group>
     </>

@@ -39,7 +39,7 @@ export function IntermediateLesson13Part2() {
               },
               {
                 ru: "Ребенок сидел на плечах отца.",
-                en: "The child was sitting on its father’s {{shoulders}}.",
+                en: "The child was sitting on their father’s {{shoulders}}.",
               },
               {
                 ru: "Доктор что-то услышал в моей грудной клетке.",
@@ -99,7 +99,7 @@ export function IntermediateLesson13Part2() {
               { ru: "Ты выглядишь уставшим.", en: "You look very {{tired}}." },
               {
                 ru: "Это началось пять минут спустя.",
-                en: "It {{began}} five minutes ago.",
+                en: "It {{began}} five minutes later.",
               },
               {
                 ru: "Большинство детей любят сладости.",
@@ -128,7 +128,7 @@ export function IntermediateLesson13Part2() {
           items={[
             {
               ru: "Сколько групп будут выступать здесь?",
-              en: "{{How many groups will perform there?}}",
+              en: "{{How many groups will perform here?}}",
             },
             {
               ru: "Людей больше, чем в прошлом году.",
@@ -149,7 +149,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               ru: "Они используют много удобрения.",
-              en: "{{They use a lot of fertilizer.}}",
+              en: "{{They use a lot of fertiliser.}}",
             },
             {
               ru: "За окном мы видели много птиц.",
@@ -649,8 +649,8 @@ export function IntermediateLesson13Part2() {
         />
         <p>
           <em>
-            Просим запомнить, что «must not» - это не отрицательная форма глагола «must» и не
-            соответствует русскому «не должен».
+            Просим запомнить, что «must not» выражает запрет; отсутствие необходимости передается выражением
+            «do not have to».
           </em>
         </p>
         <p>
@@ -674,7 +674,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               en: "It oughtn’t to be too expensive to repair it.",
-              ru: "Должно быть будет дорого починить это.",
+              ru: "Ремонт, должно быть, не будет слишком дорогим.",
             },
           ]}
         />

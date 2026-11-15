@@ -8,7 +8,7 @@ export function BeginnerLesson17Appendix() {
       <Group>
         <p>17.1. Конструкция страдательного залога:</p>
         <p>
-          <strong>форма to be + причастие совершенного вида смыслового глагола.</strong>
+          <strong>форма to be + причастие прошедшего времени смыслового глагола.</strong>
         </p>
         <p>
           Вспомогательный глагол <strong>to be</strong> означает здесь <em>есть, был, стал</em> в
@@ -21,7 +21,7 @@ export function BeginnerLesson17Appendix() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I give the book.", ru: "Я даю книгу." },
+            { en: "Someone gives me the book.", ru: "Кто-то даёт мне книгу." },
             { en: "The book is given to me.", ru: "Книга даётся мне." },
           ]}
         />
@@ -41,7 +41,7 @@ export function BeginnerLesson17Appendix() {
         />
       </Group>
       <p>
-        17.3. Неопределённое местоимение <strong>some</strong> употребляется в утвердительных
+        17.3. Неопределённое местоимение <strong>some</strong> обычно употребляется в утвердительных
         предложениях. В вопросительных и отрицательных предложениях чаще всего употребляется{" "}
         <strong>any</strong>. <strong>Not any</strong> в предложении заменяется словом{" "}
         <strong>no</strong>.
@@ -51,7 +51,7 @@ export function BeginnerLesson17Appendix() {
         <p>
           17.5. Наречие - это неизменяемая часть речи, которая отвечает на вопросы{" "}
           <em>где? когда? куда? откуда? почему? зачем? и как?</em>; в предложении относится к
-          глаголу, причастию, прилагательному, наречию; образуется путем добавления суффикса{" "}
+          глаголу, причастию, прилагательному, наречию; многие наречия образуются путем добавления суффикса{" "}
           <strong>-ly</strong> к прилагательному, существительному, причастию.
         </p>
         <TransExercise
@@ -64,12 +64,12 @@ export function BeginnerLesson17Appendix() {
         />
       </Group>
       <p>
-        17.6. Неопределенное местоимение <strong>somebody</strong> употребляется в утвердительных
+        17.6. Неопределенное местоимение <strong>somebody</strong> обычно употребляется в утвердительных
         предложениях; <strong>anybody</strong> — в вопросительных и отрицательных;{" "}
         <strong>not anybody</strong> в предложении часто заменяется словом <strong>nobody</strong>.
       </p>
       <p>
-        17.7. Неопределенное местоимение <strong>something</strong> употребляется в утвердительных
+        17.7. Неопределенное местоимение <strong>something</strong> обычно употребляется в утвердительных
         предложениях; <strong>anything</strong> — в вопросительных и отрицательных;{" "}
         <strong>not anything</strong> в предложении часто заменяется словом <strong>nothing</strong>
         .

@@ -16,7 +16,7 @@ export function AdvancedLesson31Part2() {
             items={[
               {
                 ru: "Жаль, что я не смог поехать на этот известный курорт.",
-                en: "I wish I could go to this well-known {{resort.}}",
+                en: "I wish I could have gone to that well-known {{resort.}}",
               },
               {
                 ru: "Этот рассказ полон напряжения.",
@@ -129,7 +129,7 @@ export function AdvancedLesson31Part2() {
               },
               {
                 ru: "Судя по его виду, кажется, что у него было много приключений, когда он возвращался домой.",
-                en: "{{Judging from}} appearance he seems to have had many adventures on his way back home.",
+                en: "{{Judging from}} his appearance, he seems to have had many adventures on his way back home.",
               },
               {
                 ru: "Он мешал ей совершить преступление.",
@@ -196,7 +196,7 @@ export function AdvancedLesson31Part2() {
           items={[
             { en: "to slim down", ru: "сокращать, уменьшать" },
             { en: "personnel", ru: "персонал" },
-            { en: "to turn down", ru: "отбросить" },
+            { en: "to turn down", ru: "отклонить, отказать" },
             { en: "credentials", ru: "рекомендации" },
             {
               en: "to live up to",
@@ -222,7 +222,7 @@ export function AdvancedLesson31Part2() {
               ru: "Они сейчас *проводят сокращения*.",
             },
             {
-              en: "How many **personnel** do they have?",
+              en: "How many members of **personnel** do they have?",
               ru: "Какова численность их *персонала*?",
             },
             {
@@ -460,7 +460,7 @@ export function AdvancedLesson31Part2() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "быть уволенным с работы", en: "{{to be made redundant}}" },
+            { ru: "попасть под сокращение", en: "{{to be made redundant}}" },
             {
               ru: "сокращать персонал предприятия",
               en: "{{to slim down the company’s personnel}}",
@@ -561,7 +561,8 @@ export function AdvancedLesson31Part2() {
           ]}
         />
         <p>
-          Не забывайте об изменении обстоятельств времени в косвенной речи, например:{" "}
+          В косвенной речи обстоятельства времени меняются, когда нужна другая точка отсчёта.
+          Например, если пересказываем слова позже:{" "}
           <strong>yesterday — the day before.</strong>
         </p>
       </Group>
@@ -602,7 +603,7 @@ export function AdvancedLesson31Part2() {
               en: "{{He shouted that if the journey there and back took longer than two hours, he wouldn’t go.}}",
             },
             {
-              ru: "Она предполагала, что мы должны сажать деревья в саду.",
+              ru: "Она предполагала, что мы, должно быть, сажаем деревья в саду.",
               en: "{{She supposed we must be planting trees in the orchard.}}",
             },
             {
@@ -625,13 +626,13 @@ export function AdvancedLesson31Part2() {
         </p>
         <ul>
           <li>
-            <EnLine text={"{{As}} there was no bus coming I had to take a taxi."} />
+            <EnLine text={"{{As}} I was leaving the house, I saw a taxi."} />
           </li>
           <li>
             <EnLine text={"{{By the time}} we return they’ll be away."} />
           </li>
           <li>
-            <EnLine text={"{{As}} he grew older he was more and more weird."} />
+            <EnLine text={"{{As}} he grew older he became more and more eccentric."} />
           </li>
           <li>
             <EnLine text={"{{When}} I’ve finished the work I’ll take a shower."} />
@@ -674,7 +675,7 @@ export function AdvancedLesson31Part2() {
               ru: "Сейчас нет необходимости в сокращении персонала.",
               en: "{{There’s no need to slim down the personnel now.}}",
             },
-            { ru: "Он все время мечтает.", en: "{{He keeps day-dreaming.}}" },
+            { ru: "Он все время мечтает.", en: "{{He keeps daydreaming.}}" },
             {
               ru: "Все проекты были отклонены.",
               en: "{{All the projects have been turned down.}}",
@@ -711,14 +712,14 @@ export function AdvancedLesson31Part2() {
         <p>
           <EnLine
             text={
-              "[ʌf]: tough, rough, enough; [ɔ:]: thought, bought, fought, ought; [au]: plough; [ə]: thorough; [əu]: though; [ɔ]: cough; [u:]: through."
+              "[ʌf]: tough, rough, enough; [ɔːt]: thought, bought, fought, ought; [aʊ]: plough; [ə] в безударном слоге: thorough; [əʊ]: though; [ɒf]: cough; [uː]: through."
             }
           />
         </p>
         <p>Поупражняемся теперь с этими словами в предложениях:</p>
         <div>
           <p>
-            He <u>ought</u>n’t to look <u>through</u> the door hole.
+            He <u>ought</u>n’t to look <u>through</u> the keyhole.
           </p>
           <p>
             Yesterday he <u>fought</u> a lot and now he is <u>cough</u>ing.

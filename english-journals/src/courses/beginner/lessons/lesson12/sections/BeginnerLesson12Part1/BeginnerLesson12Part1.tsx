@@ -18,11 +18,11 @@ export function BeginnerLesson12Part1() {
             { en: "curtains", ru: "шторы, занавес" },
             { en: "ceiling", ru: "потолок" },
             { en: "fireplace", ru: "камин" },
-            { en: "wall-paper", ru: "обои" },
+            { en: "wallpaper", ru: "обои" },
             { en: "ashtray", ru: "пепельница" },
             { en: "socket", ru: "розетка" },
             { en: "picture", ru: "картина" },
-            { en: "table-lamp", ru: "настольная лампа" },
+            { en: "table lamp", ru: "настольная лампа" },
             { en: "easy chair", ru: "кресло" },
             { en: "settee", ru: "диван, софа" },
           ]}
@@ -40,9 +40,9 @@ export function BeginnerLesson12Part1() {
             { en: "socket", ru: "розетка" },
             { en: "carpet", ru: "ковер" },
             { en: "ceiling", ru: "потолок" },
-            { en: "wall-paper", ru: "обои" },
+            { en: "wallpaper", ru: "обои" },
             { en: "easy chair", ru: "кресло" },
-            { en: "table-lamp", ru: "настольная лампа" },
+            { en: "table lamp", ru: "настольная лампа" },
             { en: "picture", ru: "картина" },
           ]}
         />
@@ -59,10 +59,10 @@ export function BeginnerLesson12Part1() {
             { en: "I like this **settee**.", ru: "Мне нравится этот диван." },
             { en: "The **curtains** are brown.", ru: "(Эти) Шторы коричневые." },
             { en: "We have a **fireplace**.", ru: "У нас есть камин." },
-            { en: "This is cheap **wall-paper**.", ru: "Это дешевые обои." },
+            { en: "This is cheap **wallpaper**.", ru: "Это дешевые обои." },
             { en: "I have bought an **ashtray**.", ru: "Я купил пепельницу." },
             {
-              en: "Is the **table-lamp** on the floor?",
+              en: "Is the **table lamp** on the floor?",
               ru: "(Эта) Настольная лампа на полу?",
             },
             { en: "We have two **easy chairs**.", ru: "У нас два кресла." },
@@ -86,11 +86,11 @@ export function BeginnerLesson12Part1() {
             },
             { ru: "Ковры дорогие.", en: "{{Carpets}} are expensive." },
             { ru: "(Этот) Потолок белый.", en: "The {{ceiling}} is white." },
-            { ru: "Ты видел их обои?", en: "Have you seen their {{wall-paper}}?" },
+            { ru: "Ты видел их обои?", en: "Have you seen their {{wallpaper}}?" },
             { ru: "Это большое кресло.", en: "It is a big {{easy}} chair." },
             {
               ru: "В (этой) кухне нет настольной лампы.",
-              en: "There is no {{table-lamp}} in the kitchen.",
+              en: "There is no {{table lamp}} in the kitchen.",
             },
             { ru: "Посмотри на эту картину.", en: "Look at this {{picture}}." },
             { ru: "(Эта) Девушка купила шторы.", en: "The girl bought {{curtains}}." },
@@ -111,9 +111,9 @@ export function BeginnerLesson12Part1() {
           excludeFromPractice
           items={[
             { ru: "диван, софа", en: "{{settee}}" },
-            { ru: "настольная лампа", en: "{{table-lamp}}" },
+            { ru: "настольная лампа", en: "{{table lamp}}" },
             { ru: "розетка", en: "{{socket}}" },
-            { ru: "обои", en: "{{wall-paper}}" },
+            { ru: "обои", en: "{{wallpaper}}" },
             { ru: "потолок", en: "{{ceiling}}" },
             { ru: "ковер", en: "{{carpet}}" },
             { ru: "пол", en: "{{floor}}" },
@@ -333,7 +333,7 @@ export function BeginnerLesson12Part1() {
               ru: "Мы сделали несколько кресел.",
               en: "{{We have made a few easy chairs.}}",
             },
-            { ru: "У Вас много обоев.", en: "{{You have a lot of wall-paper.}}" },
+            { ru: "У Вас много обоев.", en: "{{You have a lot of wallpaper.}}" },
             {
               ru: "Солнце светит на (этот) пол.",
               en: "{{The sun shines on the floor.}}",

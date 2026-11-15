@@ -11,7 +11,7 @@ export function IntermediateLesson01Part2() {
         <p>
           1. building　2. boy　3. car　4. entrance
           <br />
-          5. woman　6. bus　7. apartment　8. sidewalk
+          5. woman　6. bus　7. flat　8. pavement
         </p>
         <TransExercise
           direction="ru-en"
@@ -22,7 +22,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Человек лежал на тротуаре.",
-              en: "A man was lying on the {{sidewalk}}",
+              en: "A man was lying on the {{pavement}}",
             },
             {
               ru: "Та женщина вышла замуж за богатого человека.",
@@ -38,7 +38,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "В квартире было мало мебели.",
-              en: "There was little furniture in the {{apartment}}",
+              en: "There was little furniture in the {{flat}}",
             },
             {
               ru: "Ваша машина более надежна, чем моя.",
@@ -113,7 +113,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Он секретарь нашего профсоюза.",
-              en: "{{He is a secretary of our trade-union.}}",
+              en: "{{He is a secretary of our trade union.}}",
             },
             {
               ru: "Мой коллега - англичанин.",
@@ -178,7 +178,7 @@ export function IntermediateLesson01Part2() {
             { en: "commercial traveller", ru: "коммивояжёр" },
             { en: "carriage", ru: "вагон" },
             { en: "compartment", ru: "купе" },
-            { en: "smoker", ru: "вагон для курящих" },
+            { en: "platform", ru: "платформа" },
             { en: "railway accident", ru: "железнодорожная катастрофа" },
             { en: "conductor", ru: "кондуктор" },
             { en: "goods train", ru: "товарный поезд" },
@@ -198,7 +198,7 @@ export function IntermediateLesson01Part2() {
             { en: "carriage", ru: "вагон" },
             { en: "passenger", ru: "пассажир" },
             { en: "railway accident", ru: "железнодорожная катастрофа" },
-            { en: "smoker", ru: "вагон для курящих" },
+            { en: "platform", ru: "платформа" },
             { en: "tram", ru: "трамвай" },
             { en: "conductor", ru: "кондуктор" },
             { en: "commercial traveller", ru: "коммивояжёр" },
@@ -230,8 +230,8 @@ export function IntermediateLesson01Part2() {
               ru: "Машинист локомотива был убит.",
             },
             {
-              en: "There is still a lot of room in **the smoker**.",
-              ru: "В вагоне для курящих все еще много места.",
+              en: "There are many people on the **platform**.",
+              ru: "На платформе много людей.",
             },
             {
               en: "This train has eight **carriages**.",
@@ -275,7 +275,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Молодой человек не хочет быть машинистом.",
-              en: "The young boy doesn’t want to be an {{engine driver}}.",
+              en: "The young man doesn’t want to be an {{engine driver}}.",
             },
             {
               ru: "Я спешу: я поеду скорым поездом.",
@@ -286,8 +286,8 @@ export function IntermediateLesson01Part2() {
               en: "Five {{passengers}} were injured.",
             },
             {
-              ru: "Давайте уйдем из этого вагона для курящих, мне нужен свежий воздух.",
-              en: "Let’s get out of this {{smoker}}, I need fresh air.",
+              ru: "Давайте подождем на платформе.",
+              en: "Let’s wait on the {{platform}}.",
             },
             {
               ru: "Локомотив, который везет этот поезд, очень современный.",
@@ -393,7 +393,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               en: "We will **see** you **off** at the bus stop.",
-              ru: "Мы проводим вас до автобусной остановки.",
+              ru: "Мы проводим вас на автобусной остановке.",
             },
             {
               en: "Don’t be so **careless** with your luggage.",

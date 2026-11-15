@@ -37,7 +37,7 @@ export function IntermediateLesson05Homework() {
           <ol>
             <li>She wants to be a doctress.</li>
             <li>Her fiancee is a nice man.</li>
-            <li>How many man-servants are there?</li>
+            <li>How many man doctors are there?</li>
             <li>My wages is very low.</li>
             <li>The revenue are hardly sufficient.</li>
           </ol>

@@ -62,7 +62,7 @@ export function IntermediateLesson0506Vocabulary() {
               { en: "guided", ru: "управляемый" },
               { en: "The Persian Gulf", ru: "Персидский залив" },
               { en: "heavenly body", ru: "небесное тело" },
-              { en: "herd", ru: "стадо, пастух" },
+              { en: "herd", ru: "стадо" },
               { en: "to hibernate", ru: "находиться в зимней спячке" },
               { en: "host", ru: "хозяин" },
               { en: "hostess", ru: "хозяйка" },
@@ -143,7 +143,7 @@ export function IntermediateLesson0506Vocabulary() {
               { en: "widow", ru: "вдова" },
               { en: "widower", ru: "вдовец" },
               { en: "woman-hater", ru: "женоненавистник" },
-              { en: "Yugoslavia", ru: "Югославия" },
+              { en: "Croatia", ru: "Хорватия" },
               { en: "zoo", ru: "зоопарк" },
             ]}
           />

@@ -305,7 +305,7 @@ export function AdvancedLesson01Part1() {
       <p>
         И еще одно замечание по поводу английских университетских степеней и званий. Кроме магистра
         и доктора, можно получить более низкую степень бакалавра:{" "}
-        <strong>bachelor&apos;s degree</strong>. Его получают после 2–3 лет учебы.
+        <strong>bachelor&apos;s degree</strong>. В Великобритании очная программа бакалавриата обычно длится три года, а в Шотландии — четыре.
       </p>
       <Group>
         <p>
@@ -336,7 +336,7 @@ export function AdvancedLesson01Part1() {
               en: "My mother has a {{doctor's degree}}.",
             },
             {
-              ru: "Я займусь этой проблемой на этой неделе, вероятнее всего, в пятницу.",
+              ru: "Я займусь этой проблемой на этой неделе, желательно в пятницу.",
               en: "I'll take care of this problem this week, {{preferably}} on Friday.",
             },
             {

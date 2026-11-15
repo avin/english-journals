@@ -21,11 +21,11 @@ export function BeginnerLesson03Part2() {
             },
             {
               en: "It’s a **through** train to Paris.",
-              ru: "Это *прямой* поезд (экспресс) до Парижа.",
+              ru: "Это *прямой* поезд (без пересадки) до Парижа.",
             },
             {
               en: "It is a street for **through** traffic.",
-              ru: "Это улица для *беспересадочного* движения (движения без остановок).",
+              ru: "Это улица для *сквозного* движения (транзита).",
             },
           ]}
         />
@@ -118,7 +118,7 @@ export function BeginnerLesson03Part2() {
       </Group>
       <Group>
         <p>
-          Вопросительное предложение начинается обычно со <em>вспомогательного</em> глагола{" "}
+          Общий вопрос в Present Simple с большинством смысловых глаголов начинается со <em>вспомогательного</em> глагола{" "}
           <strong>do</strong> или <strong>does</strong>. <em>Смысловой</em> глагол имеет форму
           инфинитива без частицы <strong>to</strong>.
         </p>
@@ -236,7 +236,7 @@ export function BeginnerLesson03Part2() {
               en: "No, {{do you think}} it’s {{nice}}?",
             },
             {
-              ru: "Я *жду прямой поезд* (экспресс).",
+              ru: "Я *жду прямой поезд* (без пересадки).",
               en: "I {{wait for}} the {{through}} train.",
             },
             {
@@ -605,7 +605,7 @@ export function BeginnerLesson03Part2() {
             { ru: "Я думаю, он первый.", en: "{{I think he’s the first.}}" },
             { ru: "Мы должны быть вовремя.", en: "{{We have to be in time.}}" },
             {
-              ru: "сквозное движение (движение без остановок)",
+              ru: "сквозное движение (транзитное движение)",
               en: "{{through traffic}}",
             },
             { ru: "Куда ты идешь?", en: "{{Where do you go?}}" },

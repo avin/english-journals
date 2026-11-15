@@ -19,10 +19,10 @@ export function BeginnerLesson18Part1() {
             { en: "mop", ru: "швабра" },
             { en: "sink", ru: "раковина" },
             { en: "tile", ru: "кафель" },
-            { en: "gas-cooker", ru: "газовая плита" },
+            { en: "gas cooker", ru: "газовая плита" },
             { en: "tap", ru: "кран" },
             { en: "cupboard", ru: "буфет, шкаф для посуды" },
-            { en: "rubbish-bin", ru: "корзина для мусора" },
+            { en: "rubbish bin", ru: "корзина для мусора" },
             { en: "saucepan", ru: "кастрюля" },
             { en: "oven", ru: "духовка" },
             { en: "wire", ru: "проволока, провод" },
@@ -37,13 +37,13 @@ export function BeginnerLesson18Part1() {
             { en: "oven", ru: "духовка" },
             { en: "fridge", ru: "холодильник" },
             { en: "tile", ru: "кафель" },
-            { en: "gas-cooker", ru: "газовая плита" },
+            { en: "gas cooker", ru: "газовая плита" },
             { en: "saucepan", ru: "кастрюля" },
             { en: "sink", ru: "раковина" },
             { en: "bucket", ru: "ведро" },
             { en: "cupboard", ru: "буфет, шкаф для посуды" },
             { en: "towel", ru: "полотенце" },
-            { en: "rubbish-bin", ru: "корзина для мусора" },
+            { en: "rubbish bin", ru: "корзина для мусора" },
             { en: "mop", ru: "швабра" },
             { en: "wire", ru: "проволока, провод" },
           ]}
@@ -67,13 +67,13 @@ export function BeginnerLesson18Part1() {
             { en: "Where have you left the mop?", ru: "Где ты оставила швабру?" },
             { en: "Put those cups into the sink.", ru: "Положи чашки в раковину." },
             {
-              en: "Do they stock gas-cookers?",
+              en: "Do they stock gas cookers?",
               ru: "У них есть на складе газовые плиты?",
             },
             { en: "Put them in the oven.", ru: "Положи их в духовку." },
             { en: "Bring me a bucket, please.", ru: "Пожалуйста, принеси мне ведро!" },
             { en: "Water comes out of the tap.", ru: "Вода течёт из крана." },
-            { en: "Is the rubbish-bin empty?", ru: "Корзина для мусора пустая?" },
+            { en: "Is the rubbish bin empty?", ru: "Корзина для мусора пустая?" },
             { en: "We want tiles on the walls.", ru: "Мы хотим кафель на стенах." },
             {
               en: "I need a wire to switch on a radio.",
@@ -90,7 +90,7 @@ export function BeginnerLesson18Part1() {
             { ru: "Мы моем пол шваброй.", en: "We clean the floor with a {{mop}}." },
             {
               ru: "Корзина для мусора была упакована.",
-              en: "The {{rubbish-bin}} was wrapped up.",
+              en: "The {{rubbish bin}} was wrapped up.",
             },
             { ru: "У них два крана.", en: "They have two {{taps}}." },
             {
@@ -98,7 +98,7 @@ export function BeginnerLesson18Part1() {
               en: "Is there anything in that {{bucket}}?",
             },
             { ru: "Холодильник очень полезен.", en: "A {{fridge}} is very useful." },
-            { ru: "Газовая плита тяжёлая.", en: "The {{gas-cooker}} is heavy." },
+            { ru: "Газовая плита тяжёлая.", en: "The {{gas cooker}} is heavy." },
             { ru: "Тарелки в раковине.", en: "The plates are in the {{sink}}." },
             { ru: "Мне нравится коричневый кафель.", en: "I like brown {{tiles}}." },
             {
@@ -123,12 +123,12 @@ export function BeginnerLesson18Part1() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "корзина для мусора", en: "{{rubbish-bin}}" },
+            { ru: "корзина для мусора", en: "{{rubbish bin}}" },
             { ru: "духовка", en: "{{oven}}" },
             { ru: "полотенце", en: "{{towel}}" },
             { ru: "швабра", en: "{{mop}}" },
             { ru: "буфет", en: "{{cupboard}}" },
-            { ru: "газовая плита", en: "{{gas-cooker}}" },
+            { ru: "газовая плита", en: "{{gas cooker}}" },
             { ru: "кастрюля", en: "{{saucepan}}" },
             { ru: "кран", en: "{{tap}}" },
             { ru: "раковина", en: "{{sink}}" },
@@ -317,13 +317,13 @@ export function BeginnerLesson18Part1() {
             </tr>
             <tr>
               <td>to turn off — выключать, закручивать (кран)</td>
-              <td>turned</td>
-              <td>turned</td>
+              <td>turned off</td>
+              <td>turned off</td>
             </tr>
             <tr>
               <td>to turn on — включать, откручивать (кран)</td>
-              <td>turned</td>
-              <td>turned</td>
+              <td>turned on</td>
+              <td>turned on</td>
             </tr>
           </tbody>
         </table>
@@ -346,7 +346,7 @@ export function BeginnerLesson18Part1() {
             { en: "We ironed fewer shirts.", ru: "Мы погладили меньше сорочек." },
             { en: "Have you dusted everything?", ru: "Ты все протер от пыли?" },
             {
-              en: "He has emptied the rubbish-bin.",
+              en: "He has emptied the rubbish bin.",
               ru: "Он опорожнил корзину для мусора.",
             },
             { en: "Turn it off, please.", ru: "Выключи это, пожалуйста." },
@@ -370,7 +370,7 @@ export function BeginnerLesson18Part1() {
             { ru: "Сорочки поглажены?", en: "{{Have}} the shirts {{been}} ironed?" },
             {
               ru: "Мусорную корзину опорожняют каждый день.",
-              en: "The rubbish-bin {{is emptied}} daily.",
+              en: "The rubbish bin {{is emptied}} daily.",
             },
             { ru: "Я это включу.", en: "{{I’ll turn}} it {{on}}." },
             {
@@ -416,8 +416,7 @@ export function BeginnerLesson18Part1() {
         </p>
         <p>
           <em>
-            Перед превосходной степенью наречий определенный артикль <strong>the</strong> не
-            употребляется (в отличие от превосходной степени прилагательных):
+            Перед превосходной степенью наречий определенный артикль <strong>the</strong> может опускаться:
           </em>
           <br />
           fast — faster — fastest
@@ -568,9 +567,7 @@ export function BeginnerLesson18Part1() {
         <p>He (Сд) — gave (⇒) — the English book (Од-1) — to John (Од-2).</p>
         <p>
           <em>
-            Од-2 называется в грамматике косвенным дополнением (т. е. присоединяемым не в
-            именительном падеже, а с помощью предлога), а Од-1 - прямым (т. е. беспредложным)
-            дополнением. Предложения с двумя Од имеют два варианта страдательных конструкций:
+            Од-2 обозначает получателя, а Од-1 — передаваемый предмет. Получателя также можно поставить перед прямым дополнением без предлога: He gave John the book. Предложения с двумя Од имеют два варианта страдательных конструкций:
           </em>
         </p>
         <p>
@@ -624,19 +621,14 @@ export function BeginnerLesson18Part1() {
         </table>
         <p>
           <em>
-            Все перечисленные глаголы являются переходными, то есть, помимо беспредложного
-            косвенного дополнения, они обязательно требуют употребления прямого дополнения (отвечает
-            на вопрос кого? что?), например: ask <strong>him</strong>, to give{" "}
-            <strong>a book</strong>, to leave <strong>the town</strong> и т.д.
+            Некоторые из этих глаголов могут употребляться с получателем и предметом, например: offer someone a discount, promise someone a book.
           </em>
         </p>
         <p>
           <em>
-            Поэтому предложение действительного залога с такими глаголами может иметь в английском
-            языке в страдательном залоге два параллельных варианта: один - с подлежащим,
+            Предложение с двумя дополнениями может иметь два варианта страдательного залога: один - с подлежащим,
             соответствующим беспредложному косвенному дополнению в действительном залоге, а другой -
-            с подлежащим, соответствующим прямому дополнению в действительном залоге. Второй вариант
-            предложений является более употребительным:
+            с подлежащим, соответствующим прямому дополнению в действительном залоге. Например:
           </em>
         </p>
         <p>
@@ -707,7 +699,7 @@ export function BeginnerLesson18Part1() {
             },
             {
               ru: "Ты должен опустошить корзины для мусора раньше.",
-              en: "{{You have to empty the rubbish-bins earlier.}}",
+              en: "{{You have to empty the rubbish bins earlier.}}",
             },
             {
               ru: "Нам была выплачена более высокая зарплата.",
@@ -753,7 +745,7 @@ export function BeginnerLesson18Part1() {
             },
             {
               ru: "Почисти эту жирную газовую плиту.",
-              en: "{{Clean this greasy gas-cooker.}}",
+              en: "{{Clean this greasy gas cooker.}}",
             },
             { ru: "Холодильник включили?", en: "{{Has the fridge been turned on?}}" },
             { ru: "Радио неисправно.", en: "{{The radio is out of order.}}" },

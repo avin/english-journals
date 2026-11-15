@@ -35,8 +35,8 @@ export function AdvancedLesson29Part2() {
                 en: "They're charged with a {{distortion}} of facts.",
               },
               {
-                ru: "Он был выбран главным редактором.",
-                en: "He was elected {{general editor.}}",
+                ru: "Его назначили главным редактором.",
+                en: "He was appointed {{editor-in-chief.}}",
               },
               {
                 ru: "Какие темы вы хотите обсудить?",
@@ -168,7 +168,7 @@ export function AdvancedLesson29Part2() {
             { en: "to drill", ru: "сверлить (дрелью)" },
             { en: "pantry", ru: "кладовая (для провизии)" },
             { en: "to fix", ru: "устанавливать, закреплять" },
-            { en: "hobby horse", ru: "любимая тема, которую часто обсуждают" },
+            { en: "hobbyhorse", ru: "любимая тема, которую часто обсуждают" },
             { en: "odd jobs", ru: "мелкий ремонт" },
             { en: "home-made", ru: "кустарный, домашнего изготовления" },
             { en: "to shake off", ru: "стряхнуть, стряхивать, избавиться" },
@@ -199,7 +199,7 @@ export function AdvancedLesson29Part2() {
               ru: "Я не имею понятия, как можно *закрепить* эту полку.",
             },
             {
-              en: "Gardening is his **hobby horse**; he talks about it all the time.",
+              en: "Gardening is his **hobbyhorse**; he talks about it all the time.",
               ru: "Садоводство - его *любимая тема*: он все время о нем говорит.",
             },
             {
@@ -283,7 +283,7 @@ export function AdvancedLesson29Part2() {
             },
             {
               ru: "Политика — его любимая тема; он постоянно о ней говорит.",
-              en: "Politics is his {{hobby horse}}; he talks about it constantly.",
+              en: "Politics is his {{hobbyhorse}}; he talks about it constantly.",
             },
             { ru: "Жаль, что у нас нет кладовой.", en: "I wish we had a {{pantry.}}" },
             {
@@ -455,8 +455,7 @@ export function AdvancedLesson29Part2() {
       <Group>
         <p>
           Вернемся снова к различиям между британским и американским вариантами английского языка.
-          На этот раз обсудим лексические отличия между BE и AE (произношение новых слов приводится
-          в словарике):
+          В таблице приведены характерные варианты для BE и AE. Многие из них встречаются по обе стороны Атлантики:
         </p>
         <table>
           <thead>
@@ -513,14 +512,14 @@ export function AdvancedLesson29Part2() {
               <td>аптека</td>
             </tr>
             <tr>
-              <td>the cinema, the pictures</td>
+              <td>the cinema</td>
               <td>the movies</td>
               <td>кино</td>
             </tr>
             <tr>
               <td>cooker</td>
               <td>stove</td>
-              <td>кухня</td>
+              <td>кухонная плита</td>
             </tr>
             <tr>
               <td>crossroads</td>
@@ -533,9 +532,9 @@ export function AdvancedLesson29Part2() {
               <td>мусорная корзина</td>
             </tr>
             <tr>
-              <td>dustman</td>
+              <td>refuse collector</td>
               <td>garbage collector</td>
-              <td>дворник, мусорщик</td>
+              <td>сборщик мусора</td>
             </tr>
             <tr>
               <td>film</td>
@@ -583,9 +582,9 @@ export function AdvancedLesson29Part2() {
               <td>подгузник</td>
             </tr>
             <tr>
-              <td>off-license</td>
-              <td>liquor-store</td>
-              <td>монопольный магазин</td>
+              <td>off-licence</td>
+              <td>liquor store</td>
+              <td>магазин спиртных напитков</td>
             </tr>
             <tr>
               <td>pavement</td>
@@ -746,7 +745,7 @@ export function AdvancedLesson29Part2() {
             { ru: "Против чего они протестуют?", en: "{{What are they protesting?}}" },
             {
               ru: "Когда ты встречался с ним последний раз?",
-              en: "{{When did you meet with him last time?}}",
+              en: "{{When did you last meet with him?}}",
             },
             {
               ru: "Он останется здесь с понедельника по пятницу.",
@@ -781,11 +780,11 @@ export function AdvancedLesson29Part2() {
             { ru: "Он живет на первом этаже.", en: "{{He lives on the first floor.}}" },
             {
               ru: "Аптека находится как раз за углом.",
-              en: "{{The drug store is just round the corner.}}",
+              en: "{{The drug store is just around the corner.}}",
             },
             {
               ru: "Сколько бензина потребляет твой автомобиль на сто километров?",
-              en: "{{How much gas does your car use per hundred kilometres?}}",
+              en: "{{How much gas does your car use per hundred kilometers?}}",
             },
             {
               ru: "Сторож не видел вора.",
@@ -815,7 +814,7 @@ export function AdvancedLesson29Part2() {
             },
             {
               ru: "В этом месяце ты не должен ждать никакого повышения.",
-              en: "{{This month you shouldn't expect any raise.}}",
+              en: "{{You shouldn't expect a raise this month.}}",
             },
             {
               ru: "Знаешь ли ты, где туалет в ресторане?",
@@ -843,7 +842,7 @@ export function AdvancedLesson29Part2() {
               en: "{{Some explosives were found in the trunk of his car.}}",
             },
             {
-              ru: "Эта корзина для мусора должна быть вынесена. (досл.: Следует опустошить этот бак для мусора.)",
+              ru: "Этот мусорный бак нужно опустошить.",
               en: "{{This garbage can must be emptied.}}",
             },
           ]}
@@ -867,7 +866,7 @@ export function AdvancedLesson29Part2() {
             },
             {
               ru: "Наша новая коляска сломалась.",
-              en: "{{Our new pram has broken down.}}",
+              en: "{{Our new pram has broken.}}",
             },
             { ru: "Прекрати сверлить дрелью!", en: "{{Stop drilling!}}" },
             {
@@ -892,8 +891,8 @@ export function AdvancedLesson29Part2() {
       </Group>
       <Group>
         <p>
-          В фонетической части поупражняемся со словами, которые содержат сочетание двух гласных ea,
-          которые могут произноситься двумя разными способами. Поупражняемся с примерами вслух:
+          Произнесите вслух примеры с ea и ee. Эти сочетания передают разные гласные, в том числе
+          перед r, как в beer, bear и pearl.
         </p>
         <table>
           <thead>

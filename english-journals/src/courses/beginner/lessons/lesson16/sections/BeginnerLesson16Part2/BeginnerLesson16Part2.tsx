@@ -179,7 +179,7 @@ export function BeginnerLesson16Part2() {
             { ru: "Он рано встаёт?", en: "{{Does he get up early?}}" },
             {
               ru: "Я положила (эти) серьги на стол.",
-              en: "{{I have put the ear-rings on the table.}}",
+              en: "{{I have put the earrings on the table.}}",
             },
             { ru: "Свитера не модны?", en: "{{Are jerseys out of fashion?}}" },
             { ru: "Ты встретил мою сестру?", en: "{{Have you met my sister?}}" },
@@ -221,7 +221,7 @@ export function BeginnerLesson16Part2() {
               en: "{{She is knitting shorter sleeves.}}",
             },
             {
-              ru: "Этот микроавтобус не такой широкий, как их.",
+              ru: "Этот фургон не такой широкий, как их.",
               en: "{{This van is not so wide as theirs.}}",
             },
             { ru: "Они знают нас с мая.", en: "{{They have known us since May.}}" },

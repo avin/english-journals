@@ -38,8 +38,8 @@ export function IntermediateLesson29Part1() {
                 en: "I bought it {{the day before yesterday}}.",
               },
               {
-                ru: "Солнце достигает своей наивысшей точки на небе в полдень.",
-                en: "The Sun reaches its highest point in the sky at {{noon}}.",
+                ru: "Солнце достигает своей наивысшей точки на небе в солнечный полдень.",
+                en: "The Sun reaches its highest point in the sky at solar {{noon}}.",
               },
               {
                 ru: "Встреча состоится послезавтра.",
@@ -204,7 +204,7 @@ export function IntermediateLesson29Part1() {
             { en: "exclamation mark", ru: "восклицательный знак" },
             { en: "question mark", ru: "вопросительный знак" },
             { en: "exercise", ru: "упражнение" },
-            { en: "exercise-book", ru: "тетрадь" },
+            { en: "exercise book", ru: "тетрадь" },
             { en: "definition", ru: "определение" },
             { en: "sentence", ru: "предложение" },
             { en: "text", ru: "текст" },
@@ -220,7 +220,7 @@ export function IntermediateLesson29Part1() {
             { en: "question mark", ru: "вопросительный знак" },
             { en: "paragraph", ru: "параграф, абзац" },
             { en: "dictionary", ru: "словарь" },
-            { en: "exercise-book", ru: "тетрадь" },
+            { en: "exercise book", ru: "тетрадь" },
             { en: "exclamation mark", ru: "восклицательный знак" },
             { en: "syllable", ru: "слог" },
             { en: "definition", ru: "определение" },
@@ -239,7 +239,7 @@ export function IntermediateLesson29Part1() {
           direction="en-ru"
           items={[
             {
-              en: "The children are writing in their **exercise-books**.",
+              en: "The children are writing in their **exercise books**.",
               ru: "Дети пишут в своих тетрадях.",
             },
             {
@@ -308,7 +308,7 @@ export function IntermediateLesson29Part1() {
             },
             {
               ru: "Запишите это в своих тетрадях.",
-              en: "Write it down in your {{exercise-books}}.",
+              en: "Write it down in your {{exercise books}}.",
             },
             {
               ru: "Это объяснено в следующем параграфе.",
@@ -402,7 +402,7 @@ export function IntermediateLesson29Part1() {
             },
             {
               en: "This paragraph is rather **misleading**.",
-              ru: "Этот параграф скорее ошибочен.",
+              ru: "Этот абзац вводит в заблуждение.",
             },
             {
               en: "She is still very **fit** for her age.",
@@ -461,7 +461,7 @@ export function IntermediateLesson29Part1() {
               en: "{{Underline}} what you think is the right answer.",
             },
             {
-              ru: "Не доверяй тем людям: то, что они говорят, совершенно неверно.",
+              ru: "Не доверяй тем людям: то, что они говорят, сильно вводит в заблуждение.",
               en: "Don’t trust those people: what they say is very {{misleading}}.",
             },
             {

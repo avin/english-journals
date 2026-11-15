@@ -56,8 +56,8 @@ export function IntermediateLesson2526Vocabulary() {
               { en: "meddlesome", ru: "въедливый, дотошный" },
               { en: "memorable", ru: "памятный" },
               { en: "memory", ru: "память" },
-              { en: "mental home", ru: "дом для душевнобольных" },
-              { en: "mental patient", ru: "душевнобольной пациент" },
+              { en: "psychiatric hospital", ru: "психиатрическая больница" },
+              { en: "psychiatric patient", ru: "пациент психиатрической больницы" },
               {
                 en: "to mind",
                 ru: "иметь что-то против; остерегаться, обращать внимание; следить",
@@ -66,7 +66,7 @@ export function IntermediateLesson2526Vocabulary() {
               { en: "mood", ru: "настроение" },
               {
                 en: "nerve",
-                ru: "в словосочетаниях: to have the nerve – иметь наглость (дерзость); to lose one’s nerve – терять терпение",
+                ru: "в словосочетаниях: to have the nerve – иметь наглость (дерзость); to lose one’s nerve – терять уверенность, трусить",
               },
               { en: "nerves", ru: "нервы" },
               { en: "on tiptoe", ru: "на цыпочках, украдкой" },
@@ -98,7 +98,7 @@ export function IntermediateLesson2526Vocabulary() {
               { en: "to sprain", ru: "вывихнуть, растянуть связки" },
               { en: "to squint", ru: "косить (глазами), посмотреть искоса" },
               { en: "to start from scratch", ru: "начать с самого начала" },
-              { en: "stroke", ru: "кровоизлияние в мозг" },
+              { en: "stroke", ru: "инсульт" },
               { en: "to stroke", ru: "гладить, ласкать" },
               { en: "subconscious", ru: "подсознательный" },
               { en: "sunken", ru: "впавшие, запавшие (например: щеки)" },

@@ -41,11 +41,11 @@ export function BeginnerLesson20Homework() {
             <em>Исправьте ошибки в каждом из следующих предложений:</em>
           </p>
           <ol>
-            <li>She bought only necessary things.</li>
+            <li>She buyed only necessary things.</li>
             <li>Who hit him most hard?</li>
             <li>Who of you has lost this time-table?</li>
             <li>How much is this scissors?</li>
-            <li>Which are you reading?</li>
+            <li>Which are you reads?</li>
           </ol>
         </Group>
       </ExerciseSection>

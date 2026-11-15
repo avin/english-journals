@@ -33,7 +33,7 @@ export function AdvancedLesson03Appendix() {
             <strong>hard</strong> — тяжело, трудно
           </li>
           <li>
-            <strong>hardly</strong> — вовсе не, едва
+            <strong>hardly</strong> — едва, почти не
           </li>
         </ul>
         <p>

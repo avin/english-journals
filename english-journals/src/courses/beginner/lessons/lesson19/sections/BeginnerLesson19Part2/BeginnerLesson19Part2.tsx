@@ -18,7 +18,7 @@ export function BeginnerLesson19Part2() {
             { en: "alarm clock", ru: "будильник" },
             { en: "wardrobe", ru: "платяной шкаф" },
             { en: "rug", ru: "коврик" },
-            { en: "dressing-gown", ru: "халат" },
+            { en: "dressing gown", ru: "халат" },
             { en: "single bed", ru: "односпальная кровать" },
             { en: "dream", ru: "сон" },
             { en: "nightmare", ru: "кошмарный сон" },
@@ -42,7 +42,7 @@ export function BeginnerLesson19Part2() {
             { en: "wardrobe", ru: "платяной шкаф" },
             { en: "alarm clock", ru: "будильник" },
             { en: "sheet", ru: "простыня" },
-            { en: "dressing-gown", ru: "халат" },
+            { en: "dressing gown", ru: "халат" },
             { en: "single bed", ru: "односпальная кровать" },
           ]}
         />
@@ -73,7 +73,7 @@ export function BeginnerLesson19Part2() {
             },
             { en: "There’s a rug on the floor.", ru: "На полу коврик." },
             {
-              en: "My wife likes to wear a dressing-gown.",
+              en: "My wife likes to wear a dressing gown.",
               ru: "Моя жена любит ходить в халате.",
             },
             {
@@ -118,7 +118,7 @@ export function BeginnerLesson19Part2() {
               en: "She often has {{nightmares}}.",
             },
             { ru: "Сны обычно короткие.", en: "{{Dreams}} are usually short." },
-            { ru: "(Этот) Халат дорогой?", en: "Is the {{dressing-gown}} expensive?" },
+            { ru: "(Этот) Халат дорогой?", en: "Is the {{dressing gown}} expensive?" },
             {
               ru: "Зимой нам нужно больше одеял.",
               en: "In winter we need more {{blankets}}.",
@@ -134,7 +134,7 @@ export function BeginnerLesson19Part2() {
           items={[
             { ru: "сон", en: "{{dream}}" },
             { ru: "одеяло", en: "{{blanket}}" },
-            { ru: "халат", en: "{{dressing-gown}}" },
+            { ru: "халат", en: "{{dressing gown}}" },
             { ru: "подушка", en: "{{pillow}}" },
             { ru: "будильник", en: "{{alarm clock}}" },
             { ru: "коврик", en: "{{rug}}" },
@@ -153,8 +153,7 @@ export function BeginnerLesson19Part2() {
         </p>
         <p>
           <em>
-            Если в предложении есть прямое дополнение, отвечающее на вопросы кого? что?, то глаголы
-            употребляются в действительном залоге:
+            В следующих примерах глаголы употребляются в действительном залоге:
           </em>
         </p>
         <p>Запомните три основные формы следующих глаголов:</p>
@@ -220,9 +219,7 @@ export function BeginnerLesson19Part2() {
       <Group>
         <p>
           <em>
-            Однако некоторые глаголы почти всегда имеют форму страдательного залога, если при них
-            нет прямого дополнения. В предложениях страдательного залога значение этих глаголов
-            изменяется:
+            Некоторые из этих глаголов могут употребляться и в страдательном залоге:
           </em>
         </p>
         <VocabList
@@ -243,7 +240,7 @@ export function BeginnerLesson19Part2() {
           items={[
             { en: "Fifty-two people were killed.", ru: "52 человека были убиты." },
             { en: "The soldier was killed.", ru: "Солдат погиб." },
-            { en: "Her sister has been drowned.", ru: "Её сестра утонула." },
+            { en: "Her sister has drowned.", ru: "Её сестра утонула." },
             {
               en: "The ship was wrecked in a hurricane.",
               ru: "Корабль потерпел крушение в ураган.",
@@ -283,7 +280,7 @@ export function BeginnerLesson19Part2() {
             },
             {
               ru: "Более ста человек утонуло, когда корабль потерпел крушение.",
-              en: "More than a hundred people {{were drowned}} when the ship {{was wrecked}}.",
+              en: "More than a hundred people {{drowned}} when the ship {{was wrecked}}.",
             },
             {
               ru: "Каждый день люди убивают других людей.",
@@ -466,6 +463,11 @@ export function BeginnerLesson19Part2() {
               <td>undressed</td>
               <td>undressed</td>
             </tr>
+            <tr>
+              <td>to snore — храпеть</td>
+              <td>snored</td>
+              <td>snored</td>
+            </tr>
           </tbody>
         </table>
         <p>
@@ -480,13 +482,8 @@ export function BeginnerLesson19Part2() {
             </tr>
             <tr>
               <td>to wake up — будить, проснуться</td>
-              <td>woke</td>
-              <td>woken</td>
-            </tr>
-            <tr>
-              <td>to snore — храпеть</td>
-              <td>snored</td>
-              <td>snored</td>
+              <td>woke up</td>
+              <td>woken up</td>
             </tr>
             <tr>
               <td>to dream — сниться</td>
@@ -613,7 +610,7 @@ export function BeginnerLesson19Part2() {
             },
             {
               ru: "Их дочь утонула в прошлом году.",
-              en: "{{Their daughter was drowned last year.}}",
+              en: "{{Their daughter drowned last year.}}",
             },
             {
               ru: "Нам нужно пять пар ножниц.",

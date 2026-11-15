@@ -264,8 +264,8 @@ export function IntermediateLesson22Part1() {
               ru: "Миллионы людей находятся под угрозой голодной смерти.",
             },
             {
-              en: "When my uncle died my cousins became **orphans**.",
-              ru: "Когда умер мой дядя, мои двоюродные братья остались сиротами.",
+              en: "When their parents died my cousins became **orphans**.",
+              ru: "Когда умерли их родители, мои двоюродные братья остались сиротами.",
             },
             {
               en: "Hundreds of people followed the **hearse** through the streets.",
@@ -485,8 +485,7 @@ export function IntermediateLesson22Part1() {
         <p>
           <i>
             Некоторые глаголы не передают действий, а используются для обозначения умственных
-            состояний, ощущений или отношений. Такие глаголы употребляются только в простом
-            настоящем времени. Эти глаголы можно объединить в несколько групп.
+            состояний, ощущений или отношений. В этих значениях они обычно не употребляются в длительном времени. Эти глаголы можно объединить в несколько групп.
           </i>
         </p>
         <p>
@@ -542,7 +541,7 @@ export function IntermediateLesson22Part1() {
         <p>
           <i>
             Глаголы, передающие произвольное чувственное восприятие, обозначают действия, поэтому
-            они употребляются в продолжительном времени:
+            они могут употребляться в продолжительном времени:
           </i>
         </p>
         <TransExercise
@@ -833,7 +832,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               ru: "Я люблю этого ребенка, но у меня нет времени, чтобы им заняться.",
-              en: "{{I love this child, but I have too little time to take care of it.}}",
+              en: "{{I love this child, but I have too little time to take care of them.}}",
             },
             { ru: "Слышишь ли ты тот шум?", en: "{{Do you hear that noise?}}" },
             {

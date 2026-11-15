@@ -265,7 +265,7 @@ export function IntermediateLesson07Part2() {
         <VocabList
           items={[
             { en: "forelegs", ru: "передние ноги" },
-            { en: "hind-legs", ru: "задние ноги" },
+            { en: "hind legs", ru: "задние ноги" },
             { en: "giraffe", ru: "жираф" },
             { en: "spine", ru: "шип, колючка, позвоночник" },
             { en: "eyesight", ru: "зрение" },
@@ -291,7 +291,7 @@ export function IntermediateLesson07Part2() {
             { en: "monkey", ru: "обезьяна" },
             { en: "human being", ru: "человек" },
             { en: "giraffe", ru: "жираф" },
-            { en: "hind-legs", ru: "задние ноги" },
+            { en: "hind legs", ru: "задние ноги" },
             { en: "senses", ru: "чувства" },
             { en: "hippopotamus", ru: "гиппопотам" },
             { en: "hedgehog", ru: "ёж" },
@@ -333,7 +333,7 @@ export function IntermediateLesson07Part2() {
               ru: "Гиппопотамы живут в Африке.",
             },
             {
-              en: "A **kangaroo** has very strong hind-legs.",
+              en: "A **kangaroo** has very strong hind legs.",
               ru: "У кенгуру очень сильные задние ноги.",
             },
             {
@@ -366,7 +366,7 @@ export function IntermediateLesson07Part2() {
           items={[
             {
               ru: "Задние лапки лягушек едят многие люди. (страд. залог)",
-              en: "The {{hind-legs}} of frogs are eaten by many people.",
+              en: "The {{hind legs}} of frogs are eaten by many people.",
             },
             {
               ru: "У кошек очень хороший слух.",
@@ -711,7 +711,7 @@ export function IntermediateLesson07Part2() {
         <p>
           <em>
             Слово <strong>sick</strong> - это синоним слова <strong>ill больной</strong>. Оно
-            употребляется только в роли определения:
+            может употребляться перед существительным и после глагола:
           </em>
         </p>
         <TransExercise
@@ -725,8 +725,8 @@ export function IntermediateLesson07Part2() {
         />
         <p>
           <em>
-            В функции именной части сказуемого слово <strong>sick</strong> означает{" "}
-            <strong>тошнить, вызывать тошноту</strong>:
+            В британском английском <strong>feel sick</strong> также означает «чувствовать
+            тошноту», а <strong>be sick</strong> — «испытать рвоту»:
           </em>
         </p>
         <TransExercise

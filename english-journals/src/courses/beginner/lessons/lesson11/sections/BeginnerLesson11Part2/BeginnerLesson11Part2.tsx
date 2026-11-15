@@ -15,7 +15,7 @@ export function BeginnerLesson11Part2() {
           items={[
             { en: "stamp", ru: "почтовая марка" },
             { en: "ticket", ru: "билет" },
-            { en: "novel", ru: "роман, новелла" },
+            { en: "novel", ru: "роман" },
             { en: "telephone", ru: "телефон" },
             { en: "tram", ru: "трамвай" },
             { en: "tram stop", ru: "трамвайная остановка" },
@@ -37,7 +37,7 @@ export function BeginnerLesson11Part2() {
             { en: "ticket", ru: "билет" },
             { en: "purse", ru: "кошелек, сумочка" },
             { en: "stamp", ru: "почтовая марка" },
-            { en: "novel", ru: "роман, новелла" },
+            { en: "novel", ru: "роман" },
             { en: "flower", ru: "цветок" },
             { en: "bus stop", ru: "автобусная остановка" },
             { en: "calendar", ru: "календарь" },
@@ -64,7 +64,7 @@ export function BeginnerLesson11Part2() {
               en: "There are **telephones** in the office.",
               ru: "В (этом) офисе есть телефоны.",
             },
-            { en: "Do you read **novels**?", ru: "Ты читаешь новеллы?" },
+            { en: "Do you read **novels**?", ru: "Ты читаешь романы?" },
             { en: "She is a **secretary**.", ru: "Она секретарь." },
             { en: "We will go by **tram**.", ru: "Мы поедем трамваем." },
             {
@@ -132,7 +132,7 @@ export function BeginnerLesson11Part2() {
             { ru: "телефон", en: "{{telephone}}" },
             { ru: "трамвайная остановка", en: "{{tram stop}}" },
             { ru: "автобусная остановка", en: "{{bus stop}}" },
-            { ru: "роман, новелла", en: "{{novel}}" },
+            { ru: "роман", en: "{{novel}}" },
             { ru: "кошелек", en: "{{purse}}" },
             { ru: "трамвай", en: "{{tram}}" },
             { ru: "почтовая марка", en: "{{stamp}}" },
@@ -554,7 +554,7 @@ export function BeginnerLesson11Part2() {
             },
             {
               ru: "Ты слышал прогноз погоды? (*наст. заверш. вр.*)",
-              en: "{{Have you heard the weather-forecast?}}",
+              en: "{{Have you heard the weather forecast?}}",
             },
             {
               ru: "Она любит одеваться в красное.",

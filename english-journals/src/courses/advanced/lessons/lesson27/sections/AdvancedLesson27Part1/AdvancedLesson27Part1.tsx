@@ -13,7 +13,7 @@ export function AdvancedLesson27Part1() {
           <TransExercise
             direction="ru-en"
             items={[
-              { ru: "Ты установил будильник?", en: "Did you set the {{alarm-clock?}}" },
+              { ru: "Ты установил будильник?", en: "Did you set the {{alarm clock?}}" },
               {
                 ru: "Детство было самым счастливым периодом в моей жизни.",
                 en: "My {{childhood}} was the happiest time of my life.",
@@ -180,9 +180,9 @@ export function AdvancedLesson27Part1() {
               ru: "иметь чего-то сверх меры, быть сытым по горло (чем-либо, кем-либо)",
             },
             { en: "bizarre", ru: "странный, причудливый" },
-            { en: "moody", ru: "печальный, угрюмый, в плохом настроении, невыносимое поведение" },
+            { en: "moody", ru: "подверженный резким переменам настроения, угрюмый" },
             { en: "promotion", ru: "продвижение" },
-            { en: "to frame", ru: "втянуть (кого-то во что-то), посадить (в тюрьму)" },
+            { en: "to frame", ru: "подставить, ложно обвинить (в преступлении)" },
             { en: "ex-wife", ru: "бывшая жена" },
             { en: "embezzlement", ru: "растрата" },
             { en: "criminal record", ru: "криминальное прошлое" },
@@ -217,7 +217,7 @@ export function AdvancedLesson27Part1() {
             },
             {
               en: "We are fed up with your constant complaints.",
-              ru: "Мы сыты по горло твоими постоянными замечаниями.",
+              ru: "Мы сыты по горло твоими постоянными жалобами.",
             },
             {
               en: "His ideas are sort of bizarre.",
@@ -231,7 +231,7 @@ export function AdvancedLesson27Part1() {
               en: "This promotion calls for a celebration.",
               ru: "Это повышение (продвижение) следует отметить.",
             },
-            { en: "Who framed him?", ru: "Кто его посадил в тюрьму?" },
+            { en: "Who framed him?", ru: "Кто его подставил?" },
             {
               en: "My ex-wife has remarried recently.",
               ru: "Моя бывшая жена недавно повторно вышла замуж.",
@@ -295,7 +295,7 @@ export function AdvancedLesson27Part1() {
               en: "Her life was {{blighted}} by ill health.",
             },
             {
-              ru: "Он ищет человека, который втянул его в это.",
+              ru: "Он ищет человека, который его подставил.",
               en: "He is looking for the man who {{framed}} him.",
             },
             {
@@ -474,10 +474,10 @@ export function AdvancedLesson27Part1() {
             { ru: "Возьми себя в руки.", en: "{{Pull yourself together.}}" },
             { ru: "позвонить кому-то", en: "{{to give somebody a call}}" },
             { ru: "немного странный", en: "{{a little bizarre}}" },
-            { ru: "выпить, напиться", en: "{{to have a drink}}" },
+            { ru: "выпить (алкогольный напиток)", en: "{{to have a drink}}" },
             { ru: "говорить о ком-то плохо", en: "{{to talk badly about somebody}}" },
             {
-              ru: "питать отвращение к кому-то",
+              ru: "таить обиду на кого-то",
               en: "{{to bear a grudge against somebody}}",
             },
             { ru: "несмотря на это", en: "{{despite that}}" },
@@ -543,15 +543,15 @@ export function AdvancedLesson27Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "He is being sick.", ru: "Его тошнит." },
+            { en: "He is being sick.", ru: "Его рвет." },
             { en: "He is sick.", ru: "Он болен." },
           ]}
         />
       </Group>
       <Group>
         <p>
-          Конструкция с формой being не может использоваться с прилагательными tired, happy, hungry
-          или thirsty. Следующие предложения неправильные:
+          Для описания состояний с прилагательными tired, happy, hungry или thirsty обычно
+          используют простую форму be. Следующие предложения в обычном значении звучат неестественно:
         </p>
         <p>
           <s>
@@ -601,7 +601,7 @@ export function AdvancedLesson27Part1() {
       </Group>
       <Group>
         <p>
-          Некоторые глаголы изменяют свое значение в зависимости от того, используются ли они в
+          Некоторые глаголы могут иметь разные значения, когда используются в
           длительной форме или в простой. Вам, наверное, знакомы следующие глаголы, использованные в
           простом времени:
         </p>
@@ -643,7 +643,7 @@ export function AdvancedLesson27Part1() {
           ]}
         />
         <p>
-          Эти глаголы несколько изменяют свое значение, если их использовать в длительном времени:
+          Сравним с другими значениями этих глаголов в длительной форме. Многие из них возможны и в простой форме:
         </p>
         <TransExercise
           direction="en-ru"
@@ -796,7 +796,7 @@ export function AdvancedLesson27Part1() {
           items={[
             {
               en: "I am looking forward to seeing you. = I look forward to seeing you.",
-              ru: "Я надеюсь на встречу с тобой.",
+              ru: "Я с нетерпением жду встречи с тобой.",
             },
           ]}
         />

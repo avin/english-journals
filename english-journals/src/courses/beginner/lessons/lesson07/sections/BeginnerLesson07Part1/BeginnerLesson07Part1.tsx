@@ -316,26 +316,20 @@ export function BeginnerLesson07Part1() {
 
         <p>
           <em>
-            Если существительное само оканчивается на <strong>-s</strong>, то к нему прибавляется
-            только апостроф «’»:
+            Если имя в единственном числе оканчивается на <strong>-s</strong>, возможны оба написания:
           </em>
         </p>
-        <VocabList items={[{ en: "Charles’ friend", ru: "друг Чарльза" }]} />
+        <VocabList items={[{ en: "Charles’ friend / Charles’s friend", ru: "друг Чарльза" }]} />
 
         <p>
           <em>
-            То же значение принадлежности можно выразить описательно - при помощи предлога{" "}
-            <strong>of</strong>:
+            Для неодушевлённых предметов часто употребляют предлог <strong>of</strong>:
           </em>
         </p>
         <p>
-          the office <strong>of</strong> my father
+          the door <strong>of</strong> the house
           <br />
-          the dog <strong>of</strong> my sister
-          <br />
-          the bicycle <strong>of</strong> Igor
-          <br />
-          the friend <strong>of</strong> Charles
+          the name <strong>of</strong> the street
         </p>
       </Group>
       <Group>

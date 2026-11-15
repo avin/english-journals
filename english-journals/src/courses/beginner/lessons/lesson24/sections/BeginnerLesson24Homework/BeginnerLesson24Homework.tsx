@@ -10,9 +10,9 @@ export function BeginnerLesson24Homework() {
         </p>
         <ol>
           <li>The people who had no cars went on foot.</li>
-          <li>What delicious apples are these!</li>
+          <li>What delicious apples these are!</li>
           <li>The rivers which are too shallow cannot be used.</li>
-          <li>The potatoes that have been dug is ready to be stocked.</li>
+          <li>The potatoes that have been dug are ready to be stocked.</li>
           <li>Many inhabitants have moved this year.</li>
           <li>This region, which is mountainous, has also many lakes.</li>
         </ol>

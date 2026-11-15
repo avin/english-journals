@@ -59,7 +59,7 @@ export function AdvancedLesson11Part2() {
               en: "This {{request programme}} will be on tonight.",
             },
             {
-              ru: "Выключи радио, пожалуйста? Я сейчас работаю!",
+              ru: "Сделай радио потише, пожалуйста. Я сейчас работаю!",
               en: "Can you {{turn the radio down}}, please? I am working now!",
             },
             {
@@ -130,7 +130,7 @@ export function AdvancedLesson11Part2() {
               en: "These problems are difficult for {{both}} women {{and}} men.",
             },
             {
-              ru: "Ни один из нас (двоих) еще не ужинал.",
+              ru: "Ни один из нас (двоих) еще не обедал.",
               en: "{{Neither of us}} has had lunch yet.",
             },
             {
@@ -348,7 +348,7 @@ export function AdvancedLesson11Part2() {
             { ru: "животные-помощники", en: "{{companion animals}}" },
             { ru: "люди с ослабленным слухом", en: "{{people with impaired hearing}}" },
             {
-              ru: "люди, прикованные к инвалидному креслу",
+              ru: "люди, пользующиеся инвалидными колясками",
               en: "{{wheelchair users}}",
             },
             {

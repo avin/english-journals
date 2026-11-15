@@ -129,7 +129,7 @@ export function BeginnerLesson27Part1() {
             },
             {
               ru: "Вчера был совершен грабёж возле почты.",
-              en: "There was a {{robbery}} near the post-office yesterday.",
+              en: "There was a {{robbery}} near the post office yesterday.",
             },
             { ru: "Когда был тот взлом?", en: "When was that {{burglary}}?" },
             {
@@ -260,7 +260,7 @@ export function BeginnerLesson27Part1() {
             },
             {
               ru: "Вчера исполнилась (досл.: была) неделя, как мы посадили картофель.",
-              en: "Yesterday we {{had planted}} potatoes for a week.",
+              en: "Yesterday it {{had been}} a week since we planted potatoes.",
             },
             {
               ru: "Когда она вошла, мы разговаривали уже час.",

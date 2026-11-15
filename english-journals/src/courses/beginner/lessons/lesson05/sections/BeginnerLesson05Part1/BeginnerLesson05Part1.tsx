@@ -412,7 +412,7 @@ export function BeginnerLesson05Part1() {
             },
             {
               ru: "Да, он часто бывает в России по понедельникам.",
-              en: "{{Yes, he is often in Russia on Monday.}}",
+              en: "{{Yes, he is often in Russia on Mondays.}}",
             },
             {
               ru: "Я разговариваю с их сыном ежедневно, в шесть часов вечера.",

@@ -16,7 +16,7 @@ export function BeginnerLesson02Appendix() {
           direction="en-ru"
           items={[
             { en: "It's an office.", ru: "Это (есть) офис." },
-            { en: "Is the work bad?", ru: "Это (есть) плохая работа?" },
+            { en: "Is the work bad?", ru: "(Эта) работа плохая?" },
             { en: "No, it is good.", ru: "Нет, она (есть) хорошая." },
           ]}
         />
@@ -40,7 +40,7 @@ export function BeginnerLesson02Appendix() {
         </p>
       </Group>
       <Group>
-        <p>2.4. Некоторые глаголы употребляются в постоянном сочетании с различными предлогами:</p>
+        <p>2.4. Некоторые глаголы употребляются в сочетании с предлогами или частицей to:</p>
         <VocabList
           items={[
             { en: "to wait for", ru: "ждать" },
@@ -62,7 +62,7 @@ export function BeginnerLesson02Appendix() {
       </Group>
       <Group>
         <p>
-          2.5. Слова <strong>also</strong> и <strong>often</strong> всегда стоят перед смысловым
+          2.5. Слова <strong>also</strong> и <strong>often</strong> обычно стоят перед смысловым
           глаголом, но после глагола <strong>to be</strong>:
         </p>
         <TransExercise

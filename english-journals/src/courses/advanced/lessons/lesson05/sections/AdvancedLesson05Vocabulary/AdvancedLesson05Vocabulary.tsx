@@ -39,7 +39,7 @@ export function AdvancedLesson05Vocabulary() {
               { en: "effect", ru: "эффект, влияние" },
               { en: "exposed to", ru: "подверженный действию чего-то" },
               { en: "ferocious", ru: "дикий, жестокий" },
-              { en: "fictional", ru: "литературный" },
+              { en: "fictional", ru: "вымышленный" },
               { en: "gradual", ru: "постепенный, последовательный" },
               { en: "gradually", ru: "постепенно, последовательно" },
               { en: "gruesome", ru: "ужасный, отвратительный" },

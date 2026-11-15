@@ -7,7 +7,7 @@ export function BeginnerLesson32Appendix() {
       <Group>
         <p>
           <strong>32.1.</strong> Местоимение <strong>one</strong> для замены ранее упомянутого
-          существительного не употребляется после:
+          существительного может отсутствовать в следующих случаях:
         </p>
         <p>
           а) конструкции с притяжательным <strong>-’s</strong>, например:
@@ -22,7 +22,7 @@ export function BeginnerLesson32Appendix() {
           Моя машина быстрее, чем (машина) <em>Адама.</em>
         </p>
         <p>
-          b) после слов <strong>some, any, these</strong> и <strong>those</strong>, например:
+          b) после слов <strong>some, any, these</strong> и <strong>those</strong>. После these и those также возможно ones, например these ones:
         </p>
         <p>
           Foreign batteries are better than <strong>those.</strong>

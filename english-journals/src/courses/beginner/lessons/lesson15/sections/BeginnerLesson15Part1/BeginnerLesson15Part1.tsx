@@ -150,12 +150,11 @@ export function BeginnerLesson15Part1() {
       <Group>
         <p>
           Теперь остановимся на образовании{" "}
-          <strong>простого прошедшего времени (Past Indefinite Tense)</strong>.
+          <strong>простого прошедшего времени (Past Simple)</strong>.
         </p>
         <p>
           <em>
-            Форма глагола в простом прошедшем времени одинакова для всех лиц как в единственном, так
-            и во множественном числе:
+            Форма большинства глаголов в простом прошедшем времени одинакова для всех лиц; исключение — to be: was и were. Например:
           </em>
         </p>
         <p>
@@ -303,7 +302,7 @@ export function BeginnerLesson15Part1() {
         </p>
         <p>
           <em>
-            2. Как <span data-transcription>[d]</span> после гласной или звонкой согласной,
+            2. Как <span data-transcription>[d]</span> после гласной или других звонких согласных,
             например:
           </em>
           <br />
@@ -445,7 +444,7 @@ export function BeginnerLesson15Part1() {
           <strong>last week — 2 days ago — in 1956 — yesterday</strong>
         </p>
         <p>
-          Эта временная форма служит для простой констатации факта и не связана с настоящим.
+          Эта временная форма сообщает о событии в завершённом прошлом.
           Например:
         </p>
         <TransExercise
@@ -502,8 +501,7 @@ export function BeginnerLesson15Part1() {
         </p>
         <p>
           <em>
-            Во втором случае как в русском, так и в английском предложении после частицы{" "}
-            <strong>if</strong> в придаточном условном предложении употребляется будущее время.
+            Во втором случае <strong>if</strong> вводит косвенный вопрос; для будущего действия в нём возможно <strong>will</strong>.
           </em>
         </p>
       </Group>
@@ -545,7 +543,7 @@ export function BeginnerLesson15Part1() {
           </em>
         </p>
         <p>
-          1. Как <span data-transcription>[s]</span> оно произносится после глухой согласной,
+          1. Как <span data-transcription>[s]</span> оно произносится после глухой согласной, кроме свистящих и шипящих,
           например:
           <br />
           Jack’s books
@@ -553,12 +551,14 @@ export function BeginnerLesson15Part1() {
           Pat’s bicycle
         </p>
         <p>
-          2. Как <span data-transcription>[z]</span> - после гласной или звонкой согласной,
+          2. Как <span data-transcription>[z]</span> - после гласной или других звонких согласных,
           например:
           <br />
           Henry’s wrist-watch
           <br />
           my brother’s table
+          <br />
+          3. Как <span data-transcription>[ɪz]</span> — после свистящих и шипящих: the horse’s owner.
         </p>
       </Group>
     </>

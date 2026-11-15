@@ -6,8 +6,7 @@ export function IntermediateLesson03Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 3</h2>
       <Group>
         <p>
-          <strong>3.1.</strong> С целым рядом глаголов дополнение, выраженное местоимением, не
-          употребляется.
+          <strong>3.1.</strong> После некоторых глаголов дополнение можно опустить, если из контекста ясно, о чём речь.
         </p>
         <p>
           You have <strong>to try (it)</strong> again.
@@ -18,13 +17,13 @@ export function IntermediateLesson03Appendix() {
       <Group>
         <p>
           <strong>3.2.</strong> Местоимения <strong>it</strong> и <strong>its</strong> обозначают
-          предмет, животное и, иногда, ребенка. Существительные, которые могут быть заменены данными
-          местоимениями, являются существительными <strong>среднего рода.</strong>
+          предмет или животное. О ребёнке можно сказать <strong>he</strong>, <strong>she</strong> или
+          <strong> they</strong>, если пол неизвестен или не важен.
         </p>
         <p>
           Whose <strong>bicycle</strong> is that? <strong>It</strong> is mine.
           <br />
-          That <strong>child</strong> is looking for <strong>its</strong> mother.
+          That <strong>child</strong> is looking for <strong>their</strong> mother.
         </p>
       </Group>
       <Group>

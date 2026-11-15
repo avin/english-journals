@@ -149,7 +149,7 @@ export function BeginnerLesson02Part1() {
         </p>
         <p>
           <em>
-            1) <strong>there</strong> - местоимение; переводится как <strong>там, туда</strong>:
+            1) <strong>there</strong> - наречие; переводится как <strong>там, туда</strong>:
           </em>
         </p>
         <TransExercise
@@ -212,7 +212,7 @@ export function BeginnerLesson02Part1() {
       <Group>
         <p>
           <em>
-            После этих конструкций с исчисляемыми существительными в единственном числе
+            В следующих примерах после этих конструкций с исчисляемыми существительными в единственном числе
             употребляется неопределенный артикль a/an. Примеры:
           </em>
         </p>
@@ -344,7 +344,7 @@ export function BeginnerLesson02Part1() {
       </Group>
       <Group>
         <p>
-          <em>Изученные глаголы часто употребляются с определенными предлогами:</em>
+          <em>Изученные глаголы могут употребляться с предлогами или частицей to:</em>
         </p>
         <VocabList
           items={[
@@ -434,7 +434,7 @@ export function BeginnerLesson02Part1() {
           ]}
         />
         <p>
-          Обратите внимание на то, что слова <strong>also</strong> и <strong>often</strong> всегда
+          Обратите внимание на то, что слова <strong>also</strong> и <strong>often</strong> обычно
           стоят перед смысловым глаголом, но после глагола <strong>to be</strong>.
         </p>
       </Group>

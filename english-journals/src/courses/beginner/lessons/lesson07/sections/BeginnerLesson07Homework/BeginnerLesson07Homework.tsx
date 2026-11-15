@@ -43,9 +43,9 @@ export function BeginnerLesson07Homework() {
           <ol>
             <li>Why don’t she drink coffee?</li>
             <li>He worrys about the cat.</li>
-            <li>What is better, water or tea?</li>
+            <li>Which are better, water or tea?</li>
             <li>They see him last night.</li>
-            <li>It is too long ago.</li>
+            <li>It were too long ago.</li>
             <li>I have two foots.</li>
           </ol>
         </Group>

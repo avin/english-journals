@@ -46,7 +46,7 @@ export function IntermediateLesson2122Vocabulary() {
               { en: "heir", ru: "наследник" },
               { en: "honeymoon", ru: "медовый месяц" },
               { en: "infant", ru: "новорождённый, младенец" },
-              { en: "infant mortality", ru: "смертность среди новорождённых" },
+              { en: "infant mortality", ru: "младенческая смертность" },
               { en: "to inherit", ru: "унаследовать, получить в наследство" },
               { en: "in mourning", ru: "в трауре" },
               { en: "lifelong", ru: "пожизненный" },

@@ -46,7 +46,7 @@ export function BeginnerLesson28Part2() {
           <br />
           <strong>Who</strong> doesn’t become <strong>happy himself</strong> when he{" "}
           <strong>sees</strong> other <strong>people happy</strong> on their{" "}
-          <strong>wedding-day?</strong>
+          <strong>wedding day?</strong>
           <br />
           <strong>Even</strong> if you <strong>prefer</strong> to <strong>stay single</strong> you
           can <strong>imagine</strong> that <strong>this</strong> is a <strong>day</strong> they
@@ -68,12 +68,12 @@ export function BeginnerLesson28Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Когда его арестовали, он уже ограбил много людей.",
+              ru: "Когда его арестовали, он уже много лет грабил людей.",
               en: "{{When he was arrested he had already been robbing people for many years.}}",
             },
             {
               ru: "Мы могли видеть, что прошёл дождь, когда шли в полицейский участок сообщать о взломе.",
-              en: "{{We could see that it had rained when we went to the police-station to report the burglary.}}",
+              en: "{{We could see that it had rained when we went to the police station to report the burglary.}}",
             },
             {
               ru: "Много жестоких убийств было совершено в том месяце.",
@@ -89,7 +89,7 @@ export function BeginnerLesson28Part2() {
             },
             {
               ru: "Если бы у меня было время, я бы присутствовал на (этом) венчании в церкви.",
-              en: "{{If I had had time I would have attended the wedding-service.}}",
+              en: "{{If I had had time I would have attended the wedding service.}}",
             },
             {
               ru: "Преступление, в котором его обвинили, было жестоким (преступлением).",
@@ -169,7 +169,7 @@ export function BeginnerLesson28Part2() {
             },
             {
               ru: "Ты уверен, что вор скрывается в окрестностях?",
-              en: "{{Are you sure the thief is hiding in the surroundings?}}",
+              en: "{{Are you sure the thief is hiding nearby?}}",
             },
           ]}
         />

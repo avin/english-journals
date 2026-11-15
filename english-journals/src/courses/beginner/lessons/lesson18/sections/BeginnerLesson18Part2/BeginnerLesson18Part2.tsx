@@ -21,7 +21,7 @@ export function BeginnerLesson18Part2() {
           <strong>have</strong> to <strong>earn much</strong>.<br />
           <strong>Not many houses</strong> are offered <strong>cheap</strong>.<br />
           You also have to <strong>buy all</strong> the <strong>other things</strong>.<br />
-          <strong>Gas-cookers, fridges</strong> and television sets are <strong>expensive</strong>.
+          <strong>Gas cookers, fridges</strong> and television sets are <strong>expensive</strong>.
         </p>
         <p>
           <strong>Tiles</strong> can be kept <strong>clean</strong> easily.
@@ -32,7 +32,7 @@ export function BeginnerLesson18Part2() {
           The <strong>meat has</strong> to be <strong>kept somewhere</strong>.
         </p>
         <p>
-          The <strong>rubbish-bin</strong> has to be <strong>emptied often</strong>.<br />
+          The <strong>rubbish bin</strong> has to be <strong>emptied often</strong>.<br />
           And the <strong>floor has</strong> to be <strong>mopped</strong> almost{" "}
           <strong>daily</strong>.
         </p>
@@ -40,7 +40,7 @@ export function BeginnerLesson18Part2() {
           There are <strong>also nice things</strong>.<br />
           In the <strong>shops</strong> we are <strong>sometimes offered large discounts</strong>.
           <br />
-          The <strong>shop-assistants</strong> can <strong>wrap</strong> up{" "}
+          The <strong>shop assistants</strong> can <strong>wrap</strong> up{" "}
           <strong>things beautifully</strong>.<br />
           <strong>Then</strong> it is <strong>even harder</strong> to <strong>refuse</strong> what
           is <strong>offered</strong>.<br />
@@ -49,7 +49,7 @@ export function BeginnerLesson18Part2() {
           The <strong>things</strong> we <strong>buy</strong> can <strong>often</strong> be
           delivered.
           <br />
-          We <strong>stop</strong> at the <strong>cash-desk</strong> to <strong>pay</strong>.<br />
+          We <strong>stop</strong> at the <strong>cash desk</strong> to <strong>pay</strong>.<br />
           <strong>Sometimes</strong> we are <strong>told</strong> that they{" "}
           <strong>don’t stock</strong> the things we <strong>want</strong>.<br />
           <strong>Many people look</strong> for <strong>bargains</strong>.<br />
@@ -74,7 +74,7 @@ export function BeginnerLesson18Part2() {
           But every <strong>day</strong> they are <strong>allowed</strong> a{" "}
           <strong>few breaks</strong>.<br />
           <strong>Some</strong> of them are <strong>members</strong> of{" "}
-          <strong>trade-unions</strong>.
+          <strong>trade unions</strong>.
           <br />
           The <strong>unions help</strong> them to <strong>get</strong> what they{" "}
           <strong>want</strong>.<br />
@@ -159,7 +159,7 @@ export function BeginnerLesson18Part2() {
               ru: "Нам было задано много вопросов.",
               en: "{{We were asked many questions.}}",
             },
-            { ru: "Упал мой список покупок.", en: "{{My shopping-list has fallen.}}" },
+            { ru: "Упал мой список покупок.", en: "{{My shopping list has fallen.}}" },
             {
               ru: "Им было позволено уйти раньше.",
               en: "{{They were permitted to leave earlier.}}",
@@ -186,9 +186,9 @@ export function BeginnerLesson18Part2() {
             { ru: "Ему было отказано в билете.", en: "{{He was refused a ticket.}}" },
             {
               ru: "Я хочу (эту) духовку на витрине.",
-              en: "{{I want the oven in the shop-window.}}",
+              en: "{{I want the oven in the shop window.}}",
             },
-            { ru: "Продавцы заняты.", en: "{{The shop-assistants are busy.}}" },
+            { ru: "Продавцы заняты.", en: "{{The shop assistants are busy.}}" },
             {
               ru: "Они ещё более заняты во время распродажи.",
               en: "{{They are even busier during the sales.}}",

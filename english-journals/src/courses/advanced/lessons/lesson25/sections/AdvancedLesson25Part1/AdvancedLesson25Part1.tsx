@@ -371,6 +371,7 @@ export function AdvancedLesson25Part1() {
         </p>
         <div>
           <h3>Long-haul travelling</h3>
+          <p>Медицинские рекомендации в историческом тексте могут быть устаревшими.</p>
           <p>
             Today, despite all the modern conveniences, we can still experience the havoc a small
             ailment can wreak on an air trip. Dropping suddenly into a different time zone throws

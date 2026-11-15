@@ -160,7 +160,7 @@ export function BeginnerLesson08Part2() {
             },
             { ru: "Это слишком много для тебя.", en: "{{This is too much for you.}}" },
             { ru: "У рыбы нет ног.", en: "{{A fish has no legs.}}" },
-            { ru: "Все люди имеют две ноги.", en: "{{All people have two feet.}}" },
+            { ru: "У него большие ступни.", en: "{{He has big feet.}}" },
             { ru: "Не беспокойся о погоде.", en: "{{Don’t worry about the weather.}}" },
             {
               ru: "(Этот) Самолёт летит на восток.",

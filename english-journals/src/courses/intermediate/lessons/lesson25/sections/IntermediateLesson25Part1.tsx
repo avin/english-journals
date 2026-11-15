@@ -201,7 +201,7 @@ export function IntermediateLesson25Part1() {
             { en: "first aid", ru: "первая помощь" },
             { en: "victim", ru: "жертва" },
             { en: "scratch", ru: "царапина" },
-            { en: "stroke", ru: "кровоизлияние в мозг" },
+            { en: "stroke", ru: "инсульт" },
             { en: "hearing", ru: "слух" },
           ]}
         />
@@ -215,7 +215,7 @@ export function IntermediateLesson25Part1() {
             { en: "food poisoning", ru: "пищевое отравление" },
             { en: "first aid", ru: "первая помощь" },
             { en: "rash", ru: "сыпь" },
-            { en: "stroke", ru: "кровоизлияние в мозг" },
+            { en: "stroke", ru: "инсульт" },
             { en: "infirmity", ru: "немощь, дряхлость, слабость" },
             { en: "heart attack", ru: "сердечный удар, приступ, инфаркт" },
             { en: "scratch", ru: "царапина" },
@@ -258,7 +258,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               en: "This is his third **stroke** already.",
-              ru: "Это уже его третье кровоизлияние в мозг.",
+              ru: "Это уже его третье инсульт.",
             },
             {
               en: "If you eat this you risk **food poisoning**.",
@@ -309,7 +309,7 @@ export function IntermediateLesson25Part1() {
               en: "He hasn’t been his old self since his {{heart attack}}.",
             },
             {
-              ru: "У нее вскоре может произойти очередное кровоизлияние в мозг.",
+              ru: "У нее вскоре может произойти очередное инсульт.",
               en: "She may have another {{stroke}} before long.",
             },
             {
@@ -397,7 +397,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               en: "The **stroke** left her completely paralysed.",
-              ru: "Кровоизлияние в мозг полностью ее парализовало.",
+              ru: "Инсульт полностью ее парализовал.",
             },
             {
               en: "Why did nobody **render** first aid?",
@@ -433,8 +433,8 @@ export function IntermediateLesson25Part1() {
             },
             { ru: "Коты любят, чтобы их гладили.", en: "Cats like to be {{stroked}}." },
             {
-              ru: "Если лодыжка очень болит, то ты, вероятно, ее растянул.",
-              en: "If your ankle hurts badly you have probably {{sprained}} it.",
+              ru: "Она растянула связки лодыжки во время прогулки.",
+              en: "She {{sprained}} her ankle during the walk.",
             },
             {
               ru: "Он шел, хромая, далеко позади других.",

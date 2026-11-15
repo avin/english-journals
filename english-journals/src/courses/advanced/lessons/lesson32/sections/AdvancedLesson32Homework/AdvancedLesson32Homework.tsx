@@ -13,8 +13,8 @@ export function AdvancedLesson32Homework() {
             <li>It’s hard to look after accident-prone children.</li>
             <li>When jumping over the fence he broke a rib and sprained his ankle.</li>
             <li>The more I read about it, the less I understand.</li>
-            <li>Don’t you think you’re wanting the impossible?</li>
-            <li>I tore a ligament on my skiing holidays.</li>
+            <li>Don’t you think you’re asking for the impossible?</li>
+            <li>I tore a ligament on a skiing holiday.</li>
           </ol>
         </Group>
       </ExerciseSection>

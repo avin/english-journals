@@ -14,8 +14,8 @@ export function IntermediateLesson20Appendix() {
         </p>
         <ol>
           <li>
-            После некоторых глаголов, выражающих мнение или предположение (исключительно в
-            литературном английском языке):
+            После некоторых глаголов, выражающих мнение или предположение (часто в
+            формальном английском языке):
             <p>
               I <strong>know</strong> <u>him to be</u> your family doctor.
             </p>
@@ -36,8 +36,7 @@ export function IntermediateLesson20Appendix() {
               I <strong>understand</strong> <u>that he is</u> ill now.
             </p>
             <p>
-              Придаточное предложение применяется и в тех случаях, когда после дополнения следует
-              любой глагол, кроме <strong>to be</strong>:
+              Придаточное предложение применяется и с другими глаголами:
             </p>
             <p>
               I <strong>know</strong> <u>that he</u> often <u>goes</u> there.

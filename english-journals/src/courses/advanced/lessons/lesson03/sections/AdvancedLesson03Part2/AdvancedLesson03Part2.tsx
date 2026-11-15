@@ -125,7 +125,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               ru: "Джон говорит, что он купил новую машину и очень гордится ею.",
-              en: "John says he has bought a new car and is very proud of {{her}}.",
+              en: "John says he has bought a new car and is very proud of {{it}}.",
             },
             {
               ru: "Можете взять эти листовки с собой.",
@@ -477,7 +477,7 @@ export function AdvancedLesson03Part2() {
           items={[
             {
               en: "The event we were talking about was of **historic** importance.",
-              ru: "Событие, о котором мы разговариваем, имело *историческое значение*.",
+              ru: "Событие, о котором мы разговаривали, имело *историческое значение*.",
             },
           ]}
         />

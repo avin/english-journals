@@ -41,8 +41,8 @@ export function BeginnerLesson16Homework() {
             <em>Исправьте ошибки в каждом предложении:</em>
           </p>
           <ol>
-            <li>I tried on less blouses than you.</li>
-            <li>We have known her a long time.</li>
+            <li>I tried on much blouses.</li>
+            <li>We have know her a long time.</li>
             <li>She has worn it yesterday.</li>
             <li>I try to spend few money.</li>
             <li>I like woolen jeseys.</li>

@@ -119,7 +119,7 @@ export function BeginnerLesson05Part2() {
       </Group>
       <Group>
         <p>
-          Вопросы о людях и одушевлённых предметах по-английски начинаются с вопросительного
+          Для вопроса о человеке можно использовать вопросительное
           местоимения
         </p>
         <VocabList items={[{ en: "who", ru: "кто" }]} />
@@ -133,7 +133,7 @@ export function BeginnerLesson05Part2() {
         />
       </Group>
       <Group>
-        <p>Вопросы о вещах и неодушевлённых предметах начинаются с вопросительного местоимения</p>
+        <p>Для вопроса о предмете или понятии можно использовать вопросительное местоимение</p>
         <VocabList items={[{ en: "what", ru: "что, какой" }]} />
         <TransExercise
           direction="en-ru"
@@ -246,7 +246,7 @@ export function BeginnerLesson05Part2() {
         <p>
           <em>
             Если существительное в единственном числе оканчивается на <strong>-y</strong>, перед
-            которой стоит согласная, то <strong>-y</strong> меняется на <strong>-ie</strong>; если{" "}
+            которой стоит согласная, то <strong>-y</strong> меняется на <strong>-ies</strong>; если{" "}
             <strong>-y</strong> предшествует гласная, то множественное число образуется, как обычно,
             добавлением <strong>-s</strong>:
           </em>
@@ -352,8 +352,8 @@ export function BeginnerLesson05Part2() {
               ru: "{{Они всегда любят есть на кухне.}}",
             },
             {
-              en: "The first week a baby never smiles.",
-              ru: "{{Первую неделю младенец никогда не улыбается.}}",
+              en: "The baby never smiles at me.",
+              ru: "{{Младенец никогда мне не улыбается.}}",
             },
             {
               en: "She flies to England for twenty days.",

@@ -206,7 +206,7 @@ export function IntermediateLesson27Part1() {
         <VocabList
           items={[
             { en: "spring", ru: "пружина" },
-            { en: "alarm-clock", ru: "будильник" },
+            { en: "alarm clock", ru: "будильник" },
             { en: "centenarian", ru: "человек ста и более лет, долгожитель" },
             { en: "childhood", ru: "детство" },
             { en: "prediction", ru: "прогноз, предвидение" },
@@ -228,7 +228,7 @@ export function IntermediateLesson27Part1() {
             { en: "accomplishment", ru: "достижение, выполнение" },
             { en: "perseverance", ru: "настойчивость, упорство" },
             { en: "prediction", ru: "прогноз, предвидение" },
-            { en: "alarm-clock", ru: "будильник" },
+            { en: "alarm clock", ru: "будильник" },
             { en: "prospect", ru: "перспектива" },
             { en: "spring", ru: "пружина" },
             { en: "childhood", ru: "детство" },
@@ -260,8 +260,8 @@ export function IntermediateLesson27Part1() {
               ru: "В нашем городе (есть) четыре долгожителя.",
             },
             {
-              en: "Modern watches are no longer driven by a **spring**.",
-              ru: "Современные часы уже не заводятся пружиной.",
+              en: "Many modern watches are powered by a battery rather than a **spring**.",
+              ru: "Многие современные часы работают от батарейки, а не от пружины.",
             },
             {
               en: "Doing it in so short a time is quite an **accomplishment**.",
@@ -276,7 +276,7 @@ export function IntermediateLesson27Part1() {
               ru: "Было ли ваше детство счастливым?",
             },
             {
-              en: "Without an **alarm-clock** I won’t wake up in time.",
+              en: "Without an **alarm clock** I won’t wake up in time.",
               ru: "Без будильника я не проснусь вовремя.",
             },
             {
@@ -314,7 +314,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Мне нравятся те цифровые будильники.",
-              en: "I like those digital {{alarm-clocks}}.",
+              en: "I like those digital {{alarm clocks}}.",
             },
             {
               ru: "Нравится ли тебе перспектива быть старым?",
@@ -516,7 +516,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               en: "I will call them **in case** they have forgotten.",
-              ru: "Я позвоню им *в том случае*, если они забыли.",
+              ru: "Я позвоню им *на случай, если* они забыли.",
             },
             {
               en: "**Suppose** the train is late, what shall we do?",
@@ -706,7 +706,7 @@ export function IntermediateLesson27Part1() {
           items={[
             {
               en: "The shops were still closed, **so that** I had to wait for half an hour.",
-              ru: "Магазины были закрыты, так что мы должны были ждать полчаса.",
+              ru: "Магазины были закрыты, так что мне пришлось ждать полчаса.",
             },
             {
               en: "It was **such** __a disappointment__ **that** the child burst into tears.",
@@ -749,7 +749,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Мы оставили окна открытыми, чтобы в комнате по-прежнему было холодно.",
-              en: "{{We left the windows open that the room might stay cool.}}",
+              en: "{{We left the windows open so that the room would stay cool.}}",
             },
             {
               ru: "Последний поезд как раз отбыл, поэтому ему нужно было начинать искать место, где провести ночь.",

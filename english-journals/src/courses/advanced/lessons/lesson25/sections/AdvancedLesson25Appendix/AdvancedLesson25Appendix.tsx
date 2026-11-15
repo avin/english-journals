@@ -69,7 +69,7 @@ export function AdvancedLesson25Appendix() {
             { en: "a litter of kittens/puppies", ru: "помет котят/щенков" },
             { en: "a pack of cards", ru: "колода карт" },
             { en: "a pack of lies", ru: "сплошная ложь" },
-            { en: "a pack of wolves", ru: "стадо волков" },
+            { en: "a pack of wolves", ru: "стая волков" },
             {
               en: "a pile of books",
               ru: "пачка книг (сложенных так, что их можно переносить - сравните с heap)",

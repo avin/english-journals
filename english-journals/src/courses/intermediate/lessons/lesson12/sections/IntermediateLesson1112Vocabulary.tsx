@@ -77,7 +77,6 @@ export function IntermediateLesson1112Vocabulary() {
               { en: "switch", ru: "выключатель" },
               { en: "to switch over to", ru: "переключать на..." },
               { en: "to tape", ru: "записывать" },
-              { en: "telecast", ru: "передача" },
               { en: "to televise", ru: "передавать по телевизору" },
               { en: "topical", ru: "злободневный" },
               { en: "tuner", ru: "тюнер" },

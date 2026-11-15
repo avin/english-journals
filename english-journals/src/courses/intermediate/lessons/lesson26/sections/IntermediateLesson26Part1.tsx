@@ -11,7 +11,7 @@ export function IntermediateLesson26Part1() {
           <p>Дополните английские предложения одним из следующих слов:</p>
           <p>
             1. frost　2. ditch　3. rainbow　4. thunder　5. distance　6. shelter　7. twilight　8.
-            sunset　9. heat-waves　10. hailstones　11. dawn　12. lightning
+            sunset　9. heatwaves　10. hailstones　11. dawn　12. lightning
           </p>
           <TransExercise
             direction="ru-en"
@@ -234,7 +234,7 @@ export function IntermediateLesson26Part1() {
             { en: "mood", ru: "настроение" },
             { en: "gossip", ru: "сплетня, сплетни" },
             { en: "to have the nerve", ru: "иметь наглость (дерзость)" },
-            { en: "to lose one’s nerve", ru: "терять терпение" },
+            { en: "to lose one’s nerve", ru: "терять уверенность, трусить" },
           ]}
         />
       </Group>
@@ -254,7 +254,7 @@ export function IntermediateLesson26Part1() {
             { en: "doormat", ru: "половик (для вытирания ног)" },
             { en: "nerves", ru: "нервы" },
             { en: "to have the nerve", ru: "иметь наглость (дерзость)" },
-            { en: "to lose one’s nerve", ru: "терять терпение" },
+            { en: "to lose one’s nerve", ru: "терять уверенность, трусить" },
           ]}
         />
       </Group>
@@ -323,7 +323,7 @@ export function IntermediateLesson26Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Услышав те слова, он потерял терпение.",
+              ru: "Услышав те слова, он потерял уверенность.",
               en: "Hearing those words made him lose his {{nerve}}.",
             },
             {
@@ -564,7 +564,7 @@ export function IntermediateLesson26Part1() {
             { ru: "Она не солит яйцо.", en: "{{She doesn’t have salt with her egg.}}" },
             {
               ru: "Были ли у тебя какие-нибудь проблемы с приездом сюда?",
-              en: "{{Did you have any trouble getting there?}}",
+              en: "{{Did you have any trouble getting here?}}",
             },
             {
               ru: "Дети хорошо там провели время?",
@@ -749,7 +749,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               en: "Do it **whenever** there is an opportunity.",
-              ru: "Сделай это, как только будет возможность.",
+              ru: "Делай это всякий раз, когда есть возможность.",
             },
             {
               en: "It has happened twice **since** we met.",
@@ -810,7 +810,7 @@ export function IntermediateLesson26Part1() {
               en: "{{As we walked home we talked about the news.}}",
             },
             {
-              ru: "Я помогу тебе, как только смогу.",
+              ru: "Я буду помогать тебе, когда смогу.",
               en: "{{I will help you whenever I can.}}",
             },
             {

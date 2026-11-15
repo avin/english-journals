@@ -5,7 +5,7 @@ export function IntermediateLesson08Appendix() {
     <>
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 8</h2>
       <Group>
-        <p>8.1. Прилагательные, выступающие только в роли определений:</p>
+        <p>8.1. Слова, обычно выступающие в этих значениях в роли определений:</p>
         <p>
           a <strong>silver</strong> plate
           <br />
@@ -14,8 +14,7 @@ export function IntermediateLesson08Appendix() {
       </Group>
       <Group>
         <p>
-          8.2. Образование степеней сравнения двусложных прилагательных зависит от того, на какой
-          слог падает ударение:
+          8.2. Образование степеней сравнения двусложных прилагательных различается в зависимости от слова:
         </p>
         <p>
           stupid　　<strong>more</strong> stupid　　<strong>the most</strong> stupid
@@ -78,7 +77,7 @@ export function IntermediateLesson08Appendix() {
       </Group>
       <Group>
         <p>
-          8.9. Прилагательные в роли существительных (употребляются всегда с определенным артиклем):
+          8.9. Прилагательные с определенным артиклем могут обозначать группу людей:
         </p>
         <p>
           We have to help <strong>the poor</strong>.

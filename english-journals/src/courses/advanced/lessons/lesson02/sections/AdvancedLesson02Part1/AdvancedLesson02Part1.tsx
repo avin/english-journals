@@ -185,7 +185,7 @@ export function AdvancedLesson02Part1() {
             { en: "fluent", ru: "гладкий, плавный, беглый (о речи)" },
             { en: "working knowledge", ru: "основные знания, основы" },
             { en: "parachuting", ru: "парашютный спорт" },
-            { en: "hang-gliding", ru: "планеризм" },
+            { en: "hang-gliding", ru: "дельтапланеризм" },
             { en: "currently", ru: "в настоящее время" },
             { en: "to conduct", ru: "проводить" },
             { en: "research", ru: "исследования (научные)" },
@@ -221,7 +221,7 @@ export function AdvancedLesson02Part1() {
             },
             {
               en: "**Hang-gliding** is exciting.",
-              ru: "*Планеризм* — захватывающий спорт.",
+              ru: "*Дельтапланеризм* — захватывающий спорт.",
             },
             {
               en: "**Currently** we don't want to make any changes.",
@@ -288,7 +288,7 @@ export function AdvancedLesson02Part1() {
           <p>
             <strong>Experience:</strong>
             <br />
-            Worked in a school for handicapped children of all ages (Paris). Made major
+            Worked at a school for disabled children of all ages (Paris). Made major
             contributions to the organization and development of the school. Supervised the raising
             of money for children in need. Maintained close relations with other schools of this
             type.
@@ -343,7 +343,7 @@ export function AdvancedLesson02Part1() {
             области общественных наук — июль 1991.
           </p>
           <p>
-            <strong>Опыт работы:</strong> Работал в школе для неполноценных детей разных возрастов
+            <strong>Опыт работы:</strong> Работал в школе для детей с инвалидностью разных возрастов
             (Париж). Сделал большой вклад в организацию и развитие школы. Руководил сбором денег для
             нуждающихся детей. Поддерживал тесные связи с другими школами такого типа.
           </p>
@@ -353,7 +353,7 @@ export function AdvancedLesson02Part1() {
           </p>
           <p>
             <strong>Дополнительная информация:</strong> Путешествовал по Франции. Бегло говорю
-            по-французски, читаю по-итальянски. Увлекаюсь парашютным спортом и планеризмом.
+            по-французски, владею основами итальянского. Увлекаюсь парашютным спортом и дельтапланеризмом.
           </p>
           <p>
             <strong>Особые навыки:</strong> В настоящее время выполняю исследования, связанные со
@@ -432,7 +432,7 @@ export function AdvancedLesson02Part1() {
               en: "I've been interested in {{parachuting}} since childhood.",
             },
             {
-              ru: "Это правда, что ты хочешь заняться планеризмом?",
+              ru: "Это правда, что ты хочешь заняться дельтапланеризмом?",
               en: "Is it true that you want to take up {{hang-gliding}}?",
             },
             {
@@ -697,14 +697,14 @@ export function AdvancedLesson02Part1() {
         <div>
           <p>
             <em>
-              Глаголы <strong>to dread, to hate, to like, to love, to prefer</strong> употребляются
-              для описания конкретного случая, и в этом контексте они употребляются с инфинитивом.
+              После <strong>hate, like, love</strong> и <strong>prefer</strong> могут употребляться
+              инфинитив или герундий; выбор зависит от смысла и конструкции.
             </em>
           </p>
           <p>
             <em>
-              Если же они обозначают действие вообще или действие, происходящее в данный момент,
-              после них используется герундий.
+              После <strong>dread</strong> обычно используется герундий; выражение
+              <strong> dread to think</strong> употребляется с инфинитивом.
             </em>
           </p>
         </div>
@@ -740,24 +740,13 @@ export function AdvancedLesson02Part1() {
           <div>
             <p>
               <em>
-                Герундий не может использоваться с этими глаголами, если они сами употреблены в
-                форме длительного времени.
+                После begin и start в форме длительного времени обычно употребляют инфинитив.
               </em>
             </p>
           </div>
           <p>
-            He&apos;s beginning <s>working</s>. <em>(неправильное предложение)</em>
+            He&apos;s beginning to work.
           </p>
-          <p>
-            He&apos;s beginning to work. <em>(правильное предложение)</em>
-          </p>
-          <div>
-            <p>
-              <em>
-                В таких случаях после этих глаголов следует использовать <strong>инфинитив</strong>.
-              </em>
-            </p>
-          </div>
         </Group>
       </ExerciseSection>
 

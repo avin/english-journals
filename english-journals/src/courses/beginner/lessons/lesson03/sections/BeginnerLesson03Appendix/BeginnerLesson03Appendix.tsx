@@ -80,13 +80,13 @@ export function BeginnerLesson03Appendix() {
         <VocabList
           items={[
             { en: "through train", ru: "прямой поезд" },
-            { en: "through traffic", ru: "сквозное движение (движение без остановок, транзит)" },
+            { en: "through traffic", ru: "сквозное движение (транзит)" },
           ]}
         />
       </Group>
       <Group>
         <p>
-          3.5. Вопросительные предложения начинаются обычно со вспомогательного глагола{" "}
+          3.5. Общие вопросы в Present Simple с большинством смысловых глаголов начинаются со вспомогательного глагола{" "}
           <strong>do (does)</strong>. Смысловой глагол в таком случае не изменяется (употребляется
           без частицы <strong>to</strong> и без окончания 3 лица <strong>-s</strong>):
         </p>
@@ -229,7 +229,7 @@ export function BeginnerLesson03Appendix() {
       </Group>
       <Group>
         <p>
-          3.11. Слова <strong>often</strong> и <strong>also</strong> стоят в предложении перед
+          3.11. Слова <strong>often</strong> и <strong>also</strong> обычно стоят в предложении перед
           глаголом. Исключение составляют предложения с глаголом <strong>to be</strong>, в которых
           слова <strong>often</strong> и <strong>also</strong> стоят сразу за глаголом{" "}
           <strong>to be</strong>:
@@ -244,8 +244,8 @@ export function BeginnerLesson03Appendix() {
         <p>
           3.12. <strong>There</strong> означает <em>там</em>, если не является составной частью
           конструкций <strong>there is, there are</strong>, которые переводятся как{" "}
-          <em>имеется, находится</em> или просто опускаются при переводе. Предложения с конструкцией{" "}
-          <strong>there is, there are</strong> переводятся с конца.
+          <em>имеется, находится</em> или просто опускаются при переводе. В примерах с конструкцией{" "}
+          <strong>there is, there are</strong> перевод можно начать с обстоятельства места.
         </p>
         <TransExercise
           direction="en-ru"
@@ -275,7 +275,7 @@ export function BeginnerLesson03Appendix() {
             },
             {
               en: "He goes to **town**.",
-              ru: "Он едет в город (неважно в какой, важно, что в город).",
+              ru: "Он едет в город (в город, например в центр своего города).",
             },
           ]}
         />
@@ -292,7 +292,7 @@ export function BeginnerLesson03Appendix() {
             },
             {
               en: "I go to **church**.",
-              ru: "Я хожу в церковь (неважно в какую, важно, что я верующий).",
+              ru: "Я хожу в церковь (на богослужение).",
             },
           ]}
         />

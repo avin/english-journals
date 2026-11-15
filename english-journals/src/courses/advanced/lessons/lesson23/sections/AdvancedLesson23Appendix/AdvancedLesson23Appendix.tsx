@@ -107,8 +107,7 @@ export function AdvancedLesson23Appendix() {
         />
 
         <p>
-          В таких ситуациях мы не используем глагол <strong>want</strong>, хотя в русском переводе
-          встречается слово <em>хотеть</em>.
+          В этих примерах отказ выражен через <strong>won’t</strong> или <strong>wouldn’t</strong>.
         </p>
 
         <p>3. Для описания чьих-то привычек или характерных черт.</p>

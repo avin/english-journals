@@ -25,8 +25,8 @@ export function IntermediateLesson21Part2() {
                 en: "I think the {{battery}} is dead.",
               },
               {
-                ru: "Если двигатель разогреется слишком сильно, вам, вероятно, придётся добавить масла.",
-                en: "If the engine gets too hot you may have to add {{oil}}.",
+                ru: "Механику нужно проверить уровень масла.",
+                en: "The mechanic needs to check the {{oil}} level.",
               },
               {
                 ru: "Уже послали за технической помощью?",
@@ -277,7 +277,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               en: "A **fortune** was left behind by the old woman.",
-              ru: "Счастье осталось позади у этой старой женщины.",
+              ru: "Старая женщина оставила после себя состояние.",
             },
             {
               en: "They had a last look at **the coffin**.",
@@ -288,8 +288,8 @@ export function IntermediateLesson21Part2() {
               ru: "Она надеется, что будет упомянута в его завещании.",
             },
             {
-              en: "People who say they are going to commit **suicide** usually don’t.",
-              ru: "Люди, которые говорят, что они собираются покончить жизнь самоубийством, обычно не делают этого.",
+              en: "Talking about **suicide** can be a sign that someone needs help.",
+              ru: "Разговоры о самоубийстве могут быть признаком того, что человеку нужна помощь.",
             },
             {
               en: "Are you a relative of **the deceased**?",
@@ -471,7 +471,7 @@ export function IntermediateLesson21Part2() {
           </em>
         </p>
         <p>
-          Во многих случаях в качестве вспомогательных могут выступать глаголы:{" "}
+          Причастие настоящего времени может следовать за глаголами:{" "}
           <strong>to come, to go, to lie, to sit, to stand</strong>. Конструкции, которые образуются
           при соединении этих глаголов с последующим причастием настоящего времени, часто образуют
           устойчивые выражения, не всегда выражающие длительность действия.
@@ -505,7 +505,7 @@ export function IntermediateLesson21Part2() {
       </Group>
       <Group>
         <p>
-          <em>В английском языке длительное время не употребляется в следующих случаях:</em>
+          <em>В следующих случаях обычно употребляется простое время:</em>
         </p>
         <p>
           <em>
@@ -585,7 +585,7 @@ export function IntermediateLesson21Part2() {
           ]}
         />
         <p>
-          <em>4. С некоторыми глаголами, которые не имеют формы длительного времени:</em>{" "}
+          <em>4. С некоторыми глаголами, которые в этих значениях обычно не употребляются в длительном времени:</em>{" "}
           <strong>
             to belong, to consist of, to contain, to know, to possess, to resemble, to understand
           </strong>

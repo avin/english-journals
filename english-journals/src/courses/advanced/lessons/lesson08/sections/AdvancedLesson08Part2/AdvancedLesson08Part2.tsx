@@ -46,7 +46,7 @@ export function AdvancedLesson08Part2() {
             },
             {
               ru: "Вам не следовало включать четвертую передачу так быстро.",
-              en: "{{You needn't have changed into fourth so quickly.}}",
+              en: "{{You shouldn't have changed into fourth so quickly.}}",
             },
             {
               ru: "Ты должен переключить передачу, чтобы автомобиль мог ехать в гору.",
@@ -166,7 +166,7 @@ export function AdvancedLesson08Part2() {
             },
             {
               ru: "Ее старшему брату двадцать пять лет.",
-              en: "{{Her elder brother is twenty five.}}",
+              en: "{{Her elder brother is twenty-five.}}",
             },
             { ru: "Он прибыл первым.", en: "{{He was the first to arrive.}}" },
             {
@@ -211,7 +211,7 @@ export function AdvancedLesson08Part2() {
             },
             {
               ru: "Тебе не следовало уговаривать его бросить ту работу.",
-              en: "{{You needn't have made him quit that job.}}",
+              en: "{{You shouldn't have persuaded him to leave that job.}}",
             },
           ]}
         />

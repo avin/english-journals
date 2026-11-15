@@ -15,16 +15,16 @@ export function BeginnerLesson17Part2() {
           items={[
             { en: "trolley", ru: "тележка для покупок" },
             { en: "customer", ru: "клиент, покупатель" },
-            { en: "shop-assistant", ru: "продавец" },
+            { en: "shop assistant", ru: "продавец" },
             { en: "receipt", ru: "квитанция" },
-            { en: "shopping-list", ru: "список покупок" },
-            { en: "cash-desk", ru: "касса" },
-            { en: "shop-window", ru: "витрина" },
+            { en: "shopping list", ru: "список покупок" },
+            { en: "cash desk", ru: "касса" },
+            { en: "shop window", ru: "витрина" },
             { en: "exit", ru: "выход" },
             { en: "bargain", ru: "выгодная, дешёвая покупка, сделка" },
             { en: "discount", ru: "скидка" },
             { en: "sales", ru: "распродажа" },
-            { en: "shopping-bag", ru: "сумка для покупок" },
+            { en: "shopping bag", ru: "сумка для покупок" },
           ]}
         />
       </Group>
@@ -32,17 +32,17 @@ export function BeginnerLesson17Part2() {
         <p>Поупражняемся в другой последовательности:</p>
         <VocabList
           items={[
-            { en: "shopping-list", ru: "список покупок" },
-            { en: "shop-window", ru: "витрина" },
+            { en: "shopping list", ru: "список покупок" },
+            { en: "shop window", ru: "витрина" },
             { en: "sales", ru: "распродажа" },
             { en: "exit", ru: "выход" },
             { en: "bargain", ru: "выгодная, дешёвая покупка, сделка" },
-            { en: "shopping-bag", ru: "сумка для покупок" },
+            { en: "shopping bag", ru: "сумка для покупок" },
             { en: "discount", ru: "скидка" },
             { en: "receipt", ru: "квитанция" },
             { en: "customer", ru: "клиент, покупатель" },
-            { en: "shop-assistant", ru: "продавец" },
-            { en: "cash-desk", ru: "касса" },
+            { en: "shop assistant", ru: "продавец" },
+            { en: "cash desk", ru: "касса" },
             { en: "trolley", ru: "тележка для покупок" },
           ]}
         />
@@ -55,19 +55,19 @@ export function BeginnerLesson17Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "We pay at the cash-desk.", ru: "Мы платим в кассу." },
+            { en: "We pay at the cash desk.", ru: "Мы платим в кассу." },
             {
               en: "How much discount do I get?",
               ru: "Какую скидку я получаю? (досл.: Сколько скидки я получаю?)",
             },
-            { en: "I’ve lost my shopping-list.", ru: "Я потерял свой список покупок." },
+            { en: "I’ve lost my shopping list.", ru: "Я потерял свой список покупок." },
             { en: "There are many customers.", ru: "(Есть) много покупателей." },
             { en: "When do the sales begin?", ru: "Когда начинается распродажа?" },
-            { en: "My shopping-bag is full.", ru: "Моя сумка для покупок полная." },
-            { en: "We look at the shop-windows.", ru: "Мы смотрим на витрины." },
+            { en: "My shopping bag is full.", ru: "Моя сумка для покупок полная." },
+            { en: "We look at the shop windows.", ru: "Мы смотрим на витрины." },
             { en: "Have you taken a trolley yet?", ru: "Ты уже взял тележку?" },
             { en: "She’s looking for bargains.", ru: "Она ищет дешёвые товары." },
-            { en: "How many shop-assistants are there?", ru: "Сколько там продавцов?" },
+            { en: "How many shop assistants are there?", ru: "Сколько там продавцов?" },
             { en: "We cannot find the exit.", ru: "Мы не можем найти выход." },
             { en: "Have you got a receipt?", ru: "Ты получил квитанцию?" },
           ]}
@@ -78,15 +78,15 @@ export function BeginnerLesson17Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Касс достаточно?", en: "Are there enough {{cash-desks}}?" },
+            { ru: "Касс достаточно?", en: "Are there enough {{cash desks}}?" },
             { ru: "Я люблю распродажи.", en: "I like {{sales}}." },
             { ru: "Моя тележка уже полная.", en: "My {{trolley}} is already full." },
             {
               ru: "У меня только одна сумка для покупок.",
-              en: "I have only one {{shopping-bag}}.",
+              en: "I have only one {{shopping bag}}.",
             },
             { ru: "Там четыре выхода.", en: "There are four {{exits}} there." },
-            { ru: "Это милая продавщица.", en: "This is a nice {{shop-assistant}}." },
+            { ru: "Это милая продавщица.", en: "This is a nice {{shop assistant}}." },
             {
               ru: "Многие клиенты уже выходят.",
               en: "Many {{customers}} are already leaving.",
@@ -94,11 +94,11 @@ export function BeginnerLesson17Part2() {
             { ru: "Он потерял свою квитанцию.", en: "He has lost his {{receipt}}." },
             {
               ru: "Ты сделал список покупок?",
-              en: "Have you made a {{shopping-list}}?",
+              en: "Have you made a {{shopping list}}?",
             },
             {
               ru: "На витрине красивое радио.",
-              en: "There is a nice radio in the {{shop-window}}.",
+              en: "There is a nice radio in the {{shop window}}.",
             },
             { ru: "Мы даём большие скидки.", en: "We give large {{discounts}}." },
           ]}
@@ -114,17 +114,17 @@ export function BeginnerLesson17Part2() {
           excludeFromPractice
           items={[
             { ru: "дешёвая покупка, сделка", en: "{{bargain}}" },
-            { ru: "сумка для покупок", en: "{{shopping-bag}}" },
-            { ru: "витрина", en: "{{shop-window}}" },
-            { ru: "продавец", en: "{{shop-assistant}}" },
+            { ru: "сумка для покупок", en: "{{shopping bag}}" },
+            { ru: "витрина", en: "{{shop window}}" },
+            { ru: "продавец", en: "{{shop assistant}}" },
             { ru: "выход", en: "{{exit}}" },
-            { ru: "список покупок", en: "{{shopping-list}}" },
+            { ru: "список покупок", en: "{{shopping list}}" },
             { ru: "скидка", en: "{{discount}}" },
             { ru: "тележка для покупок", en: "{{trolley}}" },
             { ru: "распродажа", en: "{{sales}}" },
             { ru: "клиент, покупатель", en: "{{customer}}" },
             { ru: "квитанция", en: "{{receipt}}" },
-            { ru: "касса", en: "{{cash-desk}}" },
+            { ru: "касса", en: "{{cash desk}}" },
           ]}
         />
       </Group>
@@ -202,7 +202,7 @@ export function BeginnerLesson17Part2() {
             { en: "Is that customer satisfied?", ru: "Тот покупатель доволен?" },
             {
               en: "I was hardly ever in this shop.",
-              ru: "Я вряд ли был в этом магазине.",
+              ru: "Я почти никогда не бывал в этом магазине.",
             },
             { en: "Is that story true?", ru: "Та история правдива?" },
             {
@@ -214,7 +214,7 @@ export function BeginnerLesson17Part2() {
             { en: "This is even cheaper.", ru: "Это даже дешевле." },
             { en: "You have to pay cash.", ru: "Ты должен заплатить наличными." },
             {
-              en: "Are shop-assistants unskilled?",
+              en: "Are shop assistants unskilled?",
               ru: "Продавцы неквалифицированные?",
             },
             { en: "I have hardly enough money.", ru: "У меня едва хватает денег." },
@@ -423,7 +423,7 @@ export function BeginnerLesson17Part2() {
         />
         <p>
           <em>
-            В вопросительных и отрицательных предложениях в том же значении употребляется
+            В вопросительных и отрицательных предложениях в том же значении обычно употребляется
             местоимение <strong>anybody</strong>, например:
           </em>
         </p>
@@ -461,7 +461,7 @@ export function BeginnerLesson17Part2() {
         <p>
           <em>
             Неопределенное местоимение <strong>something</strong> - что-то, кое-что, нечто,
-            что-нибудь употребляется в утвердительных предложениях, например:
+            что-нибудь обычно употребляется в утвердительных предложениях, например:
           </em>
         </p>
         <TransExercise
@@ -475,7 +475,7 @@ export function BeginnerLesson17Part2() {
         />
         <p>
           <em>
-            В вопросительных и отрицательных предложениях употребляется местоимение{" "}
+            В вопросительных и отрицательных предложениях обычно употребляется местоимение{" "}
             <strong>anything</strong>, например:
           </em>
         </p>
@@ -520,7 +520,7 @@ export function BeginnerLesson17Part2() {
         <p>в) немое -e иногда опускается, например:</p>
         <p>true — правдивый — truly — правдиво</p>
         <p>
-          г) некоторые односложные прилагательные, заканчивающиеся на -y, меняют это окончание на -i
+          г) некоторые односложные слова, заканчивающиеся на -y, меняют это окончание на -i
           перед добавлением -ly, например:
         </p>
         <p>day — день — daily — ежедневно</p>
@@ -588,7 +588,7 @@ export function BeginnerLesson17Part2() {
             },
             {
               ru: "Мы были поддержаны профсоюзами.",
-              en: "{{We were supported by the trade-unions.}}",
+              en: "{{We were supported by the trade unions.}}",
             },
             { ru: "Они сделали это с радостью.", en: "{{They did it gladly.}}" },
           ]}

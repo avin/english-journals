@@ -91,7 +91,7 @@ export function AdvancedLesson07Part2() {
         <p>
           <strong>B.</strong> Еще одно упражнение посвятим грамматике. Повторим выражения с
           предлогом <strong>of</strong> и некоторые прилагательные, которые используются
-          исключительно после глаголов. Дополните английские предложения недостающими словами:
+          обычно после глаголов. Дополните английские предложения недостающими словами:
         </p>
         <TransExercise
           direction="ru-en"
@@ -178,7 +178,7 @@ export function AdvancedLesson07Part2() {
               en: "to keep a watch out for",
               ru: "остерегаться чего-то, наблюдать, обращать внимание на",
             },
-            { en: "jaywalker", ru: "неосторожный/невнимательный пешеход" },
+            { en: "jaywalker", ru: "пешеход, переходящий дорогу в неположенном месте" },
             { en: "bloke", ru: "парень, малый (разговорное)" },
             { en: "kerb", ru: "обочина, край тротуара" },
             { en: "to pull up", ru: "остановить (автомобиль)" },
@@ -238,7 +238,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "You're a **jaywalker**. You may cause an accident.",
-              ru: "Ты *невнимательный пешеход*. Ты можешь стать причиной аварии.",
+              ru: "Ты *переходишь дорогу в неположенном месте*. Ты можешь стать причиной аварии.",
             },
             {
               en: "He's a very nice **bloke**.",
@@ -325,7 +325,7 @@ export function AdvancedLesson07Part2() {
             <strong>John:</strong> Shall I pull up for him?
           </p>
           <p>
-            <strong>Instructor:</strong> Of course not. Keep going. And now turn right.
+            <strong>Instructor:</strong> Yes. Let him cross safely before we turn right.
           </p>
           <p>
             <strong>John:</strong> Shall I let that vehicle come first?
@@ -370,7 +370,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "You must at the same time keep a watch out for jaywalkers.",
-              ru: "Одновременно ты должен следить за неосторожными пешеходами.",
+              ru: "Одновременно ты должен следить за пешеходами, переходящими дорогу в неположенном месте.",
             },
             {
               en: "Which of the cars has right of way?",
@@ -383,6 +383,10 @@ export function AdvancedLesson07Part2() {
             {
               en: "Shall I pull up for him?",
               ru: "Должен ли я остановиться из-за него?",
+            },
+            {
+              en: "Yes. Let him cross safely before we turn right.",
+              ru: "Да. Дай ему спокойно перейти дорогу, прежде чем мы повернём направо.",
             },
             {
               en: "Shall I let that vehicle come first?",
@@ -402,7 +406,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "Calm down. Pull over and stop the car.",
-              ru: "Успокойся. Съедь на обочину и останови автомобиль.",
+              ru: "Успокойся. Съедь на обочину и останови машину.",
             },
           ]}
         />

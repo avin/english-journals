@@ -200,7 +200,7 @@ export function AdvancedLesson17Part1() {
         </p>
         <VocabList
           items={[
-            { en: "soccer", ru: "футбол" },
+            { en: "football (also: soccer)", ru: "футбол" },
             { en: "to procure", ru: "получать, добывать, доставать" },
             { en: "spectator", ru: "зритель" },
             { en: "to flock", ru: "идти, двигаться толпой, собираться в толпу, толпиться" },
@@ -268,7 +268,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               en: "The bridge must have **collapsed** under the weight of the lorries.",
-              ru: "Мост должен был *рухнуть* под тяжестью грузовиков.",
+              ru: "Мост, должно быть, *рухнул* под тяжестью грузовиков.",
             },
             {
               en: "Why did the **referee** award the penalty kick?",
@@ -587,7 +587,7 @@ export function AdvancedLesson17Part1() {
       </Group>
       <Group>
         <p>
-          <strong>2.</strong> Для выражения неисполнимых условий:
+          <strong>2.</strong> Для выражения гипотетических условий:
         </p>
         <TransExercise
           direction="en-ru"
@@ -677,7 +677,7 @@ export function AdvancedLesson17Part1() {
         </p>
         <p>
           <strong>а)</strong> относящихся к настоящему времени —{" "}
-          <strong>The Past Indefinite Tense</strong> или <strong>The Past Continuous Tense</strong>:
+          <strong>Past Simple</strong> или <strong>Past Continuous</strong>:
         </p>
         <TransExercise
           direction="en-ru"
@@ -705,7 +705,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               en: "He looks as if (= as though) he were listening to us.",
-              ru: "Он выглядит так, как будто он нас слушал.",
+              ru: "Он выглядит так, будто слушает нас.",
             },
           ]}
         />

@@ -45,7 +45,7 @@ export function AdvancedLesson32Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "You can ask **any** man in the office.",
+              en: "You can ask **any** member of staff in the office.",
               ru: "Можешь спросить *кого угодно* в офисе.",
             },
             {

@@ -35,7 +35,7 @@ export function BeginnerLesson23Appendix() {
       <Group>
         <p>
           <strong>23.2.</strong> Выражение <strong>I have got</strong> часто употребляется вместо{" "}
-          <strong>I have</strong> в значении <em>я получил (и сейчас имею).</em>
+          <strong>I have</strong> в значении <em>у меня есть.</em>
         </p>
         <TransExercise
           direction="en-ru"
@@ -77,7 +77,7 @@ export function BeginnerLesson23Appendix() {
         <p>
           <strong>23.4.</strong> Местоимение <strong>what</strong> употребляется перед
           существительными в восклицательных предложениях, выражающих сильные чувства.
-          Неопределённый артикль <strong>a (an)</strong> употребляется в них только перед
+          Неопределённый артикль <strong>a (an)</strong> употребляется в них перед исчисляемыми
           существительными в единственном числе, например:
         </p>
         <TransExercise

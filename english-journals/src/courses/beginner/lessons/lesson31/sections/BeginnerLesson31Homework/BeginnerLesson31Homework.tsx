@@ -13,7 +13,7 @@ export function BeginnerLesson31Homework() {
           <li>The planes are armed with nuclear weapons.</li>
           <li>The incident was hardly noticed.</li>
           <li>There are complaints about our naval planes.</li>
-          <li>The allies agreed on the use of the atom-bomb.</li>
+          <li>The allies agreed on the use of the atomic bomb.</li>
           <li>Are trenches still used in modern wars?</li>
         </ol>
       </Group>

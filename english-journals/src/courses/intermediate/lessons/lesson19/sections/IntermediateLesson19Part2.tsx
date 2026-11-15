@@ -304,7 +304,7 @@ export function IntermediateLesson19Part2() {
               en: "A {{joint}} is where two bones meet.",
             },
             {
-              ru: "Потение приводит к тому, что ты снова чувствуешь холод.",
+              ru: "Потоотделение помогает охладиться.",
               en: "{{Perspiration}} will make you feel cool again.",
             },
             {
@@ -482,7 +482,7 @@ export function IntermediateLesson19Part2() {
             { en: "I’ll take your temperature.", ru: "Я измерю Вам температуру." },
             { en: "I’m aching all over.", ru: "У меня все болит." },
             { en: "Nothing serious, I hope?", ru: "Надеюсь, ничего серьезного?" },
-            { en: "You’ll soon pull through.", ru: "Скоро у Вас все пройдет." },
+            { en: "You’ll soon pull through.", ru: "Скоро Вы выздоровеете." },
             { en: "I feel wretched.", ru: "Я чувствую себя ужасно." },
             { en: "She has had a tooth out.", ru: "Ей вырвали зуб." },
             { en: "The child is a little feverish.", ru: "У ребенка легкая горячка." },
@@ -542,7 +542,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               en: "We **ordered** __her__ **to** write it down.",
-              ru: "Мы попросили, чтобы она это записала.",
+              ru: "Мы приказали ей это записать.",
             },
             {
               en: "I **would love** __you__ **to** stay with us.",
@@ -643,7 +643,7 @@ export function IntermediateLesson19Part2() {
               en: "{{I once heard it sung in France.}}",
             },
             {
-              ru: "Мы видели, как был построен тот гараж в прошлом году.",
+              ru: "Мы видели, как в прошлом году построили тот сарай.",
               en: "{{We saw that shed built last year.}}",
             },
             {

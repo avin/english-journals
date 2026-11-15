@@ -18,8 +18,8 @@ export function IntermediateLesson31Part2() {
             direction="ru-en"
             items={[
               {
-                ru: "Атомная бомба привела к концу второй мировой войны.",
-                en: "The {{atom bomb}} put an end to the Second World War.",
+                ru: "Атомная бомба была сброшена на Хиросиму в 1945 году.",
+                en: "An {{atom bomb}} was dropped on Hiroshima in 1945.",
               },
               {
                 ru: "Эффективно ли это оружие против танков?",
@@ -42,7 +42,7 @@ export function IntermediateLesson31Part2() {
                 en: "Their Sixth {{Army}} was defeated at Stalingrad.",
               },
               {
-                ru: "Наши подводные лодки потопили в тот день шесть кораблей.",
+                ru: "Наши подводные лодки потопили в тот день пять кораблей.",
                 en: "Our {{submarines}} sank five ships that day.",
               },
               {
@@ -397,7 +397,7 @@ export function IntermediateLesson31Part2() {
               ru: "Он не хотел ехать туда совсем один.",
             },
             {
-              en: "I **respect** those hard working people.",
+              en: "I **respect** those hard-working people.",
               ru: "Я уважаю тех работящих людей.",
             },
             {

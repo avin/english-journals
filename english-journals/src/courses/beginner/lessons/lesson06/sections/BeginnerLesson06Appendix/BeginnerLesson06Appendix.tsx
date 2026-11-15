@@ -9,7 +9,7 @@ export function BeginnerLesson06Appendix() {
       <Group>
         <p>
           6.1. <strong>To be</strong> в настоящем завершенном времени имеет форму{" "}
-          <strong>have been</strong>:
+          <strong>have been</strong> или <strong>has been</strong> (с he, she, it):
         </p>
         <TransExercise
           direction="en-ru"
@@ -36,8 +36,8 @@ export function BeginnerLesson06Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "There’s much traffic in London.",
-              ru: "В Лондоне интенсивное уличное движение. (досл.: В Лондоне много уличного движения.)",
+              en: "Is there much traffic in London?",
+              ru: "В Лондоне интенсивное уличное движение?",
             },
             {
               en: "I haven’t got much time.",
@@ -52,16 +52,14 @@ export function BeginnerLesson06Appendix() {
         <p>
           6.3. Множественное число существительных, оканчивающихся на{" "}
           <strong>-s, -z, -ch, -sh</strong>, образуется прибавлением окончания <strong>-es</strong>,
-          которое произносится как <span data-transcription>[ɪz]</span>. Если существительное в ед.
-          числе оканчивается на <strong>-e</strong>, то во множественном добавляется только{" "}
-          <strong>-s</strong>, а окончание сохраняет такое же произношение.
+          которое произносится как <span data-transcription>[ɪz]</span>. В словах <strong>office</strong> и <strong>house</strong> на конце уже есть <strong>-e</strong>, поэтому добавляется только <strong>-s</strong>.
         </p>
         <p>
           bus - buses; office - offices
           <br />
           church - churches; house - houses
           <br />
-          fish - fishes
+          fish - fish (также fishes, когда говорят о разных видах)
         </p>
       </Group>
       <Group>

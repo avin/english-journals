@@ -24,7 +24,7 @@ export function IntermediateLesson22Part2() {
             },
             {
               ru: "Тогда я осознал, что не было смысла продолжать.",
-              en: "{{Then I realized it would be no use continuing.}}",
+              en: "{{Then I realised it would be no use continuing.}}",
             },
             {
               ru: "Он курит сигарету после обеда.",
@@ -105,8 +105,8 @@ export function IntermediateLesson22Part2() {
               en: "{{He hates these modern office-buildings.}}",
             },
             {
-              ru: "Эти таблетки содержат все, в чем ты нуждаешься, чтобы почувствовать себя лучше.",
-              en: "{{These pills contain everything you need to get better.}}",
+              ru: "Эти таблетки содержат вещество, необходимое для лечения.",
+              en: "{{These pills contain the medicine needed for treatment.}}",
             },
             {
               ru: "Вода покрывает большую часть нашей планеты.",

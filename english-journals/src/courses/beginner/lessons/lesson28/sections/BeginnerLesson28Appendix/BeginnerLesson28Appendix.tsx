@@ -37,7 +37,7 @@ export function BeginnerLesson28Appendix() {
       </Group>
       <Group>
         <p>
-          <strong>28.2. Простое прошедшее время (Past Indefinite Tense)</strong> можно употребить
+          <strong>28.2. Простое прошедшее время (Past Simple)</strong> можно употребить
           для придания вежливого характера вопросу или просьбе:
         </p>
         <p>Could you tell me what time it is?</p>
@@ -94,7 +94,7 @@ export function BeginnerLesson28Appendix() {
                   If I had had money,
                 </td>
                 <td>
-                  would + наст. заверш. вр.
+                  would + have + причастие прошедшего времени
                   <br />I would have bought a car.
                 </td>
               </tr>

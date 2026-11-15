@@ -42,10 +42,10 @@ export function BeginnerLesson09Homework() {
           </p>
           <ol>
             <li>These fireman have come in time.</li>
-            <li>There is a cellar in prison.</li>
+            <li>There are a cellar in the prison.</li>
             <li>I have often seen oxes.</li>
             <li>Are there your knifes?</li>
-            <li>The breakfast is at eight.</li>
+            <li>Breakfast are at eight.</li>
           </ol>
         </Group>
       </ExerciseSection>

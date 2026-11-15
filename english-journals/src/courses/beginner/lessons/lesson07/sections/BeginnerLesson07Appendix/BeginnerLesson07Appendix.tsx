@@ -20,10 +20,10 @@ export function BeginnerLesson07Appendix() {
           ]}
         />
         <p>
-          Это же значение можно передать с помощью предлога <strong>of</strong>, например:
+          Для неодушевлённых предметов часто используют предлог <strong>of</strong>, например:
         </p>
         <p>
-          the book <u>of</u> my father
+          the door <u>of</u> the house
         </p>
       </Group>
       <Group>
@@ -143,7 +143,7 @@ export function BeginnerLesson07Appendix() {
       </Group>
       <Group>
         <p>
-          7.7. Формы глаголов в прошедшем простом времени и причастий совершенного вида образуются с
+          7.7. Формы правильных глаголов в прошедшем простом времени и причастий прошедшего времени образуются с
           помощью окончания <strong>-ed</strong>:
         </p>
         <p>you visited　 I opened　 he worked　 we waited</p>
@@ -192,7 +192,7 @@ export function BeginnerLesson07Appendix() {
       <Group>
         <p>
           7.10. В английском языке слову <em>большой (высокий, великий, замечательный)</em>{" "}
-          соответствуют следующие русские прилагательные:
+          соответствуют следующие английские прилагательные:
         </p>
         <VocabList
           items={[

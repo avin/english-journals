@@ -198,7 +198,7 @@ export function IntermediateLesson09Part2() {
         <VocabList
           items={[
             { en: "tobacconist", ru: "продавец табачных изделий" },
-            { en: "family allowance", ru: "деньги на содержание семьи" },
+            { en: "child benefit", ru: "пособие на ребёнка" },
             { en: "employer", ru: "работодатель" },
             { en: "pension", ru: "пенсия" },
             { en: "income", ru: "доход" },
@@ -221,7 +221,7 @@ export function IntermediateLesson09Part2() {
             { en: "tobacconist", ru: "продавец табачных изделий" },
             { en: "plant", ru: "фабрика, завод" },
             { en: "pension", ru: "пенсия" },
-            { en: "family allowance", ru: "деньги на содержание семьи" },
+            { en: "child benefit", ru: "пособие на ребёнка" },
             { en: "employer", ru: "работодатель" },
             { en: "take-home pay", ru: "чистый заработок" },
             { en: "retirement", ru: "уход на пенсию" },
@@ -280,8 +280,8 @@ export function IntermediateLesson09Part2() {
               ru: "Он получает пособие по безработице.",
             },
             {
-              en: "We haven’t got this month’s **family allowance** yet.",
-              ru: "В этом месяце мы еще не получили деньги на содержание семьи.",
+              en: "We haven’t received this month’s **child benefit** yet.",
+              ru: "В этом месяце мы еще не получили пособие на ребёнка.",
             },
           ]}
         />
@@ -292,8 +292,8 @@ export function IntermediateLesson09Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "То, что в конце концов остается от твоей зарплаты, — твой чистый заработок.",
-              en: "What is finally left of your wages is your {{take-home}} pay.",
+              ru: "Зарплата после удержания налогов и других вычетов — это чистый заработок.",
+              en: "Your pay after tax and other deductions is your {{take-home}} pay.",
             },
             {
               ru: "Он зарабатывает на жизнь как продавец табачных изделий.",
@@ -312,8 +312,8 @@ export function IntermediateLesson09Part2() {
               en: "My retirement {{pension}} has been raised.",
             },
             {
-              ru: "После увольнения ты получишь пособие.",
-              en: "After being fired you’ll get {{benefit}}.",
+              ru: "После увольнения ты можешь обратиться за пособием.",
+              en: "After losing your job you can apply for {{benefit}}.",
             },
             {
               ru: "Я не думаю, что они придут к какому-либо соглашению.",
@@ -332,8 +332,8 @@ export function IntermediateLesson09Part2() {
               en: "The {{employers}} are willing to give us a pay rise.",
             },
             {
-              ru: "Ты получаешь деньги на содержание семьи, если у тебя есть дети.",
-              en: "You get {{family}} allowance if you have children.",
+              ru: "Некоторые родители получают пособие на ребёнка.",
+              en: "Some parents receive {{child}} benefit.",
             },
           ]}
         />

@@ -65,7 +65,7 @@ export function BeginnerLesson29Part1() {
               en: "February has 29 days in a **leap year**.",
               ru: "В високосном году в феврале 29 дней.",
             },
-            { en: "This is the twentieth **century**.", ru: "Это двадцатый век." },
+            { en: "This is the twenty-first **century**.", ru: "Это двадцать первый век." },
             {
               en: "We met the **day before yesterday**.",
               ru: "Мы встретились позавчера.",
@@ -117,8 +117,8 @@ export function BeginnerLesson29Part1() {
               en: "They will marry the {{day after tomorrow}}.",
             },
             {
-              ru: "Мы скоро вступим в двадцать первый век.",
-              en: "We will soon enter the twenty-first {{century}}.",
+              ru: "Мы живём в двадцать первом веке.",
+              en: "We live in the twenty-first {{century}}.",
             },
             { ru: "Минутку, пожалуйста.", en: "A {{moment}}, please." },
             {
@@ -270,7 +270,7 @@ export function BeginnerLesson29Part1() {
               ru: "Прежде нетрудно было получить комнату.",
             },
             {
-              en: "They got a raise **recently**.",
+              en: "They got a pay rise **recently**.",
               ru: "Они недавно получили надбавку.",
             },
             {

@@ -105,12 +105,12 @@ export function AdvancedLesson12Part1() {
             },
             {
               ru: "Мой план ничем не хуже, чем его.",
-              en: "My plan is {{none the worse}} than his.",
+              en: "My plan is {{no worse}} than his.",
             },
             { ru: "Я зарабатываю не так много.", en: "I earn {{none too much}}." },
             { ru: "Это не твое дело.", en: "It's {{none of your business}}." },
             {
-              ru: "Я могу немного им предложить.",
+              ru: "Я мало что могу им предложить.",
               en: "There is {{nothing much}} I can offer them.",
             },
             {

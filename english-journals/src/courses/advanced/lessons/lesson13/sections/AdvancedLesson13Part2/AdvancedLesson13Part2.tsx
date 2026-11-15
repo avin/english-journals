@@ -200,7 +200,7 @@ export function AdvancedLesson13Part2() {
             { en: "gruelling", ru: "изнурительный" },
             { en: "erection", ru: "сооружение, возведение" },
             { en: "to check", ru: "здесь: затормозить, удержать, приостановить" },
-            { en: "cancerous", ru: "канцерогенный, разрушительный" },
+            { en: "cancerous", ru: "раковый; разрушительный (переносное значение)" },
             { en: "global", ru: "глобальный, всемирный" },
             { en: "advance", ru: "продвижение вперёд, улучшение, развитие" },
             { en: "slope", ru: "склон, скат" },
@@ -227,7 +227,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "Some **cancerous** cells were found in your blood.",
-              ru: "В твоей крови было найдено некоторое количество канцерогенных клеток.",
+              ru: "В твоей крови было найдено некоторое количество раковых клеток.",
             },
             {
               en: "The **global** climate is undergoing a great change now.",
@@ -572,8 +572,8 @@ export function AdvancedLesson13Part2() {
         </ol>
         <p>
           <em>
-            Разница между to speak и to talk заключается в том, что to talk предполагает участие в
-            диалоге, а to speak характеризует речь одного человека, монолог.
+            Оба глагола могут описывать и разговор, и речь одного человека; speak часто
+            звучит более формально, чем talk.
           </em>
         </p>
       </Group>
@@ -797,7 +797,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               ru: "Вам не следовало отговаривать её нанимать этого человека.",
-              en: "{{You needn't have talked her out of employing that man.}}",
+              en: "{{You shouldn't have talked her out of employing that man.}}",
             },
             {
               ru: "На протяжении последних пятидесяти лет в физике был достигнут большой прогресс.",

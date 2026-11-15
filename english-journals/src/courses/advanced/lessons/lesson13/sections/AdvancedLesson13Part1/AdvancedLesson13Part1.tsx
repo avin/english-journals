@@ -35,8 +35,8 @@ export function AdvancedLesson13Part1() {
               en: "I bought it {{the day before yesterday}}.",
             },
             {
-              ru: "Солнце достигает своей наивысшей точки на небе в полдень.",
-              en: "The sun reaches its highest point in the sky at {{noon}}.",
+              ru: "Солнце достигает своей наивысшей точки на небе в солнечный полдень.",
+              en: "The sun reaches its highest point in the sky at solar {{noon}}.",
             },
             {
               ru: "Встреча состоится послезавтра.",
@@ -735,7 +735,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               ru: "Я не согласен с экономической политикой правительства.",
-              en: "{{I don't agree with the government's commercial policy.}}",
+              en: "{{I don't agree with the government's economic policy.}}",
             },
           ]}
         />

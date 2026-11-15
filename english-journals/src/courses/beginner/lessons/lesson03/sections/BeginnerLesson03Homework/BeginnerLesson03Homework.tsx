@@ -47,8 +47,8 @@ export function BeginnerLesson03Homework() {
           <ol>
             <li>We often is in a nice and big town.</li>
             <li>Where does he wants to live in her hotel?</li>
-            <li>I go in the afternoon to a nice restaurant.</li>
-            <li>We also are not in her big house.</li>
+            <li>I go to a nice restaurant in afternoon.</li>
+            <li>We also is not in her big house.</li>
             <li>He often want to go by bus.</li>
           </ol>
         </Group>

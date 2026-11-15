@@ -20,7 +20,7 @@ export function BeginnerLesson16Part1() {
             { en: "blouse", ru: "блузка" },
             { en: "handbag", ru: "дамская сумочка" },
             { en: "necklace", ru: "ожерелье" },
-            { en: "ear-ring", ru: "серьга" },
+            { en: "earring", ru: "серьга" },
             { en: "jersey", ru: "свитер" },
           ]}
         />
@@ -31,7 +31,7 @@ export function BeginnerLesson16Part1() {
           items={[
             { en: "hat", ru: "шляпа" },
             { en: "handbag", ru: "дамская сумочка" },
-            { en: "ear-ring", ru: "серьга" },
+            { en: "earring", ru: "серьга" },
             { en: "clothes", ru: "одежда" },
             { en: "collar", ru: "воротник" },
             { en: "pocket", ru: "карман" },
@@ -56,7 +56,7 @@ export function BeginnerLesson16Part1() {
             { en: "The sleeves are too short.", ru: "(Эти) Рукава слишком короткие." },
             { en: "When did you buy that skirt?", ru: "Когда ты купила эту юбку?" },
             { en: "My money is in my handbag.", ru: "Мои деньги в моей сумочке." },
-            { en: "Those ear-rings are ugly.", ru: "Те серьги некрасивые." },
+            { en: "Those earrings are ugly.", ru: "Те серьги некрасивые." },
             { en: "What is in your pockets?", ru: "Что в твоих карманах?" },
             {
               en: "What kind of clothes do you like?",
@@ -99,7 +99,7 @@ export function BeginnerLesson16Part1() {
               ru: "Твоя одежда на том стуле.",
               en: "Your {{clothes}} are on that chair.",
             },
-            { ru: "Я купила серьги.", en: "I bought {{the ear-rings}}." },
+            { ru: "Я купила серьги.", en: "I bought {{the earrings}}." },
             {
               ru: "В (этом) костюме нет карманов!",
               en: "The suit has no {{pockets}}!",
@@ -137,14 +137,14 @@ export function BeginnerLesson16Part1() {
             { ru: "юбка", en: "{{skirt}}" },
             { ru: "блузка", en: "{{blouse}}" },
             { ru: "ожерелье", en: "{{necklace}}" },
-            { ru: "серьги", en: "{{ear-rings}}" },
+            { ru: "серьги", en: "{{earrings}}" },
           ]}
         />
       </Group>
       <Group>
         <p>
           Для образования настоящего завершенного времени (<strong>Present Perfect Tense</strong>),
-          обозначающего законченное действие в настоящем, вспомогательным является глагол{" "}
+          связывающего прошлое с настоящим, вспомогательным является глагол{" "}
           <strong>to have</strong> в соответствующей форме спряжения.
         </p>
         <p>
@@ -172,7 +172,7 @@ export function BeginnerLesson16Part1() {
             { en: "soaked", ru: "намокший" },
             { en: "worn", ru: "поношенный" },
             { en: "woollen", ru: "шерстяной" },
-            { en: "waterproof", ru: "водонепроницаемый, непромокаемый, водоотталкивающий" },
+            { en: "waterproof", ru: "водонепроницаемый, непромокаемый" },
             { en: "latest", ru: "последний, самый новый" },
           ]}
         />
@@ -259,7 +259,7 @@ export function BeginnerLesson16Part1() {
             { ru: "новейший", en: "{{latest}}" },
             { ru: "переодеваться", en: "{{to change}}" },
             { ru: "шерстяной", en: "{{woollen}}" },
-            { ru: "непромокаемый, водоотталкивающий", en: "{{waterproof}}" },
+            { ru: "непромокаемый", en: "{{waterproof}}" },
           ]}
         />
       </Group>
@@ -272,7 +272,7 @@ export function BeginnerLesson16Part1() {
         <p>
           <em>
             1. Действие началось в прошлом и продолжается в момент речи. В этом случае употребляются
-            предлоги <strong>for</strong> от или <strong>since</strong> - с.
+            предлоги <strong>for</strong> для продолжительности или <strong>since</strong> для начального момента.
           </em>
         </p>
         <TransExercise
@@ -532,7 +532,7 @@ export function BeginnerLesson16Part1() {
           <br />
           little — less — the least
           <br />
-          маленький — меньше — самый маленький
+          мало — меньше — меньше всего
         </p>
         <p>
           <em>
@@ -644,7 +644,7 @@ export function BeginnerLesson16Part1() {
             { ru: "Мы переодеваемся.", en: "{{We are changing.}}" },
             {
               ru: "На прошлой неделе она потеряла свои серьги.",
-              en: "{{She lost her ear-rings last week.}}",
+              en: "{{She lost her earrings last week.}}",
             },
           ]}
         />

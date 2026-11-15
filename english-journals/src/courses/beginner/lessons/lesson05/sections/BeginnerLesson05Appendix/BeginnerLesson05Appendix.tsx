@@ -20,7 +20,7 @@ export function BeginnerLesson05Appendix() {
         </p>
       </Group>
       <Group>
-        <p>5.2. К ответу на вопрос всегда добавляется уточнение:</p>
+        <p>5.2. В кратком ответе на общий вопрос часто повторяют вспомогательный глагол или глагол to be:</p>
         <p>
           Are you a driver? — Yes,{" "}
           <strong>
@@ -136,7 +136,7 @@ export function BeginnerLesson05Appendix() {
       </Group>
       <Group>
         <p>
-          5.9. В 3 лице ед. числа в настоящем времени глагол имеет окончание <strong>-s</strong>:
+          5.9. В 3 лице ед. числа в Present Simple большинство глаголов имеют окончание <strong>-s</strong>:
         </p>
         <p>I walk - he walks; I smile - she smiles</p>
         <p>Исключениями являются среди прочих следующие глаголы:</p>

@@ -33,7 +33,7 @@ export function AdvancedLesson17Appendix() {
       </Group>
       <Group>
         <p>
-          <strong>2.</strong> Для выражения н е в ы п о л н и м ы х у с л о в и й:
+          <strong>2.</strong> Для выражения г и п о т е т и ч е с к и х у с л о в и й:
         </p>
         <TransExercise
           direction="en-ru"
@@ -110,7 +110,7 @@ export function AdvancedLesson17Appendix() {
             },
             {
               en: "He looks as if (=as though) he were listening to us.",
-              ru: "Он выглядит так, как будто он нас слушал.",
+              ru: "Он выглядит так, будто слушает нас.",
             },
           ]}
         />

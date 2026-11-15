@@ -44,7 +44,7 @@ export function BeginnerLesson14Appendix() {
           Например:
         </p>
         <p>
-          We <strong>were working</strong>, when he entered.
+          We <strong>were working</strong> when he entered.
           <br />I <strong>was reading</strong> last night.
         </p>
         <p>
@@ -74,7 +74,7 @@ export function BeginnerLesson14Appendix() {
           ]}
         />
         <p>
-          Отрицательный ответ на этот вопрос также содержит слово <strong>yet</strong>:
+          Отрицательный ответ на этот вопрос может содержать слово <strong>yet</strong>:
         </p>
         <TransExercise
           direction="en-ru"
@@ -88,8 +88,7 @@ export function BeginnerLesson14Appendix() {
       </Group>
       <Group>
         <p>
-          14.4. В английском предложении, в отличие от русского языка, возможно только одно
-          отрицание.
+          14.4. В стандартном английском для обычного отрицания не объединяют два отрицательных слова:
         </p>
         <TransExercise
           direction="en-ru"

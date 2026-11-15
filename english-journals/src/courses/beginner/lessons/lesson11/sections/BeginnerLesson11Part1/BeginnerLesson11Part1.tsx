@@ -20,7 +20,7 @@ export function BeginnerLesson11Part1() {
             { en: "wind", ru: "ветер" },
             { en: "heat", ru: "жара" },
             { en: "temperature", ru: "температура" },
-            { en: "weather-forecast", ru: "прогноз погоды" },
+            { en: "weather forecast", ru: "прогноз погоды" },
             { en: "shawl", ru: "шаль" },
             { en: "coat", ru: "плащ" },
             { en: "boots", ru: "ботинки, сапоги" },
@@ -38,7 +38,7 @@ export function BeginnerLesson11Part1() {
             { en: "cold", ru: "холод, холодный" },
             { en: "shawl", ru: "шаль" },
             { en: "cloud", ru: "туча, облако" },
-            { en: "weather-forecast", ru: "прогноз погоды" },
+            { en: "weather forecast", ru: "прогноз погоды" },
             { en: "temperature", ru: "температура" },
             { en: "boots", ru: "ботинки, сапоги" },
             { en: "wind", ru: "ветер" },
@@ -61,7 +61,7 @@ export function BeginnerLesson11Part1() {
             },
             { en: "Do you like this **heat**?", ru: "Тебе нравится эта жара?" },
             {
-              en: "We listen to the **weather-forecast**.",
+              en: "We listen to the **weather forecast**.",
               ru: "Мы слушаем прогноз погоды.",
             },
             { en: "He sees the **clouds**.", ru: "Он видит тучи." },
@@ -95,7 +95,7 @@ export function BeginnerLesson11Part1() {
             { ru: "Луна за тучами.", en: "The moon is behind the {{clouds}}." },
             {
               ru: "Прогноз погоды в (этой) газете.",
-              en: "The {{weather-forecast}} is in the newspaper.",
+              en: "The {{weather forecast}} is in the newspaper.",
             },
             { ru: "Те ботинки дорогие?", en: "Are those {{boots}} expensive?" },
             { ru: "Она хочет купить шаль.", en: "She wants to buy a {{shawl}}." },
@@ -125,7 +125,7 @@ export function BeginnerLesson11Part1() {
             { ru: "температура", en: "{{temperature}}" },
             { ru: "сапоги, ботинки", en: "{{boots}}" },
             { ru: "холодно", en: "{{cold}}" },
-            { ru: "прогноз погоды", en: "{{weather-forecast}}" },
+            { ru: "прогноз погоды", en: "{{weather forecast}}" },
             { ru: "ветер", en: "{{wind}}" },
             { ru: "плащ", en: "{{coat}}" },
             { ru: "туча", en: "{{cloud}}" },
@@ -136,7 +136,7 @@ export function BeginnerLesson11Part1() {
       <Group>
         <p>
           <em>
-            Неопределенный артикль <strong>a</strong> всегда ставится перед существительными,
+            Неопределенный артикль <strong>a</strong> обычно ставится перед исчисляемыми существительными,
             обозначающими название профессий или вероисповедание, если в предложении указывается
             профессия (вероисповедание) конкретного человека:
           </em>
@@ -447,7 +447,7 @@ export function BeginnerLesson11Part1() {
             },
             { en: "I put my boots on in winter.", ru: "{{Я надеваю ботинки зимой.}}" },
             {
-              en: "Have you heard the weather-forecast?",
+              en: "Have you heard the weather forecast?",
               ru: "{{Ты слышал прогноз погоды?}}",
             },
             {

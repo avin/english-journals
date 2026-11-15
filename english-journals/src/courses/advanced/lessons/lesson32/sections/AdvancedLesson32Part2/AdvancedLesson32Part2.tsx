@@ -93,7 +93,7 @@ export function AdvancedLesson32Part2() {
             },
             {
               ru: "Я оступился и растянул свою лодыжку.",
-              en: "{{I misstepped and sprained my ankle.}}",
+              en: "{{I lost my footing and sprained my ankle.}}",
             },
             {
               ru: "У него есть хороший шанс выиграть скачки.",
@@ -120,7 +120,7 @@ export function AdvancedLesson32Part2() {
             },
             {
               ru: "Он держал пачку стодолларовых банкнот.",
-              en: "{{He held a bundle of one-hundred dollar bills.}}",
+              en: "{{He held a bundle of hundred-dollar bills.}}",
             },
             {
               ru: "Стадо овец паслось на лугу.",
@@ -178,7 +178,7 @@ export function AdvancedLesson32Part2() {
               en: "{{This week we’ll have been here for two years.}}",
             },
             {
-              ru: "Когда он был уволен с работы?",
+              ru: "Когда его сократили?",
               en: "{{When was he made redundant?}}",
             },
           ]}
@@ -231,7 +231,7 @@ export function AdvancedLesson32Part2() {
             },
             {
               ru: "Где штаб-квартира Организации Объединенных Наций?",
-              en: "{{Where’s the headquarters of the United Nations Organization?}}",
+              en: "{{Where is the United Nations headquartered?}}",
             },
             {
               ru: "Ты достиг больших успехов, с тех пор как записался на этот курс?",

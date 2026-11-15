@@ -21,7 +21,7 @@ export function AdvancedLesson14Appendix() {
           <li>at the time of — во время (конкретное)</li>
           <li>in time of — во время, в период (вообще)</li>
           <li>in time — вовремя (перед каким-то моментом времени)</li>
-          <li>on time — пунктуально (не заранее)</li>
+          <li>on time — пунктуально</li>
           <li>in — через (какое-то время)</li>
           <li>within — в течение (какого-то времени)</li>
         </ul>

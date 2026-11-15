@@ -459,7 +459,7 @@ export function IntermediateLesson20Part1() {
               en: "The audience couldn’t help {{coughing}} during the performance.",
             },
             {
-              ru: "Простуда вызвала у меня насморк.",
+              ru: "Из-за простуды я чихал.",
               en: "The cold made me {{sneeze.}}",
             },
             {
@@ -524,7 +524,7 @@ export function IntermediateLesson20Part1() {
         <p>
           <em>
             Как Вы заметили, в каждом предложении был употреблен глагол <strong>to be</strong>.
-            Такая конструкция употребляется только в литературном английском языке.
+            Такая конструкция часто употребляется в более формальном стиле.
           </em>
         </p>
       </Group>
@@ -550,8 +550,7 @@ export function IntermediateLesson20Part1() {
       <Group>
         <p>
           <em>
-            Придаточное предложение используется как в литературном языке, так и в разговорной речи,
-            когда после дополнения следует <u>любой</u> глагол, кроме <strong>to be</strong>.
+            Придаточное предложение также используется с другими глаголами, например:
           </em>
         </p>
         <p>Вот примеры:</p>
@@ -700,8 +699,7 @@ export function IntermediateLesson20Part1() {
         <p>
           <em>
             Инфинитив в описанных выше конструкциях может выступать в страдательном залоге. Тогда он
-            имеет форму <strong>to be + причастие прошедшего времени</strong>. Это справедливо для
-            глаголов, приведенных выше, за исключением тех, которые выражают мнение или
+            имеет форму <strong>to be + причастие прошедшего времени</strong>. Такая форма возможна и после ряда глаголов, выражающих мнение или
             предположение.
           </em>
         </p>
@@ -727,7 +725,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "We **preferred** the news __not to be revealed__.",
-              ru: "Мы хотели, чтобы эти новости были обнародованы.",
+              ru: "Мы предпочли, чтобы эти новости не разглашали.",
             },
             {
               en: "His behaviour **caused** him __to be taken__ to the police-station.",
@@ -838,8 +836,8 @@ export function IntermediateLesson20Part1() {
               en: "{{She persuaded the doctor to prescribe other pills.}}",
             },
             {
-              ru: "Ты можешь быть уверенным, что антибиотик приведет к немедленному облегчению.",
-              en: "{{You can trust an antibiotic to bring immediate relief.}}",
+              ru: "Ты можешь рассчитывать на его помощь.",
+              en: "{{You can trust him to help.}}",
             },
             {
               ru: "Она настояла, чтобы ее мужа лечили самые лучшие доктора.",

@@ -23,7 +23,7 @@ export function AdvancedLesson32Part1() {
               },
               {
                 ru: "Много знаменитостей было вовлечено в эту благотворительную акцию.",
-                en: "Many {{celebrities}} were involved in this charity action.",
+                en: "Many {{celebrities}} were involved in this charity event.",
               },
               {
                 ru: "Вам не следует настаивать на том, чтобы он изменил свое мнение.",
@@ -58,7 +58,7 @@ export function AdvancedLesson32Part1() {
                 en: "You should {{ignore}} his remarks.",
               },
               {
-                ru: "Иногда такие проявления (досл.: жесты) ухаживания могут быть обманчивыми.",
+                ru: "Иногда такие жесты примирения могут быть обманчивыми.",
                 en: "Sometimes such gestures of reconciliation may be {{deceptive.}}",
               },
               {
@@ -114,7 +114,7 @@ export function AdvancedLesson32Part1() {
               { ru: "Кто стрелял в Вас?", en: "Who {{fired at}} you?" },
               {
                 ru: "Не беспокойся о формальностях.",
-                en: "Don’t {{trouble about}} the formalities.",
+                en: "Don’t {{worry about}} the formalities.",
               },
               {
                 ru: "Кто собирается присмотреть за вашей собакой, когда вы будете в отпуске?",
@@ -138,7 +138,7 @@ export function AdvancedLesson32Part1() {
               },
               {
                 ru: "Эта земля будет поделена на две равные части.",
-                en: "The land shall be {{divided into}} two equal parts.",
+                en: "The land will be {{divided into}} two equal parts.",
               },
               {
                 ru: "Тебе не следует рассуждать над этим вопросом слишком долго.",
@@ -185,7 +185,7 @@ export function AdvancedLesson32Part1() {
           items={[
             { en: "to crack", ru: "щелкать, раскалывать (орехи), трескаться" },
             { en: "to crack one’s head", ru: "разбить себе голову" },
-            { en: "casualty (ward)", ru: "отделение (в больнице) для жертв несчастных случаев" },
+            { en: "A&E (accident and emergency), also casualty", ru: "отделение неотложной помощи" },
             { en: "to jump headlong into", ru: "прыгнуть вниз головой" },
             { en: "to sprain", ru: "растягивать связки" },
             { en: "ligament", ru: "связка" },
@@ -211,8 +211,8 @@ export function AdvancedLesson32Part1() {
               ru: "Как ты *разбил себе голову*?",
             },
             {
-              en: "There are 20 patients **in casualty**.",
-              ru: "*В отделении для жертв несчастных случаев* 20 пациентов.",
+              en: "There are 20 patients **in A&E**.",
+              ru: "*В отделении неотложной помощи* 20 пациентов.",
             },
             {
               en: "He **jumped headlong into** an empty swimming pool.",
@@ -239,7 +239,7 @@ export function AdvancedLesson32Part1() {
               ru: "Мой отец был убит *на моих глазах*.",
             },
             {
-              en: "He spent all the day just **messing around**.",
+              en: "He spent all day just **messing around**.",
               ru: "Он провел целый день, *лодырничая*.",
             },
             {
@@ -266,7 +266,7 @@ export function AdvancedLesson32Part1() {
               ru: "Не прыгай вниз головой в тот пруд.",
               en: "Don’t {{jump headlong into}} that pond.",
             },
-            { ru: "Не растяни себе руку.", en: "Don’t {{sprain}} your arm." },
+            { ru: "Не растяни связки запястья.", en: "Don’t {{sprain}} your wrist." },
             { ru: "Связка была порвана.", en: "The {{ligament}} has been torn." },
             {
               ru: "Дети необычайно легко подвергаются несчастным случаям.",
@@ -286,11 +286,11 @@ export function AdvancedLesson32Part1() {
             },
             {
               ru: "Я боюсь, что наши дети могут делать глупости, когда мы выйдем.",
-              en: "I’m afraid that our children can {{mess around}} when we go out.",
+              en: "I’m afraid that our children might {{mess around}} when we go out.",
             },
             {
-              ru: "Все раненые были помещены в отделение для жертв несчастных случаев.",
-              en: "All the injured have been taken to {{casualty.}}",
+              ru: "Всех раненых доставили в отделение неотложной помощи.",
+              en: "All the injured have been taken to {{A&E.}}",
             },
           ]}
         />
@@ -306,14 +306,14 @@ export function AdvancedLesson32Part1() {
             <strong>A:</strong> How are your kids, Barbara?
           </p>
           <p>
-            <strong>B:</strong> Fine. But Adam has been making a lot of trouble recently.
+            <strong>B:</strong> Fine. But Adam has been getting into a lot of trouble recently.
           </p>
           <p>
             <strong>A:</strong> I can’t believe it. He’s such a polite and friendly child.
           </p>
           <p>
             <strong>B:</strong> I mean he doesn’t hurt anybody but ... himself. This week he has
-            cracked his head twice and so he had to be taken to casualty.
+            cracked his head twice and so he had to be taken to A&E.
           </p>
           <p>
             <strong>A:</strong> I know what you’re talking about. Two days ago my younger son,
@@ -349,8 +349,8 @@ export function AdvancedLesson32Part1() {
           direction="en-ru"
           items={[
             {
-              en: "This week he has cracked his head twice and so he had to be taken to casualty.",
-              ru: "{{На этой неделе он разбил себе голову дважды, поэтому его надо было поместить в отделение для жертв несчастных случаев.}}",
+              en: "This week he has cracked his head twice and so he had to be taken to A&E.",
+              ru: "{{На этой неделе он дважды разбил себе голову, поэтому его пришлось отвезти в отделение неотложной помощи.}}",
             },
             {
               en: "Two days ago my younger son, Richard, was about to jump headlong into a pond.",
@@ -386,7 +386,7 @@ export function AdvancedLesson32Part1() {
           items={[
             {
               en: "What has Adam done this week?",
-              en2: "{{He has cracked his head twice and he had to be taken to casualty.}}",
+              en2: "{{He has cracked his head twice and he had to be taken to A&E.}}",
             },
             {
               en: "What did Richard want to do?",
@@ -440,7 +440,7 @@ export function AdvancedLesson32Part1() {
       <Group>
         <p>
           В грамматическом упражнении повторим артикли a и the. Вставьте в предложения подходящий
-          предлог:
+          артикль:
         </p>
         <ul>
           <li>
@@ -456,7 +456,7 @@ export function AdvancedLesson32Part1() {
             <EnLine text={"When does {{the}} sun rise?"} />
           </li>
           <li>
-            <EnLine text={"Today I am seeing {{the}} Queen of England."} />
+            <EnLine text={"Today I am meeting {{the}} Prime Minister."} />
           </li>
           <li>
             <EnLine text={"We need to buy more than {{a}} dozen eggs."} />
@@ -507,7 +507,7 @@ export function AdvancedLesson32Part1() {
             <EnLine text={"This pianist is {{a}} contemporary Chopin."} />
           </li>
           <li>
-            <EnLine text={"These days {{the}} typewriter is being replaced by {{the}} computer."} />
+            <EnLine text={"{{The}} typewriter was largely replaced by {{the}} computer."} />
           </li>
           <li>
             <EnLine text={"Have you ever met so handsome {{a}} man?"} />
@@ -559,7 +559,7 @@ export function AdvancedLesson32Part1() {
             },
             {
               ru: "Я играю на пианино, но не играю в футбол.",
-              en: "I play {{the piano,}} but I don’t play {{soccer.}}",
+              en: "I play {{the piano,}} but I don’t play {{football.}}",
             },
             {
               ru: "Как долго он находится в больнице?",
@@ -615,7 +615,7 @@ export function AdvancedLesson32Part1() {
         <p>
           <EnLine
             text={
-              "Если звуки [i], [i:], [ei] и [ai] встречаются в конце слова и следующее слово начинается с гласной, то между этими словами добавляем звук [j]"
+              "В слитной речи после конечных [i], [iː], [eɪ] и [aɪ] перед гласной следующего слова может звучать короткий переход, похожий на [j]."
             }
           />
         </p>
@@ -624,7 +624,7 @@ export function AdvancedLesson32Part1() {
           direction="en-en2"
           items={[
             { en: "the apple", en2: "[ðiˈjæpl]" },
-            { en: "my uncle", en2: "[maiˈjʌŋkl]" },
+            { en: "my uncle", en2: "[maɪˈjʌŋkl]" },
           ]}
         />
       </Group>
@@ -632,15 +632,15 @@ export function AdvancedLesson32Part1() {
         <p>
           <EnLine
             text={
-              "Если звуки [u:], [əu] и [au] встречаются в конце слова и следующее слово начинается с гласной, то между этими звуками добавляется звук [w]"
+              "В слитной речи после конечных [uː], [əʊ] и [aʊ] перед гласной следующего слова может звучать короткий переход, похожий на [w]."
             }
           />
         </p>
         <TransExercise
           direction="en-en2"
           items={[
-            { en: "blue eyes", en2: "[blu:ˈwaiz]" },
-            { en: "how easy", en2: "[hauˈwi:zi]" },
+            { en: "blue eyes", en2: "[bluːˈwaɪz]" },
+            { en: "how easy", en2: "[haʊˈwiːzi]" },
           ]}
         />
       </Group>

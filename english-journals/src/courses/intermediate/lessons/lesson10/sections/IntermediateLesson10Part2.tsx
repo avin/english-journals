@@ -89,7 +89,7 @@ export function IntermediateLesson10Part2() {
             },
             {
               ru: "Они не могут нам платить больше, не правда ли?",
-              en: "{{They can’t pay us more, can’t they?}}",
+              en: "{{They can’t pay us more, can they?}}",
             },
           ]}
         />
@@ -148,7 +148,7 @@ export function IntermediateLesson10Part2() {
             },
             {
               ru: "Они приехали в Пасхальный Понедельник, не правда ли?",
-              en: "They arrived on {{Easter Monday}}, {{did}} they?",
+              en: "They arrived on {{Easter Monday}}, {{didn’t}} they?",
             },
             {
               ru: "Это не очень ценно, не так ли?",
@@ -160,11 +160,11 @@ export function IntermediateLesson10Part2() {
             },
             {
               ru: "Ты не можешь заплатить сейчас, не так ли?",
-              en: "You can’t pay now, {{can’t you}}?",
+              en: "You can’t pay now, {{can you}}?",
             },
             {
               ru: "Ты опоздал на автобус, не правда ли?",
-              en: "You missed your bus, {{did you}}?",
+              en: "You missed your bus, {{didn’t you}}?",
             },
           ]}
         />
