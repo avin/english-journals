@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent, TouchEvent } from "react";
 import { usePracticePairs } from "@/components/lesson/TranslationPracticeProvider/TranslationPracticeProvider";
 import { shufflePracticePairs } from "@/lib/translation-practice";
@@ -9,6 +9,7 @@ import styles from "./TranslationPractice.module.scss";
 const soundStorageKey = "english-journals-practice-speech";
 const swipeThreshold = 48;
 const tapThreshold = 10;
+const roundTransitionDuration = 1800;
 
 interface Props {
   speech: ReturnType<typeof useSpeechSynthesis>;
@@ -23,29 +24,27 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
   const cardRef = useRef<HTMLDivElement>(null);
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
   const audioRef = useRef<AudioContext | null>(null);
+  const roundTimeoutRef = useRef<number | undefined>(undefined);
   const lastSpokenRef = useRef<{ text: string; language: SpeechLanguage } | null>(null);
   const titleId = useId();
   const [deck, setDeck] = useState<PracticePair[]>([]);
   const [index, setIndex] = useState(0);
   const [round, setRound] = useState(1);
+  const [isChangingRound, setIsChangingRound] = useState(false);
   const [revealed, setRevealed] = useState(false);
   const [sound, setSound] = useState(() => localStorage.getItem(soundStorageKey) !== "false");
   const [audioError, setAudioError] = useState("");
   const current = deck[index];
   const { cancel } = speech;
 
-  useEffect(() => {
-    return () => {
-      cancel();
-      void audioRef.current?.close();
-    };
-  }, [cancel]);
-
-  const stop = () => {
+  const stop = useCallback(() => {
+    window.clearTimeout(roundTimeoutRef.current);
     cancel();
     void audioRef.current?.close();
     audioRef.current = null;
-  };
+  }, [cancel]);
+
+  useEffect(() => stop, [stop]);
 
   const say = (text: string, language: SpeechLanguage, enabled = true) => {
     cancel();
@@ -63,6 +62,7 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
     setDeck(next);
     setIndex(0);
     setRound(1);
+    setIsChangingRound(false);
     setRevealed(false);
     setAudioError("");
     lastSpokenRef.current = null;
@@ -75,41 +75,62 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
     try {
       const audio = (audioRef.current ??= new AudioContext());
       void audio.resume().catch(() => setAudioError("Не удалось проиграть сигнал нового круга."));
-      const oscillator = audio.createOscillator();
-      const gain = audio.createGain();
-      const start = audio.currentTime;
-      oscillator.frequency.setValueAtTime(660, start);
-      oscillator.frequency.setValueAtTime(880, start + 0.12);
-      gain.gain.setValueAtTime(0, start);
-      gain.gain.linearRampToValueAtTime(0.12, start + 0.015);
-      gain.gain.exponentialRampToValueAtTime(0.001, start + 0.3);
-      oscillator.connect(gain);
-      gain.connect(audio.destination);
-      oscillator.start(start);
-      oscillator.stop(start + 0.3);
+      const start = audio.currentTime + 0.02;
+      const peakGain = 0.32;
+      const notes = [
+        { frequency: 523.25, offset: 0, duration: 0.14 },
+        { frequency: 659.25, offset: 0.18, duration: 0.14 },
+        { frequency: 783.99, offset: 0.36, duration: 0.14 },
+        { frequency: 659.25, offset: 0.54, duration: 0.13 },
+        { frequency: 783.99, offset: 0.72, duration: 0.26 },
+        { frequency: 1046.5, offset: 1.08, duration: 0.57 },
+      ];
+      for (const { frequency, offset, duration } of notes) {
+        const oscillator = audio.createOscillator();
+        const gain = audio.createGain();
+        const noteStart = start + offset;
+        const noteEnd = noteStart + duration;
+        oscillator.type = "triangle";
+        oscillator.frequency.value = frequency;
+        gain.gain.setValueAtTime(0, noteStart);
+        gain.gain.linearRampToValueAtTime(peakGain, noteStart + 0.015);
+        gain.gain.setValueAtTime(peakGain, noteStart + 0.06);
+        gain.gain.exponentialRampToValueAtTime(0.001, noteEnd);
+        oscillator.connect(gain);
+        gain.connect(audio.destination);
+        oscillator.start(noteStart);
+        oscillator.stop(noteEnd);
+      }
     } catch {
       setAudioError("Не удалось проиграть сигнал нового круга.");
     }
   };
 
   const move = (direction: -1 | 1, language: SpeechLanguage = "ru") => {
-    if (!current || (direction === -1 && index === 0)) {
+    if (!current || isChangingRound || (direction === -1 && index === 0)) {
       return;
     }
-    let nextDeck = deck;
-    let nextIndex = index + direction;
+    const nextIndex = index + direction;
+    cardRef.current?.focus({ preventScroll: true });
+    lastSpokenRef.current = null;
     if (nextIndex === deck.length) {
-      nextDeck = shufflePracticePairs(deck);
-      nextIndex = 0;
+      const nextDeck = shufflePracticePairs(deck);
+      cancel();
       setDeck(nextDeck);
+      setIndex(0);
       setRound((value) => value + 1);
+      setRevealed(false);
+      setIsChangingRound(true);
       playRoundSound();
+      roundTimeoutRef.current = window.setTimeout(() => {
+        setIsChangingRound(false);
+        say(nextDeck[0].ru, "ru", sound);
+      }, roundTransitionDuration);
+      return;
     }
     setIndex(nextIndex);
     setRevealed(language === "en");
-    cardRef.current?.focus({ preventScroll: true });
-    lastSpokenRef.current = null;
-    say(nextDeck[nextIndex][language], language, sound);
+    say(deck[nextIndex][language], language, sound);
   };
 
   const reveal = (enabled = true) => {
@@ -131,7 +152,7 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
   const onTouchEnd = (event: TouchEvent<HTMLDivElement>) => {
     const start = touchStartRef.current;
     touchStartRef.current = null;
-    if (!start) {
+    if (!start || isChangingRound) {
       return;
     }
     const touch = event.changedTouches[0];
@@ -139,13 +160,15 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
     const dy = touch.clientY - start.y;
     if (Math.abs(dx) >= swipeThreshold && Math.abs(dx) > Math.abs(dy)) {
       event.preventDefault();
-      move(dx < 0 ? 1 : -1);
+      const forward = dx < 0;
+      if (forward && !revealed) {
+        reveal(sound);
+      } else {
+        move(forward ? 1 : -1);
+      }
     } else if (
       Math.hypot(dx, dy) <= tapThreshold &&
-      event.target instanceof Element &&
-      event.target
-        .closest("button")
-        ?.contains(document.elementFromPoint(touch.clientX, touch.clientY))
+      event.currentTarget.contains(document.elementFromPoint(touch.clientX, touch.clientY))
     ) {
       event.preventDefault();
       reveal(revealed || sound);
@@ -162,7 +185,7 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
   };
 
   const onKeyDown = (event: KeyboardEvent<HTMLDialogElement>) => {
-    if (event.altKey || event.ctrlKey || event.metaKey || !current) {
+    if (event.altKey || event.ctrlKey || event.metaKey || !current || isChangingRound) {
       return;
     }
     switch (event.key) {
@@ -230,7 +253,7 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
         type="button"
         className={styles.trigger}
         aria-label="Тренировка перевода"
-        title={pairs.length ? "Тренировка перевода" : undefined}
+        title={pairs.length ? "Тренировка перевода предложений этого урока" : undefined}
         disabled={!pairs.length}
         onClick={open}
       >
@@ -261,6 +284,7 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
               aria-label="Автоматическая озвучка предложений"
               aria-pressed={sound}
               title={sound ? "Выключить автоозвучку" : "Включить автоозвучку"}
+              disabled={isChangingRound}
               onClick={toggleSound}
             >
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -306,28 +330,53 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
                 touchStartRef.current = null;
               }}
             >
-              <p className={styles.russian} lang="ru">
-                {current?.ru}
-              </p>
-              <button
-                type="button"
-                className={revealed ? styles.answer : styles.mask}
-                aria-label={revealed ? undefined : "Показать перевод"}
-                onClick={() => reveal(revealed || sound)}
-                lang={revealed ? "en" : "ru"}
-              >
-                <span
-                  className={revealed ? undefined : styles.hiddenAnswer}
-                  aria-hidden={!revealed}
-                >
-                  {current?.en}
-                </span>
-              </button>
+              {isChangingRound ? (
+                <output className={styles.roundNotice}>
+                  Отличная работа
+                  <span className={styles.stars} aria-hidden="true">
+                    <span>★</span>
+                    <span className={styles.centerStar}>★</span>
+                    <span>★</span>
+                  </span>
+                </output>
+              ) : (
+                <>
+                  <p className={styles.russian} lang="ru">
+                    {current?.ru}
+                  </p>
+                  <button
+                    type="button"
+                    className={revealed ? styles.answer : styles.mask}
+                    aria-label={revealed ? undefined : "Показать перевод"}
+                    onClick={(event) => {
+                      const selection = window.getSelection();
+                      if (
+                        revealed &&
+                        selection &&
+                        !selection.isCollapsed &&
+                        event.currentTarget.contains(selection.anchorNode)
+                      ) {
+                        return;
+                      }
+                      reveal(revealed || sound);
+                    }}
+                    lang={revealed ? "en" : "ru"}
+                  >
+                    <span
+                      className={revealed ? undefined : styles.hiddenAnswer}
+                      aria-hidden={!revealed}
+                    >
+                      {current?.en}
+                    </span>
+                  </button>
+                </>
+              )}
             </div>
             <button
               type="button"
               className={styles.arrow}
               aria-label="Следующее предложение"
+              disabled={isChangingRound}
               onClick={() => move(1)}
             >
               <svg viewBox="0 0 32 64" aria-hidden="true">
