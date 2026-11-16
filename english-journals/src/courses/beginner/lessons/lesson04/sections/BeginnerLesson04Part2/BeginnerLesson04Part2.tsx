@@ -198,7 +198,7 @@ export function BeginnerLesson04Part2() {
               en: "{{It takes an hour to go home.}}",
             },
             {
-              ru: "Он смотрит на (те) большие здания?",
+              ru: "Он смотрит на те большие здания?",
               en: "{{Does he look at those big buildings?}}",
             },
             {

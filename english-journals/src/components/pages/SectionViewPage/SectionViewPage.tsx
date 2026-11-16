@@ -19,6 +19,7 @@ import { coursePath } from "@/constants/routes";
 import { renderAdvancedSection } from "@/courses/advanced/renderAdvancedSection";
 import { renderBeginnerSection } from "@/courses/beginner/renderBeginnerSection";
 import { renderIntermediateSection } from "@/courses/intermediate/renderIntermediateSection";
+import { lastVisitedSectionStorageKey } from "@/lib/last-visited-section";
 import { useSpeechSynthesis } from "@/lib/use-speech-synthesis";
 import styles from "./SectionViewPage.module.scss";
 
@@ -60,9 +61,25 @@ export function SectionViewPage() {
     localStorage.setItem(maskedTextColorStorageKey, color);
   };
 
+  let section = null;
+  if (courseId === "advanced" && isAdvancedSectionId(sectionId)) {
+    section = { tocItem: getAdvancedTocItem(sectionId), content: renderAdvancedSection(sectionId) };
+  } else if (courseId === "beginner" && isBeginnerSectionId(sectionId)) {
+    section = { tocItem: getBeginnerTocItem(sectionId), content: renderBeginnerSection(sectionId) };
+  } else if (courseId === "intermediate" && isIntermediateSectionId(sectionId)) {
+    section = {
+      tocItem: getIntermediateTocItem(sectionId),
+      content: renderIntermediateSection(sectionId),
+    };
+  }
+
+  const visitedSectionId = section?.tocItem.id;
   useLayoutEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
-  }, [sectionId]);
+    if (visitedSectionId) {
+      localStorage.setItem(lastVisitedSectionStorageKey(courseId), visitedSectionId);
+      window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    }
+  }, [courseId, visitedSectionId]);
 
   useLayoutEffect(() => {
     const header = headerRef.current;
@@ -80,24 +97,11 @@ export function SectionViewPage() {
     return <Navigate to="/" replace />;
   }
 
-  const course = courses[courseId];
-
-  let section = null;
-  if (courseId === "advanced" && isAdvancedSectionId(sectionId)) {
-    section = { tocItem: getAdvancedTocItem(sectionId), content: renderAdvancedSection(sectionId) };
-  } else if (courseId === "beginner" && isBeginnerSectionId(sectionId)) {
-    section = { tocItem: getBeginnerTocItem(sectionId), content: renderBeginnerSection(sectionId) };
-  } else if (courseId === "intermediate" && isIntermediateSectionId(sectionId)) {
-    section = {
-      tocItem: getIntermediateTocItem(sectionId),
-      content: renderIntermediateSection(sectionId),
-    };
-  }
-
   if (!section) {
     return <Navigate to={coursePath(courseId)} replace />;
   }
 
+  const course = courses[courseId];
   const toc = { advanced: advancedToc, beginner: beginnerToc, intermediate: intermediateToc }[
     courseId
   ];
