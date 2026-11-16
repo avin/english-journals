@@ -13,12 +13,11 @@ const roundTransitionDuration = 1800;
 
 interface Props {
   speech: ReturnType<typeof useSpeechSynthesis>;
-  headerHeight: number;
   maskColor: string;
   maskedTextColor: string;
 }
 
-export function TranslationPractice({ speech, headerHeight, maskColor, maskedTextColor }: Props) {
+export function TranslationPractice({ speech, maskColor, maskedTextColor }: Props) {
   const pairs = usePracticePairs();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
@@ -240,11 +239,10 @@ export function TranslationPractice({ speech, headerHeight, maskColor, maskedTex
   const dialogStyle = useMemo(
     () =>
       ({
-        "--section-header-height": `${headerHeight}px`,
         "--lesson-mask-color": maskColor,
         "--lesson-masked-text-color": maskedTextColor,
       }) as CSSProperties,
-    [headerHeight, maskColor, maskedTextColor],
+    [maskColor, maskedTextColor],
   );
 
   return (

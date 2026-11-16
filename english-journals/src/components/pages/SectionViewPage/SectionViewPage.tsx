@@ -121,7 +121,6 @@ export function SectionViewPage() {
           <>
             <TranslationPractice
               speech={speech}
-              headerHeight={headerHeight}
               maskColor={maskColor}
               maskedTextColor={maskedTextColor}
             />
