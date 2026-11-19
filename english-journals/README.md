@@ -1,3 +1,12 @@
+## Сборка учебника
+
+- `npm run build` создаёт один файл `dist/index.html`. Его можно открыть в браузере с диска.
+- `npm run build:pwa` собирает сайт в `dist-pwa/`. Загрузите всё содержимое папки на статический хостинг с HTTPS. Можно разместить учебник в корне сайта или в подпапке.
+
+Откройте сайт с интернетом, чтобы браузер сохранил уроки и иллюстрации. Учебник можно установить из меню браузера и открывать без сети после загрузки файлов.
+
+Для локальной проверки PWA запустите `npm run preview -- --outDir dist-pwa`.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.

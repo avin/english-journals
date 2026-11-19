@@ -16,6 +16,7 @@
   "sortTailwindcss": true,
   "ignorePatterns": [
     "dist",
+    "dist-pwa",
     "dist-ssr",
     "coverage",
     "node_modules",

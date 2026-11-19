@@ -49,6 +49,7 @@
   },
   "ignorePatterns": [
     "dist",
+    "dist-pwa",
     "dist-ssr",
     "coverage",
     "storybook-static",
