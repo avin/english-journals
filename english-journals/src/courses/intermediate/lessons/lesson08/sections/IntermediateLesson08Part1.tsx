@@ -198,11 +198,11 @@ export function IntermediateLesson08Part1() {
               en: "They have bought it {{cheapest}}.",
             },
             {
-              ru: "Тебе нужно *больше* работать.",
+              ru: "Тебе нужно работать *усерднее*.",
               en: "You have to work {{harder}}.",
             },
             {
-              ru: "Теперь она поет *еще* прекраснее.",
+              ru: "Теперь она поет *более* прекрасно.",
               en: "She sings {{more}} beautifully now.",
             },
             {
@@ -214,7 +214,7 @@ export function IntermediateLesson08Part1() {
               en: "It is better to smoke {{less}}.",
             },
             {
-              ru: "Я не *очень хорошо* это вижу.",
+              ru: "Я *плохо* это вижу.",
               en: "I can’t see it {{well}}.",
             },
             {
@@ -222,7 +222,7 @@ export function IntermediateLesson08Part1() {
               en: "He spoke to me {{in a fatherly manner}}.",
             },
             {
-              ru: "Они *дружелюбно* улыбались нам.",
+              ru: "Они *дружелюбно* улыбались.",
               en: "They smiled {{in a friendly way}}.",
             },
             {
@@ -578,11 +578,11 @@ export function IntermediateLesson08Part1() {
           items={[
             {
               en: "That was **a most surprising** incident.",
-              ru: "То было очень необычное происшествие.",
+              ru: "То было очень удивительное происшествие.",
             },
             {
               en: "Those were **most surprising** incidents.",
-              ru: "То были весьма необычные происшествия.",
+              ru: "То были весьма удивительные происшествия.",
             },
           ]}
         />
@@ -745,7 +745,7 @@ export function IntermediateLesson08Part1() {
               en: "The cat ran to her {{mewing}} kittens.",
             },
             {
-              ru: "Она всегда знала об их присутствии.",
+              ru: "Она постоянно осознавала их присутствие.",
               en: "She was {{constantly}} aware of their presence.",
             },
             {
@@ -940,7 +940,7 @@ export function IntermediateLesson08Part1() {
           items={[
             {
               en: "The measure was **publicly** announced.",
-              ru: "Об этих мерах было объявлено публично.",
+              ru: "Об этой мере было объявлено публично.",
             },
           ]}
         />
@@ -1131,7 +1131,7 @@ export function IntermediateLesson08Part1() {
               en: "I {{nearly}} took the wrong bus.",
             },
             {
-              ru: "Он *вряд ли* знал, где находился.",
+              ru: "Он *почти не* понимал, где находился.",
               en: "He {{hardly}} knew where he was.",
             },
             {

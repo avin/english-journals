@@ -47,7 +47,7 @@ export function IntermediateLesson27Part1() {
                 en: "There were four {{burglaries}} in the same street.",
               },
               {
-                ru: "Во время этого ограбления было убито два человека.",
+                ru: "Во время того ограбления было убито два человека.",
                 en: "Two people were killed in that {{robbery}}.",
               },
               {
@@ -188,7 +188,7 @@ export function IntermediateLesson27Part1() {
               en: "{{I was among people whom I had not seen before.}}",
             },
             {
-              ru: "Они стояли напротив здания почты.",
+              ru: "Они стояли перед зданием почты.",
               en: "{{They were standing in front of the post office.}}",
             },
             {
@@ -329,7 +329,7 @@ export function IntermediateLesson27Part1() {
               en: "The {{spring}} has to be replaced.",
             },
             {
-              ru: "Мы надеемся, что ты проявишь большее упорство.",
+              ru: "Мы ожидаем, что ты проявишь большее упорство.",
               en: "We expect you to show more {{perseverance}}.",
             },
             {
@@ -469,7 +469,7 @@ export function IntermediateLesson27Part1() {
               en: "He couldn’t help {{overhearing}} it.",
             },
             {
-              ru: "Предвидится еще более низкий процент прибыли.",
+              ru: "Прогнозируется более низкая процентная ставка.",
               en: "A lower rate of interest is {{predicted}}.",
             },
             {
@@ -635,7 +635,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               en: "She __will hide__ the presents **so that** the children **will not** find them.",
-              ru: "Она прячет подарки, чтобы дети их не нашли.",
+              ru: "Она спрячет подарки, чтобы дети их не нашли.",
             },
             {
               en: "A meal __had been__ prepared **so that** we **might** eat before starting on our long journey.",
@@ -748,7 +748,7 @@ export function IntermediateLesson27Part1() {
               en: "{{There was such a large crowd that it would hardly be possible to find my friends.}}",
             },
             {
-              ru: "Мы оставили окна открытыми, чтобы в комнате по-прежнему было холодно.",
+              ru: "Мы оставили окна открытыми, чтобы в комнате оставалось прохладно.",
               en: "{{We left the windows open so that the room would stay cool.}}",
             },
             {

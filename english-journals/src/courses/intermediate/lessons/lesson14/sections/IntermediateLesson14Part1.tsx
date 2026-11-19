@@ -43,7 +43,7 @@ export function IntermediateLesson14Part1() {
                 en: "A {{glass}} of water will make you feel better.",
               },
               {
-                ru: "Дети любят такие истории.",
+                ru: "Детям нравятся такие истории.",
                 en: "Children like that kind of {{story}}.",
               },
               { ru: "Он не ест много мяса.", en: "He doesn’t eat much {{meat}}." },
@@ -60,7 +60,7 @@ export function IntermediateLesson14Part1() {
                 en: "You must not sell {{beer}} to very young people.",
               },
               {
-                ru: "Для той работы мне нужен молоток.",
+                ru: "Для этой работы мне нужен молоток.",
                 en: "I need a {{hammer}} for this job.",
               },
             ]}
@@ -528,7 +528,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "**Need** you **work** so hard?",
-              ru: "Тебе нужно так много работать?",
+              ru: "Тебе нужно так усердно работать?",
             },
           ]}
         />
@@ -644,7 +644,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "He **didn’t dare** (to) say it.",
-              ru: "Он не осмеливается это сказать.",
+              ru: "Он не осмелился это сказать.",
             },
             {
               en: "**Did** he **dare** (to) say it?",
@@ -688,7 +688,7 @@ export function IntermediateLesson14Part1() {
               ru: "Ему нужно много путешествовать.",
               en: "{{He needs to travel a lot.}}",
             },
-            { ru: "Им нужно было много гвоздей.", en: "{{They needed more nails.}}" },
+            { ru: "Им нужно было больше гвоздей.", en: "{{They needed more nails.}}" },
             {
               ru: "Он не смеет попросить меня.",
               en: "{{He doesn’t dare (to) ask me.}}",
@@ -865,7 +865,7 @@ export function IntermediateLesson14Part1() {
               en: "I {{didn’t dare}} (to) drive so fast.",
             },
             {
-              ru: "Разве они не осмелились поговорить с ним?",
+              ru: "Они осмелились поговорить с ним?",
               en: "{{Did}} they {{dare}} (to) speak to him?",
             },
             { ru: "Мы осмелились их атаковать.", en: "We {{dared}} to attack them." },
@@ -879,7 +879,7 @@ export function IntermediateLesson14Part1() {
               en: "There {{used to}} be many factories in this town.",
             },
             {
-              ru: "Здесь, бывало, играли дети.",
+              ru: "Там, бывало, играли дети.",
               en: "Children {{used to}} play there.",
             },
             {

@@ -17,7 +17,7 @@ export function IntermediateLesson21Part2() {
             direction="ru-en"
             items={[
               {
-                ru: "Это то, что может обнаружить только механик.",
+                ru: "Это предстоит выяснить механику.",
                 en: "That is something for the {{mechanic}} to find out.",
               },
               {
@@ -198,7 +198,7 @@ export function IntermediateLesson21Part2() {
               en: "{{I tell you I was listening to the radio, and that’s why I didn’t hear you.}}",
             },
             {
-              ru: "Этот мальчик очень смышлёный для своего возраста.",
+              ru: "Тот мальчик очень хитёр для своего возраста.",
               en: "{{That boy is very cunning for his age.}}",
             },
             {
@@ -316,7 +316,7 @@ export function IntermediateLesson21Part2() {
               en: "I did not know the {{deceased}} very well.",
             },
             {
-              ru: "Она оставила наследство своим котам.",
+              ru: "Она оставила состояние своим котам.",
               en: "She left a {{fortune}} to her cats.",
             },
             {
@@ -433,7 +433,7 @@ export function IntermediateLesson21Part2() {
               en: "He was still {{mourning}} the child he had lost so long ago.",
             },
             {
-              ru: "Это вполне нормально, что они должны так говорить.",
+              ru: "Вполне естественно, что они так говорят.",
               en: "It is quite {{natural}} that they should say that.",
             },
             {
@@ -494,7 +494,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               en: "He **sat knitting** a jersey.",
-              ru: "Она сидела и вязала свитер.",
+              ru: "Он сидел и вязал свитер.",
             },
             {
               en: "For a minute he **stood trying** to remember his visitor’s name.",
@@ -620,7 +620,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               en: "You needn’t tell me any more. I **understand**.",
-              ru: "Вам не следует говорить мне ничего больше. Я *понимаю*.",
+              ru: "Вам не нужно больше ничего мне говорить. Я *понимаю*.",
             },
           ]}
         />

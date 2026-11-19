@@ -52,7 +52,7 @@ export function IntermediateLesson13Appendix() {
           items={[
             {
               en: "He said that I might not do that.",
-              ru: "Он сказал, что я не должен делать это.",
+              ru: "Он сказал, что мне нельзя делать это.",
             },
           ]}
         />

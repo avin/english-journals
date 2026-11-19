@@ -61,7 +61,7 @@ export function IntermediateLesson23Appendix() {
             },
             {
               en: "I **like** __reading__.",
-              ru: "Я люблю читать.",
+              ru: "Мне нравится читать.",
             },
           ]}
         />

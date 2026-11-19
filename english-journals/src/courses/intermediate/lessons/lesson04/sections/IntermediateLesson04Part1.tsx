@@ -44,7 +44,7 @@ export function IntermediateLesson04Part1() {
                 en: "They still live in that {{square}}.",
               },
               {
-                ru: "В Вашем городе много памятников?",
+                ru: "В Вашем городе много статуй?",
                 en: "Are there many {{statues}} in your town?",
               },
               {
@@ -98,7 +98,7 @@ export function IntermediateLesson04Part1() {
                 en: "Have you {{written}} that letter yet?",
               },
               {
-                ru: "Она взяла (это) радио в свою комнату.",
+                ru: "Она отнесла (это) радио в свою комнату.",
                 en: "She {{took}} the radio {{into}} her room.",
               },
             ]}
@@ -473,7 +473,7 @@ export function IntermediateLesson04Part1() {
               en: "For a {{vertical}} landing we don’t need a runway.",
             },
             {
-              ru: "В прошлом пилотам приходилось вести самолет с малым количеством (почти без) приборов.",
+              ru: "В прошлом пилотам приходилось вести самолет с малым количеством приборов.",
               en: "In the past pilots had to {{navigate}} with few instruments.",
             },
             {
@@ -638,11 +638,11 @@ export function IntermediateLesson04Part1() {
             },
             {
               en: "Did you see who was standing **behind you**?",
-              ru: "Вы видели человека (стоящего) позади себя?",
+              ru: "Вы видели, кто стоял позади Вас?",
             },
             {
               en: "He has hardly any money **on him**.",
-              ru: "У него едва ли есть с собой деньги.",
+              ru: "У него почти нет с собой денег.",
             },
             {
               en: "She saw the sea far **below her**.",
@@ -842,7 +842,7 @@ export function IntermediateLesson04Part1() {
               en: "What animals are those? {{They}} are badgers.",
             },
             {
-              ru: "Я знаю эту книгу. Ее не стоит покупать.",
+              ru: "Я знаю ту книгу. Ее не стоит покупать.",
               en: "I know that book. {{It}} is not worth buying.",
             },
             {
@@ -866,7 +866,7 @@ export function IntermediateLesson04Part1() {
               en: "Who are the people over there? {{They}} are our new neighbours.",
             },
             {
-              ru: "Оставьте этого человека в покое. Он надежен.",
+              ru: "Оставьте того человека в покое. Он надежен.",
               en: "Leave that man alone. {{He}} is reliable.",
             },
             {

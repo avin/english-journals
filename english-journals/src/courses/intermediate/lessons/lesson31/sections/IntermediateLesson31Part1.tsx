@@ -18,7 +18,7 @@ export function IntermediateLesson31Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Не ошибается тот, кто ничего не делает. (*досл.:* Каждый, кто работает, делает ошибки.) (*поговорка*)",
+                ru: "Каждый, кто работает, делает ошибки.",
                 en: "Anyone who works makes {{mistakes}}.",
               },
               {
@@ -92,7 +92,7 @@ export function IntermediateLesson31Part1() {
                 en: "It doesn’t {{matter}} at all.",
               },
               {
-                ru: "Ты любишь абстрактное искусство?",
+                ru: "Тебе нравится абстрактное искусство?",
                 en: "Do you like {{abstract}} art?",
               },
               { ru: "Никто не возражал.", en: "Nobody {{disagreed}}." },
@@ -150,11 +150,11 @@ export function IntermediateLesson31Part1() {
             },
             { ru: "Они шли целый день.", en: "{{They kept on walking all day.}}" },
             {
-              ru: "Он обижен тем, что должен разговаривать со всеми этими репортерами.",
+              ru: "Он возмущается тем, что должен разговаривать со всеми этими людьми.",
               en: "{{He resents having to talk to all those people.}}",
             },
             {
-              ru: "Ты собираешься больше работать в будущем?",
+              ru: "Ты собираешься работать усерднее в будущем?",
               en: "{{Do you intend to work harder in future?}}",
             },
             { ru: "Я собираюсь бросить курить.", en: "{{I’m going to quit smoking.}}" },
@@ -596,7 +596,7 @@ export function IntermediateLesson31Part1() {
               en: "He is still {{mourning for}} his dead wife.",
             },
             {
-              ru: "Мы должны принять во внимание высокий процент прибыли.",
+              ru: "Мы должны принять во внимание высокую процентную ставку.",
               en: "We have to {{allow for}} the high rate of interest.",
             },
             {

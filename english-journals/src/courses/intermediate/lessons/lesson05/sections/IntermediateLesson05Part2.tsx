@@ -30,7 +30,7 @@ export function IntermediateLesson05Part2() {
                 en: "Can I still catch the {{plane}} to London?",
               },
               {
-                ru: "Он никогда не помнит имен.",
+                ru: "Он никогда не может запомнить имена людей.",
                 en: "He can never remember people’s {{names}}.",
               },
               {
@@ -175,7 +175,7 @@ export function IntermediateLesson05Part2() {
             },
             { ru: "Ее силы были истощены.", en: "{{Her strength was exhausted.}}" },
             {
-              ru: "Годовой доход был использован правильно.",
+              ru: "Доход был использован хорошо.",
               en: "{{The revenue was used well.}}",
             },
             {
@@ -706,7 +706,7 @@ export function IntermediateLesson05Part2() {
             },
             { ru: "Кобыла - это самка лошади.", en: "{{A mare is a female horse.}}" },
             { ru: "Его невеста - певица.", en: "{{His fiancee is a singer.}}" },
-            { ru: "Нам нужно больше санитаров.", en: "{{We need more male nurses.}}" },
+            { ru: "Нам нужно больше медбратьев.", en: "{{We need more male nurses.}}" },
             {
               ru: "Как эти канарейки шумят!",
               en: "{{What noise these canaries make!}}",
@@ -737,7 +737,7 @@ export function IntermediateLesson05Part2() {
               en: "{{The French make good wine.}}",
             },
             {
-              ru: "Датчане живут в равнинной местности.",
+              ru: "Датчане живут в равнинной стране.",
               en: "{{The Danes live in a flat country.}}",
             },
             { ru: "Теперь (этот) экипаж полный.", en: "{{The crew is complete now.}}" },

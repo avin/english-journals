@@ -62,7 +62,7 @@ export function IntermediateLesson28Part2() {
             },
             {
               en: "As far as I know he is very dexterous.",
-              ru: "{{Насколько я знаю, он очень способный.}}",
+              ru: "{{Насколько я знаю, он очень ловкий.}}",
             },
             {
               en: "I will come with you provided you don’t do such absurd things any more.",

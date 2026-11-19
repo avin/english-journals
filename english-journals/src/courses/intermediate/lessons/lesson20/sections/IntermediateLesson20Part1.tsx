@@ -148,7 +148,7 @@ export function IntermediateLesson20Part1() {
               en: "{{Burn this letter, please.}}",
             },
             {
-              ru: "Он разрушил гараж, врезавшись в него на своём автомобиле.",
+              ru: "Он разрушил сарай, врезавшись в него на своём автомобиле.",
               en: "{{He wrecked the shed by running his car into it.}}",
             },
             { ru: "Это еще неизвестно.", en: "{{It is not known yet.}}" },
@@ -389,7 +389,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "Use your handkerchief to **sneeze** into.",
-              ru: "Пользуйся носовым платком во время насморка (досл.:для чихания).",
+              ru: "Чихай в носовой платок.",
             },
             {
               en: "That disease used to be **deadly**.",
@@ -451,7 +451,7 @@ export function IntermediateLesson20Part1() {
               en: "{{Catching}} diseases can make millions of people ill.",
             },
             {
-              ru: "Это значительно снизило безработицу.",
+              ru: "Это эффективно снизило безработицу.",
               en: "It {{effectively}} reduced unemployment.",
             },
             {
@@ -632,7 +632,7 @@ export function IntermediateLesson20Part1() {
               en: "{{Do you think him to be prepared to do it?}}",
             },
             {
-              ru: "Она мечтала, чтобы ее приятель был богат.",
+              ru: "Она представляла себе, что ее приятель богат.",
               en: "{{She imagined her boy-friend to be rich.}}",
             },
             {
@@ -791,7 +791,7 @@ export function IntermediateLesson20Part1() {
               en: "{{He wanted the poem to be printed.}}",
             },
             {
-              ru: "Он хотел, чтобы другие тоже были приглашены.",
+              ru: "Он хотел бы, чтобы другие тоже были приглашены.",
               en: "{{He would like the others to be invited too.}}",
             },
           ]}
@@ -856,7 +856,7 @@ export function IntermediateLesson20Part1() {
               en: "{{Will you allow your child to be operated on?}}",
             },
             {
-              ru: "Он уговорил жену обратиться в больницу.",
+              ru: "Он уговорил жену, чтобы ее отвезли в больницу.",
               en: "{{He persuaded his wife to be taken to hospital.}}",
             },
             {

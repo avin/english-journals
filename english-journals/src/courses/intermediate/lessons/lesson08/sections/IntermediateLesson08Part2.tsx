@@ -113,7 +113,7 @@ export function IntermediateLesson08Part2() {
               en: "In this shop they sell {{children’s clothes}}.",
             },
             {
-              ru: "Она не хочет быть фермерской женой.",
+              ru: "Она не хочет быть женой фермера.",
               en: "She doesn’t want to be a {{farmer’s wife}}.",
             },
             {
@@ -160,7 +160,7 @@ export function IntermediateLesson08Part2() {
               en: "Which of these people lives {{farthest}} from you?",
             },
             {
-              ru: "В дальнейшем вы не встретите трудностей.",
+              ru: "Вы больше не встретите трудностей.",
               en: "You will meet no {{further}} difficulties.",
             },
             {
@@ -172,7 +172,7 @@ export function IntermediateLesson08Part2() {
               en: "The {{oldest}} trees have to be cut down.",
             },
             {
-              ru: "Взрослея, он становится беспокойнее.",
+              ru: "Чем старше он становится, тем беспокойнее он становится.",
               en: "{{The older}} he gets, {{the more restless}} he becomes.",
             },
             {

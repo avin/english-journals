@@ -136,7 +136,7 @@ export function IntermediateLesson26Part2() {
               en: "{{She couldn’t look up the number for the directory had been taken away.}}",
             },
             {
-              ru: "Когда бы я не набрал номер - он занят.",
+              ru: "Когда бы я ни набрал номер, он занят.",
               en: "{{Whenever I dial the number, it’s engaged.}}",
             },
             {

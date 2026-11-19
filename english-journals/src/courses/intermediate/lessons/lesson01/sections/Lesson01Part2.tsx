@@ -33,7 +33,7 @@ export function IntermediateLesson01Part2() {
               en: "This is the highest {{building}} in town.",
             },
             {
-              ru: "Когда я был мальчиком, дорожное движение было не таким интенсивным.",
+              ru: "Когда я был мальчиком, дорожное движение было неинтенсивным.",
               en: "When I was a {{boy}} there wasn’t much traffic.",
             },
             {
@@ -91,7 +91,7 @@ export function IntermediateLesson01Part2() {
             },
             { ru: "Ты хочешь быть доктором?", en: "{{Do you want to be a doctor?}}" },
             { ru: "Она католичка?", en: "{{Is she a Roman Catholic?}}" },
-            { ru: "Ей нравится быть няней.", en: "{{She likes being a nurse.}}" },
+            { ru: "Ей нравится быть медсестрой.", en: "{{She likes being a nurse.}}" },
             { ru: "Ее отец - полицейский.", en: "{{Her father is a policeman.}}" },
             { ru: "Больше он не пекарь.", en: "{{He is not a baker any more.}}" },
             { ru: "Он был тогда мясником.", en: "{{He was a butcher then.}}" },
@@ -108,7 +108,7 @@ export function IntermediateLesson01Part2() {
               en: "{{My daughter is a policewoman.}}",
             },
             {
-              ru: "Он многие годы был механиком.",
+              ru: "Он уже много лет работает механиком.",
               en: "{{He has been a mechanic for years.}}",
             },
             {
@@ -142,7 +142,7 @@ export function IntermediateLesson01Part2() {
               en: "To get there, we have to drive {{North}}.",
             },
             {
-              ru: "В теплую погоду я всегда одеваюсь в белое.",
+              ru: "В жаркую погоду я всегда одеваюсь в белое.",
               en: "In hot weather I always dress in {{white}}.",
             },
             {
@@ -628,7 +628,7 @@ export function IntermediateLesson01Part2() {
               en: "Is there anything we can do about {{crime}}?",
             },
             {
-              ru: "Воровство наказывается достаточно строго?",
+              ru: "Кража со взломом наказывается достаточно строго?",
               en: "Is {{burglary}} punished severely enough?",
             },
             {
@@ -651,7 +651,7 @@ export function IntermediateLesson01Part2() {
               ru: "Ты разговаривал с пассажирами из твоего купе?",
               en: "Did you speak to {{the passengers in your compartment}}?",
             },
-            { ru: "Она не любит собак.", en: "She doesn’t like {{dogs}}." },
+            { ru: "Ей не нравятся собаки.", en: "She doesn’t like {{dogs}}." },
           ]}
         />
       </Group>
@@ -685,7 +685,7 @@ export function IntermediateLesson01Part2() {
             },
             { ru: "Они уезжают во Францию.", en: "{{They are leaving for France.}}" },
             {
-              ru: "Нам приходится использовать это в качестве приемной.",
+              ru: "Нам приходится использовать это в качестве зала ожидания.",
               en: "{{We have to use this as a waiting room.}}",
             },
             {

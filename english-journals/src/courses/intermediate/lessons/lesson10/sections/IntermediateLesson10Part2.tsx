@@ -123,7 +123,7 @@ export function IntermediateLesson10Part2() {
               en: "It is sold out, {{which}} is very disappointing.",
             },
             {
-              ru: "Что я бы хотел знать, так это как соревноваться?",
+              ru: "Я бы хотел знать, как конкурировать.",
               en: "{{What}} I would like to know is how to compete.",
             },
             {
@@ -135,7 +135,7 @@ export function IntermediateLesson10Part2() {
               en: "It was only ten minutes {{to}} three and I told him {{so}}.",
             },
             {
-              ru: "Она любит ходить по магазинам, и её дочь тоже.",
+              ru: "Ей нравится ходить по магазинам, и её дочери тоже.",
               en: "She likes shopping, and {{so does}} her daughter.",
             },
             {

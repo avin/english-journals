@@ -322,7 +322,7 @@ export function IntermediateLesson15Part2() {
               en: "We all hope we’ll go to {{heaven}}.",
             },
             {
-              ru: "Они проводят большую часть дня в молитве.",
+              ru: "Они проводят значительную часть дня в молитве.",
               en: "They spend much of their day in {{prayer}}.",
             },
             {
@@ -374,7 +374,7 @@ export function IntermediateLesson15Part2() {
             },
             {
               en: "He is a very **ignorant** man.",
-              ru: "Он большой невежа.",
+              ru: "Он очень невежественный человек.",
             },
             {
               en: "The criminal **confessed** his crimes.",
@@ -629,7 +629,7 @@ export function IntermediateLesson15Part2() {
               en: "{{She doesn’t always join us.}}",
             },
             {
-              ru: "Мы не желаем делать это снова.",
+              ru: "Мы не стремимся делать это снова.",
               en: "{{We are not eager to do it again.}}",
             },
             { ru: "Мне не нужно ждать этого.", en: "{{I needn’t wait for it.}}" },
@@ -653,7 +653,7 @@ export function IntermediateLesson15Part2() {
               en: "{{Hardly had he taken off when he was attacked.}}",
             },
             {
-              ru: "Она находится вместе со своей мамой.",
+              ru: "Она остановилась у своей мамы.",
               en: "{{She is staying with her mother.}}",
             },
             { ru: "Их вскоре арестовали.", en: "{{They were soon arrested.}}" },
@@ -670,7 +670,7 @@ export function IntermediateLesson15Part2() {
             },
             { ru: "Мне почистили пальто.", en: "{{I had my coat cleaned.}}" },
             {
-              ru: "Вам уже починили часы?",
+              ru: "Вам починили часы?",
               en: "{{Did you have your watch repaired?}}",
             },
             {

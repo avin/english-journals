@@ -17,7 +17,7 @@ export function IntermediateLesson26Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "От твоего дома до моего недалеко.",
+                ru: "Расстояние между нашими домами довольно небольшое.",
                 en: "The {{distance}} between our houses is quite short.",
               },
               {
@@ -25,7 +25,7 @@ export function IntermediateLesson26Part1() {
                 en: "The house next to ours was struck by {{lightning}}.",
               },
               {
-                ru: "В этой канаве совсем нет воды.",
+                ru: "В этой канаве почти нет воды.",
                 en: "There is hardly any water in this {{ditch}}.",
               },
               {
@@ -37,7 +37,7 @@ export function IntermediateLesson26Part1() {
                 en: "In tropical countries it is dark soon after {{sunset}}.",
               },
               {
-                ru: "После бури на небе появилась прекрасная радуга.",
+                ru: "После грозы на небе появилась прекрасная радуга.",
                 en: "After the thunderstorm there was a beautiful {{rainbow}} in the sky.",
               },
               {
@@ -145,7 +145,7 @@ export function IntermediateLesson26Part1() {
               en: "{{If you try harder you may succeed.}}",
             },
             {
-              ru: "Если сейчас очень поздно, то я могу вернуться завтра.",
+              ru: "Если сейчас слишком поздно, то я, возможно, вернусь завтра.",
               en: "{{If it is too late now I might come back tomorrow.}}",
             },
             {
@@ -162,7 +162,7 @@ export function IntermediateLesson26Part1() {
             },
             { ru: "Какая же она рассеянная!", en: "{{How absent-minded she is!}}" },
             {
-              ru: "Как благородны эти люди!",
+              ru: "Как щедры эти люди!",
               en: "{{How generous these people are!}}",
             },
             {
@@ -485,7 +485,7 @@ export function IntermediateLesson26Part1() {
               en: "We have some {{delicate}} matters to discuss.",
             },
             {
-              ru: "Он предпринял напрасную попытку вытащить тонущего человека.",
+              ru: "Он предпринял напрасную попытку добраться до тонущего человека.",
               en: "He made a {{vain}} attempt to reach the drowning man.",
             },
             {
@@ -536,7 +536,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               en: "Do you **have** any work to do?",
-              ru: "Ты должен что-то делать?",
+              ru: "У тебя есть какая-нибудь работа?",
             },
             {
               en: "It was late already, so we **didn’t have** another game.",
@@ -851,7 +851,7 @@ export function IntermediateLesson26Part1() {
           items={[
             {
               en: "He could not go in **because** the door was locked.",
-              ru: "Он не мог войти, потому что двери были закрыты на ключ.",
+              ru: "Он не мог войти, потому что дверь была заперта.",
             },
             {
               en: "**As** I had visitors I could not do any work.",
@@ -914,7 +914,7 @@ export function IntermediateLesson26Part1() {
               en: "{{He never has sugar in his tea, does he?}}",
             },
             {
-              ru: "Она говорит, что это очень трудно, и она уже прекратила попытки.",
+              ru: "Она говорит, что это слишком трудно, и она уже прекратила попытки.",
               en: "{{She says that it’s too difficult and that she has stopped trying.}}",
             },
             {

@@ -159,7 +159,7 @@ export function IntermediateLesson30Part2() {
               en: "{{His languid movements warned me not to expect much help from him.}}",
             },
             {
-              ru: "Он одел свои самые старые вещи.",
+              ru: "Он надел свои самые старые вещи.",
               en: "{{He put his oldest clothes on.}}",
             },
             {

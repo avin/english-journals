@@ -39,7 +39,7 @@ export function IntermediateLesson07Part2() {
               en: "Can {{rich}} people buy anything they want?",
             },
             {
-              ru: "*Летом* я люблю плавать.",
+              ru: "*Летом* мне нравится плавать.",
               en: "In {{summer}} I like to go swimming.",
             },
             {
@@ -47,7 +47,7 @@ export function IntermediateLesson07Part2() {
               en: "How can we help those {{poor}} people?",
             },
             {
-              ru: "Мы любим гулять *в парке*.",
+              ru: "Нам нравится гулять *в парке*.",
               en: "We like walking in the {{park}}.",
             },
             {
@@ -67,7 +67,7 @@ export function IntermediateLesson07Part2() {
               en: "There is a lot of {{water}} on the floor.",
             },
             {
-              ru: "Когда я пью много *кофе*, я не могу спать.",
+              ru: "Когда я пью слишком много *кофе*, я не могу спать.",
               en: "I can’t sleep when I drink too much {{coffee}}.",
             },
             {
@@ -369,7 +369,7 @@ export function IntermediateLesson07Part2() {
               en: "The {{hind legs}} of frogs are eaten by many people.",
             },
             {
-              ru: "У кошек очень хороший слух.",
+              ru: "У кошек хороший слух.",
               en: "Cats have a good {{sense}} of hearing.",
             },
             { ru: "У обезьян длинные хвосты.", en: "{{Monkeys}} have long tails." },
@@ -473,7 +473,7 @@ export function IntermediateLesson07Part2() {
             },
             {
               en: "She **is very keen on** going to the cinema.",
-              ru: "Она очень любит ходить в кино.",
+              ru: "Она очень увлекается походами в кино.",
             },
             {
               en: "**Nocturnal** animals sleep by day.",
@@ -520,7 +520,7 @@ export function IntermediateLesson07Part2() {
               en: "The two of us have {{strayed from}} the others.",
             },
             {
-              ru: "Он очень любит смотреть телевизор.",
+              ru: "Ему очень нравится смотреть телевизор.",
               en: "He is very {{keen}} on watching television.",
             },
             {
@@ -579,7 +579,7 @@ export function IntermediateLesson07Part2() {
             },
             {
               en: "**This** guest of my mother’s left early.",
-              ru: "Этот гость моей матери ушел раньше всех.",
+              ru: "Этот гость моей матери ушел рано.",
             },
             {
               en: "Have **any** guests of my mother’s arrived by car?",
@@ -807,7 +807,7 @@ export function IntermediateLesson07Part2() {
               en: "{{The cat has been sick in the kitchen.}}",
             },
             {
-              ru: "Перед рассветом он проснулся.",
+              ru: "Перед рассветом он не спал.",
               en: "{{He was awake before dawn.}}",
             },
             {

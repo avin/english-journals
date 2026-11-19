@@ -48,7 +48,7 @@ export function IntermediateLesson32Part2() {
             { en: "See to it immediately.", ru: "{{Займись этим немедленно.}}" },
             {
               en: "What is the rise in the rate of interest attributed to?",
-              ru: "{{Чем объясняется возрастание процента прибыли?}}",
+              ru: "{{Чем объясняется повышение процентной ставки?}}",
             },
             {
               en: "Has it ever occurred to you that you might be badly paid for this work?",
@@ -80,7 +80,7 @@ export function IntermediateLesson32Part2() {
             },
             {
               en: "Will you look into this matter in my absence?",
-              ru: "{{Ты не мог бы проконтролировать этот вопрос в мое отсутствие?}}",
+              ru: "{{Ты не мог бы разобраться в этом вопросе в мое отсутствие?}}",
             },
           ]}
         />
@@ -107,7 +107,7 @@ export function IntermediateLesson32Part2() {
               en: "{{The children are longing for the Christmas holidays.}}",
             },
             {
-              ru: "Ты уже обращался по поводу этой работы?",
+              ru: "Ты обращался по поводу той работы?",
               en: "{{Have you applied for that job?}}",
             },
             {

@@ -126,7 +126,7 @@ export function IntermediateLesson31Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Она любит плавать?", en: "{{Does she like swimming?}}" },
+            { ru: "Ей нравится плавать?", en: "{{Does she like swimming?}}" },
             {
               ru: "Разве ты не видишь, что он ничего не хочет сейчас говорить?",
               en: "{{Can’t you see he prefers not to say anything now?}}",
@@ -665,7 +665,7 @@ export function IntermediateLesson31Part2() {
               en: "{{Reliability makes up for the car’s lack of speed.}}",
             },
             {
-              ru: "Откуда происходит тот стиль музыки?",
+              ru: "Откуда происходит этот стиль музыки?",
               en: "{{Where does this kind of music originate from?}}",
             },
             {
@@ -673,7 +673,7 @@ export function IntermediateLesson31Part2() {
               en: "{{The artist referred to his earlier paintings.}}",
             },
             {
-              ru: "Не говори так быстро. Я не могу не отставать от тебя.",
+              ru: "Не говори так быстро. Я не могу за тобой успеть.",
               en: "{{Don’t speak so fast. I can’t keep up with you.}}",
             },
             {

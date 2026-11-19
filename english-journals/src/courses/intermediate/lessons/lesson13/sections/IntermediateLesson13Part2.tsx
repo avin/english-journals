@@ -102,7 +102,7 @@ export function IntermediateLesson13Part2() {
                 en: "It {{began}} five minutes later.",
               },
               {
-                ru: "Большинство детей любят сладости.",
+                ru: "Большинству детей нравятся сладости.",
                 en: "Most children like {{sweet}} things.",
               },
               {
@@ -192,7 +192,7 @@ export function IntermediateLesson13Part2() {
               en: "{{He sold the fewest amplifiers.}}",
             },
             {
-              ru: "Это занимает меньше времени, чем ты думаешь.",
+              ru: "Это займет меньше времени, чем ты думаешь.",
               en: "{{It will take less time than you think.}}",
             },
             {
@@ -422,7 +422,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               en: "She likes wearing colourful clothes.",
-              ru: "Она любит носить яркую одежду.",
+              ru: "Ей нравится носить яркую одежду.",
             },
           ]}
         />
@@ -461,7 +461,7 @@ export function IntermediateLesson13Part2() {
               en: "A {{colourful}} crowd came to see their performance.",
             },
             {
-              ru: "В прошлом году он вступил в какую-то непонятную группу.",
+              ru: "В прошлом году он вступил в малоизвестную группу.",
               en: "He joined an {{obscure}} group last year.",
             },
             {
@@ -566,7 +566,7 @@ export function IntermediateLesson13Part2() {
           items={[
             {
               en: "He said that I must give it back.",
-              ru: "Он сказал, что я должен отдать это.",
+              ru: "Он сказал, что я должен вернуть это.",
             },
             {
               en: "He told me he must be careful not to say too much.",
@@ -595,7 +595,7 @@ export function IntermediateLesson13Part2() {
           items={[
             {
               en: "We will have to be very careful not to say too much.",
-              ru: "Нам нужно будет быть осторожными, чтобы не сказать слишком много.",
+              ru: "Нам нужно будет быть очень осторожными, чтобы не сказать слишком много.",
             },
             {
               en: "He has always had to walk.",

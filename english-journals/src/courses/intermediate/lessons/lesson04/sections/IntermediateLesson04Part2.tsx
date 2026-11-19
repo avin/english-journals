@@ -25,7 +25,7 @@ export function IntermediateLesson04Part2() {
               en: "{{The weasel has gone. Didn’t you see it running away?}}",
             },
             {
-              ru: "Он не любит кроликов, как и я.",
+              ru: "Ему не нравятся кролики, как и мне.",
               en: "{{He doesn’t like rabbits, and neither do I.}}",
             },
             {

@@ -49,7 +49,7 @@ export function IntermediateLesson23Part2() {
                 en: "In our {{zoo}} there are two black panthers.",
               },
               {
-                ru: "Я должен забрать этот документ в ратушу.",
+                ru: "Я должен отнести этот документ в ратушу.",
                 en: "I have to take this paper to the {{town hall}}.",
               },
               {
@@ -154,7 +154,7 @@ export function IntermediateLesson23Part2() {
               en: "{{I supposed they would leave one day later.}}",
             },
             {
-              ru: "Он написал, что останется еще на неделю.",
+              ru: "Он написал, что останется на неделю.",
               en: "{{He wrote that he would stay for a week.}}",
             },
             {
@@ -238,7 +238,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "We speak of an overdraft when you have to withdraw more money than you have in your account.",
-              ru: "Мы говорим о превышении банковского кредита тогда, когда нужно выплатить больше денег, чем есть на счете.",
+              ru: "Мы говорим об овердрафте, когда нужно снять больше денег, чем есть на счете.",
             },
             {
               en: "Please give me that list of addresses.",
@@ -406,7 +406,7 @@ export function IntermediateLesson23Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты знаешь, где можно со мной встретиться.",
+              ru: "Ты знаешь, где можно со мной связаться.",
               en: "You know where you can {{contact}} me.",
             },
             { ru: "Сколько я тебе должен?", en: "How much do I {{owe}} you?" },
@@ -462,7 +462,7 @@ export function IntermediateLesson23Part2() {
           items={[
             {
               en: "I **like** __reading__.",
-              ru: "Я люблю читать.",
+              ru: "Мне нравится читать.",
             },
             {
               en: "I **would like** __to go__ now.",
@@ -620,7 +620,7 @@ export function IntermediateLesson23Part2() {
               en: "{{My father intends to disinherit/disinheriting me for some reason or other.}}",
             },
             {
-              ru: "Они любят путешествовать за границей.",
+              ru: "Им нравится путешествовать за границу.",
               en: "{{They like travelling abroad.}}",
             },
             {

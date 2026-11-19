@@ -53,7 +53,7 @@ export function IntermediateLesson30Part1() {
                 en: "You shouldn’t make {{promises}} you can’t keep.",
               },
               {
-                ru: "Сколько стоит подписка на эту газету?",
+                ru: "Сколько стоит подписка на ту газету?",
                 en: "What does a {{subscription}} to that newspaper cost?",
               },
               {
@@ -275,7 +275,7 @@ export function IntermediateLesson30Part1() {
             },
             {
               en: "Do you like **doing sums**?",
-              ru: "Любишь ли ты считать?",
+              ru: "Нравится ли тебе считать?",
             },
             {
               en: "What **chance** is there that it will rain today?",
@@ -291,7 +291,7 @@ export function IntermediateLesson30Part1() {
             },
             {
               en: "Did you like **arithmetic** at school?",
-              ru: "Ты любил арифметику в школе?",
+              ru: "Тебе нравилась арифметика в школе?",
             },
             {
               en: "A **pocket calculator** can save you time.",
@@ -303,7 +303,7 @@ export function IntermediateLesson30Part1() {
             },
             {
               en: "He hates doing **fractions**.",
-              ru: "Он не любит выполнять действия с дробями (дробью).",
+              ru: "Он ненавидит выполнять действия с дробями.",
             },
             {
               en: "You have made a mistake in this **addition**.",
@@ -657,7 +657,7 @@ export function IntermediateLesson30Part1() {
               en: "I can’t doubt the {{candour}} of his words.",
             },
             {
-              ru: "Это было самое ужасное переживание.",
+              ru: "Это было очень ужасное переживание.",
               en: "It was a most {{horrible}} experience.",
             },
             {
@@ -696,7 +696,7 @@ export function IntermediateLesson30Part1() {
               ru: "Великолепие сцены нас поразило.",
               en: "The {{splendour}} of the scene impressed us.",
             },
-            { ru: "Ты любишь фильмы ужасов?", en: "Do you like {{horror}} films?" },
+            { ru: "Тебе нравятся фильмы ужасов?", en: "Do you like {{horror}} films?" },
             {
               ru: "Мы никогда не забудем мужество тех солдат.",
               en: "We shall never forget the {{valour}} of those soldiers.",
@@ -788,7 +788,7 @@ export function IntermediateLesson30Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я пробовал их одеть, но они были не моего размера.",
+              ru: "Я пробовал их надеть, но они были не моего размера.",
               en: "{{I tried to put them on, but they were not my size.}}",
             },
             {
@@ -940,7 +940,7 @@ export function IntermediateLesson30Part1() {
               en: "{{All the trees along the road had been cut down.}}",
             },
             {
-              ru: "Одень (свое) пальто, когда будешь выходить.",
+              ru: "Надень (свое) пальто, когда будешь выходить.",
               en: "{{Put on your coat when you go out.}}",
             },
             {
@@ -949,7 +949,7 @@ export function IntermediateLesson30Part1() {
             },
             { ru: "Он подлый человек.", en: "{{He is a contemptible person.}}" },
             {
-              ru: "Есть ли какое-нибудь реальное улучшение?",
+              ru: "Есть ли какое-нибудь заметное улучшение?",
               en: "{{Is there any perceptible improvement?}}",
             },
             {

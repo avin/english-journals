@@ -18,7 +18,7 @@ export function IntermediateLesson03Part2() {
           <TransExercise
             direction="ru-en"
             items={[
-              { ru: "Что за этой стеной?", en: "What is {{behind}} that wall?" },
+              { ru: "Что за той стеной?", en: "What is {{behind}} that wall?" },
               {
                 ru: "Сколько раз Вы пытались? - Пять раз.",
                 en: "How often have you tried? - {{Five times}}",
@@ -49,7 +49,7 @@ export function IntermediateLesson03Part2() {
                 en: "Only a little light came {{through}} the window.",
               },
               {
-                ru: "Это пальто очень короткое для высокого человека.",
+                ru: "Это пальто слишком короткое для высокого человека.",
                 en: "This coat is too {{short}} for a tall person.",
               },
               {
@@ -513,7 +513,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               en: "That **bull** is very heavy. **He** looks dangerous.",
-              ru: "Этот *бык* очень большой. *Он* выглядит угрожающе.",
+              ru: "Тот *бык* очень тяжелый. *Он* выглядит опасным.",
             },
           ]}
         />
@@ -585,7 +585,7 @@ export function IntermediateLesson03Part2() {
               en: "Look at that little duck. {{It}} stays close to {{its}} mother.",
             },
             {
-              ru: "Мне все еще нравится этот стол. *Ему* восемь лет.",
+              ru: "Мне все еще нравится тот стол. *Ему* восемь лет.",
               en: "I still like that table. {{It}} is eight years old now.",
             },
             {
@@ -605,7 +605,7 @@ export function IntermediateLesson03Part2() {
               en: "I’m waiting for the bus. {{It}} is late again.",
             },
             {
-              ru: "Кошка следит за *своим* (её) котенком очень хорошо.",
+              ru: "Кошка очень хорошо заботится о *своих* детёнышах.",
               en: "The cat looks after {{her}} young very well.",
             },
             {
@@ -617,7 +617,7 @@ export function IntermediateLesson03Part2() {
               en: "I knew there was a rat there but I didn’t see {{it}}.",
             },
             {
-              ru: "Вы не сможете купить эту корову. *Она* слишком дорогая.",
+              ru: "Вы не сможете купить ту корову. *Она* слишком дорогая.",
               en: "You can’t buy that cow. {{She}} is too expensive.",
             },
           ]}

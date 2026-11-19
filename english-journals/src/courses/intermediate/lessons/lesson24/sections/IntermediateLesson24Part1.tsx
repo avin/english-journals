@@ -29,7 +29,7 @@ export function IntermediateLesson24Part1() {
                 en: "He lives in a small {{village}} not far from here.",
               },
               {
-                ru: "Что растет на этих полях?",
+                ru: "Что выращивают на этих полях?",
                 en: "What is grown on these {{fields}}?",
               },
               {
@@ -99,7 +99,7 @@ export function IntermediateLesson24Part1() {
                 en: "Farmhands were {{making hay}} in the hot sun.",
               },
               {
-                ru: "Сначала нужно смолотить пшеницу.",
+                ru: "Сначала нужно обмолотить пшеницу.",
                 en: "The wheat has to be {{threshed}} first.",
               },
               {
@@ -111,7 +111,7 @@ export function IntermediateLesson24Part1() {
                 en: "We’ve been {{digging}} potatoes all day.",
               },
               {
-                ru: "Любишь ли ты жить в деревне?",
+                ru: "Нравится ли тебе жить в деревне?",
                 en: "Do you like living {{in the country}}?",
               },
               {
@@ -518,7 +518,7 @@ export function IntermediateLesson24Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Никогда не забуду, как мы были там целую неделю.",
+              ru: "Никогда не забуду, как я был там целую неделю.",
               en: "{{I will never forget being there for a week.}}",
             },
             {
@@ -722,7 +722,7 @@ export function IntermediateLesson24Part1() {
               en: "{{They forgot to check the engine of the car.}}",
             },
             {
-              ru: "Я забыл спросить, где я могу с ним встретиться.",
+              ru: "Я забыл спросить, где я могу с ним связаться.",
               en: "{{I forgot to ask where I can contact him.}}",
             },
             {
@@ -738,7 +738,7 @@ export function IntermediateLesson24Part1() {
               en: "{{As far as I am concerned it isn’t worth watching.}}",
             },
             {
-              ru: "Кстати, в восемь я должен быть на свидании.",
+              ru: "Кстати, в восемь я должен быть на собрании.",
               en: "{{That reminds me! I have to be at a meeting at eight.}}",
             },
             {
@@ -894,7 +894,7 @@ export function IntermediateLesson24Part1() {
               en: "{{I will contact you as soon as I have further news.}}",
             },
             {
-              ru: "Магазины будут открыты через пять минут.",
+              ru: "Магазины откроются через пять минут.",
               en: "{{The shops open in five minutes.}}",
             },
             {

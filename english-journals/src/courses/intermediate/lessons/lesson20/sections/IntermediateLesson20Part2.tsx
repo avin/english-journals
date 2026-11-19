@@ -62,7 +62,7 @@ export function IntermediateLesson20Part2() {
               en: "{{Let them have the house during the holidays.}}",
             },
             {
-              ru: "Она надеется, что я буду проводить с ней все время.",
+              ru: "Она ожидает, что я буду проводить с ней все время.",
               en: "{{She expects me to spend all my time with her.}}",
             },
             {
@@ -97,7 +97,7 @@ export function IntermediateLesson20Part2() {
             },
             {
               en: "He considered the coat to be too expensive.",
-              ru: "{{Он считал, что это пальто очень дорогое.}}",
+              ru: "{{Он считал, что это пальто слишком дорогое.}}",
             },
             {
               en: "I understand that a complete recovery will take months.",
@@ -105,7 +105,7 @@ export function IntermediateLesson20Part2() {
             },
             {
               en: "They imagined we knew hardly anything about it.",
-              ru: "{{Им казалось, что мы немного знаем об этом.}}",
+              ru: "{{Им казалось, что мы почти ничего об этом не знаем.}}",
             },
             {
               en: "I suppose they are Frenchmen.",
@@ -129,7 +129,7 @@ export function IntermediateLesson20Part2() {
             },
             {
               en: "They ordered the subject to be taught at our school.",
-              ru: "{{Они приказали изучать этот предмет в нашей школе.}}",
+              ru: "{{Они приказали преподавать этот предмет в нашей школе.}}",
             },
             {
               en: "I would love that song to be sung tonight.",

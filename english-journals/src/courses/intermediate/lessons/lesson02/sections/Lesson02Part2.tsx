@@ -74,7 +74,7 @@ export function IntermediateLesson02Part2() {
               en: "{{I am at a loss what to do with a double bed.}}",
             },
             {
-              ru: "Вы еще не обменялись рукопожатием с этими англичанами.",
+              ru: "Вы еще не обменялись рукопожатием с теми англичанами.",
               en: "{{You have not shaken hands with those Englishmen yet.}}",
             },
             {

@@ -56,7 +56,7 @@ export function IntermediateLesson06Part2() {
               en: "{{I have lived in this barracks long enough.}}",
             },
             {
-              ru: "Они задавали бесконечные вопросы.",
+              ru: "Они задали длинную серию вопросов.",
               en: "{{They asked a long series of questions.}}",
             },
             {
@@ -141,7 +141,7 @@ export function IntermediateLesson06Part2() {
               en: "Is there much industry in {{Ukraine}}?",
             },
             {
-              ru: "Пожалуйста, можно мне купить два десятка ручек?",
+              ru: "Пожалуйста, можно мне двадцать ручек?",
               en: "May I have a {{score}} pens, please?",
             },
             {

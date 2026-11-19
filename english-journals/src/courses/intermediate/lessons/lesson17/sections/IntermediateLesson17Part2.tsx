@@ -38,7 +38,7 @@ export function IntermediateLesson17Part2() {
                 en: "You need a larger {{shopping-bag}}.",
               },
               {
-                ru: "Всегда проси счёт (досл.: квитанцию).",
+                ru: "Всегда проси чек (квитанцию).",
                 en: "Always ask for a {{receipt}}.",
               },
               {
@@ -50,7 +50,7 @@ export function IntermediateLesson17Part2() {
                 en: "This dress is a great {{bargain}}; it costs only half the usual price.",
               },
               {
-                ru: "Не все продавцы здесь заняты делом (досл.: полезны).",
+                ru: "Не все продавцы здесь готовы помочь.",
                 en: "Not all the {{shop-assistants}} here are helpful.",
               },
               {
@@ -286,11 +286,11 @@ export function IntermediateLesson17Part2() {
             },
             {
               en: "That **novelist** has travelled a lot in Spain.",
-              ru: "Этот романист много путешествовал по Испании.",
+              ru: "Тот романист много путешествовал по Испании.",
             },
             {
               en: "The **critics** do not agree very often.",
-              ru: "Критики часто не соглашаются.",
+              ru: "Критики не так уж часто соглашаются друг с другом.",
             },
             {
               en: "We have seats in the fifth **row**.",
@@ -417,7 +417,7 @@ export function IntermediateLesson17Part2() {
             },
             {
               en: "Only after his death did he become **famous**.",
-              ru: "Только после смерти он стал действительно знаменитым.",
+              ru: "Только после смерти он стал знаменитым.",
             },
             {
               en: "**Constructive** criticism may be very helpful.",
@@ -647,7 +647,7 @@ export function IntermediateLesson17Part2() {
           items={[
             {
               en: "We are **__looking forward__** to their **coming**.",
-              ru: "Мы рады их приезду.",
+              ru: "Мы с нетерпением ждем их приезда.",
             },
           ]}
         />
@@ -682,7 +682,7 @@ export function IntermediateLesson17Part2() {
               en: "{{She was introduced to all of them.}}",
             },
             {
-              ru: "Содержание было нам неясно. (досл.: Содержание нам не открыли.)",
+              ru: "Содержание нам не раскрыли.",
               en: "{{The contents were not revealed to us.}}",
             },
             {

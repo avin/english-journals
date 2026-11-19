@@ -43,7 +43,7 @@ export function IntermediateLesson11Part1() {
                 en: "The {{sky}} was completely blue.",
               },
               {
-                ru: "Закутай горло в эту шаль.",
+                ru: "Обмотай эту шаль вокруг шеи.",
                 en: "Put this {{shawl}} around your neck.",
               },
               {
@@ -55,7 +55,7 @@ export function IntermediateLesson11Part1() {
                 en: "You can’t wear a jersey in this {{heat}}!",
               },
               {
-                ru: "Одень плащ перед тем, как выходить на улицу.",
+                ru: "Надень плащ перед тем, как выходить на улицу.",
                 en: "Put your {{coat}} on before you go out.",
               },
               {
@@ -331,7 +331,7 @@ export function IntermediateLesson11Part1() {
               en: "Would you like to be an {{announcer}}?",
             },
             {
-              ru: "Сколько динамиков у тебя в комнате?",
+              ru: "Сколько динамиков у тебя в гостиной?",
               en: "How many {{loudspeakers}} have you got in your living-room?",
             },
             {
@@ -544,7 +544,7 @@ export function IntermediateLesson11Part1() {
           items={[
             {
               en: "That was **all** __that was left there__. (придаточное предложение)",
-              ru: "Это было всё, что осталось.",
+              ru: "Это было всё, что там осталось.",
             },
           ]}
         />
@@ -734,7 +734,7 @@ export function IntermediateLesson11Part1() {
               en: "{{She gave a book to each boy.}}",
             },
             {
-              ru: "Каждый ребенок любит получать подарки.",
+              ru: "Каждому ребенку нравится получать подарки.",
               en: "{{Every child likes to get presents.}}",
             },
             {

@@ -138,7 +138,7 @@ export function IntermediateLesson28Part1() {
               en: "{{Little attention was paid to the news of the attack.}}",
             },
             {
-              ru: "Перевод снова был признан ошибочным?",
+              ru: "Перевод снова критиковали?",
               en: "{{Was the translation found fault with again?}}",
             },
             {
@@ -455,11 +455,11 @@ export function IntermediateLesson28Part1() {
               en: "We have to {{endeavour}} to create a better world.",
             },
             {
-              ru: "Любишь ли ты растворимый кофе?",
+              ru: "Нравится ли тебе растворимый кофе?",
               en: "Do you like {{instant}} coffee?",
             },
             {
-              ru: "Нет смысла отказываться: мы знаем, что Вы это сделали.",
+              ru: "Нет смысла отрицать: мы знаем, что Вы это сделали.",
               en: "It’s no use {{denying}}: we know you did it.",
             },
             {
@@ -633,7 +633,7 @@ export function IntermediateLesson28Part1() {
               en: "{{Such an accident was what she had always feared.}}",
             },
             {
-              ru: "Мой отец имеет такую же специальность, как и у его отца (досл.: является тем, кем был его отец).",
+              ru: "Мой отец — то же, кем был его отец.",
               en: "{{My father is what his father was.}}",
             },
             {
@@ -678,7 +678,7 @@ export function IntermediateLesson28Part1() {
           items={[
             {
               en: "The news **__that__**__ the fighting had stopped__ made us very happy.",
-              ru: "Новость о том, что битва закончилась, сделала нас очень счастливыми.",
+              ru: "Новость о том, что боевые действия прекратились, сделала нас очень счастливыми.",
             },
             {
               en: "The fact **__that__**__ you are older than I am__ does not mean that I have no rights at all.",
@@ -783,7 +783,7 @@ export function IntermediateLesson28Part1() {
               en: "{{It is clear that prices will rise further.}}",
             },
             {
-              ru: "Он знает, что нет смысла отказываться.",
+              ru: "Он знает, что нет смысла отрицать.",
               en: "{{He knows that it isn’t any use denying.}}",
             },
             {
@@ -803,7 +803,7 @@ export function IntermediateLesson28Part1() {
               en: "{{There is no doubt that their stupidity will cost them money.}}",
             },
             {
-              ru: "Я люблю ее за ее простоту.",
+              ru: "Она мне нравится за свою простоту.",
               en: "{{I like her for her simplicity.}}",
             },
             {
@@ -819,7 +819,7 @@ export function IntermediateLesson28Part1() {
               en: "{{Don’t you see the oddity of her behaviour?}}",
             },
             {
-              ru: "Он любит читать книги об античности.",
+              ru: "Ему нравится читать книги об античности.",
               en: "{{He likes reading books about antiquity.}}",
             },
             {

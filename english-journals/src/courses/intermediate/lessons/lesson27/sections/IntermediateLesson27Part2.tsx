@@ -50,7 +50,7 @@ export function IntermediateLesson27Part2() {
                 en: "What caused her {{death}}?",
               },
               {
-                ru: "Шантаж сделал его бедняком.",
+                ru: "Он потерял все свои деньги из-за шантажа.",
                 en: "He lost all his money because of {{blackmail}}.",
               },
               {
@@ -274,7 +274,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "Before us lay a vast **expanse** of forest.",
-              ru: "Перед нами находится огромное лесное пространство.",
+              ru: "Перед нами лежало огромное лесное пространство.",
             },
             {
               en: "This is a **violation** of our rights.",
@@ -282,7 +282,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "A **treaty** is unlikely.",
-              ru: "Договор не представляется возможным.",
+              ru: "Заключение договора маловероятно.",
             },
             {
               en: "The article is supplied with many accessories.",
@@ -651,7 +651,7 @@ export function IntermediateLesson27Part2() {
               en: "{{We did as we were told.}}",
             },
             {
-              ru: "Стоял такой шум, что люди с трудом слышали друг друга.",
+              ru: "Стоял такой шум, что людям было трудно докричаться друг до друга.",
               en: "{{There was such a noise that people had trouble making themselves heard.}}",
             },
             {

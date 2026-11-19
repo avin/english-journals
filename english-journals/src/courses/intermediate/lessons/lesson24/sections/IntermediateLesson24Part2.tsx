@@ -26,7 +26,7 @@ export function IntermediateLesson24Part2() {
             },
             {
               en: "My parents like going for a walk on a summer evening.",
-              ru: "{{Мои родители любят гулять летним вечером.}}",
+              ru: "{{Моим родителям нравится гулять летним вечером.}}",
             },
             {
               en: "We prefer to go on foot because otherwise we will be there much too early.",
@@ -54,7 +54,7 @@ export function IntermediateLesson24Part2() {
             },
             {
               en: "He doesn’t remember overtaking such a car.",
-              ru: "{{Он не помнил, чтобы он обгонял такой автомобиль.}}",
+              ru: "{{Он не помнит, чтобы обгонял такой автомобиль.}}",
             },
             {
               en: "My secretary forgot to stick a stamp on the envelope.",
@@ -124,7 +124,7 @@ export function IntermediateLesson24Part2() {
               ru: "Она ненавидит заполнять формуляры.",
               en: "{{She hates filling in forms.}}",
             },
-            { ru: "То ведро нужно вылить.", en: "{{That bucket needs emptying.}}" },
+            { ru: "То ведро нужно опорожнить.", en: "{{That bucket needs emptying.}}" },
             {
               ru: "Я хочу ему позвонить; пожалуйста, найдите его домашний номер.",
               en: "{{I want to call him; please look up his home number.}}",

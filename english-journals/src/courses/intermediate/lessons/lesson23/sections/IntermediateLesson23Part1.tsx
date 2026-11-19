@@ -124,7 +124,7 @@ export function IntermediateLesson23Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Он любит смотреть на корабли, которые возвращаются в порт.",
+              ru: "Ему нравится смотреть на корабли, которые возвращаются в порт.",
               en: "{{He enjoys watching the ships returning to the harbour.}}",
             },
             {
@@ -197,7 +197,7 @@ export function IntermediateLesson23Part1() {
               en: "{{Is it any use taking these sleeping pills?}}",
             },
             {
-              ru: "Он любит послушать свою любимую музыку после трудового дня.",
+              ru: "Ему нравится слушать свою любимую музыку после напряженного дня.",
               en: "{{He likes listening to his favourite music after a busy day.}}",
             },
           ]}
@@ -438,7 +438,7 @@ export function IntermediateLesson23Part1() {
               en: "Don’t touch anything with those {{sticky}} fingers of yours.",
             },
             {
-              ru: "Я как раз закончил диктовать письма.",
+              ru: "Я почти закончил диктовать письма.",
               en: "I have almost finished {{dictating}} letters.",
             },
             {
@@ -675,7 +675,7 @@ export function IntermediateLesson23Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Он начал двигаться прямо к двери.",
+              ru: "Он начал двигаться к двери.",
               en: "{{He began to move/moving towards the door.}}",
             },
             {
@@ -707,7 +707,7 @@ export function IntermediateLesson23Part1() {
               en: "{{They continue to send/sending it to the wrong address.}}",
             },
             {
-              ru: "Мы отложили обед до тех пор, пока не закончим.",
+              ru: "Мы отложили обед до тех пор, пока не закончили.",
               en: "{{We put off having dinner until we had finished.}}",
             },
             {

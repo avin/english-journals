@@ -76,7 +76,7 @@ export function IntermediateLesson32Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Намного труднее сбить бронированный самолет.",
+                ru: "Труднее сбить бронированный самолет.",
                 en: "It’s more difficult to shoot down an {{armoured}} plane.",
               },
               {
@@ -112,7 +112,7 @@ export function IntermediateLesson32Part1() {
                 en: "On the way back they were {{brought down}}.",
               },
               {
-                ru: "Эти фабрики снова будут подвергнуты бомбардировке.",
+                ru: "Те фабрики снова будут подвергнуты бомбардировке.",
                 en: "Those factories will be {{bombed}} again.",
               },
               {
@@ -139,7 +139,7 @@ export function IntermediateLesson32Part1() {
               en: "{{I regret to tell you it’s too late now.}}",
             },
             {
-              ru: "Он не помнит, чтобы пришлось увидеть что-то необычное.",
+              ru: "Он не помнит, чтобы видел что-то необычное.",
               en: "{{He doesn’t remember seeing anything unusual.}}",
             },
             {
@@ -350,7 +350,7 @@ export function IntermediateLesson32Part1() {
               en: "I’m sure that no {{offence}} was meant by these remarks.",
             },
             {
-              ru: "Он всегда пытался достичь своей цели путем жульничества и обмана.",
+              ru: "Он всегда пытался достичь своей цели путем обмана и лжи.",
               en: "He has always tried to reach his goal by means of {{deception}} and lies.",
             },
           ]}
@@ -454,7 +454,7 @@ export function IntermediateLesson32Part1() {
               en: "I will remind her of it at an {{appropriate}} moment.",
             },
             {
-              ru: "Его выражение лица свидетельствовало о том (говорило мне), что он ушел обиженным.",
+              ru: "Выражение его лица говорило мне, что он обиделся.",
               en: "The look on his face told me he felt {{offended}}.",
             },
             {

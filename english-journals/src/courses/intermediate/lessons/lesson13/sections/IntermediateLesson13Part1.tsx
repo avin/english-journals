@@ -86,7 +86,7 @@ export function IntermediateLesson13Part1() {
               { ru: "Он стал слишком толстым.", en: "He has grown much too {{fat}}." },
               { ru: "Пожалуйста, налей чай.", en: "Please {{pour out}} the tea." },
               {
-                ru: "Ты любишь жареную картошку?",
+                ru: "Тебе нравится жареная картошка?",
                 en: "Do you like {{fried}} potatoes?",
               },
               {
@@ -151,11 +151,11 @@ export function IntermediateLesson13Part1() {
               en: "{{They agreed to be there at ten o’clock on Tuesday.}}",
             },
             {
-              ru: "Он часто оставляет двери открытыми.",
+              ru: "Он часто оставляет дверь открытой.",
               en: "{{He often leaves the door open.}}",
             },
             {
-              ru: "Я всегда настраиваюсь на ту станцию.",
+              ru: "Я всегда настраиваюсь на эту станцию.",
               en: "{{I always tune in to this station.}}",
             },
             {
@@ -258,7 +258,7 @@ export function IntermediateLesson13Part1() {
             { en: "I like large orchestras.", ru: "Мне нравятся большие оркестры." },
             {
               en: "Teenagers love that kind of music.",
-              ru: "Подросткам нравится такая музыка.",
+              ru: "Подростки любят такую музыку.",
             },
             {
               en: "How many members has that group?",
@@ -319,11 +319,11 @@ export function IntermediateLesson13Part1() {
               en: "The {{guitar}} is an important instrument in pop music.",
             },
             {
-              ru: "Не только подростки любят поп-музыку.",
+              ru: "Поп-музыка нравится не только подросткам.",
               en: "It is not only {{teenagers}} that like pop music.",
             },
             {
-              ru: "Эта группа больше не существует.",
+              ru: "Та группа больше не существует.",
               en: "That {{group}} no longer exists.",
             },
             {
@@ -387,7 +387,7 @@ export function IntermediateLesson13Part1() {
             },
             {
               en: "Now you will hear an instrumental piece of music.",
-              ru: "Теперь вы услышите немного инструментальной музыки.",
+              ru: "Теперь вы услышите инструментальное музыкальное произведение.",
             },
             { en: "This guitar needs tuning.", ru: "Эту гитару нужно настроить." },
             {
@@ -396,13 +396,13 @@ export function IntermediateLesson13Part1() {
             },
             {
               en: "This group is mostly liked by middle-aged people.",
-              ru: "Эту группу, в основном, любят люди среднего возраста.",
+              ru: "Эта группа нравится в основном людям среднего возраста.",
             },
             {
               en: "She comes from a very musical family.",
               ru: "Она - из очень музыкальной семьи.",
             },
-            { en: "We like dancing very much.", ru: "Мы очень любим танцевать." },
+            { en: "We like dancing very much.", ru: "Нам очень нравится танцевать." },
             {
               en: "When will their next record be released?",
               ru: "Когда выйдет их следующая пластинка?",
@@ -410,7 +410,7 @@ export function IntermediateLesson13Part1() {
             { en: "Who is conducting tonight?", ru: "Кто дирижирует сегодня вечером?" },
             {
               en: "I like the vocal parts best.",
-              ru: "Больше всего я люблю вокальные партии.",
+              ru: "Больше всего мне нравятся вокальные партии.",
             },
           ]}
         />
@@ -482,7 +482,7 @@ export function IntermediateLesson13Part1() {
           items={[
             {
               en: "You may spend all of the money.",
-              ru: "Ты можешь потратить все свои деньги.",
+              ru: "Ты можешь потратить все эти деньги.",
             },
             { en: "May I sit down?", ru: "Можно садиться?" },
             { en: "They may arrive early.", ru: "Они могут приехать рано." },
@@ -547,7 +547,7 @@ export function IntermediateLesson13Part1() {
             },
             {
               en: "I told him we hadn’t been permitted to build such a high office there.",
-              ru: "Я сказал ему, что ему не было разрешено строить там такое высокое здание офиса.",
+              ru: "Я сказал ему, что нам не было разрешено строить там такое высокое здание офиса.",
             },
           ]}
         />
@@ -617,7 +617,7 @@ export function IntermediateLesson13Part1() {
               ru: "Нам разрешили вернуться последним поездом.",
               en: "{{We were allowed to return by the last train.}}",
             },
-            { ru: "Мог бы работать больше.", en: "{{You might work harder.}}" },
+            { ru: "Мог бы работать усерднее.", en: "{{You might work harder.}}" },
             {
               ru: "Возможно, они это сделают, если ты попросишь их об этом.",
               en: "{{They might do it if you ask them to.}}",

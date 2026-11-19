@@ -22,7 +22,7 @@ export function IntermediateLesson21Part1() {
                 en: "The {{struggle}} between the two peoples went on for years.",
               },
               {
-                ru: "Эта задача будет очень тяжелой для такого старого человека.",
+                ru: "Эта задача будет слишком трудной для такого пожилого человека.",
                 en: "This {{task}} will be too difficult for such an old man.",
               },
               {
@@ -38,7 +38,7 @@ export function IntermediateLesson21Part1() {
                 en: "The {{play}} was postponed because some of the actors were ill.",
               },
               {
-                ru: "Он едва ли знал кого-либо из тех людей, которых там встретил.",
+                ru: "Он почти никого не знал из тех людей, которых там встретил.",
                 en: "He hardly knew any of the {{persons}} he met there.",
               },
               {
@@ -298,11 +298,11 @@ export function IntermediateLesson21Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Мы познакомились с этими людьми во время нашего медового месяца.",
+              ru: "Мы встретили этих людей во время нашего медового месяца.",
               en: "We met these people on our {{honeymoon}}.",
             },
             {
-              ru: "Ты не можешь считать, что близнецы - это неудача.",
+              ru: "Ты не можешь считать близнецов несчастьем.",
               en: "You can’t consider {{twins}} a misfortune.",
             },
             { ru: "Я восхищаюсь ее смирением.", en: "I admire her {{resignation}}." },
@@ -319,7 +319,7 @@ export function IntermediateLesson21Part1() {
               en: "We can not sell this to {{minors}}.",
             },
             {
-              ru: "Она любит читать о Средневековье.",
+              ru: "Ей нравится читать о Средневековье.",
               en: "She likes reading about {{the Middle Ages}}.",
             },
             {
@@ -598,7 +598,7 @@ export function IntermediateLesson21Part1() {
               en: "{{For her to wait patiently is an unusual thing.}}",
             },
             {
-              ru: "Лучше всего было бы, если бы ты быстро нашел другую работу.",
+              ru: "Лучше всего было бы, если бы ты вскоре нашел другую работу.",
               en: "{{The best thing would be for you to find another job soon.}}",
             },
             {

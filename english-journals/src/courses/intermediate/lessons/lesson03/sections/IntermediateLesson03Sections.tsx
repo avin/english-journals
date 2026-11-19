@@ -114,7 +114,7 @@ export function IntermediateLesson03Part1() {
             { ru: "Мы ей не сказали.", en: "{{We haven’t told her.}}" },
             { ru: "Это неправда.", en: "{{It is not true.}}" },
             {
-              ru: "Мы выращиваем это растение из-за его листьев.",
+              ru: "Мы выращиваем это растение ради его листьев.",
               en: "{{We grow this plant for its leaves.}}",
             },
             {
@@ -587,7 +587,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               en: "Turn that **music** off, please. I don’t like **it**.",
-              ru: "Выключи эту *музыку*, пожалуйста. *Она* мне не нравится.",
+              ru: "Выключи ту *музыку*, пожалуйста. *Она* мне не нравится.",
             },
             {
               en: "This **floor** has to be cleaned. **It** is very dirty.",
@@ -599,7 +599,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               en: "Do you see that **cat**? **It** plays in my garden every day.",
-              ru: "Ты видишь этого кота? Он играет в моем саду каждый день.",
+              ru: "Ты видишь того кота? Он играет в моем саду каждый день.",
             },
           ]}
         />

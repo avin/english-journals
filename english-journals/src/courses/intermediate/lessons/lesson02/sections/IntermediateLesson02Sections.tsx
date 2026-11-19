@@ -40,13 +40,13 @@ export function IntermediateLesson02Part1() {
                 ru: "Вы всегда ездите на велосипеде?",
                 en: "Do you always go by {{bicycle}}?",
               },
-              { ru: "Я люблю сидеть у окна.", en: "I like sitting by the {{window}}." },
+              { ru: "Мне нравится сидеть у окна.", en: "I like sitting by the {{window}}." },
               {
-                ru: "В какой комнате Вы поставили мой багаж?",
+                ru: "В какую комнату Вы поставили мой багаж?",
                 en: "In what {{room}} have you put my luggage?",
               },
               {
-                ru: "Она не любит шум уличного движения.",
+                ru: "Ей не нравится шум уличного движения.",
                 en: "She doesn’t like the noise of the {{traffic}}.",
               },
               {
@@ -145,7 +145,7 @@ export function IntermediateLesson02Part1() {
               en: "Please translate this into {{English}}.",
             },
             {
-              ru: "Мы очень старались (хотели) победить.",
+              ru: "Мы старались победить больше всех.",
               en: "We tried {{hardest}} to win.",
             },
             {
@@ -227,7 +227,7 @@ export function IntermediateLesson02Part1() {
               en: "You are prepared {{least}}, I think.",
             },
             {
-              ru: "Нам не нужна информация, которую мы там получили.",
+              ru: "Нам не нужна была информация, которую мы там получили.",
               en: "We didn’t need {{the information}} we got there.",
             },
             {
@@ -327,11 +327,11 @@ export function IntermediateLesson02Part1() {
             },
             {
               en: "The **pilot** flies the plane.",
-              ru: "Пилот (летчик) летает на самолете.",
+              ru: "Пилот управляет самолетом.",
             },
             {
               en: "They took leave of us in the **departure lounge**.",
-              ru: "Они попрощались с нами в зале ожидания.",
+              ru: "Они попрощались с нами в зале вылета.",
             },
           ]}
         />
@@ -378,7 +378,7 @@ export function IntermediateLesson02Part1() {
               en: "The {{flight attendant}} brings us our drinks.",
             },
             {
-              ru: "Зал ожидания часто переполнен.",
+              ru: "Зал вылета часто переполнен.",
               en: "The {{departure lounge}} is often crowded.",
             },
             {
@@ -884,7 +884,7 @@ export function IntermediateLesson02Part1() {
               en: "{{To the satisfaction of all of us we got our money back.}}",
             },
             {
-              ru: "Эти португальцы потеряли терпение.",
+              ru: "Те португальцы потеряли терпение.",
               en: "{{Those Portuguese have lost patience.}}",
             },
             {

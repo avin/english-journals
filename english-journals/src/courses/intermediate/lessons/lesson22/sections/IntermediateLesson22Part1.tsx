@@ -106,7 +106,7 @@ export function IntermediateLesson22Part1() {
                 en: "{{Are you sure}} it’s enough?",
               },
               {
-                ru: "Это достаточно рискованное дело для меня.",
+                ru: "Для меня это слишком рискованное дело.",
                 en: "That is too {{risky}} a thing for me to do.",
               },
               {
@@ -117,7 +117,7 @@ export function IntermediateLesson22Part1() {
                 ru: "Вы уже заполнили формуляр?",
                 en: "Have you {{filled}} in the form yet?",
               },
-              { ru: "Скоро мы уплатим больше.", en: "We will soon {{deposit}} more." },
+              { ru: "Скоро мы внесём на счёт больше.", en: "We will soon {{deposit}} more." },
             ]}
           />
         </Group>
@@ -150,8 +150,8 @@ export function IntermediateLesson22Part1() {
               ru: "Курение должно быть запрещено в общественных местах.",
               en: "{{Smoking should be forbidden in public places.}}",
             },
-            { ru: "Любишь ли ты плавание?", en: "{{Do you like swimming?}}" },
-            { ru: "Никто не любит ждать.", en: "{{Nobody likes waiting.}}" },
+            { ru: "Нравится ли тебе плавать?", en: "{{Do you like swimming?}}" },
+            { ru: "Никому не нравится ждать.", en: "{{Nobody likes waiting.}}" },
             { ru: "Увидеть - значит поверить.", en: "{{Seeing is believing.}}" },
             {
               ru: "Ты здорово нам поможешь, если будешь писать разборчиво.",
@@ -162,7 +162,7 @@ export function IntermediateLesson22Part1() {
               en: "{{I don’t like driving in the dark.}}",
             },
             {
-              ru: "Она любит плавание в реке.",
+              ru: "Ей нравится плавать в реке.",
               en: "{{She likes swimming in the river.}}",
             },
             {
@@ -190,7 +190,7 @@ export function IntermediateLesson22Part1() {
               en: "{{Without looking at anybody she hurried through the streets.}}",
             },
             {
-              ru: "Кто может отучить его пить так много?",
+              ru: "Кто может помешать ему пить так много?",
               en: "{{Who can prevent him from drinking so much?}}",
             },
             {
@@ -388,7 +388,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               en: "The way he bears his loss is **admirable**.",
-              ru: "То, как он переносит свою утрату, достойно удивления.",
+              ru: "То, как он переносит свою утрату, достойно восхищения.",
             },
             {
               en: "Try **to control** your emotions.",
@@ -512,7 +512,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               en: "You **love** that kind of film, don’t you?",
-              ru: "Тебе нравятся такие фильмы, не так ли?",
+              ru: "Ты любишь такие фильмы, не так ли?",
             },
             {
               en: "He **hates** pop music.",
@@ -620,7 +620,7 @@ export function IntermediateLesson22Part1() {
               en: "{{She likes many kinds of music.}}",
             },
             {
-              ru: "Мой брат не любит длинных речей.",
+              ru: "Мой брат ненавидит длинные речи.",
               en: "{{My brother hates long speeches.}}",
             },
             {
@@ -665,7 +665,7 @@ export function IntermediateLesson22Part1() {
               en: "{{I am seeing his teachers regularly but that doesn’t help much.}}",
             },
             {
-              ru: "Я думаю о продаже этого дома (почти уже решился на это).",
+              ru: "Я думаю о продаже этого дома.",
               en: "{{I’ve been thinking of selling this house.}}",
             },
           ]}
@@ -777,7 +777,7 @@ export function IntermediateLesson22Part1() {
               en: "{{You will find the newspaper in the living-room.}}",
             },
             {
-              ru: "Эти предупредительные огни совсем не работают.",
+              ru: "Этот предупредительный огонь совсем не работает.",
               en: "{{The warning-light does not work at all.}}",
             },
             {
@@ -831,7 +831,7 @@ export function IntermediateLesson22Part1() {
               en: "{{He supposes that they will soon return it.}}",
             },
             {
-              ru: "Я люблю этого ребенка, но у меня нет времени, чтобы им заняться.",
+              ru: "Я люблю этого ребенка, но у меня слишком мало времени, чтобы о нем заботиться.",
               en: "{{I love this child, but I have too little time to take care of them.}}",
             },
             { ru: "Слышишь ли ты тот шум?", en: "{{Do you hear that noise?}}" },

@@ -30,7 +30,7 @@ export function IntermediateLesson18Part1() {
                 en: "I would like to have {{tiles}} on the wall of my kitchen.",
               },
               {
-                ru: "Пол следует вытереть (шваброй).",
+                ru: "Пол следует вымыть шваброй.",
                 en: "The floor has to be cleaned with a {{mop}}.",
               },
               {
@@ -160,7 +160,7 @@ export function IntermediateLesson18Part1() {
             },
             { ru: "Какой высокий ты вырос!", en: "How tall you have {{grown}}!" },
             {
-              ru: "Я познакомился с ними в Австрии.",
+              ru: "Я встретил их в Австрии.",
               en: "I {{met}} them in Austria.",
             },
             {
@@ -262,7 +262,7 @@ export function IntermediateLesson18Part1() {
               en: "I have read the Polish **translation**.",
               ru: "Я прочитала (этот) польский перевод.",
             },
-            { en: "Do you like **poetry**?", ru: "Вы любите поэзию?" },
+            { en: "Do you like **poetry**?", ru: "Вам нравится поэзия?" },
             {
               en: "He takes an interest in Russian **literature**.",
               ru: "Он интересуется русской литературой.",
@@ -293,7 +293,7 @@ export function IntermediateLesson18Part1() {
             },
             {
               en: "That **poem** is too difficult for me.",
-              ru: "Эта поэма слишком трудна для меня.",
+              ru: "Та поэма слишком трудна для меня.",
             },
             {
               en: "His **fame** spread all over the world.",
@@ -406,7 +406,7 @@ export function IntermediateLesson18Part1() {
             },
             {
               en: "Those lines are very **poetic**.",
-              ru: "Эти строки очень поэтичны.",
+              ru: "Те строки очень поэтичны.",
             },
             {
               en: "The book **has been printed** in Sweden.",
@@ -744,14 +744,14 @@ export function IntermediateLesson18Part1() {
         </p>
         <VocabList
           items={[
-            { en: "I’ll see to it.", ru: "Я присмотрю за этим. (Я позабочусь об этом.)" },
+            { en: "I’ll see to it.", ru: "Я позабочусь об этом." },
             { en: "I don’t care.", ru: "Меня это не волнует. (Мне всё равно.)" },
             { en: "What’s the use of doing it?", ru: "Какой смысл это делать?" },
             { en: "What’s the matter with you?", ru: "Что с вами (с тобой) происходит?" },
             { en: "It can’t be helped.", ru: "Этому ничем не поможешь." },
             {
               en: "It’s out of the question.",
-              ru: "Исключено. (Это не в счёт. Это не считается.)",
+              ru: "Исключено. Об этом не может быть и речи.",
             },
             { en: "That will do.", ru: "Этого достаточно." },
             { en: "It’s a shame.", ru: "Стыдно." },
@@ -783,7 +783,7 @@ export function IntermediateLesson18Part1() {
               en: "{{Something has been written on the wall.}}",
             },
             {
-              ru: "Этот ребёнок очень похож на своих родителей.",
+              ru: "Тот ребёнок очень похож на своих родителей.",
               en: "{{That child resembles their parents very much.}}",
             },
             {

@@ -165,7 +165,7 @@ export function IntermediateLesson15Part1() {
               en: "{{Who saw the programme last week? - I did.}}",
             },
             {
-              ru: "Его попросили вытереть это, и он это сделал.",
+              ru: "Его попросили почистить это, и он это сделал.",
               en: "{{He was asked to clean it and he did so.}}",
             },
             {
@@ -535,7 +535,7 @@ export function IntermediateLesson15Part1() {
           items={[
             {
               en: "You **don’t have to** leave yet.",
-              ru: "Вы еще *не должны* уходить.",
+              ru: "Вам еще *не нужно* уходить.",
             },
           ]}
         />
@@ -550,7 +550,7 @@ export function IntermediateLesson15Part1() {
           items={[
             {
               en: "Is it going to rain? - I **hope not**.",
-              ru: "Собирается дождь? - Я надеюсь, нет.",
+              ru: "Будет дождь? - Я надеюсь, нет.",
             },
             {
               en: "Does he like pop music? - I **suppose not**.",
@@ -647,7 +647,7 @@ export function IntermediateLesson15Part1() {
             },
             {
               en: "**Little does** he know how hard we tried.",
-              ru: "Он и не подозревает, как мы старались.",
+              ru: "Он и не подозревает, как усердно мы старались.",
             },
             {
               en: "**Only** yesterday **did** she tell me.",
@@ -668,7 +668,7 @@ export function IntermediateLesson15Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Она курит не много.", en: "{{She doesn’t smoke much.}}" },
+            { ru: "Она курит немного.", en: "{{She doesn’t smoke much.}}" },
             {
               ru: "Они не слушают эту программу.",
               en: "{{They don’t listen to this programme.}}",

@@ -58,7 +58,7 @@ export function IntermediateLesson12Part1() {
                 en: "Put that {{carpet}} in the middle of the room.",
               },
               {
-                ru: "На полу лежали две кошки.",
+                ru: "На полу были две кошки.",
                 en: "There were two cats on the {{floor}}.",
               },
             ]}
@@ -96,7 +96,7 @@ export function IntermediateLesson12Part1() {
                 en: "The grocer’s is {{across}} the street.",
               },
               {
-                ru: "Они прислали это на прошлой неделе.",
+                ru: "Они отправили это на прошлой неделе.",
                 en: "They {{sent}} it last week.",
               },
               {
@@ -311,7 +311,7 @@ export function IntermediateLesson12Part1() {
               en: "I am going to borrow a {{video}} tape today.",
             },
             {
-              ru: "У этого магнитофона есть собственные колонки.",
+              ru: "У этого проигрывателя есть собственные колонки.",
               en: "This {{record}} player has its own loudspeakers.",
             },
             {
@@ -453,11 +453,11 @@ export function IntermediateLesson12Part1() {
               en: "This is a {{captivating}} book about this subject.",
             },
             {
-              ru: "Другие люди оттолкнули меня ко входу.",
+              ru: "Другие люди подтолкнули меня ко входу.",
               en: "I was {{pushed}} towards the entrance by other people.",
             },
             {
-              ru: "Тебе нравится та старомодная лампа?",
+              ru: "Тебе нравится эта старомодная лампа?",
               en: "Do you like this {{old-fashioned}} lamp?",
             },
             {
@@ -627,7 +627,7 @@ export function IntermediateLesson12Part1() {
             },
             {
               en: "He is not the **one to support** you.",
-              ru: "Он не из тех, кто будет всячески поддерживать тебя.",
+              ru: "Он не из тех, кто поддержит тебя.",
             },
           ]}
         />
@@ -810,7 +810,7 @@ export function IntermediateLesson12Part1() {
             },
             {
               en: "Wood **can** be used for that.",
-              ru: "Для этого *можно* использовать лес. (*возможность*)",
+              ru: "Для этого *можно* использовать древесину. (*возможность*)",
             },
             {
               en: "You **can** have one of them.",

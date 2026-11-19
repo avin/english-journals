@@ -86,7 +86,7 @@ export function IntermediateLesson01Part1() {
                 ru: "Они думают, что это трудно.",
                 en: "{{They}} think it is difficult.",
               },
-              { ru: "Мы видим (этот) офис.", en: "We can {{see}} the office." },
+              { ru: "Мы можем видеть (этот) офис.", en: "We can {{see}} the office." },
               { ru: "Они навестят нас.", en: "They will {{visit}} us." },
               { ru: "Вы можете взять это.", en: "{{You}} can take this." },
               { ru: "Я хочу съесть апельсин.", en: "I want to have {{an}} orange." },
@@ -238,7 +238,7 @@ export function IntermediateLesson01Part1() {
           items={[
             {
               en: "We are going on a **trip** tomorrow.",
-              ru: "Мы завтра идем в поход.",
+              ru: "Мы завтра отправляемся в поездку.",
             },
             {
               en: "The **voyage** took two weeks.",
@@ -290,7 +290,7 @@ export function IntermediateLesson01Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Путешествие по океану иногда опасно.",
+              ru: "Путешествие через океан иногда опасно.",
               en: "A {{voyage}} across the ocean is sometimes dangerous.",
             },
             {
@@ -298,7 +298,7 @@ export function IntermediateLesson01Part1() {
               en: "The people at the {{travel agency}} couldn’t help me.",
             },
             {
-              ru: "Нам очень понравился поход на пляж.",
+              ru: "Нам очень понравилась поездка на пляж.",
               en: "We enjoyed the {{trip}} to the beach very much.",
             },
             {

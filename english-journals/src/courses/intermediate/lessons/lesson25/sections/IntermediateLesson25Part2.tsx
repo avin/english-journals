@@ -180,7 +180,7 @@ export function IntermediateLesson25Part2() {
               ru: "Ты уже продиктовала все те письма?",
               en: "{{Have you dictated all those letters already?}}",
             },
-            { ru: "Еще не очень поздно.", en: "{{It is not too late yet.}}" },
+            { ru: "Еще не слишком поздно.", en: "{{It is not too late yet.}}" },
             { ru: "Уже половина восьмого.", en: "{{It is half past seven already.}}" },
           ]}
         />
@@ -291,7 +291,7 @@ export function IntermediateLesson25Part2() {
               en: "A gentle {{reminder}} will make them pay.",
             },
             {
-              ru: "Этот психиатрическая больница примет восемьдесят пациентов.",
+              ru: "Эта психиатрическая больница может вместить восемьдесят пациентов.",
               en: "This {{psychiatric hospital}} can accommodate eighty patients.",
             },
             {
@@ -355,7 +355,7 @@ export function IntermediateLesson25Part2() {
             },
             {
               en: "They **reasoned** that our plans would fail.",
-              ru: "Они убеждали, что наши планы не сбудутся.",
+              ru: "Они рассудили, что наши планы потерпят неудачу.",
             },
             {
               en: "She has a **retentive memory**.",
@@ -567,7 +567,7 @@ export function IntermediateLesson25Part2() {
               en: "{{The Warsaw hospitals were full of wounded people.}}",
             },
             {
-              ru: "Как тебе нравятся эти медные пуговицы?",
+              ru: "Как тебе нравятся эти латунные пуговицы?",
               en: "{{How do you like these brass buttons?}}",
             },
             {

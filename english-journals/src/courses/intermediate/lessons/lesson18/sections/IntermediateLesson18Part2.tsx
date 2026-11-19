@@ -16,7 +16,7 @@ export function IntermediateLesson18Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Он привык писать стихи по шесть часов в день.",
+              ru: "Он обычно писал стихи по шесть часов в день.",
               en: "{{He would write poetry for six hours a day.}}",
             },
             {
@@ -28,7 +28,7 @@ export function IntermediateLesson18Part2() {
               en: "{{She will have it published no matter what the critics say.}}",
             },
             {
-              ru: "Она ждёт их визита.",
+              ru: "Она с нетерпением ждёт их визита.",
               en: "{{She is looking forward to their visit.}}",
             },
             {
@@ -53,7 +53,7 @@ export function IntermediateLesson18Part2() {
               en: "{{It wasn’t boring. On the contrary; we had the time of our lives!}}",
             },
             {
-              ru: "Они привыкли ходить на спектакль каждую неделю.",
+              ru: "Они обычно ходили на спектакль каждую неделю.",
               en: "{{They would go to see a play every week.}}",
             },
             { ru: "Кому это приписывается?", en: "{{Who is it ascribed to?}}" },

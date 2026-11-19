@@ -25,11 +25,11 @@ export function IntermediateLesson19Part2() {
                 en: "I had a horrible {{nightmare}}.",
               },
               {
-                ru: "Наш гардеробный шкаф очень мал для всех наших вещей.",
+                ru: "Наш гардеробный шкаф слишком мал для всей нашей одежды.",
                 en: "Our {{wardrobe}} is too small for all our clothes.",
               },
               {
-                ru: "Она поспешно одела халат.",
+                ru: "Она поспешно надела халат.",
                 en: "She hurriedly put on a {{dressing-gown}}.",
               },
               {
@@ -269,7 +269,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               en: "There were hardly any **wrinkles** in her face.",
-              ru: "На ее лице совсем не было морщин.",
+              ru: "На ее лице почти не было морщин.",
             },
             {
               en: "The doctor said it was a bad **inflammation**.",
@@ -538,7 +538,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               en: "He **expects** __you__ **to** work harder.",
-              ru: "Он надеется, что Вы будете больше работать.",
+              ru: "Он ожидает, что Вы будете работать усерднее.",
             },
             {
               en: "We **ordered** __her__ **to** write it down.",
@@ -583,11 +583,11 @@ export function IntermediateLesson19Part2() {
               en: "{{He asked me not to write this article.}}",
             },
             {
-              ru: "Она попросила нас увеличить эту фотографию.",
+              ru: "Она сказала нам увеличить эту фотографию.",
               en: "{{She told us to enlarge the photograph.}}",
             },
             {
-              ru: "Я надеюсь, что они продадут те картины.",
+              ru: "Я ожидаю, что они продадут те картины.",
               en: "{{I expect them to sell those paintings.}}",
             },
             {
@@ -595,7 +595,7 @@ export function IntermediateLesson19Part2() {
               en: "{{I would like you to take care of my children today.}}",
             },
             {
-              ru: "Он сказал ей, чтобы она там не ходила сама.",
+              ru: "Он сказал ей не ходить туда одной.",
               en: "{{He told her not to go there alone.}}",
             },
             {
@@ -668,7 +668,7 @@ export function IntermediateLesson19Part2() {
               en: "{{I want you to find out if the child is feverish.}}",
             },
             {
-              ru: "Мы надеемся, что Вы заплатите сегодня.",
+              ru: "Мы ожидаем, что Вы заплатите сегодня.",
               en: "{{We expect you to pay today.}}",
             },
             {

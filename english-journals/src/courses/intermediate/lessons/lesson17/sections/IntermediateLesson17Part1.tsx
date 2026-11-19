@@ -39,7 +39,7 @@ export function IntermediateLesson17Part1() {
                 en: "What do your {{colleagues}} think of it?",
               },
               {
-                ru: "Сколько служащих на этом предприятии?",
+                ru: "Сколько служащих на том предприятии?",
                 en: "How many {{employees}} does that business have?",
               },
               {
@@ -264,7 +264,7 @@ export function IntermediateLesson17Part1() {
           items={[
             {
               en: "He earns a living as an **artist**.",
-              ru: "Он зарабатывает на жизнь живописью (досл.: как художник).",
+              ru: "Он зарабатывает на жизнь как художник.",
             },
             {
               en: "There will be an **exhibition** of her works.",
@@ -284,7 +284,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               en: "I don’t care much for **paintings**.",
-              ru: "Я не очень интересуюсь живописью.",
+              ru: "Мне не очень нравятся картины.",
             },
             {
               en: "Who are the people in this **photograph**?",
@@ -304,7 +304,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               en: "Have you heard of that **sculptor**?",
-              ru: "Вы слышали об этом скульпторе?",
+              ru: "Вы слышали о том скульпторе?",
             },
             {
               en: "The works of that **photographer** have appeared in many magazines.",
@@ -534,7 +534,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               en: "She **would do** it, no matter what I said.",
-              ru: "Она *сделала бы* это, что бы я ни говорил.",
+              ru: "Она всё равно *хотела сделать* это, что бы я ни говорил.",
             },
           ]}
         />
@@ -781,7 +781,7 @@ export function IntermediateLesson17Part1() {
               en2: "{{You have not yet been introduced to them.}}",
             },
             {
-              en: "Они уже напоминали Вам об этом? Did they mention it to you? Вам уже напоминали об этом?",
+              en: "Они упоминали Вам об этом? Did they mention it to you? Вам об этом упоминали?",
               en2: "{{Was it mentioned to you?}}",
             },
             {
@@ -797,7 +797,7 @@ export function IntermediateLesson17Part1() {
               en2: "{{To whom was it reported?}}",
             },
             {
-              en: "Они этот секрет никому не открыли. They haven’t revealed it to anybody. Этот секрет никому не был открыт.",
+              en: "Они никому это не раскрыли. They haven’t revealed it to anybody. Это никому не раскрыли.",
               en2: "{{It hasn’t been revealed to anybody.}}",
             },
             {

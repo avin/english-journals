@@ -57,7 +57,7 @@ export function IntermediateLesson29Part2() {
                 en: "The {{delay}} made them impatient.",
               },
               {
-                ru: "Много моих друзей были уволены.",
+                ru: "Несколько моих друзей были уволены.",
                 en: "A {{number}} of my friends have been fired.",
               },
               {
@@ -275,7 +275,7 @@ export function IntermediateLesson29Part2() {
             },
             {
               en: "I never read the **advertisements**.",
-              ru: "Я никогда не читал рекламных объявлений.",
+              ru: "Я никогда не читаю рекламных объявлений.",
             },
             {
               en: "He wants to become **editor-in-chief** in due course.",
@@ -435,7 +435,7 @@ export function IntermediateLesson29Part2() {
             },
             {
               en: "They **advertise** a lot in the local newspaper.",
-              ru: "Они дают много объявлений в местных газетах.",
+              ru: "Они дают много объявлений в местной газете.",
             },
           ]}
         />
@@ -741,7 +741,7 @@ export function IntermediateLesson29Part2() {
               en: "{{You have no idea of the urgency of this matter.}}",
             },
             {
-              ru: "Эти лицемерные люди хотят казаться лучше, чем они есть.",
+              ru: "Те лицемерные люди притворяются лучше, чем они есть.",
               en: "{{Those hypocritical people pretend to be better than they are.}}",
             },
             {

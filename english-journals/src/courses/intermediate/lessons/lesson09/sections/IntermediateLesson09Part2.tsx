@@ -371,7 +371,7 @@ export function IntermediateLesson09Part2() {
             },
             {
               en: "We have reached a favourable **collective** agreement.",
-              ru: "Мы достигли благоприятного коллективного согласия.",
+              ru: "Мы достигли благоприятного коллективного соглашения.",
             },
             {
               en: "These factory workers are seriously **underpaid**.",
@@ -455,7 +455,7 @@ export function IntermediateLesson09Part2() {
               en: "There are many {{thriving}} businesses in this town.",
             },
             {
-              ru: "Мы почти не принимаем на работу тех, кто выполняет ручной труд.",
+              ru: "У нас почти не работают люди, выполняющие ручной труд.",
               en: "We {{employ}} hardly any manual labourers.",
             },
             {
@@ -677,7 +677,7 @@ export function IntermediateLesson09Part2() {
             },
             { ru: "Их друзья-докеры.", en: "Friends {{of theirs}} are dockers." },
             {
-              ru: "Ты так устал, что не можешь мне помочь?",
+              ru: "Ты так устал? Не можешь мне помочь?",
               en: "Are you {{that}} tired? Can’t you help me?",
             },
             {
@@ -697,7 +697,7 @@ export function IntermediateLesson09Part2() {
               en: "Three more plants will be closed, {{which}} will make things worse.",
             },
             {
-              ru: "И что ещё важно, это то, что у них есть постоянная работа.",
+              ru: "И что ещё важнее, у них есть постоянная работа.",
               en: "And {{what}} is more important, they have a regular job.",
             },
             {
@@ -713,7 +713,7 @@ export function IntermediateLesson09Part2() {
               en: "I remember the strong man {{that}} he was then.",
             },
             {
-              ru: "Для всех работников и инструментов, что я видел, места было недостаточно.",
+              ru: "Для всех работников и инструментов, что я там видел, места было недостаточно.",
               en: "There wasn’t enough room for all the labourers and tools {{that}} I saw there.",
             },
             {

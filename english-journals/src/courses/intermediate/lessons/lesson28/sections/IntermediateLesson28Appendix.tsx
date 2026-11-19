@@ -66,7 +66,7 @@ export function IntermediateLesson28Appendix() {
           items={[
             {
               en: "The news that the fighting had stopped made us very happy.",
-              ru: "Новость о том, что битва закончилась, сделала нас очень счастливыми.",
+              ru: "Новость о том, что боевые действия прекратились, сделала нас очень счастливыми.",
             },
             {
               en: "There is no doubt that she will recover.",

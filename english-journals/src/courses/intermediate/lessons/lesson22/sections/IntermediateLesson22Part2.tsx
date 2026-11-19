@@ -101,11 +101,11 @@ export function IntermediateLesson22Part2() {
               en: "{{I like your new secretary.}}",
             },
             {
-              ru: "Он ненавидит эти новомодные офисы.",
+              ru: "Он ненавидит эти современные офисные здания.",
               en: "{{He hates these modern office-buildings.}}",
             },
             {
-              ru: "Эти таблетки содержат вещество, необходимое для лечения.",
+              ru: "Эти таблетки содержат лекарство, необходимое для лечения.",
               en: "{{These pills contain the medicine needed for treatment.}}",
             },
             {

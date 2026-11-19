@@ -14,7 +14,7 @@ export function IntermediateLesson14Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Теперь вы можете сесть.", en: "{{You may sit down.}}" },
+            { ru: "Вы можете сесть.", en: "{{You may sit down.}}" },
             { ru: "Возможно, они ещё не знают.", en: "{{They may not know yet.}}" },
             { ru: "Да сопутствует тебе успех!", en: "{{May you be successful!}}" },
             {
@@ -66,7 +66,7 @@ export function IntermediateLesson14Part2() {
               en: "{{She told us she had to do it frequently.}}",
             },
             {
-              ru: "Ты вынужден будешь работать больше.",
+              ru: "Тебе придется работать усерднее.",
               en: "{{You will have to work harder.}}",
             },
             {
@@ -77,7 +77,7 @@ export function IntermediateLesson14Part2() {
               ru: "Тебе не нужно тратить столько воды.",
               en: "{{You need not waste so much water.}}",
             },
-            { ru: "Он должен им это отдать.", en: "{{He must return it to them.}}" },
+            { ru: "Он должен им это вернуть.", en: "{{He must return it to them.}}" },
             {
               ru: "У них должно быть несколько билетов.",
               en: "{{They ought to have some tickets.}}",
@@ -142,7 +142,7 @@ export function IntermediateLesson14Part2() {
               en: "She {{dared}} to leave the children alone.",
             },
             { ru: "Как ты смеешь спрашивать меня?", en: "How {{dare}} you ask me?" },
-            { ru: "Он когда-то был толстым.", en: "He {{used to}} be very fat." },
+            { ru: "Он когда-то был очень толстым.", en: "He {{used to}} be very fat." },
             {
               ru: "Здесь когда-то был мясной магазин.",
               en: "There {{used to}} be a butcher’s shop here.",
@@ -160,7 +160,7 @@ export function IntermediateLesson14Part2() {
               en: "{{Did}} they {{use to}} complain a lot?",
             },
             {
-              ru: "Она раньше не смотрела эту программу.",
+              ru: "Она раньше не смотрела ту программу.",
               en: "She {{didn’t use to}} watch that programme.",
             },
 
@@ -173,11 +173,11 @@ export function IntermediateLesson14Part2() {
               en: "You {{didn’t use}} to forget such things.",
             },
             {
-              ru: "Теперь мы к этому привыкли.",
+              ru: "Теперь мы к этому привыкаем.",
               en: "We are getting {{used to}} it now.",
             },
             {
-              ru: "Они не привыкли много путешествовать.",
+              ru: "Они не привыкли так много путешествовать.",
               en: "They are not {{used to}} travelling so much.",
             },
             {

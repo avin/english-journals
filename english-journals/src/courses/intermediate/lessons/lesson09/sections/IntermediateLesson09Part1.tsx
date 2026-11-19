@@ -81,7 +81,7 @@ export function IntermediateLesson09Part1() {
                 en: "{{When}} will they be fired?",
               },
               {
-                ru: "Они *припарковались* не там, где надо.",
+                ru: "Они *припарковали* машину не там, где надо.",
                 en: "They have {{parked}} the car in the wrong place.",
               },
               {
@@ -105,7 +105,7 @@ export function IntermediateLesson09Part1() {
                 en: "The shop is on the {{opposite}} side of the street.",
               },
               {
-                ru: "*Одень* свой плащ: холодно!",
+                ru: "*Надень* свой плащ: холодно!",
                 en: "{{Put}} on your coat: it’s cold!",
               },
               {
@@ -169,7 +169,7 @@ export function IntermediateLesson09Part1() {
               en: "{{Those}} were her own words.",
             },
             {
-              ru: "*Это* - та самая новая библиотека.",
+              ru: "*Это* - самая новая библиотека.",
               en: "{{This}} is the newest library.",
             },
             {
@@ -342,7 +342,7 @@ export function IntermediateLesson09Part1() {
               en: "Please go and get my boots from the {{shoemaker’s}}.",
             },
             {
-              ru: "Художники иногда пользуются очень тонкими кисточками.",
+              ru: "Художники иногда пользуются очень маленькими кисточками.",
               en: "{{Painters}} sometimes use very small brushes.",
             },
             {
@@ -366,7 +366,7 @@ export function IntermediateLesson09Part1() {
               en: "The painter couldn’t find his {{brush}}.",
             },
             {
-              ru: "Хорошие лавочники могут зарабатывать высокую зарплату.",
+              ru: "Хорошие ремесленники могут зарабатывать высокую зарплату.",
               en: "Good {{tradesmen}} can earn high wages.",
             },
             {
@@ -634,7 +634,7 @@ export function IntermediateLesson09Part1() {
               ru: "Она положила руки на стол.",
               en: "{{She put her hands on the table.}}",
             },
-            { ru: "Они ранили его в ногу.", en: "{{They shot him in the leg.}}" },
+            { ru: "Они выстрелили ему в ногу.", en: "{{They shot him in the leg.}}" },
             {
               ru: "Он ударил человека по носу.",
               en: "{{He hit the man on the nose.}}",

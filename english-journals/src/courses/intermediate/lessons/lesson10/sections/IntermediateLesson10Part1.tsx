@@ -18,7 +18,7 @@ export function IntermediateLesson10Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Футбол — одно из моих увлечений.",
+                ru: "Футбол — одно из моих любимых увлечений.",
                 en: "{{Football}} is one of my favourite pastimes.",
               },
               {
@@ -26,7 +26,7 @@ export function IntermediateLesson10Part1() {
                 en: "{{Autumn}} comes after summer.",
               },
               {
-                ru: "Некоторые кошки любят пить молоко.",
+                ru: "Некоторым кошкам нравится пить молоко.",
                 en: "Some cats like drinking {{milk}}.",
               },
               {
@@ -128,7 +128,7 @@ export function IntermediateLesson10Part1() {
                 en: "Why have they {{done}} this?",
               },
               {
-                ru: "Она *была* здесь минуту назад.",
+                ru: "Она *была* там минуту назад.",
                 en: "She {{was}} there a moment ago.",
               },
             ]}
@@ -145,7 +145,7 @@ export function IntermediateLesson10Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты знаешь женщину, *которая* идет туда?",
+              ru: "Ты знаешь женщину, *которая* идет вон там?",
               en: "Do you know the woman {{who/that}} is walking over there?",
             },
             {
@@ -425,7 +425,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "Don’t you think that is a **valuable** piece of advice?",
-              ru: "Ты не думаешь, что это полезный совет?",
+              ru: "Ты не думаешь, что это ценный совет?",
             },
             {
               en: "The articles are **displayed** in the shop-window.",
@@ -603,7 +603,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "I know because **he said so**.",
-              ru: "Я знаю, так как он мне сказал это.",
+              ru: "Я знаю, так как он так сказал.",
             },
           ]}
         />
@@ -755,7 +755,7 @@ export function IntermediateLesson10Part1() {
           items={[
             {
               en: "He **doesn’t** like milk, **does he**?",
-              ru: "Он не любит молоко, правда?",
+              ru: "Ему не нравится молоко, правда?",
             },
           ]}
         />
@@ -858,7 +858,7 @@ export function IntermediateLesson10Part1() {
               en: "{{Will she lose her job? I’m afraid so.}}",
             },
             {
-              ru: "Ты или работай лучше, или тебя уволят.",
+              ru: "Ты или работай усерднее, или тебя уволят.",
               en: "{{Either you work harder or you’ll be discharged.}}",
             },
             {

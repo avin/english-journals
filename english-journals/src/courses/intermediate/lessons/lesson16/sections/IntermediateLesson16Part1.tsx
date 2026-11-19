@@ -166,7 +166,7 @@ export function IntermediateLesson16Part1() {
               ru: "Они объявили это прошлой ночью.",
               en: "Last night they {{announced}} it.",
             },
-            { ru: "Мы не получили денег.", en: "We {{haven’t got}} the money." },
+            { ru: "У нас нет денег.", en: "We {{haven’t got}} the money." },
             {
               ru: "Я помогу Вам, как только (я) почищу этот картофель.",
               en: "I will help you as soon as I {{have peeled}} these potatoes.",
@@ -321,7 +321,7 @@ export function IntermediateLesson16Part1() {
               en: "Was {{Creation}} finished in seven days?",
             },
             {
-              ru: "Мы дали им награду за их тяжелый труд.",
+              ru: "Мы дали им награду за их усердную работу.",
               en: "We gave them the {{reward}} for their hard work.",
             },
             { ru: "Дьявол очень коварен.", en: "The {{Devil}} is very cunning." },
@@ -394,7 +394,7 @@ export function IntermediateLesson16Part1() {
             },
             {
               en: "God **created** the world in six days.",
-              ru: "Бог создал свет за шесть дней.",
+              ru: "Бог создал мир за шесть дней.",
             },
             {
               en: "One ought to return good for **evil**.",
@@ -769,15 +769,15 @@ export function IntermediateLesson16Part1() {
           items={[
             {
               en: "This wood **will not (won’t)** burn.",
-              ru: "Это дерево *не будет гореть*.",
+              ru: "Эти дрова *не горят*.",
             },
             {
               en: "The door **will not** open.",
-              ru: "Дверь *не откроется*.",
+              ru: "Дверь *не открывается*.",
             },
             {
               en: "The watch **will not (won’t)** work.",
-              ru: "Часы *не будут работать*.",
+              ru: "Часы *не работают*.",
             },
           ]}
         />
@@ -795,7 +795,7 @@ export function IntermediateLesson16Part1() {
               ru: "Он это сделает независимо от того, что я скажу.",
               en: "{{He will do it, no matter what I say.}}",
             },
-            { ru: "Это окно не откроется.", en: "{{This window will not open.}}" },
+            { ru: "Это окно не открывается.", en: "{{This window will not open.}}" },
             {
               ru: "Вы разве не останетесь на ужин?",
               en: "{{Won’t you stay for dinner?}}",
@@ -838,7 +838,7 @@ export function IntermediateLesson16Part1() {
               en: "{{We will have our money first.}}",
             },
             {
-              ru: "Если нам случится опоздать, Вам не следует ждать нас.",
+              ru: "Если мы вдруг опоздаем, Вам не нужно нас ждать.",
               en: "{{If we should be late, you needn’t wait for us.}}",
             },
           ]}

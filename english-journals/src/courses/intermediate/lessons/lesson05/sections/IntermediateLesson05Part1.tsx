@@ -29,7 +29,7 @@ export function IntermediateLesson05Part1() {
                 en: "The {{post office}} closes at six.",
               },
               {
-                ru: "В котором часу он просыпается?",
+                ru: "В котором часу он встает?",
                 en: "{{What}} time does he get up?",
               },
               {
@@ -150,7 +150,7 @@ export function IntermediateLesson05Part1() {
             { ru: "Кто те женщины?", en: "{{Who are those women?}}" },
             { ru: "Мои ноги (ступни) болят.", en: "{{My feet hurt.}}" },
             { ru: "Ее зубы очень белые.", en: "{{Her teeth are very white.}}" },
-            { ru: "Ты любишь гусей?", en: "{{Do you like geese?}}" },
+            { ru: "Тебе нравятся гуси?", en: "{{Do you like geese?}}" },
             { ru: "Под полом есть мыши.", en: "{{There are mice under the floor.}}" },
             {
               ru: "Они съедают две буханки в день.",
@@ -183,7 +183,7 @@ export function IntermediateLesson05Part1() {
               en: "{{Deer are beautiful animals.}}",
             },
             {
-              ru: "Овец держат из-за их шерсти.",
+              ru: "Овец держат ради их шерсти.",
               en: "{{Sheep are kept for their wool.}}",
             },
             { ru: "Нашу зарплату поднимут.", en: "{{Our wages will be raised.}}" },
@@ -471,7 +471,7 @@ export function IntermediateLesson05Part1() {
               en: "How many people can this hotel {{accommodate}}?",
             },
             {
-              ru: "Я не люблю искусственные цветы.",
+              ru: "Мне не нравятся искусственные цветы.",
               en: "I don’t like {{artificial}} flowers.",
             },
             {
@@ -676,7 +676,7 @@ export function IntermediateLesson05Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Мой отец был вдовцом пять лет.",
+              ru: "Мой отец вдовец уже пять лет.",
               en: "{{My father has been a widower for five years.}}",
             },
             {
@@ -693,7 +693,7 @@ export function IntermediateLesson05Part1() {
             },
             { ru: "(Эти) Гостьи ушли рано.", en: "{{The female guests left early.}}" },
             {
-              ru: "Тебе кажется (ты думаешь), что тот бык опасен?",
+              ru: "Ты думаешь, что этот бык опасен?",
               en: "{{Do you think this bull is dangerous?}}",
             },
             { ru: "Эта кобыла очень быстрая.", en: "{{This mare is very fast.}}" },

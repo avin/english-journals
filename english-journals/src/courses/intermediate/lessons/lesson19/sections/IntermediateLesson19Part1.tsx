@@ -155,7 +155,7 @@ export function IntermediateLesson19Part1() {
               en: "{{There had been three meetings that month.}}",
             },
             {
-              ru: "Город бомбили дважды в течение той недели.",
+              ru: "Город уже дважды бомбили на той неделе.",
               en: "{{The town had already been bombed twice that week.}}",
             },
             {
@@ -264,7 +264,7 @@ export function IntermediateLesson19Part1() {
             },
             {
               en: "The old man’s **mind** is not what it used to be.",
-              ru: "Память (этого) старого человека не такая, как была когда-то.",
+              ru: "Ум (этого) старого человека уже не тот, что прежде.",
             },
             {
               en: "Without a **skeleton** a human being wouldn’t be able to stand.",
@@ -498,7 +498,7 @@ export function IntermediateLesson19Part1() {
             },
             {
               en: "She **heard** __him walk__ across the room.",
-              ru: "Она слышала, как он ходил по комнате.",
+              ru: "Она слышала, как он прошел через комнату.",
             },
             {
               en: "We **saw** __them enter__ the shop.",
@@ -672,7 +672,7 @@ export function IntermediateLesson19Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты можешь даже не чувствовать, что мотор работает.",
+              ru: "Ты даже не чувствуешь, что мотор работает.",
               en: "{{You can’t even feel the engine running.}}",
             },
             {

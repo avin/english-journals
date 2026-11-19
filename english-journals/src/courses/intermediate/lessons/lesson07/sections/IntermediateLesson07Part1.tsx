@@ -442,7 +442,7 @@ export function IntermediateLesson07Part1() {
             },
             {
               en: "I don’t like seeing a **caged** animal.",
-              ru: "Я не люблю смотреть на (наблюдать) зверя в клетке.",
+              ru: "Мне не нравится смотреть на зверя в клетке.",
             },
             {
               en: "The cheetah can **outrun** any other land animal.",

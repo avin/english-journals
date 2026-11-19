@@ -170,7 +170,7 @@ export function IntermediateLesson11Part2() {
               en: "{{We don’t understand why everybody prefers these.}}",
             },
             {
-              ru: "Он любит деревья, и он бы хотел иметь несколько для своего сада.",
+              ru: "Ему нравятся деревья, и он хотел бы иметь несколько в своем саду.",
               en: "{{He likes trees and would like to have some in his garden.}}",
             },
             {
@@ -183,7 +183,7 @@ export function IntermediateLesson11Part2() {
               en: "{{You can throw the empty ones away.}}",
             },
             {
-              ru: "Некоторые растения будут расти везде.",
+              ru: "Некоторые растения будут расти где угодно.",
               en: "{{Some plants will grow anywhere.}}",
             },
             { ru: "Это радио переносное.", en: "{{This radio is a portable one.}}" },
@@ -315,7 +315,7 @@ export function IntermediateLesson11Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Мне нравится музыка такой громкости, но моим родителям-нет.",
+              ru: "Мне нравится слушать музыку на такой громкости, но моим родителям — нет.",
               en: "I like listening to the music at this {{volume}}, but my parents don’t.",
             },
             {
@@ -469,7 +469,7 @@ export function IntermediateLesson11Part2() {
               en: "We {{request}} you to deliver the amplifiers sooner.",
             },
             {
-              ru: "Он почти никогда не бывает довольным, так как он слишком критичный.",
+              ru: "Он почти никогда не бывает довольным, так как он ко всему так критичен.",
               en: "He is hardly ever content because he’s so {{critical}} of everything.",
             },
             {
@@ -728,7 +728,7 @@ export function IntermediateLesson11Part2() {
               en: "{{Each of these cars has a radio.}}",
             },
             {
-              ru: "Каждый из них долгое время был владельцем магазина.",
+              ru: "Каждый из них уже долгое время владеет магазином.",
               en: "{{Each of them has been a shopkeeper for a long time.}}",
             },
             {
@@ -736,7 +736,7 @@ export function IntermediateLesson11Part2() {
               en: "{{Each window had a white curtain.}}",
             },
             {
-              ru: "У каждой из них было два билета.",
+              ru: "Каждый из них получил по два билета.",
               en: "{{They each got two tickets.}}",
             },
             {

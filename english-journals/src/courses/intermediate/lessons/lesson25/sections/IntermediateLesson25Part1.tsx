@@ -258,7 +258,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               en: "This is his third **stroke** already.",
-              ru: "Это уже его третье инсульт.",
+              ru: "Это уже его третий инсульт.",
             },
             {
               en: "If you eat this you risk **food poisoning**.",
@@ -266,7 +266,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               en: "He had nothing worse than a few **scratches**.",
-              ru: "Кроме нескольких царапин, он не получил никаких повреждений.",
+              ru: "У него не было ничего серьезнее нескольких царапин.",
             },
             {
               en: "Take this **mixture** twice a day.",
@@ -309,7 +309,7 @@ export function IntermediateLesson25Part1() {
               en: "He hasn’t been his old self since his {{heart attack}}.",
             },
             {
-              ru: "У нее вскоре может произойти очередное инсульт.",
+              ru: "У нее вскоре может произойти еще один инсульт.",
               en: "She may have another {{stroke}} before long.",
             },
             {
@@ -431,7 +431,7 @@ export function IntermediateLesson25Part1() {
               ru: "Сам доктор это перевязывал.",
               en: "The doctor himself has {{bandaged}} it.",
             },
-            { ru: "Коты любят, чтобы их гладили.", en: "Cats like to be {{stroked}}." },
+            { ru: "Котам нравится, когда их гладят.", en: "Cats like to be {{stroked}}." },
             {
               ru: "Она растянула связки лодыжки во время прогулки.",
               en: "She {{sprained}} her ankle during the walk.",
@@ -649,7 +649,7 @@ export function IntermediateLesson25Part1() {
               en: "{{This office building is fifty years old.}}",
             },
             {
-              ru: "Он любит гулять деревенскими тропинками.",
+              ru: "Ему нравится гулять по деревенским дорожкам.",
               en: "{{He likes walking along country lanes.}}",
             },
             {
@@ -693,7 +693,7 @@ export function IntermediateLesson25Part1() {
               ru: "Те серебряные тарелки стоили мне целого состояния.",
               en: "{{Those silver plates have cost me a fortune.}}",
             },
-            { ru: "Помни о стеклянной двери!", en: "{{Mind the glass door!}}" },
+            { ru: "Осторожно, стеклянная дверь!", en: "{{Mind the glass door!}}" },
             {
               ru: "Действительно ли детям нравятся эти пластмассовые игрушки?",
               en: "{{Do children really like these plastic toys?}}",

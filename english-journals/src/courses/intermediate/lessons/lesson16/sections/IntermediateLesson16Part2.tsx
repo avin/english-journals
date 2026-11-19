@@ -118,7 +118,7 @@ export function IntermediateLesson16Part2() {
               en: "{{We had it repaired last week.}}",
             },
             {
-              ru: "Я попрошу дочь взять их к вам.",
+              ru: "Я попрошу дочь отнести их вам.",
               en: "{{I will have my daughter take them to you.}}",
             },
             {

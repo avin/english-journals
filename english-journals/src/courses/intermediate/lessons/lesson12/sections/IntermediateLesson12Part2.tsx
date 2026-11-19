@@ -96,7 +96,7 @@ export function IntermediateLesson12Part2() {
               en: "{{He wasn’t sure if he would be able to compete.}}",
             },
             {
-              ru: "Ты бы продал это, если бы постарался.",
+              ru: "Ты мог бы продать это, если бы постарался усерднее.",
               en: "{{You could have sold it if you had tried harder.}}",
             },
             {
@@ -116,7 +116,7 @@ export function IntermediateLesson12Part2() {
           direction="ru-en"
           items={[
             { ru: "Всем людям нужно спать.", en: "{{All}} people need to sleep." },
-            { ru: "Он сказал мне, что это все.", en: "He said that it was {{all}}." },
+            { ru: "Он сказал, что это все.", en: "He said that it was {{all}}." },
             {
               ru: "За все приборы в этом магазине можно заплатить в рассрочку.",
               en: "{{All the}} sets in the shop can be paid for in instalments.",

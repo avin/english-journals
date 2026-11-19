@@ -166,7 +166,7 @@ export function IntermediateLesson29Part1() {
               en: "{{For you to go there is not necessary at all.}}",
             },
             {
-              ru: "Для того, чтобы он выздоровел, будет нужен длительный отдых.",
+              ru: "Чтобы он выздоровел, ему понадобился бы длительный отдых.",
               en: "{{For him to recover, a long rest would be necessary.}}",
             },
             {

@@ -181,7 +181,7 @@ export function IntermediateLesson06Part1() {
             },
             { ru: "Я потерял зарплату за неделю.", en: "{{I lost a week’s wages.}}" },
             {
-              ru: "Это случилось напротив мясной лавки.",
+              ru: "Это случилось перед мясной лавкой.",
               en: "{{It happened in front of the butcher’s.}}",
             },
             {
@@ -283,7 +283,7 @@ export function IntermediateLesson06Part1() {
             },
             {
               en: "Most people don’t like **snakes**.",
-              ru: "Большинство людей не любит змей.",
+              ru: "Большинству людей не нравятся змеи.",
             },
             {
               en: "The fox is a **predator**.",
@@ -477,7 +477,7 @@ export function IntermediateLesson06Part1() {
               en: "Do people still {{hunt}} whales?",
             },
             {
-              ru: "Я люблю наблюдать за дикими животными.",
+              ru: "Мне нравится наблюдать за дикими животными.",
               en: "I like watching {{wild}} animals.",
             },
             {
