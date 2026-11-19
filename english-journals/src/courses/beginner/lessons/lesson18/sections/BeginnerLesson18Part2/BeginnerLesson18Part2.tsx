@@ -152,7 +152,7 @@ export function BeginnerLesson18Part2() {
             { ru: "У нас нет на складе овса.", en: "{{Oats are not stocked here.}}" },
             { ru: "Мы начали поздно.", en: "{{We started late.}}" },
             {
-              ru: "Они были поддержаны хуже всего.",
+              ru: "Их поддержали меньше всех.",
               en: "{{They were supported least.}}",
             },
             {
@@ -212,11 +212,11 @@ export function BeginnerLesson18Part2() {
               en: "{{The table was dusted well.}}",
             },
             {
-              ru: "Он зарабатывает слишком мало. (досл.: едва ли достаточно)",
+              ru: "Он зарабатывает едва достаточно.",
               en: "{{He earns hardly enough.}}",
             },
             {
-              ru: "Эта работа не была востребована.",
+              ru: "На эту работу не подали заявление.",
               en: "{{The job was not applied for.}}",
             },
             { ru: "Ему была дана квитанция.", en: "{{He was given a receipt.}}" },

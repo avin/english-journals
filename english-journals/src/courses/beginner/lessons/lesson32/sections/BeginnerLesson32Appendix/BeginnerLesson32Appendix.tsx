@@ -73,7 +73,7 @@ export function BeginnerLesson32Appendix() {
         </p>
         <p>
           You can put that chair <strong>anywhere.</strong> — Ты можешь поставить тот стул{" "}
-          <em>везде (в любом месте).</em>
+          <em>где угодно.</em>
         </p>
       </Group>
       <Group>

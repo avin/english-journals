@@ -90,12 +90,12 @@ export function BeginnerLesson08Part1() {
               en: "This year there is less **snow**.",
               ru: "В этом году меньше снега.",
             },
-            { en: "I like to walk in **the sun**.", ru: "Я люблю гулять на солнце." },
+            { en: "I like to walk in **the sun**.", ru: "Мне нравится гулять на солнце." },
             { en: "This dog has short **legs**.", ru: "У этой собаки короткие ноги." },
             { en: "Don’t worry about **the weather**.", ru: "Не волнуйся о погоде." },
             {
               en: "Some people do not like **snow**.",
-              ru: "Некоторые люди не любят снег.",
+              ru: "Некоторым людям не нравится снег.",
             },
           ]}
         />
@@ -229,7 +229,7 @@ export function BeginnerLesson08Part1() {
               en: "Are there many apples in {{December}}?",
             },
             {
-              ru: "Женщины любят короткие волосы?",
+              ru: "Женщинам нравятся короткие волосы?",
               en: "Do {{women}} like short hair?",
             },
             { ru: "В какой день (дата) это было?", en: "What {{date}} was that?" },
@@ -464,7 +464,7 @@ export function BeginnerLesson08Part1() {
               en: "Can there be {{snow}} in August?",
             },
             {
-              ru: "Я люблю послеполуденное *солнце*.",
+              ru: "Мне нравится послеполуденное *солнце*.",
               en: "I like the afternoon {{sun}}.",
             },
             { ru: "Зимой дни *короче*.", en: "The days are {{shorter}} in winter." },
@@ -582,7 +582,7 @@ export function BeginnerLesson08Part1() {
             { en: "We **must** go together.", ru: "Мы должны идти вместе." },
             {
               en: "Where **have** you **put** the tea?",
-              ru: "Где ты положила чай? (*Где он сейчас находится?*)",
+              ru: "Куда ты положила чай? (*Где он сейчас находится?*)",
             },
           ]}
         />
@@ -598,7 +598,7 @@ export function BeginnerLesson08Part1() {
               en: "{{I have cut my foot.}}",
             },
             {
-              ru: "Где она положила (эту) книгу? (*Где книга сейчас?*)",
+              ru: "Куда она положила (эту) книгу? (*Где книга сейчас?*)",
               en: "{{Where has she put the book?}}",
             },
             { ru: "Вчера вечером шел дождь.", en: "{{It rained last night.}}" },
@@ -635,7 +635,7 @@ export function BeginnerLesson08Part1() {
             },
             { en: "We took the apples.", ru: "{{Мы взяли (эти) яблоки.}}" },
             { en: "I will soon forget it.", ru: "{{Я скоро это забуду.}}" },
-            { en: "She likes black cats.", ru: "{{Она любит чёрных котов.}}" },
+            { en: "She likes black cats.", ru: "{{Ей нравятся чёрные коты.}}" },
             { en: "The barber is tall.", ru: "{{(Этот) Парикмахер высокий.}}" },
             { en: "It has not rained much.", ru: "{{Дождь был небольшой.}}" },
             { en: "We must go to school.", ru: "{{Мы должны идти в школу.}}" },
@@ -667,7 +667,7 @@ export function BeginnerLesson08Part1() {
               ru: "Вы ждали в течение сорока дней.",
               en: "You waited for {{forty}} days.",
             },
-            { ru: "Кто любит плохую погоду?", en: "Who likes bad {{weather}}?" },
+            { ru: "Кому нравится плохая погода?", en: "Who likes bad {{weather}}?" },
             { ru: "Они шли через снег.", en: "They walked through the {{snow}}." },
             {
               ru: "Он сделал эти часы? (*Они теперь здесь?*)",
@@ -689,7 +689,7 @@ export function BeginnerLesson08Part1() {
               ru: "Временами солнце не светит.",
               en: "Sometimes the sun doesn’t {{shine}}.",
             },
-            { ru: "Они сделали кресло.", en: "They {{made}} a chair." },
+            { ru: "Они сделали стул.", en: "They {{made}} a chair." },
             {
               ru: "Мы пришли вместе. (*Вот мы здесь.*)",
               en: "We have {{come}} together.",

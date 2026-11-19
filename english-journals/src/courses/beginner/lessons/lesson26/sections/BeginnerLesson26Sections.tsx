@@ -109,10 +109,10 @@ export function BeginnerLesson26Part1() {
               en: "Some {{sunsets}} are beautiful.",
             },
             {
-              ru: "Во время бури мы нашли приют.",
+              ru: "Во время грозы мы нашли укрытие.",
               en: "We found {{shelter}} during the thunderstorm.",
             },
-            { ru: "Я люблю гулять на рассвете.", en: "I like going for a walk at {{dawn}}." },
+            { ru: "Мне нравится гулять на рассвете.", en: "I like going for a walk at {{dawn}}." },
             {
               ru: "Какие животные живут в (этом) рве?",
               en: "What animals live in a {{ditch}}?",
@@ -258,7 +258,7 @@ export function BeginnerLesson26Part1() {
             { ru: "Март был мягче, чем май.", en: "March was {{milder}} than May." },
             { ru: "Он унылый человек.", en: "He is a {{gloomy}} man." },
             {
-              ru: "Я не люблю этот пронизывающий холод.",
+              ru: "Мне не нравится этот пронизывающий холод.",
               en: "I don't like this {{piercing}} cold.",
             },
             {
@@ -337,7 +337,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "**If only** there **were** enough time!",
-              ru: "Только *бы* времени было больше!",
+              ru: "Только *бы* времени было достаточно!",
             },
             {
               en: "**Suppose** he **came** tonight.",
@@ -573,8 +573,8 @@ export function BeginnerLesson26Part1() {
               en: "She is not going to be satisfied with you.",
               ru: "Думается, она не будет довольна тобою.",
             },
-            { en: "The boy is going to fall down.", ru: "Мальчик может упасть." },
-            { en: "The rye is going to be harvested.", ru: "Рожь уже пора убирать." },
+            { en: "The boy is going to fall down.", ru: "Мальчик сейчас упадёт." },
+            { en: "The rye is going to be harvested.", ru: "Рожь собираются убирать." },
           ]}
         />
       </Group>

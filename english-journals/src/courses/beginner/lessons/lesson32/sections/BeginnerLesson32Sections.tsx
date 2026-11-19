@@ -592,7 +592,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "You can put that chair **anywhere**.",
-              ru: "Вы можете поставить этот стул *где угодно*.",
+              ru: "Вы можете поставить тот стул *где угодно*.",
             },
           ]}
         />
@@ -629,7 +629,7 @@ export function BeginnerLesson32Part1() {
               en: "{{It can be done with anything that is sharp.}}",
             },
             {
-              ru: "Преступник может скрываться везде.",
+              ru: "Преступник может скрываться где угодно.",
               en: "{{The criminal can be hiding anywhere.}}",
             },
           ]}
@@ -696,7 +696,7 @@ export function BeginnerLesson32Part1() {
               en: "{{Anybody can hit such a target.}}",
             },
             {
-              ru: "Атака может начаться везде.",
+              ru: "Атака может начаться где угодно.",
               en: "{{The attack can start anywhere.}}",
             },
             {

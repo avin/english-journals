@@ -164,7 +164,7 @@ export function BeginnerLesson03Appendix() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I like to think.", ru: "Я люблю думать." },
+            { en: "I like to think.", ru: "Мне нравится думать." },
             { en: "Do I visit you?", ru: "Я тебя посещаю?" },
           ]}
         />

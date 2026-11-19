@@ -492,7 +492,7 @@ export function BeginnerLesson13Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Они любят сыр.", en: "{{They like cheese.}}" },
+            { ru: "Им нравится сыр.", en: "{{They like cheese.}}" },
             { ru: "Это масло слишком жирное.", en: "{{This butter is too fatty.}}" },
             {
               ru: "Мы всегда пользуемся этими ложками.",
@@ -500,7 +500,7 @@ export function BeginnerLesson13Part2() {
             },
             { ru: "Те тарелки Ваши?", en: "{{Are those plates yours?}}" },
             { ru: "(Эта) Пустая чашка моя.", en: "{{The empty cup is mine.}}" },
-            { ru: "Ты любишь варёные яйца?", en: "{{Do you like boiled eggs?}}" },
+            { ru: "Тебе нравятся варёные яйца?", en: "{{Do you like boiled eggs?}}" },
             {
               ru: "Он покинул (этот) дом в спешке.",
               en: "{{He left the house in a hurry.}}",
@@ -512,7 +512,7 @@ export function BeginnerLesson13Part2() {
             { ru: "Он обрезает (свои) ногти.", en: "{{He is cutting his nails.}}" },
             { ru: "Она голодна.", en: "{{She is hungry.}}" },
             {
-              ru: "Сделай это, пока я налью кофе.",
+              ru: "Сделай это, пока я наливаю кофе.",
               en: "{{Do it while I pour the coffee.}}",
             },
             {

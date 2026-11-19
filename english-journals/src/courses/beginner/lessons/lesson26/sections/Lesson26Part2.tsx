@@ -110,7 +110,7 @@ export function BeginnerLesson26Part2() {
               en: "{{This is the only crop that has already been stored.}}",
             },
             {
-              ru: "Какие бы семена ты не использовал, погода должна быть благоприятной.",
+              ru: "Какие бы семена ты ни использовал, погода должна быть благоприятной.",
               en: "{{Whatever seed you use, the weather will have to be favourable.}}",
             },
             {

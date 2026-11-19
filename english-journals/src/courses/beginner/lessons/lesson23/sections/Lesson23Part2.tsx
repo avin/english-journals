@@ -135,7 +135,7 @@ export function BeginnerLesson23Part2() {
               en: "The {{capital}} of the USA is Washington.",
             },
             {
-              ru: "*Жители* любят уезжать из (большого) города летом.",
+              ru: "*Жителям* нравится уезжать из города летом.",
               en: "The {{inhabitants}} like to leave the {{city}} in summer.",
             },
             {
@@ -147,7 +147,7 @@ export function BeginnerLesson23Part2() {
               en: "The {{suburbs}} have few offices.",
             },
             {
-              ru: "Дети любят ходить в *зоопарк.*",
+              ru: "Детям нравится ходить в *зоопарк.*",
               en: "The children like to go to the {{zoo}}.",
             },
             {
@@ -155,7 +155,7 @@ export function BeginnerLesson23Part2() {
               en: "The railway station is in the {{centre}}.",
             },
             {
-              ru: "В *окрестностях* есть много деревьев.",
+              ru: "На *окраинах* много деревьев.",
               en: "There are many trees on the {{outskirts}}.",
             },
           ]}
@@ -510,7 +510,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               en: "They **fed** the dog some meat.",
-              ru: "Они накормили собаку каким-то мясом.",
+              ru: "Они накормили собаку мясом.",
             },
           ]}
         />

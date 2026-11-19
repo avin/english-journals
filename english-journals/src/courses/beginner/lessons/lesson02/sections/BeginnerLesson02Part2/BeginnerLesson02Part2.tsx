@@ -126,7 +126,7 @@ export function BeginnerLesson02Part2() {
             { ru: "Он видит два окна.", en: "{{He sees two windows.}}" },
             { ru: "Там тоже есть дверь.", en: "{{There is also a door there.}}" },
             {
-              ru: "Он любит ходить к (той) башне.",
+              ru: "Ему нравится ходить к (той) башне.",
               en: "{{He likes to go to the tower.}}",
             },
             {
@@ -160,7 +160,7 @@ export function BeginnerLesson02Part2() {
             },
             { ru: "Я знаю, что он должен идти.", en: "{{I know he has to go.}}" },
             {
-              ru: "Он любит водить (эту) машину.",
+              ru: "Ему нравится водить (эту) машину.",
               en: "{{He likes to drive the car.}}",
             },
             { ru: "Я открываю (эту) машину.", en: "{{I open the car.}}" },

@@ -119,7 +119,7 @@ export function BeginnerLesson07Part2() {
             },
             { en: "Do you want a cup of **tea**?", ru: "Хочешь чашку чая?" },
             { en: "Will she come on **Saturday**?", ru: "Она придет в субботу?" },
-            { en: "He likes **summer**.", ru: "Он любит лето." },
+            { en: "He likes **summer**.", ru: "Ему нравится лето." },
             {
               en: "Give me that **apple**, please.",
               ru: "Дай мне, пожалуйста, то яблоко.",
@@ -376,7 +376,7 @@ export function BeginnerLesson07Part2() {
               ru: "{{В Париже есть большой парк?}}",
             },
             { en: "I do not drive this car.", ru: "{{Я не вожу эту машину.}}" },
-            { en: "Does she live here?", ru: "{{Разве она здесь живет?}}" },
+            { en: "Does she live here?", ru: "{{Она здесь живет?}}" },
             {
               en: "Last year I smoked a lot.",
               ru: "{{В прошлом году я много курил.}}",
@@ -516,7 +516,7 @@ export function BeginnerLesson07Part2() {
               ru: "Вы *гуляли* в (этом) *парке*.",
               en: "You {{walked}} in the {{park}}.",
             },
-            { ru: "Ты любишь *лето*?", en: "Do you like {{summer}}?" },
+            { ru: "Тебе нравится *лето*?", en: "Do you like {{summer}}?" },
             {
               ru: "Мы *видели что-то* на письменном столе.",
               en: "We {{saw}} {{something}} on the desk.",

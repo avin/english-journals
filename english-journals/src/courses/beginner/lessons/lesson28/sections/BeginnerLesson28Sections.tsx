@@ -61,7 +61,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               en: "What a beautiful **wedding** that was!",
-              ru: "Какое то было прекрасное венчание!",
+              ru: "Какая это была прекрасная свадьба!",
             },
             {
               en: "He bought expensive **wedding rings**.",
@@ -127,7 +127,7 @@ export function BeginnerLesson28Part1() {
               en: "He said he would never forget his {{wedding day}}.",
             },
             {
-              ru: "Они опоздали (досл.: были опоздавшими) на службу в церковь.",
+              ru: "Они опоздали на службу.",
               en: "They were late for the {{service}}.",
             },
             {
@@ -777,7 +777,7 @@ export function BeginnerLesson28Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Мужчина, которого они арестовали, ещё не признал себя виновным.",
+              ru: "Мужчина, которого они арестовали, ещё не признался.",
               en: "{{The man they have arrested has not confessed yet.}}",
             },
             {

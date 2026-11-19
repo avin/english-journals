@@ -65,7 +65,7 @@ export function BeginnerLesson18Part1() {
             { en: "All the cupboards are full.", ru: "Все буфеты заполнены." },
             { en: "I’m looking for the saucepan.", ru: "Я ищу кастрюлю." },
             { en: "Where have you left the mop?", ru: "Где ты оставила швабру?" },
-            { en: "Put those cups into the sink.", ru: "Положи чашки в раковину." },
+            { en: "Put those cups into the sink.", ru: "Положи те чашки в раковину." },
             {
               en: "Do they stock gas cookers?",
               ru: "У них есть на складе газовые плиты?",
@@ -217,7 +217,7 @@ export function BeginnerLesson18Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Вряд ли есть дома для продажи.",
+              ru: "Домов на продажу почти нет.",
               en: "There are hardly any houses {{for sale}}.",
             },
             { ru: "Их тостер испорчен.", en: "Their toaster is {{out of order}}." },
@@ -364,7 +364,7 @@ export function BeginnerLesson18Part1() {
             { ru: "Пол был плохо протёрт.", en: "The floor {{was mopped}} badly." },
             { ru: "Кто чистит картофель?", en: "Who {{is peeling}} the potatoes?" },
             {
-              ru: "Она вытерла пыль в книжном шкафу.",
+              ru: "Она вытерла пыль с книжного шкафа.",
               en: "She {{has dusted}} the bookcase.",
             },
             { ru: "Сорочки поглажены?", en: "{{Have}} the shirts {{been}} ironed?" },

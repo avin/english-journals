@@ -209,7 +209,7 @@ export function BeginnerLesson05Appendix() {
             },
             {
               en: "**She** likes to talk **to him** in **their** house.",
-              ru: "**Она** любит разговаривать **с ним** в **их** доме.",
+              ru: "**Ей** нравится разговаривать **с ним** в **их** доме.",
             },
           ]}
         />

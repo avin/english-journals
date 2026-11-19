@@ -205,14 +205,14 @@ export function Lesson21Continuation() {
           items={[
             {
               en: "**Do** come and visit me!",
-              ru: "Приходи, наконец, меня проведать!",
+              ru: "Обязательно приходи меня проведать!",
             },
             { en: "**Do** sit down!", ru: "Садись же!" },
             {
               en: "I can tell you that he **does** work.",
               ru: "Я могу тебе сказать, что он действительно работает.",
             },
-            { en: "**Do** listen to me!", ru: "Но послушай меня!" },
+            { en: "**Do** listen to me!", ru: "Послушай же меня!" },
             {
               en: "You tell me you don't know, but what **do** you know?",
               ru: "Ты говоришь мне, что не знаешь, так что же ты знаешь?",
@@ -275,7 +275,7 @@ export function Lesson21Continuation() {
               en: "They **overtook** us near Kiev.",
               ru: "Они обогнали нас возле Киева.",
             },
-            { en: "I have **filled it up**.", ru: "Я наполнила бак." },
+            { en: "I have **filled it up**.", ru: "Я наполнила это доверху." },
             {
               en: "They **checked** the indicators only yesterday.",
               ru: "Они только вчера проверили индикаторы.",
@@ -334,7 +334,7 @@ export function Lesson21Continuation() {
               en: "It has never {{accelerated}} well.",
             },
             {
-              ru: "Тот большой (грузовик) обогнал меня несколько минут назад.",
+              ru: "Тот большой обогнал меня несколько минут назад.",
               en: "That big one {{overtook}} me a few minutes ago.",
             },
           ]}

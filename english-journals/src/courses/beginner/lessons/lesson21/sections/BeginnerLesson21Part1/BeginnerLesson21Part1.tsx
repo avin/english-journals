@@ -364,7 +364,7 @@ export function BeginnerLesson21Part1() {
               en: "Do you also sell foreign {{ones}}?",
             },
             {
-              ru: "Я люблю собак, но эта не симпатична.",
+              ru: "Мне нравятся собаки, но эта не симпатична.",
               en: "I like dogs, but this {{one}} isn’t nice.",
             },
             {
@@ -385,7 +385,7 @@ export function BeginnerLesson21Part1() {
               en: "I get many letters and I keep the moving {{ones}}.",
             },
             {
-              ru: "Из всех книг я читаю только волнующие.",
+              ru: "Из всех книг я хочу читать только волнующие.",
               en: "Of all books I want to read only the exciting {{ones}}.",
             },
           ]}
@@ -454,7 +454,7 @@ export function BeginnerLesson21Part1() {
             { en: "I can move again!", ru: "Я снова могу двигаться!" },
             { en: "Can you move that table?", ru: "Ты можешь передвинуть тот стол?" },
             { en: "The cars alarmed the animals.", ru: "Машины встревожили животных." },
-            { en: "Which of these have you chosen?", ru: "Кого из этих ты выбрал?" },
+            { en: "Which of these have you chosen?", ru: "Что из этого ты выбрал?" },
             { en: "The spy hid for a long time.", ru: "Шпион скрывался долгое время." },
             { en: "The news disappointed him.", ru: "(Эти) Новости его разочаровали." },
             { en: "It has excited us very much.", ru: "Это нас очень взволновало." },
@@ -465,7 +465,7 @@ export function BeginnerLesson21Part1() {
               ru: "Они выбрали самый большой ковёр.",
             },
             { en: "Have we alarmed you?", ru: "Мы встревожили Вас?" },
-            { en: "Where have you hidden that?", ru: "Где ты это спрятал?" },
+            { en: "Where have you hidden that?", ru: "Куда ты это спрятал?" },
           ]}
         />
       </Group>

@@ -365,7 +365,7 @@ export function BeginnerLesson11Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты забыл (взять) свою ручку? (*наст. заверш. вр.*)",
+              ru: "Ты забыл взять свою ручку? (*наст. заверш. вр.*)",
               en: "{{Have}} you {{forgotten}} to take your pen?",
             },
             {
@@ -549,7 +549,7 @@ export function BeginnerLesson11Part2() {
               en: "{{Has he ever kept animals?}}",
             },
             {
-              ru: "Мы пили (свой) чай во дворе. (*прост. прош. вр.*)",
+              ru: "Мы пили (свой) чай на улице. (*прост. прош. вр.*)",
               en: "{{We drank our tea outside.}}",
             },
             {
@@ -557,7 +557,7 @@ export function BeginnerLesson11Part2() {
               en: "{{Have you heard the weather forecast?}}",
             },
             {
-              ru: "Она любит одеваться в красное.",
+              ru: "Ей нравится одеваться в красное.",
               en: "{{She likes to dress in red.}}",
             },
             { ru: "Небо было облачным.", en: "{{The sky was cloudy.}}" },

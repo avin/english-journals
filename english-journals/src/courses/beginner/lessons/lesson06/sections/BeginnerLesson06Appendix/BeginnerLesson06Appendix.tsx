@@ -114,7 +114,7 @@ export function BeginnerLesson06Appendix() {
           items={[
             {
               en: "You **should** like your work.",
-              ru: "Тебе **бы следовало** любить свою работу.",
+              ru: "Твоя работа **должна** тебе нравиться.",
             },
             { en: "They **would** go to town.", ru: "Они **пошли бы** в город." },
           ]}

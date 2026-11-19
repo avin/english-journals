@@ -153,7 +153,7 @@ export function BeginnerLesson08Part2() {
               ru: "Ты можешь принести мне чашку чая?",
               en: "{{Can you bring me a cup of tea?}}",
             },
-            { ru: "Многие коты не любят воду.", en: "{{Many cats don’t like water.}}" },
+            { ru: "Многим котам не нравится вода.", en: "{{Many cats don’t like water.}}" },
             {
               ru: "Этот коричневый пёс - мой друг.",
               en: "{{This brown dog is my friend.}}",
@@ -198,7 +198,7 @@ export function BeginnerLesson08Part2() {
               en: "{{She never reads in bed.}}",
             },
             {
-              ru: "Многие люди любят держать животных.",
+              ru: "Многим людям нравится держать животных.",
               en: "{{Many people like to keep animals.}}",
             },
             {
@@ -211,7 +211,7 @@ export function BeginnerLesson08Part2() {
               en: "{{Buses are bigger than cars.}}",
             },
             {
-              ru: "Это самая большая башня в нашем городе.",
+              ru: "Это самая высокая башня в нашем городе.",
               en: "{{This is the tallest tower in our town.}}",
             },
             { ru: "Почему она не платила?", en: "{{Why didn’t she pay?}}" },

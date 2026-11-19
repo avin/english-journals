@@ -326,7 +326,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               en: "**Are** you **doing** anything this afternoon?",
-              ru: "Что ты *делаешь* (будешь делать) сегодня днем ?",
+              ru: "Ты что-нибудь *делаешь* (будешь делать) сегодня днем?",
             },
           ]}
         />

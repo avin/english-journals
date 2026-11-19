@@ -136,7 +136,7 @@ export function BeginnerLesson04Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Сегодня я посещаю (эту) площадь и (этот) памятник.",
+              ru: "Сегодня я посещаю (эту) площадь и (эту) статую.",
               en: "{{Today I visit the square and the statue.}}",
             },
             {
@@ -194,7 +194,7 @@ export function BeginnerLesson04Part2() {
               en: "{{Do you thank Peter for this nice evening?}}",
             },
             {
-              ru: "Это занимает час, чтобы доехать домой.",
+              ru: "Дорога домой занимает час.",
               en: "{{It takes an hour to go home.}}",
             },
             {
@@ -233,7 +233,7 @@ export function BeginnerLesson04Part2() {
               en: "{{I think he’s often there.}}",
             },
             {
-              ru: "Он любит бывать в этой приятной школе.",
+              ru: "Ему нравится бывать в этой приятной школе.",
               en: "{{He likes to be at this nice school.}}",
             },
             {

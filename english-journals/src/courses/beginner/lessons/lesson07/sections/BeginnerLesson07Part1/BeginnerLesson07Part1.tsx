@@ -131,7 +131,7 @@ export function BeginnerLesson07Part1() {
               ru: "Их сигареты на (этом) столе.",
               en: "Their {{cigarettes}} are on the desk.",
             },
-            { ru: "Он любит поезда и корабли.", en: "He likes trains and {{ships}}." },
+            { ru: "Ему нравятся поезда и корабли.", en: "He likes trains and {{ships}}." },
             {
               ru: "(Этот) Четвертый мужчина - мой брат.",
               en: "The {{fourth}} man is my {{brother}}.",
@@ -222,7 +222,7 @@ export function BeginnerLesson07Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I like books about cars.", ru: "{{Я люблю книги о машинах.}}" },
+            { en: "I like books about cars.", ru: "{{Мне нравятся книги о машинах.}}" },
             {
               en: "I see a lot of dogs in the garden.",
               ru: "{{Я вижу много собак в (этом) саду.}}",

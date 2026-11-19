@@ -340,7 +340,7 @@ export function BeginnerLesson17Part1() {
             },
             {
               en: "The trade union negotiated for us.",
-              ru: "Профсоюз вёл переговоры вместо нас.",
+              ru: "Профсоюз вёл переговоры от нашего имени.",
             },
             {
               en: "What job have you applied for?",

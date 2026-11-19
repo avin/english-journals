@@ -154,7 +154,7 @@ export function BeginnerLesson06Part2() {
             },
             { ru: "Их сын читает наши книги.", en: "{{Their son reads our books.}}" },
             {
-              ru: "Возьми (эти) письма на почту.",
+              ru: "Отнеси (эти) письма на почту.",
               en: "{{Take the letters to the post office.}}",
             },
             {
@@ -183,7 +183,7 @@ export function BeginnerLesson06Part2() {
               en: "{{I have many questions for you.}}",
             },
             {
-              ru: "Потребуется два часа, чтобы забрать ее домой.",
+              ru: "Потребуется два часа, чтобы отвезти её домой.",
               en: "{{It will take two hours to take her home.}}",
             },
             {
@@ -244,7 +244,7 @@ export function BeginnerLesson06Part2() {
               en: "{{There were three cars behind the hotel.}}",
             },
             {
-              ru: "Я слушаю его третий раз.",
+              ru: "Я слышу его третий раз.",
               en: "{{I hear him for the third time.}}",
             },
             {
@@ -270,7 +270,7 @@ export function BeginnerLesson06Part2() {
               en: "{{Do you understand my questions?}}",
             },
             {
-              ru: "Иногда я бывал и в том дешёвом ресторане.",
+              ru: "Я бывал в том дешёвом ресторане несколько раз.",
               en: "{{I have been to that cheap restaurant a few times.}}",
             },
             {

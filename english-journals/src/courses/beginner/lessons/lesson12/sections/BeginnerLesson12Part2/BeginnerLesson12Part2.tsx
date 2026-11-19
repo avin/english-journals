@@ -141,7 +141,7 @@ export function BeginnerLesson12Part2() {
               en: "{{You have to pay for these books.}}",
             },
             {
-              ru: "На дворе было очень ветрено.",
+              ru: "На улице было очень ветрено.",
               en: "{{It was very windy outside.}}",
             },
             { ru: "Это их шали?", en: "{{Are these their shawls?}}" },
@@ -228,7 +228,7 @@ export function BeginnerLesson12Part2() {
               en: "{{I can’t smoke when I am at work.}}",
             },
             {
-              ru: "Мы слышали его шарканье (досл.: туфли по полу) по полу.",
+              ru: "Мы слышали его шаги по полу.",
               en: "{{We heard his shoes on the floor.}}",
             },
             {
@@ -254,7 +254,7 @@ export function BeginnerLesson12Part2() {
             },
             { ru: "Небо не всегда облачно.", en: "{{The sky is not always cloudy.}}" },
             {
-              ru: "Дождь будет идти меньше, чем через час.",
+              ru: "Дождь пойдет меньше чем через час.",
               en: "{{It will rain in less than an hour.}}",
             },
             {
@@ -270,7 +270,7 @@ export function BeginnerLesson12Part2() {
               en: "{{The planes were over London.}}",
             },
             {
-              ru: "Мы сидели во дворе, когда было солнечно.",
+              ru: "Мы сидели на улице, когда было солнечно.",
               en: "{{We sat outside when it was sunny.}}",
             },
             { ru: "Его брат врач?", en: "{{Is his brother a doctor?}}" },
@@ -295,7 +295,7 @@ export function BeginnerLesson12Part2() {
             { en: "He cut his hand.", ru: "{{Он порезал (себе) руку.}}" },
             { en: "The sun has shone all day.", ru: "{{Солнце светило целый день.}}" },
             { en: "Has she come?", ru: "{{Она пришла?}}" },
-            { en: "I have put it there.", ru: "{{Я это положила (там).}}" },
+            { en: "I have put it there.", ru: "{{Я положила это туда.}}" },
             { en: "He made a table.", ru: "{{Он сделал стол.}}" },
             { en: "Have you cut your leg?", ru: "{{Ты порезал (себе) ногу?}}" },
             { en: "The moon shone last night.", ru: "{{Вчера ночью светил месяц.}}" },
@@ -349,7 +349,7 @@ export function BeginnerLesson12Part2() {
               en: "{{Who cut your hair last month?}}",
             },
             {
-              ru: "Ты положил это в своей комнате?",
+              ru: "Ты положил это в свою комнату?",
               en: "{{Have you put it in your room?}}",
             },
             {
@@ -357,7 +357,7 @@ export function BeginnerLesson12Part2() {
               en: "{{She made a good lunch.}}",
             },
             {
-              ru: "Он положил сахар в кухне.",
+              ru: "Он положил сахар на кухню.",
               en: "{{He put the sugar in the kitchen.}}",
             },
           ]}

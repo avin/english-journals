@@ -407,7 +407,7 @@ export function BeginnerLesson05Part1() {
               en: "{{A visit to the post office takes a long time.}}",
             },
             {
-              ru: "Мне нравится (я люблю) иметь семь зеленых ручек.",
+              ru: "Мне нравится иметь семь зеленых ручек.",
               en: "{{I like to have seven green pens.}}",
             },
             {

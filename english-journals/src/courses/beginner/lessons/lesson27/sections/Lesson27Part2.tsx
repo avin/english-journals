@@ -144,7 +144,7 @@ export function BeginnerLesson27Part2() {
               en: "He felt no {{remorse}}.",
             },
             {
-              ru: "Превышение скорости очень опасно и для тебя, и для других.",
+              ru: "Превышение скорости опасно и для тебя, и для других.",
               en: "{{Speeding}} is dangerous to yourself and to others.",
             },
           ]}
@@ -384,7 +384,7 @@ export function BeginnerLesson27Part2() {
               en: "I will leave as soon as it {{has stopped}} raining.",
             },
             {
-              ru: "Я выслушаю тебя, как только прочитаю это.",
+              ru: "Я выслушаю тебя, когда прочитаю это.",
               en: "I will listen to you when I {{have read}} this.",
             },
             {
@@ -713,7 +713,7 @@ export function BeginnerLesson27Part2() {
               en: "{{We were told yesterday that the murderer had confessed the day before.}}",
             },
             {
-              ru: "Он успокоился, когда не получил (штрафную) квитанцию за превышение скорости.",
+              ru: "Он почувствовал облегчение, когда не получил штраф за превышение скорости.",
               en: "{{He was relieved when he did not get a ticket for speeding.}}",
             },
             {

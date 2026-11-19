@@ -59,7 +59,7 @@ export function BeginnerLesson15Part2() {
             { en: "He has a long beard.", ru: "У него длинная борода." },
             { en: "It is a great loss to me.", ru: "Это для меня большая утрата." },
             { en: "The meeting will be at five.", ru: "Собрание состоится в 5 часов." },
-            { en: "What time is their departure?", ru: "В котором часу их вылет?" },
+            { en: "What time is their departure?", ru: "В котором часу их отправление?" },
             { en: "Our town has an airport.", ru: "В нашем городе есть аэропорт." },
             { en: "We were watching the sunrise.", ru: "Мы наблюдали восход солнца." },
             { en: "She drives a van.", ru: "Она водит фургон." },
@@ -85,7 +85,7 @@ export function BeginnerLesson15Part2() {
           items={[
             { ru: "Вы владелец овощного магазина?", en: "Are you a {{greengrocer}}?" },
             {
-              ru: "Их вылет был после полудня.",
+              ru: "Их отправление было после полудня.",
               en: "Their {{departure}} was in the afternoon.",
             },
             {
@@ -579,7 +579,7 @@ export function BeginnerLesson15Part2() {
             },
             { ru: "Это более приятный цвет.", en: "{{This is a nicer colour.}}" },
             {
-              ru: "Я буду очень рад, если это случится.",
+              ru: "Я буду рад, если это случится.",
               en: "{{I will be glad if it happens.}}",
             },
             { ru: "Фургон кондитера шире.", en: "{{The baker’s van is wider.}}" },

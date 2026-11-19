@@ -154,7 +154,7 @@ export function BeginnerLesson10Part2() {
             },
             { ru: "Этот журнал о футболе?", en: "{{Is this a football magazine?}}" },
             {
-              ru: "Она любит кофе без сахара.",
+              ru: "Ей нравится кофе без сахара.",
               en: "{{She likes coffee without sugar.}}",
             },
             {
@@ -213,7 +213,7 @@ export function BeginnerLesson10Part2() {
               en: "{{We always read in the living-room.}}",
             },
             {
-              ru: "Вы можете сделать кресло этими инструментами?",
+              ru: "Вы можете сделать стул этими инструментами?",
               en: "{{Can you make a chair with these tools?}}",
             },
             {
@@ -229,18 +229,18 @@ export function BeginnerLesson10Part2() {
               en: "{{Did he know where my socks were?}}",
             },
             {
-              ru: "Эта машинистка не любит сахар.",
+              ru: "Этой машинистке не нравится сахар.",
               en: "{{This typist doesn’t like sugar.}}",
             },
             {
               ru: "Я никогда не курю перед завтраком.",
               en: "{{I never smoke before breakfast.}}",
             },
-            { ru: "Твой галстук на том кресле.", en: "{{Your tie is on that chair.}}" },
+            { ru: "Твой галстук на том стуле.", en: "{{Your tie is on that chair.}}" },
             { ru: "(Этот) Автобус снова полон.", en: "{{The bus is full again.}}" },
             { ru: "Эта птица красно-зелёная.", en: "{{This bird is red and green.}}" },
             { ru: "Январь - первый месяц?", en: "{{Is January the first month?}}" },
-            { ru: "Я всё ещё не знаю.", en: "{{I don’t know yet.}}" },
+            { ru: "Я пока не знаю.", en: "{{I don’t know yet.}}" },
             {
               ru: "Картофель в (этом) углу.",
               en: "{{The potatoes are in the corner.}}",

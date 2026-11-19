@@ -85,7 +85,7 @@ export function BeginnerLesson19Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Я не люблю гроз.", en: "I don’t like {{thunderstorms}}." },
+            { ru: "Мне не нравятся грозы.", en: "I don’t like {{thunderstorms}}." },
             { ru: "Летом много росы?", en: "Is there much {{dew}} in summer?" },
             { ru: "Мы ждём оттепель.", en: "We are waiting for a {{thaw}}." },
             { ru: "Зимой дороги плохие.", en: "The {{roads}} are bad in winter." },
@@ -178,7 +178,7 @@ export function BeginnerLesson19Part1() {
           items={[
             { ru: "В году 12 месяцев.", en: "{{A year has twelve months.}}" },
             { ru: "Моей сестре 27 лет.", en: "{{My sister is twenty-seven.}}" },
-            { ru: "День имеет 24 часа.", en: "{{A day has twenty-four hours.}}" },
+            { ru: "В сутках 24 часа.", en: "{{A day has twenty-four hours.}}" },
             { ru: "В году 52 недели.", en: "{{There are fifty-two weeks in a year.}}" },
             { ru: "В мае 31 день.", en: "{{May has thirty-one days.}}" },
             { ru: "Он ждёт 15 дней.", en: "{{He has waited for fifteen days.}}" },
@@ -489,7 +489,7 @@ export function BeginnerLesson19Part1() {
               en: "If it is {{drizzling}}, I’ll take a bus.",
             },
             {
-              ru: "Температура понизилась немного меньше.",
+              ru: "Температура понизилась меньше.",
               en: "The temperature {{dropped}} less.",
             },
           ]}

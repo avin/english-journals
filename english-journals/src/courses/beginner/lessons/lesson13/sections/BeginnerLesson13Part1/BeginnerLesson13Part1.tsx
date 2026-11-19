@@ -64,7 +64,7 @@ export function BeginnerLesson13Part1() {
               en: "I put butter on my **bread**.",
               ru: "Я кладу масло на (свой) хлеб.",
             },
-            { en: "Do you like **eggs**?", ru: "Ты любишь яйца?" },
+            { en: "Do you like **eggs**?", ru: "Тебе нравятся яйца?" },
             { en: "A cup without a **saucer**.", ru: "Чашка без блюдца." },
             { en: "This **cheese** is white.", ru: "Этот сыр белый." },
             {
@@ -98,7 +98,7 @@ export function BeginnerLesson13Part1() {
             },
             { ru: "Соль дорогая.", en: "{{Salt}} is expensive." },
             { ru: "Я съедаю яйцо каждый день.", en: "I eat an {{egg}} every day." },
-            { ru: "Он не любит сыр.", en: "He doesn’t like {{cheese}}." },
+            { ru: "Ему не нравится сыр.", en: "He doesn’t like {{cheese}}." },
             {
               ru: "(Эти) Подставки для яиц из Англии.",
               en: "The {{egg-cups}} are from England.",
@@ -168,7 +168,7 @@ export function BeginnerLesson13Part1() {
           direction="en-ru"
           items={[
             { en: "They **live** in Kharkov.", ru: "Они *живут* в Харькове." },
-            { en: "I **like** music.", ru: "Я *люблю* музыку." },
+            { en: "I **like** music.", ru: "Мне *нравится* музыка." },
             { en: "Snow **is** white.", ru: "Снег *(есть)* белый." },
           ]}
         />
@@ -249,7 +249,7 @@ export function BeginnerLesson13Part1() {
             { en: "These tomatoes are **delicious**.", ru: "Эти помидоры вкусные." },
             { en: "Are they **here** already?", ru: "Они уже здесь?" },
             { en: "Don’t eat **in a hurry**.", ru: "Не ешь в спешке." },
-            { en: "He likes **fried** potatoes.", ru: "Он любит жареный картофель." },
+            { en: "He likes **fried** potatoes.", ru: "Ему нравится жареный картофель." },
             { en: "Your cup is **empty**.", ru: "Твоя чашка пуста." },
             { en: "She smoked **while** I ate.", ru: "Она курила, пока я ел." },
             { en: "Too much **fat** is not good.", ru: "Слишком много жира нехорошо." },
@@ -270,11 +270,11 @@ export function BeginnerLesson13Part1() {
               en: "That {{fat}} man eats too much.",
             },
             {
-              ru: "Не гуляй во дворе, когда идёт дождь.",
+              ru: "Не гуляй на улице, пока идёт дождь.",
               en: "Don’t walk outside {{while}} it rains.",
             },
             { ru: "Её тарелка пустая?", en: "Is her plate {{empty}}?" },
-            { ru: "Я люблю жареную рыбу.", en: "I like {{fried}} fish." },
+            { ru: "Мне нравится жареная рыба.", en: "I like {{fried}} fish." },
             { ru: "Ты спешишь? (досл.: Ты в спешке?)", en: "Are you {{in a hurry}}?" },
             { ru: "Она уже встала.", en: "She has {{already}} got up." },
             { ru: "(Этот) Сыр вкусный.", en: "The cheese is {{delicious}}." },
@@ -440,7 +440,7 @@ export function BeginnerLesson13Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "They have **left**.", ru: "Они *уехали*." },
+            { en: "They have **left**.", ru: "Они *ушли*." },
             { en: "She **boiled** eggs.", ru: "Она *варила* (готовила) яйца." },
             { en: "Have you **sent** a letter?", ru: "Ты *отправила* письмо?" },
             { en: "I **sent** it yesterday.", ru: "Я *послала* его вчера." },

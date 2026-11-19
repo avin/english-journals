@@ -214,7 +214,7 @@ export function BeginnerLesson31Part2() {
               en: "{{The children playing in the street}}, we were enjoying the sun.",
             },
             {
-              ru: "Гром гремел время от времени, поэтому он ехал домой как можно быстрее.",
+              ru: "Пока время от времени гремел гром, он ехал домой как можно быстрее.",
               en: "{{The thunder rumbling occasionally}}, he was driving home as fast as possible.",
             },
             {
@@ -587,7 +587,7 @@ export function BeginnerLesson31Part2() {
               en: "{{I have to go to the butcher’s.}}",
             },
             {
-              ru: "Двери дома открыты.",
+              ru: "Двери здания открыты.",
               en: "{{The doors of the building are open.}}",
             },
             {

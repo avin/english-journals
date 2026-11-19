@@ -58,7 +58,7 @@ export function BeginnerLesson10Part1() {
             { en: "She reads a **newspaper**.", ru: "Она читает газету." },
             { en: "Is it still **spring**?", ru: "Ещё весна?" },
             { en: "We have **tools** in the shed.", ru: "У нас инструменты в сарае." },
-            { en: "Do you like **sugar**?", ru: "Ты любишь сахар?" },
+            { en: "Do you like **sugar**?", ru: "Тебе нравится сахар?" },
             { en: "This **magazine** is in the car.", ru: "Этот журнал в машине." },
             {
               en: "The **nurse** works in the hospital.",
@@ -66,7 +66,7 @@ export function BeginnerLesson10Part1() {
             },
             { en: "His sister is a **typist**.", ru: "Его сестра - машинистка." },
             { en: "Is there a **match** tonight?", ru: "Сегодня вечером есть матч?" },
-            { en: "They don’t like **football**.", ru: "Они не любят футбол." },
+            { en: "They don’t like **football**.", ru: "Им не нравится футбол." },
             { en: "Children often drink **milk**.", ru: "Дети часто пьют молоко." },
             { en: "**Autumn** comes after summer.", ru: "Осень приходит после лета." },
             { en: "My friend is a **baker**.", ru: "Мой друг - пекарь." },
@@ -96,7 +96,7 @@ export function BeginnerLesson10Part1() {
               en: "The {{nurse}} went downstairs.",
             },
             {
-              ru: "Все ли дети любят футбол?",
+              ru: "Всем ли детям нравится футбол?",
               en: "Do all children like {{football}}?",
             },
             {
@@ -262,7 +262,7 @@ export function BeginnerLesson10Part1() {
           items={[
             {
               en: "I **read** a book **yesterday**.",
-              ru: "Я *читала* эту книгу *вчера*.",
+              ru: "Я *читала* книгу *вчера*.",
             },
             {
               en: "He **was** in Kiev **last month**.",
@@ -647,7 +647,7 @@ export function BeginnerLesson10Part1() {
               ru: "{{У меня есть книги, но нет инструментов.}}",
             },
             { en: "How are your parents?", ru: "{{Как дела у твоих родителей?}}" },
-            { en: "I like tea with sugar.", ru: "{{Я люблю чай с сахаром.}}" },
+            { en: "I like tea with sugar.", ru: "{{Мне нравится чай с сахаром.}}" },
             { en: "The baker works till seven.", ru: "{{Пекарь работает до семи.}}" },
             {
               en: "Can the nurse drive a car?",
@@ -657,7 +657,7 @@ export function BeginnerLesson10Part1() {
               en: "There are all kinds of trees there.",
               ru: "{{Там растут всякие деревья.}}",
             },
-            { en: "Do all cats like milk?", ru: "{{Все кошки любят молоко?}}" },
+            { en: "Do all cats like milk?", ru: "{{Всем кошкам нравится молоко?}}" },
             { en: "The match was in the evening.", ru: "{{(Этот) Матч был вечером.}}" },
             {
               en: "I knew the room was full.",
@@ -695,7 +695,7 @@ export function BeginnerLesson10Part1() {
             { ru: "Он увидел другую машинистку.", en: "{{He saw the other typist.}}" },
             { ru: "Она ещё медсестра?", en: "{{Is she still a nurse?}}" },
             { ru: "Они когда-либо летали?", en: "{{Have they ever flown?}}" },
-            { ru: "Мы не любим осень.", en: "{{We don’t like autumn.}}" },
+            { ru: "Нам не нравится осень.", en: "{{We don’t like autumn.}}" },
             { ru: "Сегодня вечером матч.", en: "{{There’s a match tonight.}}" },
             { ru: "Он читает разные книги.", en: "{{He reads all sorts of books.}}" },
             {
@@ -740,7 +740,7 @@ export function BeginnerLesson10Part1() {
               en: "{{The tools are in the shed.}}",
             },
             {
-              ru: "Его жена любит тот журнал.",
+              ru: "Его жене нравится тот журнал.",
               en: "{{His wife likes that magazine.}}",
             },
             { ru: "(Эта) Машинистка готова?", en: "{{Is the typist ready?}}" },
@@ -749,7 +749,7 @@ export function BeginnerLesson10Part1() {
               en: "{{We saw all sorts of bookcases.}}",
             },
             { ru: "Как дела у твоей дочери?", en: "{{How is your daughter?}}" },
-            { ru: "Он любит матчи по футболу.", en: "{{He likes football matches.}}" },
+            { ru: "Ему нравятся футбольные матчи.", en: "{{He likes football matches.}}" },
             {
               ru: "Наш пекарь не может сегодня прийти.",
               en: "{{Our baker cannot come today.}}",

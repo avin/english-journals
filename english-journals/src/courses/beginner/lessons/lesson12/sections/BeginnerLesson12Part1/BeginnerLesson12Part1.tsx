@@ -322,7 +322,7 @@ export function BeginnerLesson12Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Он вынес (эту) пепельницу из дома. (досл.: Он взял пепельницу на улицу.)",
+              ru: "Он вынес (эту) пепельницу на улицу.",
               en: "{{He took the ashtray outside.}}",
             },
             {
@@ -352,7 +352,7 @@ export function BeginnerLesson12Part1() {
             },
             { ru: "(Этот) Ковер куплен нами.", en: "{{The carpet is bought by us.}}" },
             {
-              ru: "Мы пошли к дому от (этой) автобусной остановки.",
+              ru: "Мы пошли пешком домой от (этой) автобусной остановки.",
               en: "{{We walked home from the bus stop.}}",
             },
             {

@@ -118,7 +118,7 @@ export function BeginnerLesson16Part2() {
               en: "{{She lost it on the way to the airport.}}",
             },
             {
-              ru: "Это гораздо сложнее, когда темно.",
+              ru: "Это сложнее, когда темно.",
               en: "{{It is more difficult when it is dark.}}",
             },
             {
@@ -152,7 +152,7 @@ export function BeginnerLesson16Part2() {
               en: "{{I wear woollen socks in winter.}}",
             },
             {
-              ru: "Он любит одеваться в светлые тона (цвета).",
+              ru: "Ему нравится носить одежду светлых тонов.",
               en: "{{He likes to wear light colours.}}",
             },
             {
@@ -166,7 +166,7 @@ export function BeginnerLesson16Part2() {
             },
             { ru: "Он такого же возраста, что и ты.", en: "{{He is as old as you.}}" },
             {
-              ru: "Мы проводили наши перерывы вне здания.",
+              ru: "Мы проводили наши перерывы на улице.",
               en: "{{We spent our breaks outside.}}",
             },
             { ru: "Мы читали весь вечер.", en: "{{We have read all evening.}}" },

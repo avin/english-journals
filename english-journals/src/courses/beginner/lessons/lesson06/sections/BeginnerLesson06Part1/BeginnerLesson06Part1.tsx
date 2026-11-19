@@ -422,7 +422,7 @@ export function BeginnerLesson06Part1() {
               en: "{{I haven’t been to the post office for more than twelve weeks.}}",
             },
             {
-              ru: "Она пытается посетить ту часовню со своей мамой.",
+              ru: "Она пытается посетить ту часовню вместе со своей мамой.",
               en: "{{She tries to visit that chapel together with her mother.}}",
             },
             {
@@ -617,7 +617,7 @@ export function BeginnerLesson06Part1() {
             },
             {
               en: "I’ve been here for more than a day.",
-              ru: "{{Я был здесь больше, чем один день.}}",
+              ru: "{{Я здесь уже больше одного дня.}}",
             },
             { en: "We’ll try to go together.", ru: "{{Мы попробуем пойти вместе.}}" },
             {

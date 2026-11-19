@@ -15,7 +15,7 @@ export function BeginnerLesson09Appendix() {
           items={[
             {
               en: "I like to smoke after **dinner**.",
-              ru: "Я люблю *покурить* после обеда.",
+              ru: "Мне нравится *курить* после обеда.",
             },
             { en: "Have you had **breakfast**?", ru: "Ты уже *позавтракал*?" },
           ]}

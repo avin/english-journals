@@ -75,7 +75,7 @@ export function BeginnerLesson03Part2() {
               en: "You speak to the woman **behind** the table.",
             },
             {
-              ru: "Он ездит *по* (этому) городу на велосипеде.",
+              ru: "Он едет *через* (этот) город на велосипеде.",
               en: "He goes **through** the town by bicycle.",
             },
           ]}
@@ -363,7 +363,7 @@ export function BeginnerLesson03Part2() {
             },
             { ru: "*Где* она после полудня?", en: "Where is she in the afternoon?" },
             { ru: "*Где* его велосипеды?", en: "Where are his bicycles?" },
-            { ru: "Вы *любите* водить машину?", en: "Do you like to drive a car?" },
+            { ru: "Вам *нравится* водить машину?", en: "Do you like to drive a car?" },
             { ru: "Ты *знаешь*, где её мама?", en: "Do you know where her mother is?" },
           ]}
         />
@@ -526,7 +526,7 @@ export function BeginnerLesson03Part2() {
           items={[
             {
               en: "I don't like **green** and **blue**.",
-              ru: "Я не люблю *зеленый* и *голубой*.",
+              ru: "Мне не нравятся *зеленый* и *голубой* цвета.",
             },
             {
               en: "There are also **short** streets there.",
@@ -562,7 +562,7 @@ export function BeginnerLesson03Part2() {
             { en: "I **often** __go__ to school.", ru: "Я *часто* хожу в школу." },
             {
               en: "You **also** __like__ the girl.",
-              ru: "Ты *тоже* любишь ту девушку.",
+              ru: "Тебе *тоже* нравится та девушка.",
             },
             {
               en: "You __are__ **often** in the hotel.",
@@ -594,7 +594,7 @@ export function BeginnerLesson03Part2() {
             { ru: "Он идет первым?", en: "{{Does he go first?}}" },
             { ru: "Я жду его машину.", en: "{{I wait for his car.}}" },
             { ru: "Я хожу туда четыре раза.", en: "{{I go there four times.}}" },
-            { ru: "Я люблю зеленый и белый.", en: "{{I like green and white.}}" },
+            { ru: "Мне нравятся зеленый и белый цвета.", en: "{{I like green and white.}}" },
             { ru: "Она его мама?", en: "{{Is she his mother?}}" },
             { ru: "Он хочет два стола.", en: "{{He wants two tables.}}" },
             { ru: "Я думаю, что знаю.", en: "{{I think I know.}}" },

@@ -112,7 +112,7 @@ export function BeginnerLesson25Part2() {
               en: "{{Mixed}} farming is common in this region.",
             },
             {
-              ru: "Ты любишь молочные продукты?",
+              ru: "Тебе нравятся молочные продукты?",
               en: "Do you like {{dairy}} produce?",
             },
             {
@@ -120,7 +120,7 @@ export function BeginnerLesson25Part2() {
               en: "We were walking along a {{country lane}}.",
             },
             {
-              ru: "Он не любит земледельческое хозяйство.",
+              ru: "Ему не нравится заниматься земледелием.",
               en: "He doesn't like {{arable}} farming.",
             },
             { ru: "Ограды не очень высокие.", en: "The {{hedges}} are not very high." },
@@ -464,7 +464,7 @@ export function BeginnerLesson25Part2() {
               en: "She **set** the vase on the table.",
               ru: "Она поставила вазу на стол.",
             },
-            { en: "The thunderstorm **scared** us.", ru: "Буря напугала нас." },
+            { en: "The thunderstorm **scared** us.", ru: "Гроза напугала нас." },
             { en: "Have the sheep been **shorn**?", ru: "Овцы уже пострижены?" },
             {
               en: "The farmhands **planted** the potatoes in time.",
@@ -574,7 +574,7 @@ export function BeginnerLesson25Part2() {
               en: "{{The corn cannot be harvested yet.}}",
             },
             {
-              ru: "Только плодородные поля принесут большой урожай.",
+              ru: "Только плодородные поля принесут хороший урожай.",
               en: "{{Only the fertile fields will yield a good crop.}}",
             },
             {
@@ -588,7 +588,7 @@ export function BeginnerLesson25Part2() {
             },
             { ru: "Грызуны едят зерновые.", en: "{{Rodents eat grain.}}" },
             {
-              ru: "Я люблю гулять по сельским дорогам.",
+              ru: "Мне нравится гулять по сельским дорогам.",
               en: "{{I like walking along the country lanes.}}",
             },
             {

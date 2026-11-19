@@ -94,7 +94,7 @@ export function BeginnerLesson20Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Это старое расписание занятий.", en: "This {{timetable}} is old." },
+            { ru: "Это старое расписание.", en: "This {{timetable}} is old." },
             { ru: "Было мало пешеходов.", en: "There were few {{pedestrians}}." },
             { ru: "Зрители быстро разошлись.", en: "The {{onlookers}} soon left." },
             {
@@ -191,7 +191,7 @@ export function BeginnerLesson20Part1() {
           items={[
             {
               en: "Many labourers of that factory were injured.",
-              ru: "Много работников этой фабрики было ранено.",
+              ru: "Много работников той фабрики было ранено.",
             },
             {
               en: "Some of them were unconscious.",
@@ -426,7 +426,7 @@ export function BeginnerLesson20Part1() {
           items={[
             {
               en: "I could not prevent the accident.",
-              ru: "Я не мог избежать (этого) случая.",
+              ru: "Я не мог предотвратить (этот) несчастный случай.",
             },
             {
               en: "A boy was run over by a car.",
@@ -458,7 +458,7 @@ export function BeginnerLesson20Part1() {
               en: "They travelled for six days.",
               ru: "Они путешествовали шесть дней.",
             },
-            { en: "We have prevented a strike.", ru: "Мы избежали забастовки." },
+            { en: "We have prevented a strike.", ru: "Мы предотвратили забастовку." },
             {
               en: "I ran over a cat last night.",
               ru: "Вчера вечером я переехал кота.",
@@ -507,7 +507,7 @@ export function BeginnerLesson20Part1() {
           direction="en-ru"
           items={[
             { en: "а) What are you doing?", ru: "Что вы делаете?" },
-            { en: "б) What music do you like?", ru: "Какую музыку вы любите?" },
+            { en: "б) What music do you like?", ru: "Какая музыка вам нравится?" },
           ]}
         />
         <p>
@@ -541,7 +541,7 @@ export function BeginnerLesson20Part1() {
             },
             {
               en: "Which is the cheapest of these radios?",
-              ru: "Какой из этих радиоприемников дешевле?",
+              ru: "Какой из этих радиоприемников самый дешёвый?",
             },
           ]}
         />
@@ -587,7 +587,7 @@ export function BeginnerLesson20Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Какие фрукты ты любишь?",
+              ru: "Какие фрукты тебе нравятся?",
               en: "{{What}} kind of fruit do you like?",
             },
             {
@@ -628,7 +628,7 @@ export function BeginnerLesson20Part1() {
               en: "{{What}} animals live in trees?",
             },
             {
-              ru: "Какой рабочий не любит повышения?",
+              ru: "Какому рабочему не нравится повышение?",
               en: "{{What}} labourer doesn’t like a raise?",
             },
           ]}

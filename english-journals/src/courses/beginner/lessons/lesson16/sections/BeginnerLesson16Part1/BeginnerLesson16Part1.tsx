@@ -54,13 +54,13 @@ export function BeginnerLesson16Part1() {
           items={[
             { en: "Are there enough buttons?", ru: "Пуговиц достаточно?" },
             { en: "The sleeves are too short.", ru: "(Эти) Рукава слишком короткие." },
-            { en: "When did you buy that skirt?", ru: "Когда ты купила эту юбку?" },
+            { en: "When did you buy that skirt?", ru: "Когда ты купила ту юбку?" },
             { en: "My money is in my handbag.", ru: "Мои деньги в моей сумочке." },
             { en: "Those earrings are ugly.", ru: "Те серьги некрасивые." },
             { en: "What is in your pockets?", ru: "Что в твоих карманах?" },
             {
               en: "What kind of clothes do you like?",
-              ru: "Какой тип одежды ты любишь?",
+              ru: "Какая одежда тебе нравится?",
             },
             { en: "I have a red-and-white jersey.", ru: "У меня красно-белый свитер." },
             { en: "Is this necklace hers?", ru: "Это её ожерелье?" },
@@ -208,7 +208,7 @@ export function BeginnerLesson16Part1() {
               en: "Do you want this worn coat?",
               ru: "Ты хочешь этот поношенный плащ?",
             },
-            { en: "I like woollen jerseys.", ru: "Я люблю шерстяные свитера." },
+            { en: "I like woollen jerseys.", ru: "Мне нравятся шерстяные свитера." },
             { en: "These clothes are waterproof.", ru: "Эта одежда непромокаемая." },
             {
               en: "Do you like the latest fashion?",

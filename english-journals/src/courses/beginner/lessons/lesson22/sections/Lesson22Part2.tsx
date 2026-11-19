@@ -98,7 +98,7 @@ export function BeginnerLesson22Part2() {
               en: "{{Some inventions are useless.}}",
             },
             { ru: "Не все фильмы волнующие.", en: "{{Not all films are exciting.}}" },
-            { ru: "Но я люблю хорошие.", en: "{{But I like the good ones.}}" },
+            { ru: "Но мне нравятся хорошие.", en: "{{But I like the good ones.}}" },
             {
               ru: "Ты смотришь больше фильмов, чем я (смотрю).",
               en: "{{You see more films than I do.}}",
@@ -180,7 +180,7 @@ export function BeginnerLesson22Part2() {
               ru: "Ты можешь посмотреть, какова разница?",
               en: "{{Can you see what the difference is?}}",
             },
-            { ru: "Нет смысла скрывать.", en: "{{It's no use hiding.}}" },
+            { ru: "Нет смысла прятаться.", en: "{{It's no use hiding.}}" },
             {
               ru: "Стоит покупать новый аккумулятор?",
               en: "{{Is it worth buying a new battery?}}",
@@ -201,9 +201,9 @@ export function BeginnerLesson22Part2() {
               ru: "Более дешевый из этих двух автомобилей - надёжный (автомобиль).",
               en: "{{The cheaper of the two cars is a reliable one.}}",
             },
-            { ru: "Проверь, наконец, масло!", en: "{{Do check the oil!}}" },
+            { ru: "Обязательно проверь масло!", en: "{{Do check the oil!}}" },
             {
-              ru: "Это последняя рассрочка, а когда были предыдущие?",
+              ru: "Это последний платёж, а когда были предыдущие?",
               en: "{{This is the last instalment, but when were the previous ones?}}",
             },
             {

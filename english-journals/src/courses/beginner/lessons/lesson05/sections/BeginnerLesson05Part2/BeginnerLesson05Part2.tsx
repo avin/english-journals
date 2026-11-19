@@ -349,7 +349,7 @@ export function BeginnerLesson05Part2() {
             },
             {
               en: "They always like to eat in the kitchen.",
-              ru: "{{Они всегда любят есть на кухне.}}",
+              ru: "{{Им всегда нравится есть на кухне.}}",
             },
             {
               en: "The baby never smiles at me.",
@@ -472,7 +472,7 @@ export function BeginnerLesson05Part2() {
             { ru: "Кто **твоя** дочь?", en: "Who’s {{your}} daughter?" },
             { ru: "Пожалуйста, посмотри **на них**!", en: "Please look at {{them}}." },
             {
-              ru: "Я возьму **его** к **твоему** отцу.",
+              ru: "Я отведу **его** к **твоему** отцу.",
               en: "I’ll take {{him}} to {{your}} father.",
             },
             {

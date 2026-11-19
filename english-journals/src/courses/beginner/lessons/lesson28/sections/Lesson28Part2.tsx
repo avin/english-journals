@@ -100,7 +100,7 @@ export function BeginnerLesson28Part2() {
               en: "{{The man they had released was obviously relieved.}}",
             },
             {
-              ru: "Я хотел бы попросить Вас о (предоставлении) информации.",
+              ru: "Я хотел попросить у Вас информацию.",
               en: "{{I wanted to ask you for information.}}",
             },
             {
@@ -168,7 +168,7 @@ export function BeginnerLesson28Part2() {
               en: "{{How innocent the murderer looked!}}",
             },
             {
-              ru: "Ты уверен, что вор скрывается в окрестностях?",
+              ru: "Ты уверен, что вор скрывается поблизости?",
               en: "{{Are you sure the thief is hiding nearby?}}",
             },
           ]}

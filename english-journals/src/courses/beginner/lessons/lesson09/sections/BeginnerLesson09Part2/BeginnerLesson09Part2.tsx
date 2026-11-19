@@ -303,7 +303,7 @@ export function BeginnerLesson09Part2() {
             { en: "My brother is a **policeman**.", ru: "Мой брат - полицейский." },
             { en: "Those **firemen** are tall.", ru: "Те пожарные высокие." },
             { en: "Her sister is a **policewoman**.", ru: "Её сестра - полицейский." },
-            { en: "Do you like **potatoes**?", ru: "Ты любишь картофель?" },
+            { en: "Do you like **potatoes**?", ru: "Тебе нравится картофель?" },
             { en: "**Tomatoes** are red.", ru: "Помидоры красные." },
             { en: "These are my **children**.", ru: "Это - мои дети." },
             { en: "We have four **oxen**.", ru: "У нас четыре быка." },

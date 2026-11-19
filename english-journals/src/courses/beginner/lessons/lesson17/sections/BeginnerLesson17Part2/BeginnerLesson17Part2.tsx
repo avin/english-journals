@@ -79,7 +79,7 @@ export function BeginnerLesson17Part2() {
           direction="ru-en"
           items={[
             { ru: "Касс достаточно?", en: "Are there enough {{cash desks}}?" },
-            { ru: "Я люблю распродажи.", en: "I like {{sales}}." },
+            { ru: "Мне нравятся распродажи.", en: "I like {{sales}}." },
             { ru: "Моя тележка уже полная.", en: "My {{trolley}} is already full." },
             {
               ru: "У меня только одна сумка для покупок.",
@@ -248,7 +248,7 @@ export function BeginnerLesson17Part2() {
               en: "They are {{unskilled}} labourers.",
             },
             { ru: "Мы всегда платим наличными.", en: "We always pay {{cash}}." },
-            { ru: "Это важно обсудить.", en: "It is {{important to negotiate}}." },
+            { ru: "Важно вести переговоры.", en: "It is {{important to negotiate}}." },
             { ru: "Она едва говорила.", en: "She {{hardly spoke}}." },
             {
               ru: "Я почти никогда не хожу на матчи.",
@@ -256,7 +256,7 @@ export function BeginnerLesson17Part2() {
             },
             { ru: "Календарь полезная вещь?", en: "Is a calendar a {{useful}} thing?" },
             {
-              ru: "Вряд ли у них есть какие-либо книги.",
+              ru: "У них почти нет книг.",
               en: "They have {{hardly any}} books.",
             },
           ]}
@@ -561,7 +561,7 @@ export function BeginnerLesson17Part2() {
               ru: "Деньги были заработаны легко.",
               en: "{{The money was earned easily.}}",
             },
-            { ru: "Едва ли есть забастовки.", en: "{{There are hardly any strikes.}}" },
+            { ru: "Забастовок почти нет.", en: "{{There are hardly any strikes.}}" },
             {
               ru: "Эти вещи доставляются каждый день.",
               en: "{{These things are delivered daily.}}",
@@ -576,10 +576,10 @@ export function BeginnerLesson17Part2() {
               en: "{{A trolley is very useful.}}",
             },
             { ru: "Работа была выполнена плохо.", en: "{{The work was done badly.}}" },
-            { ru: "Работа была востребована?", en: "{{Was the job applied for?}}" },
+            { ru: "На эту работу подали заявление?", en: "{{Was the job applied for?}}" },
             { ru: "Клиенты обслуживаются.", en: "{{The customers are served.}}" },
             {
-              ru: "Я редко плачу наличными. (досл.: едва ли когда-нибудь)",
+              ru: "Я почти никогда не плачу наличными.",
               en: "{{I hardly ever pay cash.}}",
             },
             {

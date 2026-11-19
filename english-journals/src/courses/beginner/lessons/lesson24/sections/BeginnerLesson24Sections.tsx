@@ -56,7 +56,7 @@ export function BeginnerLesson24Part1() {
           items={[
             {
               en: "I like walking in the **meadows**.",
-              ru: "Я люблю гулять среди лугов.",
+              ru: "Мне нравится гулять по лугам.",
             },
             {
               en: "What is the name of your **village**?",
@@ -176,7 +176,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "**How** __nice__ of them to help!",
-              ru: "**Как** приятно, что они могут помочь!",
+              ru: "**Как** мило с их стороны помочь!",
             },
             {
               en: "**How** __noisy__ those children are!",
@@ -228,7 +228,7 @@ export function BeginnerLesson24Part1() {
           items={[
             {
               en: "Do you like living **in the country**?",
-              ru: "Ты любишь жить в деревне?",
+              ru: "Тебе нравится жить в деревне?",
             },
             {
               en: "We will **make hay** next month.",
@@ -245,7 +245,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "He likes **rural** scenes.",
-              ru: "Он любит сельские пейзажи (досл.: сцены).",
+              ru: "Ему нравятся сельские пейзажи.",
             },
           ]}
         />
@@ -383,7 +383,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "I like __summer__, **which** brings good weather.",
-              ru: "Я люблю __лето__, *которое приносит хорошую погоду.*",
+              ru: "Мне нравится __лето__, *которое приносит хорошую погоду.*",
             },
           ]}
         />
@@ -591,7 +591,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "The children **__who__**** live in that house** are my son's friends.",
-              ru: "Дети, *которые живут в этом доме*, - друзья моего сына.",
+              ru: "Дети, *которые живут в том доме*, - друзья моего сына.",
             },
           ]}
         />
@@ -685,7 +685,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "The potatoes which we have dug are too small.",
-              ru: "Картошка (картофель), которую мы выкопали, маленькая.",
+              ru: "Картошка, которую мы выкопали, слишком мелкая.",
             },
             {
               en: "The crop which we had last year was better.",
@@ -717,7 +717,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "Many people don't like summers which are very hot.",
-              ru: "Многие люди не любят лето, если (досл.: которое) оно очень жаркое.",
+              ru: "Многим людям не нравится очень жаркое лето.",
             },
             {
               en: "It was the kind of accident which happens very often.",
@@ -751,7 +751,7 @@ export function BeginnerLesson24Part1() {
               en: "{{How nice of you to dig our potatoes!}}",
             },
             {
-              ru: "Они из тех людей, которые любят жить в деревне. (досл.: Они люди, которые любят жить за городом.)",
+              ru: "Это люди, которым нравится жить в деревне.",
               en: "{{They are people who like living in the country.}}",
             },
             {

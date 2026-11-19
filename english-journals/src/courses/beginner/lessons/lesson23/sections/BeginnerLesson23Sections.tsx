@@ -106,7 +106,7 @@ export function BeginnerLesson23Part1() {
               en: "This animal lives on {{land}}.",
             },
             {
-              ru: "Мы провели неделю в этом регионе (районе).",
+              ru: "Мы провели неделю в том регионе (районе).",
               en: "We spent a week in that {{region}}.",
             },
             { ru: "Земля очень большая?", en: "Is the {{Earth}} very big?" },
@@ -279,7 +279,7 @@ export function BeginnerLesson23Part1() {
             },
             {
               en: "They travelled across a **vast** continent.",
-              ru: "Они путешествовали по громадному континенту.",
+              ru: "Они пересекли громадный континент во время путешествия.",
             },
             {
               en: "Is your country as **flat** as ours?",

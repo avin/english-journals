@@ -91,7 +91,7 @@ export function BeginnerLesson03Part1() {
               ru: "Он идет в школу после полудня.",
             },
             { en: "It’s a bad country.", ru: "Это плохая страна." },
-            { en: "She likes to go to town.", ru: "Она любит ходить в город." },
+            { en: "She likes to go to town.", ru: "Ей нравится ходить в город." },
             { en: "The girl waits for the train.", ru: "Девушка ждет (этот) поезд." },
             { en: "It’s a good day.", ru: "Это хороший день." },
             { en: "Mary has two tables.", ru: "У Мэри есть два стола." },
@@ -439,7 +439,7 @@ export function BeginnerLesson03Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Нам тоже нравится (досл.: мы тоже любим) жить в Харькове.",
+              ru: "Нам тоже нравится жить в Харькове.",
               en: "We also like to {{live}} in Kharkov.",
             },
             {
@@ -475,7 +475,7 @@ export function BeginnerLesson03Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я думаю, что она любит жить в городе.",
+              ru: "Я думаю, что ей нравится жить в городе.",
               en: "I think she likes to live in town.",
             },
             {

@@ -74,7 +74,7 @@ export function BeginnerLesson19Part2() {
             { en: "There’s a rug on the floor.", ru: "На полу коврик." },
             {
               en: "My wife likes to wear a dressing gown.",
-              ru: "Моя жена любит ходить в халате.",
+              ru: "Моей жене нравится носить халат.",
             },
             {
               en: "The children sleep in single beds.",
@@ -568,7 +568,7 @@ export function BeginnerLesson19Part2() {
               en: "{{In the third gale six people were killed.}}",
             },
             {
-              ru: "Ты любишь эту переменчивую погоду?",
+              ru: "Тебе нравится эта переменчивая погода?",
               en: "{{Do you like this changeable weather?}}",
             },
             {

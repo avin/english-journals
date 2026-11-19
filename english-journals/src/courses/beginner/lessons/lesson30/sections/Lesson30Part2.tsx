@@ -114,7 +114,7 @@ export function BeginnerLesson30Part2() {
               en: "{{The ship was wrecked a fortnight ago.}}",
             },
             {
-              ru: "Вот окно, в котором исчез грабитель.",
+              ru: "Вот окно, через которое скрылся взломщик.",
               en: "{{This is the window through which the burglar disappeared.}}",
             },
             {
@@ -139,7 +139,7 @@ export function BeginnerLesson30Part2() {
               en: "{{Some people think there is plenty of time to stop polluting the Earth.}}",
             },
             {
-              ru: "Какие предметы ты больше всего любила в школе?",
+              ru: "Какие предметы тебе больше всего нравились в школе?",
               en: "{{What subjects did you like best at school?}}",
             },
             {

@@ -208,7 +208,7 @@ export function BeginnerLesson29Part2() {
               en: "{{Thinking fast}}, I was looking for an opportunity to leave.",
             },
             {
-              ru: "Убирая свою комнату, я нашёл ручку, которую не видел долгое время.",
+              ru: "Убирая комнату, я нашёл ручку, которую не видел долгое время.",
               en: "{{Cleaning the room}}, I found the pen that I hadn’t seen for a long time.",
             },
             {
@@ -277,7 +277,7 @@ export function BeginnerLesson29Part2() {
               en: "We have to withdraw money {{occasionally}}.",
             },
             {
-              ru: "Она не любит покупать вещи, бывшие в употреблении.",
+              ru: "Ей не нравится покупать вещи, бывшие в употреблении.",
               en: "She doesn’t like buying {{second-hand}} things.",
             },
             { ru: "Часы опять отстают.", en: "The clock {{is slow}} again." },
@@ -286,7 +286,7 @@ export function BeginnerLesson29Part2() {
               en: "{{Digital}} watches are no longer expensive.",
             },
             {
-              ru: "Их часы вряд ли когда-нибудь спешат.",
+              ru: "Их часы почти никогда не спешат.",
               en: "Their clock {{is hardly}} ever {{fast}}.",
             },
           ]}

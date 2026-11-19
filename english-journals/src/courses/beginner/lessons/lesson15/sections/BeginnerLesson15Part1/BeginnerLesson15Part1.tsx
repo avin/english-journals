@@ -109,7 +109,7 @@ export function BeginnerLesson15Part1() {
             { ru: "Мы оставили продукты (еду).", en: "We have left the {{food}}." },
             { ru: "Изменений немного.", en: "There isn’t much {{change}}." },
             { ru: "У Вас хорошие соседи?", en: "Have you nice {{neighbours}}?" },
-            { ru: "Я не люблю груши.", en: "I don’t like {{pears}}." },
+            { ru: "Мне не нравятся груши.", en: "I don’t like {{pears}}." },
             { ru: "У нас был долгий перерыв.", en: "We had a long {{break}}." },
             {
               ru: "Вы можете мне указать (рассказать) дорогу к (этой) библиотеке?",
@@ -256,7 +256,7 @@ export function BeginnerLesson15Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Я люблю свежие фрукты.", en: "I like {{fresh}} fruit." },
+            { ru: "Мне нравятся свежие фрукты.", en: "I like {{fresh}} fruit." },
             {
               ru: "Что ты делал (этим) вечером?",
               en: "What did you do {{during}} the evening?",

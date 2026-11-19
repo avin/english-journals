@@ -385,7 +385,7 @@ export function BeginnerLesson14Part1() {
               ru: "У меня целый день болели пальцы ног.",
               en: "My toes have {{hurt}} all day.",
             },
-            { ru: "Ты отключил приборы?", en: "Have you {{switched off}} the tools?" },
+            { ru: "Ты отключил инструменты?", en: "Have you {{switched off}} the tools?" },
             {
               ru: "Мы нашли кота в нашем сарае.",
               en: "We {{found}} a cat in our shed.",
@@ -473,14 +473,14 @@ export function BeginnerLesson14Part1() {
           items={[
             { ru: "Новые книги дорогие.", en: "{{New}} books are expensive." },
             {
-              ru: "(Разве) нет ничего, что я могу сделать?",
+              ru: "Нет ничего, что я могу сделать?",
               en: "Is there {{nothing}} I can do?",
             },
             { ru: "Кто этот старый человек?", en: "Who is this {{old}} man?" },
             { ru: "Не рассказывай всем и каждому.", en: "Don’t tell {{everybody}}." },
             { ru: "Всё готово.", en: "{{Everything}} is ready." },
             { ru: "Она никого не видела.", en: "She has seen {{nobody}}." },
-            { ru: "Я люблю чистый пол.", en: "I like a {{clean}} floor." },
+            { ru: "Мне нравится чистый пол.", en: "I like a {{clean}} floor." },
           ]}
         />
       </Group>
@@ -496,7 +496,7 @@ export function BeginnerLesson14Part1() {
           direction="en-ru"
           items={[
             { en: "There was nobody in the room.", ru: "Никого не было в комнате." },
-            { en: "Is there nothing I can do?", ru: "Нет ничего, что можно сделать?" },
+            { en: "Is there nothing I can do?", ru: "Нет ничего, что я могу сделать?" },
           ]}
         />
         <p>(одно отрицание) — (двойное отрицание)</p>
@@ -542,7 +542,7 @@ export function BeginnerLesson14Part1() {
             { en: "It was raining an hour ago.", ru: "Час назад шел дождь." },
             {
               en: "She was visiting us last week.",
-              ru: "Она находилась у нас (досл.: посещала нас) на прошлой неделе.",
+              ru: "Она навещала нас на прошлой неделе.",
             },
           ]}
         />

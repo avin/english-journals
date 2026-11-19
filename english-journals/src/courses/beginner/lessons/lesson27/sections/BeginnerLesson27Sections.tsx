@@ -353,7 +353,7 @@ export function BeginnerLesson27Part1() {
               ru: "Возможно ли, что она виновна?",
               en: "Is it possible that she is {{guilty}}?",
             },
-            { ru: "Осторожно, злая собака!", en: "{{Beware}} of the dog!" },
+            { ru: "Осторожно, собака!", en: "{{Beware}} of the dog!" },
             {
               ru: "Мужчина, казалось, был невиновен.",
               en: "The man seemed to be {{innocent}}.",

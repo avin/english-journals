@@ -76,7 +76,7 @@ export function BeginnerLesson32Part2() {
               en: "{{The object disappearing fast, we ran to our cars.}}",
             },
             {
-              ru: "Когда бомбардировщики улетели, мы стали искать потери.",
+              ru: "Когда бомбардировщики улетели, мы стали искать пострадавших.",
               en: "{{The bombers having gone, we started looking for casualties.}}",
             },
             {
@@ -92,7 +92,7 @@ export function BeginnerLesson32Part2() {
               en: "{{We had to look for aircraft carriers, but we didn’t find any.}}",
             },
             {
-              ru: "Из всех возможных средств это - самое дорогое.",
+              ru: "Из всех возможных мер эта — самая дорогая.",
               en: "{{Of all possible measures, it is the most expensive.}}",
             },
             {
@@ -100,7 +100,7 @@ export function BeginnerLesson32Part2() {
               en: "{{I had lost my own rifle and took John’s.}}",
             },
             {
-              ru: "Не думай, что танки (досл.: танк) можно использовать везде.",
+              ru: "Не думай, что танк можно использовать где угодно.",
               en: "{{Don’t think that a tank can be used anywhere.}}",
             },
             {
@@ -116,7 +116,7 @@ export function BeginnerLesson32Part2() {
               en: "{{Any jet bomber can destroy those targets.}}",
             },
             {
-              ru: "Дайте нам какое-нибудь достаточно тяжелое оружие, чтобы уничтожить их бронированные истребители.",
+              ru: "Дайте нам что-нибудь достаточно тяжелое, чтобы сбить их бронированные истребители.",
               en: "{{Give us anything that is heavy enough to bring down their armoured fighters.}}",
             },
             {

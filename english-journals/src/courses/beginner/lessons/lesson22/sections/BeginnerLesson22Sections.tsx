@@ -65,7 +65,7 @@ export function BeginnerLesson22Part1() {
             { en: "Can I get **a loan** here?", ru: "Я могу получить здесь заём?" },
             {
               en: "The **rate of interest** is high.",
-              ru: "Ставка процента очень высока.",
+              ru: "Ставка процента высока.",
             },
             { en: "Do you take **coins**?", ru: "Вы принимаете монеты?" },
             { en: "You need these **forms**.", ru: "Вам нужны эти формуляры." },
@@ -440,8 +440,8 @@ export function BeginnerLesson22Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I like **reading**.", ru: "Я люблю *чтение.*" },
-            { en: "She doesn't like **waiting**.", ru: "Она не любит *ожидания.*" },
+            { en: "I like **reading**.", ru: "Мне нравится *читать.*" },
+            { en: "She doesn't like **waiting**.", ru: "Ей не нравится *ждать.*" },
           ]}
         />
         <p>
@@ -613,7 +613,7 @@ export function BeginnerLesson22Part1() {
           items={[
             {
               en: "He likes **driving fast**.",
-              ru: "Он любит водить (досл.: вождение) *быстро.* (водить как? быстро)",
+              ru: "Ему нравится водить *быстро.* (водить как? быстро)",
             },
             {
               en: "You can help by **listening quietly**.",
@@ -729,7 +729,7 @@ export function BeginnerLesson22Part1() {
               en: "{{This information is reliable.}}",
             },
             {
-              ru: "Я видел, что он был занят уборкой квартиры (досл.: комнаты).",
+              ru: "Я видел, что он был занят уборкой комнаты.",
               en: "{{I saw him busy cleaning the room.}}",
             },
             { ru: "Ты позовёшь моего брата?", en: "{{Will you call my brother?}}" },
@@ -758,7 +758,7 @@ export function BeginnerLesson22Part1() {
               ru: "Ты можешь сделать это путем продажи своей собственности.",
               en: "{{You can do it by selling your property.}}",
             },
-            { ru: "Я не люблю брать в долг.", en: "{{I don't like borrowing.}}" },
+            { ru: "Мне не нравится брать в долг.", en: "{{I don't like borrowing.}}" },
             {
               ru: "Сколько людей умерло (досл.: лишилось своих жизней)?",
               en: "{{How many people lost their lives?}}",

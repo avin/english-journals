@@ -360,7 +360,7 @@ export function BeginnerLesson02Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Она *любит* ходить.", en: "She likes to go." },
+            { ru: "Ей *нравится* ходить.", en: "She likes to go." },
             { ru: "Мы *ждём* (этот) автобус.", en: "We wait for the bus." },
             { ru: "Он *работает* в (этом) бюро.", en: "He works at the office." },
           ]}
@@ -420,7 +420,7 @@ export function BeginnerLesson02Part1() {
             },
             { ru: "Это возле (той) школы.", en: "{{It’s near the school.}}" },
             { ru: "Это (есть) фабрика.", en: "{{It’s a factory.}}" },
-            { ru: "Я люблю работать.", en: "{{I like to work.}}" },
+            { ru: "Мне нравится работать.", en: "{{I like to work.}}" },
             {
               ru: "Она также знает (эту) гостиницу.",
               en: "{{She also knows the hotel.}}",

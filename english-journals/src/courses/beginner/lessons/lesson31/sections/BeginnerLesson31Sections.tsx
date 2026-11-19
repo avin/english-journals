@@ -120,7 +120,7 @@ export function BeginnerLesson31Part1() {
               en: "He cannot spend much time on this {{matter}}",
             },
             {
-              ru: "Я люблю путешествовать без багажа.",
+              ru: "Мне нравится путешествовать без багажа.",
               en: "I like travelling without any {{luggage}}.",
             },
             { ru: "Космический полет опасен?", en: "Is {{space}} travel dangerous?" },
@@ -234,7 +234,7 @@ export function BeginnerLesson31Part1() {
               en: "{{The others returning early, he couldn’t finish his letter.}}",
             },
             {
-              ru: "Поскольку переговоры продолжались, мы еще не получили надбавку.",
+              ru: "Поскольку переговоры всё ещё продолжаются, мы ещё не получили надбавку.",
               en: "{{The negotiations still continuing, we haven’t got a pay rise yet.}}",
             },
           ]}
@@ -276,7 +276,7 @@ export function BeginnerLesson31Part1() {
             },
             {
               en: "I don’t like **abstract** subjects.",
-              ru: "Я не люблю абстрактных тем.",
+              ru: "Мне не нравятся абстрактные темы.",
             },
             {
               en: "The surroundings are very **peaceful**.",
@@ -295,7 +295,7 @@ export function BeginnerLesson31Part1() {
               en: "{{Abstract}} ideas are difficult to understand.",
             },
             {
-              ru: "Нам безотлагательно требуется больше минеральных удобрений.",
+              ru: "Нам безотлагательно требуется больше удобрений.",
               en: "We {{urgently}} need more fertilizer.",
             },
             {
@@ -362,7 +362,7 @@ export function BeginnerLesson31Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Когда солнце поднималось на востоке (восходило), мы завтракали.",
+              ru: "Когда солнце восходило на востоке, мы съели лёгкий завтрак.",
               en: "{{The sun rising in the East, we had a light breakfast.}}",
             },
             {

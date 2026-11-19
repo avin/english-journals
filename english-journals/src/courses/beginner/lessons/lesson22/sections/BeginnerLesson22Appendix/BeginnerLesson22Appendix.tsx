@@ -15,7 +15,7 @@ export function BeginnerLesson22Appendix() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "He likes **reading**.", ru: "Он любит *чтение (или: читать).*" },
+            { en: "He likes **reading**.", ru: "Ему нравится *читать.*" },
             { en: "**Reading** is **knowing**.", ru: "*Чтение* - значит *знание.*" },
           ]}
         />

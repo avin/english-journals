@@ -190,11 +190,11 @@ export function BeginnerLesson20Part2() {
               en: "{{The temperature will drop below zero.}}",
             },
             {
-              ru: "У них вряд ли есть даже подушки.",
+              ru: "У них почти нет подушек.",
               en: "{{They have hardly got any pillows.}}",
             },
             {
-              ru: "Никто не любит этой душной жары.",
+              ru: "Никому не нравится эта душная жара.",
               en: "{{Nobody likes this oppressive heat.}}",
             },
             {

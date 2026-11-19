@@ -175,7 +175,7 @@ export function BeginnerLesson24Part2() {
               en: "{{The slums have been shown to us.}} {{We have been shown the slums.}}",
             },
             {
-              ru: "Я не возражаю, если мы возьмем его в ратушу.",
+              ru: "Я не возражаю отвести его в ратушу.",
               en: "{{I don't mind taking him to the town hall.}}",
             },
             {
@@ -187,7 +187,7 @@ export function BeginnerLesson24Part2() {
               en: "{{This side street, which is not wide, is very crowded.}}",
             },
             {
-              ru: "Рожь и пшеница - это продукты.",
+              ru: "Рожь и пшеница - это сельскохозяйственная продукция.",
               en: "{{Rye and wheat are agricultural produce.}}",
             },
             {

@@ -56,7 +56,7 @@ export function BeginnerLesson30Part1() {
             { en: "We learn from **history**.", ru: "Мы учимся у истории." },
             {
               en: "I like reading about that **subject**.",
-              ru: "Я люблю читать на ту тему.",
+              ru: "Мне нравится читать на ту тему.",
             },
             { en: "The **attempt** was useless.", ru: "Попытка была бесполезной." },
             {
@@ -214,7 +214,7 @@ export function BeginnerLesson30Part1() {
               en: "{{Wait a minute}}, and your tickets?",
             },
             {
-              ru: "Мы были как раз вовремя, чтобы увидеть их вылет.",
+              ru: "Мы пришли как раз вовремя, чтобы увидеть их отправление.",
               en: "We were {{just in time}} to see their departure.",
             },
             {
@@ -222,7 +222,7 @@ export function BeginnerLesson30Part1() {
               en: "There was {{plenty of time}} to return the book.",
             },
             {
-              ru: "Он сейчас приедет тебе помочь.",
+              ru: "Он скоро будет здесь, чтобы тебе помочь.",
               en: "He’ll be here {{soon}} to help you.",
             },
             {
@@ -481,7 +481,7 @@ export function BeginnerLesson30Part1() {
             },
             {
               en: "It was the best opportunity **(there was)** that year.",
-              ru: "Это была наилучшая возможность, *которая только была в этом году*.",
+              ru: "Это была наилучшая возможность, *которая была в том году*.",
             },
           ]}
         />

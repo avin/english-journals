@@ -53,7 +53,7 @@ export function BeginnerLesson11Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I don’t like this **cold**.", ru: "Я не люблю такой холод." },
+            { en: "I don’t like this **cold**.", ru: "Мне не нравится такой холод." },
             { en: "Put on your **coat**.", ru: "Надень свой плащ." },
             {
               en: "There is much **wind**.",
@@ -91,7 +91,7 @@ export function BeginnerLesson11Part1() {
             },
             { ru: "Сегодня небо голубое.", en: "The {{sky}} is blue today." },
             { ru: "Это его плащ?", en: "Is this his {{coat}}?" },
-            { ru: "Они любят эту жару.", en: "They like this {{heat}}." },
+            { ru: "Им нравится эта жара.", en: "They like this {{heat}}." },
             { ru: "Луна за тучами.", en: "The moon is behind the {{clouds}}." },
             {
               ru: "Прогноз погоды в (этой) газете.",
@@ -204,9 +204,9 @@ export function BeginnerLesson11Part1() {
               en: "In January the temperature is **low**.",
               ru: "В январе температура низкая.",
             },
-            { en: "It was a **sunny** afternoon.", ru: "День был солнечный." },
-            { en: "The children are **outside**.", ru: "(Эти) Дети во дворе." },
-            { en: "I like **high** temperatures.", ru: "Я люблю высокие температуры." },
+            { en: "It was a **sunny** afternoon.", ru: "Вторая половина дня была солнечной." },
+            { en: "The children are **outside**.", ru: "(Эти) Дети на улице." },
+            { en: "I like **high** temperatures.", ru: "Мне нравятся высокие температуры." },
             { en: "The sky is **cloudy**.", ru: "Небо облачное." },
             { en: "November is often **foggy**.", ru: "Ноябрь часто туманный." },
           ]}
@@ -225,7 +225,7 @@ export function BeginnerLesson11Part1() {
               en: "We were in a {{windy}} square.",
             },
             { ru: "Это туманный вечер.", en: "It is a {{foggy}} evening." },
-            { ru: "Мы будем есть во дворе?", en: "Shall we eat {{outside}}?" },
+            { ru: "Мы будем есть на улице?", en: "Shall we eat {{outside}}?" },
             {
               ru: "Июнь всегда солнечный месяц?",
               en: "Is June always a {{sunny}} month?",
@@ -489,7 +489,7 @@ export function BeginnerLesson11Part1() {
               ru: "Она держала кофе в кухне.",
               en: "{{She kept coffee in the kitchen.}}",
             },
-            { ru: "Олени любят жару?", en: "{{Do deer like heat?}}" },
+            { ru: "Оленям нравится жара?", en: "{{Do deer like heat?}}" },
             {
               ru: "Сегодня вечером температура низкая.",
               en: "{{The temperature is low tonight.}}",

@@ -64,7 +64,7 @@ export function BeginnerLesson09Part1() {
             { en: "It is a **quarter** to five.", ru: "Без четверти пять." },
             { en: "Do you know his **parents**?", ru: "Ты знаешь его родителей?" },
             { en: "I liked my **breakfast**.", ru: "Мне понравился мой завтрак." },
-            { en: "She doesn’t like **ties**.", ru: "Она не любит галстуков." },
+            { en: "She doesn’t like **ties**.", ru: "Ей не нравятся галстуки." },
             { en: "You have to go to **hospital**.", ru: "Ты должен идти в больницу." },
             { en: "We have a large **dining-room**.", ru: "У нас большая столовая." },
           ]}
@@ -182,7 +182,7 @@ export function BeginnerLesson09Part1() {
               en: "They **stayed** at the hotel.",
               ru: "Они остановились в гостинице.",
             },
-            { en: "I don’t like to **get up**.", ru: "Я не люблю вставать." },
+            { en: "I don’t like to **get up**.", ru: "Мне не нравится вставать." },
             {
               en: "You can **park** the car here.",
               ru: "Ты можешь припарковать машину здесь.",
@@ -373,7 +373,7 @@ export function BeginnerLesson09Part1() {
             },
             { ru: "Пожалуйста, останься на обед!", en: "{{Please stay for dinner!}}" },
             { ru: "В доме есть мыши?", en: "{{Are there mice in the house?}}" },
-            { ru: "Мой муж любит этот галстук.", en: "{{My husband likes this tie.}}" },
+            { ru: "Моему мужу нравится этот галстук.", en: "{{My husband likes this tie.}}" },
             {
               ru: "Ты надел красную рубашку?",
               en: "{{Have you put on the red shirt?}}",
@@ -400,7 +400,7 @@ export function BeginnerLesson09Part1() {
               en: "{{Are there leaves on this tree?}}",
             },
             { ru: "Мы живем напротив церкви.", en: "{{We live opposite a church.}}" },
-            { ru: "Я не люблю этот хлеб.", en: "{{I don’t like this bread.}}" },
+            { ru: "Мне не нравится этот хлеб.", en: "{{I don’t like this bread.}}" },
             { ru: "Она уже встала?", en: "{{Has she got up?}}" },
             {
               ru: "Я завтракаю (У меня завтрак) после них.",

@@ -56,7 +56,7 @@ export function BeginnerLesson02Appendix() {
             { en: "He waits for Mary.", ru: "Он ждёт Марию." },
             { en: "We speak to John.", ru: "Мы разговариваем с Джоном." },
             { en: "I work at the factory.", ru: "Я работаю на фабрике." },
-            { en: "She likes to work.", ru: "Она любит работать." },
+            { en: "She likes to work.", ru: "Ей нравится работать." },
           ]}
         />
       </Group>

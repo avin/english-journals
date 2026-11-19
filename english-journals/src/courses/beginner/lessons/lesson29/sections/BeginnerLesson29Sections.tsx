@@ -54,7 +54,7 @@ export function BeginnerLesson29Part1() {
           items={[
             {
               en: "What is the **season** you like best?",
-              ru: "Какое время года ты любишь больше всего?",
+              ru: "Какое время года тебе нравится больше всего?",
             },
             { en: "Wait a **moment**!", ru: "Подожди минуту!" },
             { en: "They came after **midnight**.", ru: "Они пришли после полуночи." },
@@ -76,7 +76,7 @@ export function BeginnerLesson29Part1() {
             },
             {
               en: "I like reading about the **past**.",
-              ru: "Я люблю читать о прошлом.",
+              ru: "Мне нравится читать о прошлом.",
             },
             {
               en: "What will the **future** bring us?",
@@ -228,7 +228,7 @@ export function BeginnerLesson29Part1() {
               en: "{{Listening to the music}}, he forgot the time.",
             },
             {
-              ru: "По пути домой (досл.: Едучи...), он слушал новости по радио.",
+              ru: "По дороге домой за рулём он услышал новости по радио.",
               en: "{{Driving home}}, he heard the news on the radio.",
             },
           ]}
