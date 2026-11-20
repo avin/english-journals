@@ -78,7 +78,7 @@ export function AdvancedLesson32Part1() {
                 en: "I’d like to read a {{summary}} of this book.",
               },
               {
-                ru: "Как вы можете терпеть такую несправедливость?",
+                ru: "Как вы могли терпеть такую несправедливость?",
                 en: "How could you tolerate such {{injustice?}}",
               },
               {
@@ -125,7 +125,7 @@ export function AdvancedLesson32Part1() {
                 en: "Mother {{dotes on}} her children.",
               },
               {
-                ru: "Чем кормят этих животных?",
+                ru: "Чем питаются эти животные?",
                 en: "What do these animals {{feed on?}}",
               },
               {
@@ -232,7 +232,7 @@ export function AdvancedLesson32Part1() {
             },
             {
               en: "**Hyperactive** children need special attention.",
-              ru: "*Очень активные* дети требуют особого внимания.",
+              ru: "*Гиперактивные* дети требуют особого внимания.",
             },
             {
               en: "My father was killed **before my eyes**.",
@@ -358,7 +358,7 @@ export function AdvancedLesson32Part1() {
             },
             {
               en: "At his last birthday party he sprained his ankle and also tore some leg ligaments.",
-              ru: "{{На праздновании своего последнего дня рождения он растянул себе лодыжку и повредил несколько связок на ногах.}}",
+              ru: "{{На праздновании своего последнего дня рождения он растянул лодыжку и порвал несколько связок ноги.}}",
             },
             {
               en: "Our doctor says that at a certain age children are accident prone.",
@@ -366,7 +366,7 @@ export function AdvancedLesson32Part1() {
             },
             {
               en: "He is such a hyperactive child that he could be run over by a car before your eyes.",
-              ru: "{{Он такой подвижный ребенок, что на твоих глазах он мог бы попасть под машину.}}",
+              ru: "{{Он такой гиперактивный ребенок, что на твоих глазах он мог бы попасть под машину.}}",
             },
             {
               en: "I shudder at the very thought that he could, for instance, mess around with electrical items in our house.",

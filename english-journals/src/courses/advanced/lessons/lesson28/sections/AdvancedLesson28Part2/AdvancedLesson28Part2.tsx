@@ -42,7 +42,7 @@ export function AdvancedLesson28Part2() {
               en: "{{I am seeing their boss tomorrow.}}",
             },
             {
-              ru: "Я предполагаю, что во время отпуска ты встретишься со своими знакомыми.",
+              ru: "Я предполагаю, что во время отпуска ты встретишься со своими друзьями.",
               en: "{{You'll be seeing your friends during the holidays, I suppose.}}",
             },
             {
@@ -125,7 +125,7 @@ export function AdvancedLesson28Part2() {
               en: "{{I hope he will eventually ask your parents for consent.}}",
             },
             {
-              ru: "Если ты не станешь экономным человеком, ты потеряешь свое состояние очень быстро и другие люди начнут тебя использовать.",
+              ru: "Если ты не станешь осторожнее с деньгами, ты очень быстро потеряешь свое состояние, и другие люди начнут тебя использовать.",
               en: "{{If you don't become more careful with money, you'll lose your fortune very quickly and other people will start taking advantage of you.}}",
             },
             {
@@ -141,7 +141,7 @@ export function AdvancedLesson28Part2() {
               en: "{{Your wife was waving to us. Why didn't you pull over?}}",
             },
             {
-              ru: "Похоже, что дождь вскоре прекратится.",
+              ru: "Вероятно, дождь вскоре ослабеет.",
               en: "{{It is likely that the rain will soon ease off.}}",
             },
             {

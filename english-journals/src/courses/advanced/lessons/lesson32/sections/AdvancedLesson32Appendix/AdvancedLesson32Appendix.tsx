@@ -30,7 +30,7 @@ export function AdvancedLesson32Appendix() {
           items={[
             {
               en: "I enjoy **the** sunset.",
-              ru: "Я люблю закат солнца.",
+              ru: "Мне нравится закат солнца.",
             },
             {
               en: "What time did you start breakfast?",
@@ -46,7 +46,7 @@ export function AdvancedLesson32Appendix() {
           items={[
             {
               en: "You can ask **any** member of staff in the office.",
-              ru: "Можешь спросить *кого угодно* в офисе.",
+              ru: "Можешь спросить *любого сотрудника* в офисе.",
             },
             {
               en: "I’ve bought **some** books.",

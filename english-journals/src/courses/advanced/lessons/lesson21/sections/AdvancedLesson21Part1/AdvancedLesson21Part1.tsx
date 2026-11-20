@@ -34,7 +34,7 @@ export function AdvancedLesson21Part1() {
                 en: "I hope that our {{friendship}} will be everlasting.",
               },
               {
-                ru: "Сигареты нельзя продавать малолетним.",
+                ru: "Сигареты нельзя продавать несовершеннолетним.",
                 en: "Cigarettes can't be sold to {{minors.}}",
               },
               {
@@ -208,7 +208,7 @@ export function AdvancedLesson21Part1() {
             },
             {
               en: "When did you have your car **serviced**?",
-              ru: "Когда ты *отдал* свой автомобиль *в ремонт*?",
+              ru: "Когда ты *проводил техническое обслуживание* своего автомобиля?",
             },
             {
               en: "He **bumped** into a lorry at the next crossroads.",
@@ -263,11 +263,11 @@ export function AdvancedLesson21Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Она улыбнулась ему очень сердечно (досл.: успокаивающе).",
+              ru: "Она улыбнулась ему очень ободряюще.",
               en: "She smiled at him in a very {{reassuring}} manner.",
             },
             {
-              ru: "Самое подходящее время отдать автомобиль в ремонт.",
+              ru: "Давно пора провести техническое обслуживание автомобиля.",
               en: "It's high time to have the car {{serviced.}}",
             },
             {
@@ -406,7 +406,7 @@ export function AdvancedLesson21Part1() {
             { en: "It's an old banger.", ru: "{{Это - старый драндулет.}}" },
             {
               en: "I had to have it serviced yesterday because two days ago I bumped into the back of a brand-new Mercedes.",
-              ru: '{{Вчера я был вынужден отдать его в ремонт, так как два дня тому назад я врезался в заднюю часть нового "мерседеса".}}',
+              ru: '{{Вчера мне пришлось отдать его на техническое обслуживание, так как два дня тому назад я врезался в заднюю часть нового "мерседеса".}}',
             },
             {
               en: "It was stationary near the school.",
@@ -423,7 +423,7 @@ export function AdvancedLesson21Part1() {
             },
             {
               en: "He was rather unlucky because he wrenched his arm and fractured his skull.",
-              ru: "{{Ему здорово не повезло, так как он вывихнул себе руку и разбил голову.}}",
+              ru: "{{Ему здорово не повезло, так как он вывихнул руку и сломал череп.}}",
             },
             {
               en: "And what did the garage people say about your car?",
@@ -503,7 +503,7 @@ export function AdvancedLesson21Part1() {
             { ru: "продать на лом", en: "{{to sell for scrap}}" },
             { ru: "остановиться", en: "{{to draw up}}" },
             {
-              ru: "Вчера я был вынужден отдать его в ремонт.",
+              ru: "Вчера мне пришлось отдать его на техническое обслуживание.",
               en: "{{I had to have it serviced yesterday.}}",
             },
             { ru: "Тормоза подвели.", en: "{{The brakes failed.}}" },

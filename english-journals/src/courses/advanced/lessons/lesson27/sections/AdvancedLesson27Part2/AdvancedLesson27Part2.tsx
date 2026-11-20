@@ -229,7 +229,7 @@ export function AdvancedLesson27Part2() {
             },
             { ru: "Почему ты снова поиздержался?", en: "Why are you {{broke}} again?" },
             {
-              ru: "Я люблю беззаботных людей.",
+              ru: "Мне нравятся беззаботные люди.",
               en: "I like {{happy-go-lucky}} people.",
             },
             {
@@ -253,7 +253,7 @@ export function AdvancedLesson27Part2() {
               ru: "Они интересуются обычаями индейских племен.",
               en: "They are interested in the customs of Indian {{tribes.}}",
             },
-            { ru: "Я не люблю книжных червей.", en: "I don't like {{bookworms.}}" },
+            { ru: "Мне не нравятся книжные черви.", en: "I don't like {{bookworms.}}" },
             {
               ru: "Я никогда не видел такого миловидного малыша.",
               en: "I've never seen such a {{cute}} baby boy.",
@@ -398,7 +398,7 @@ export function AdvancedLesson27Part2() {
           excludeFromPractice
           items={[
             {
-              ru: "Жаль, что я никогда не встречал этого человека.",
+              ru: "Жаль, что я вообще встретил этого человека.",
               en: "{{I wish I'd never met that man.}}",
             },
             { ru: "Он исчез.", en: "{{He's vanished into thin air.}}" },
@@ -434,7 +434,7 @@ export function AdvancedLesson27Part2() {
           items={[
             {
               en: "This time tomorrow I'll be writing letters to my friends in Germany.",
-              ru: "Завтра в это время я буду писать письма моим друзьям из Германии.",
+              ru: "Завтра в это время я буду писать письма моим друзьям в Германии.",
             },
             {
               en: "Drop by at seven o'clock - we'll be having a party.",

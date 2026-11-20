@@ -126,7 +126,7 @@ export function AdvancedLesson25Part1() {
                 en: "{{After supper he went for a walk.}}",
               },
               {
-                ru: "По вечерам мы ходили в дискотеки.",
+                ru: "По ночам мы ходили на дискотеки.",
                 en: "{{At night we went to discos.}}",
               },
               {
@@ -134,7 +134,7 @@ export function AdvancedLesson25Part1() {
                 en: "{{He was always trying to convince me that he was right.}}",
               },
               {
-                ru: "Я не люблю деревенскую жизнь.",
+                ru: "Мне не нравится деревенская жизнь.",
                 en: "{{I don't like country life.}}",
               },
               {
@@ -201,7 +201,7 @@ export function AdvancedLesson25Part1() {
                 en: "{{She was scared out of her wits.}}",
               },
               {
-                ru: "Ситуация почти безнадежна.",
+                ru: "Ситуация довольно безнадежна.",
                 en: "{{The situation is rather hopeless.}}",
               },
               {
@@ -326,7 +326,7 @@ export function AdvancedLesson25Part1() {
               en: "This {{fatigue}} is a result of hard work.",
             },
             {
-              ru: "Мне нравится ритм этой музыки.",
+              ru: "Я люблю ритм этой музыки.",
               en: "I love the {{rhythm}} of this music.",
             },
             {
@@ -392,7 +392,7 @@ export function AdvancedLesson25Part1() {
           items={[
             {
               en: "Today, despite all the modern conveniences, we can still experience the havoc a small ailment can wreak on an air trip.",
-              ru: "{{Сегодня, несмотря на все современные удобства, мы по-прежнему испытываем катастрофические последствия, которые могут быть вызваны небольшим недомоганием во время путешествия самолетом.}}",
+              ru: "{{Сегодня, несмотря на все современные удобства, мы по-прежнему можем столкнуться с серьезными неприятностями, которые небольшое недомогание способно причинить во время полета.}}",
             },
             {
               en: "Dropping suddenly into a different time zone throws many internal body functions out of rhythm.",
@@ -420,7 +420,7 @@ export function AdvancedLesson25Part1() {
             },
             {
               en: "They are advised to eat light, balanced food low in salt and dairy products with top-quality organic ingredients.",
-              ru: "{{Им советуют принимать легкую, сбалансированную, несоленую пищу и молочные продукты, содержащие органические вещества самого высокого качества.}}",
+              ru: "{{Им советуют есть легкую, сбалансированную пищу с низким содержанием соли и молочные продукты из высококачественных органических ингредиентов.}}",
             },
           ]}
         />
@@ -590,7 +590,7 @@ export function AdvancedLesson25Part1() {
               en: "{{She gently touched him on the neck.}}",
             },
             {
-              ru: "Он не любит, когда прикасаются к его ушам.",
+              ru: "Ему не нравится, когда прикасаются к его ушам.",
               en: "{{He doesn't like being touched on the ears.}}",
             },
             {

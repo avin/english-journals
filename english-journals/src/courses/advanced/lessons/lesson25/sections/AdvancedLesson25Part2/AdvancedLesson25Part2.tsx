@@ -54,7 +54,7 @@ export function AdvancedLesson25Part2() {
                 en: "After he was hit with a stone, he lost {{consciousness.}}",
               },
               {
-                ru: "Я не люблю надоедливых людей.",
+                ru: "Мне не нравятся люди, которые вмешиваются в чужие дела.",
                 en: "I don't like {{meddlesome}} people.",
               },
               {
@@ -230,7 +230,7 @@ export function AdvancedLesson25Part2() {
             },
             {
               en: "Loosen your seat-belts.",
-              ru: "Ослабьте (расстегните) ваши ремни безопасности.",
+              ru: "Ослабьте ваши ремни безопасности.",
             },
             {
               en: "When do we disembark from the ship?",
@@ -302,7 +302,7 @@ export function AdvancedLesson25Part2() {
               en: "I advised her to {{loosen}} her hair.",
             },
             {
-              ru: "Это - одна из самых дальних (открытых) морских прогулок.",
+              ru: "Это одна из самых открытых приморских набережных.",
               en: "This is one of the most {{exposed}} of the seaside promenades.",
             },
             {

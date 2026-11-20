@@ -53,7 +53,7 @@ export function AdvancedLesson04Part2() {
               en: "{{This translation is rather difficult. It calls for a lot of experience.}}",
             },
             {
-              ru: "Я покажу тебе, как воровать чужую собственность!",
+              ru: "Я тебя отучу воровать чужие вещи!",
               en: "{{I'll teach you to steal other people's belongings!}}",
             },
             {
@@ -161,7 +161,7 @@ export function AdvancedLesson04Part2() {
             },
             { ru: "Кто этим займется?", en: "{{Who will see to that?}}" },
             {
-              ru: "Я не могу удержать его от того, чтобы он не делал это.",
+              ru: "Я не могу помешать ему это сделать.",
               en: "{{I can't stop him from doing that.}}",
             },
             { ru: "На тебя нельзя надеяться.", en: "{{You can't be relied on.}}" },

@@ -60,7 +60,7 @@ export function AdvancedLesson06Part2() {
               en: "{{Don't make so much noise. Our father is tired and needs a rest.}}",
             },
             {
-              ru: "Насилие - это не метод решения проблем.",
+              ru: "Насилие не должно быть средством решения проблем.",
               en: "{{Violence shouldn't be a means of solving problems.}}",
             },
             {
@@ -88,7 +88,7 @@ export function AdvancedLesson06Part2() {
               en: "{{She has good taste in music.}}",
             },
             {
-              ru: "Кто занял ему так много денег?",
+              ru: "Кто одолжил ему так много денег?",
               en: "{{Who lent him so much money?}}",
             },
             {

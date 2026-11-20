@@ -157,16 +157,16 @@ export function AdvancedLesson12Part2() {
               en: "{{We are conscious of our responsibility.}}",
             },
             {
-              ru: "Мне не нравится, как Джон ведет автомобиль.",
+              ru: "Мне не нравится, что Джон водит автомобиль.",
               en: "{{I dislike John driving a car.}}",
             },
             { ru: "Где вы были ограблены?", en: "{{Where were you robbed?}}" },
             {
-              ru: "Сколько денег ты ему занял?",
+              ru: "Сколько денег ты ему одолжил?",
               en: "{{How much money did you lend him?}}",
             },
             {
-              ru: "Я сомневаюсь, смогу ли я у него что-нибудь занять.",
+              ru: "Я сомневаюсь, что стану у него что-нибудь занимать.",
               en: "{{I doubt whether I'll borrow anything from him.}}",
             },
             {

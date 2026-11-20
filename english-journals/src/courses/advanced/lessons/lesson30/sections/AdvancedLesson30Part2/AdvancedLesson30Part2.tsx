@@ -21,7 +21,7 @@ export function AdvancedLesson30Part2() {
               en: "{{How long should the mother breastfeed?}}",
             },
             {
-              ru: "Кто может прибить эти полки к стене?",
+              ru: "Кто может закрепить эти полки на стене?",
               en: "{{Who can fix the shelves to the wall?}}",
             },
             {
@@ -82,7 +82,7 @@ export function AdvancedLesson30Part2() {
             { ru: "Она как раз бросила работу.", en: "{{She just quit her job.}}" },
             { ru: "Он где-то здесь.", en: "{{He’s someplace around here.}}" },
             {
-              ru: "Вчера вечером наши дети оставались сами дома.",
+              ru: "Вчера вечером наши дети оставались дома одни.",
               en: "{{Yesterday evening our children stayed home alone.}}",
             },
             { ru: "Мы должны это проверить.", en: "{{We must check it out.}}" },

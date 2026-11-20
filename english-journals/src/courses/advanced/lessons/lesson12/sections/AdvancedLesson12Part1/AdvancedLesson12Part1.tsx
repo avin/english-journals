@@ -114,7 +114,7 @@ export function AdvancedLesson12Part1() {
               en: "There is {{nothing much}} I can offer them.",
             },
             {
-              ru: "Он немного может сделать.",
+              ru: "Он мало что может сделать.",
               en: "There is {{nothing much}} he can do.",
             },
             {

@@ -44,7 +44,7 @@ export function AdvancedLesson31Part1() {
               { ru: "Он мой знакомый.", en: "He is an {{acquaintance}} of mine." },
               { ru: "У нас заканчивается мел.", en: "We’re {{running out of}} chalk." },
               {
-                ru: "Он был наказан (выруган) за то, что разлил молоко.",
+                ru: "Его отругали за то, что он разлил молоко.",
                 en: "He was {{scolded}} for spilling milk.",
               },
               {
@@ -118,7 +118,7 @@ export function AdvancedLesson31Part1() {
                 en: "He had to {{cope with}} many problems.",
               },
               {
-                ru: "Вы должны грести сильнее, чтобы догнать.",
+                ru: "Вы должны грести сильнее, чтобы догнать нас.",
                 en: "You have to row harder to {{catch up with}} us.",
               },
               {
@@ -260,7 +260,7 @@ export function AdvancedLesson31Part1() {
             },
             {
               en: "**Basically**, you must contact him.",
-              ru: "*Прежде всего* ты должен связаться с ним.",
+              ru: "*В сущности*, ты должен связаться с ним.",
             },
             {
               en: "Anger **surged up** within him.",
@@ -486,7 +486,7 @@ export function AdvancedLesson31Part1() {
             },
             {
               en: "As a last resort I borrowed some more money to buy another restaurant which was better situated.",
-              ru: "{{В качестве последней надежды я занял немного больше денег, чтобы купить другой ресторан, который был лучше расположен.}}",
+              ru: "{{В крайнем случае я занял еще денег, чтобы купить другой ресторан, который был лучше расположен.}}",
             },
             {
               en: "Now you’re the epitome of a self-made man.",

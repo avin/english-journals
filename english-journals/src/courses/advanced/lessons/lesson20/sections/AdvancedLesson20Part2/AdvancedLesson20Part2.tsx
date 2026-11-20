@@ -96,7 +96,7 @@ export function AdvancedLesson20Part2() {
             },
             { ru: "Не ори на меня!", en: "{{Don't yell at me!}}" },
             {
-              ru: "Ты никогда не был таким расстроенным.",
+              ru: "Ты никогда не был таким рассеянным.",
               en: "{{You've never been so distracted.}}",
             },
             {

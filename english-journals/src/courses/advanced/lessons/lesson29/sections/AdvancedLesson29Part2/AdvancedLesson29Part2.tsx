@@ -151,7 +151,7 @@ export function AdvancedLesson29Part2() {
                 en: "{{I didn't spot him among all those people.}}",
               },
               {
-                ru: "Словарь находился среди тех двух книг.",
+                ru: "Словарь находился между теми двумя книгами.",
                 en: "{{The dictionary was between those two books.}}",
               },
             ]}
@@ -250,7 +250,7 @@ export function AdvancedLesson29Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Когда бы я ни выполнял мелкий ремонт, я всегда поранюсь.",
+              ru: "Всякий раз, когда я занимаюсь мелким ремонтом, я получаю травмы.",
               en: "Whenever I do {{odd jobs}}, I always hurt myself.",
             },
             {
@@ -830,11 +830,11 @@ export function AdvancedLesson29Part2() {
               en: "{{How do you dispose of the trash/garbage?}}",
             },
             {
-              ru: "Когда бы я ни был в магазине, я не могу противиться тому, чтобы не купить что-нибудь.",
+              ru: "Всякий раз, когда я в магазине, я не могу удержаться от покупки.",
               en: "{{Whenever I am in the store I can't resist buying something.}}",
             },
             {
-              ru: "Мне нравится, когда он носит подтяжки.",
+              ru: "Он мне нравится, когда носит подтяжки.",
               en: "{{I like him when he wears suspenders.}}",
             },
             {

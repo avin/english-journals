@@ -162,12 +162,12 @@ export function AdvancedLesson15Part1() {
               en: "{{Not until very late did}} he come.",
             },
             {
-              ru: "Ты немного знаешь из того, что мы должны делать.",
+              ru: "Ты почти не знаешь, что мы должны делать.",
               en: "{{Little do}} you know what we should do.",
             },
             { ru: "Он едва меня узнал.", en: "{{Hardly did}} he recognize me." },
             {
-              ru: "В то время я так и не хотел с ними разговаривать.",
+              ru: "Тогда я никогда не хотел с ними разговаривать.",
               en: "{{Never did}} I want to talk to them then.",
             },
             {
@@ -217,7 +217,7 @@ export function AdvancedLesson15Part1() {
             },
             {
               en: "Some children were coughing; others **had runny noses**.",
-              ru: "Некоторые дети кашляли; у других был сильный насморк.",
+              ru: "Некоторые дети кашляли; у других был насморк.",
             },
             {
               en: "How long **have you been feeling shivery**?",
@@ -299,7 +299,7 @@ export function AdvancedLesson15Part1() {
               en: "You're {{run down}}. You need a rest.",
             },
             {
-              ru: "У этого ребенка сильный насморк.",
+              ru: "У этого ребенка насморк.",
               en: "This child has a {{runny nose}}.",
             },
             {
@@ -446,7 +446,7 @@ export function AdvancedLesson15Part1() {
             { en: "What's wrong with you?", ru: "{{Что Вас беспокоит?}}" },
             {
               en: "I have a runny nose and I feel shivery.",
-              ru: "{{У меня сильный насморк, и я чувствую озноб.}}",
+              ru: "{{У меня насморк, и я чувствую озноб.}}",
             },
             {
               en: "How long has this been going on for?",
@@ -462,7 +462,7 @@ export function AdvancedLesson15Part1() {
             },
             {
               en: "It now seems to me that I must have picked up a viral infection.",
-              ru: "{{Сейчас мне кажется, что я подхватила какую-то вирусную инфекцию.}}",
+              ru: "{{Сейчас мне кажется, что я, должно быть, подхватила вирусную инфекцию.}}",
             },
             {
               en: "There has been an influenza epidemic in our town for a couple of weeks.",
@@ -767,7 +767,7 @@ export function AdvancedLesson15Part1() {
               en: "{{She is excited about the new performance.}}",
             },
             {
-              ru: "Это было замечательно — встретить королеву.",
+              ru: "Встреча с королевой была волнующей.",
               en: "{{It was exciting to meet the Queen.}}",
             },
             {

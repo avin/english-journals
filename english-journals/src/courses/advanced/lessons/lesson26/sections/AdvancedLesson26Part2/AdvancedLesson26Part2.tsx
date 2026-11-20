@@ -53,7 +53,7 @@ export function AdvancedLesson26Part2() {
               en: "{{How many cups are there in this set?}}",
             },
             {
-              ru: "Вокруг есть кучи сухой травы.",
+              ru: "Вокруг есть пучки сухой травы.",
               en: "{{There are tufts of dry grass around.}}",
             },
             {
@@ -138,7 +138,7 @@ export function AdvancedLesson26Part2() {
             },
             { ru: "Они поцеловались.", en: "{{They kissed each other.}}" },
             {
-              ru: "Я люблю и море, и горы.",
+              ru: "Мне нравятся и море, и горы.",
               en: "{{I like both the sea and the mountains.}}",
             },
             {
@@ -173,7 +173,7 @@ export function AdvancedLesson26Part2() {
               ru: "Я живу здесь с рождения.",
               en: "{{I've lived here since I was born.}}",
             },
-            { ru: "Я сделаю это до пятницы.", en: "{{I'll have it done by Friday.}}" },
+            { ru: "Я добьюсь, чтобы это было сделано к пятнице.", en: "{{I'll have it done by Friday.}}" },
             {
               ru: "Она, должно быть, делает сейчас свое домашнее задание.",
               en: "{{She must be doing her homework now.}}",

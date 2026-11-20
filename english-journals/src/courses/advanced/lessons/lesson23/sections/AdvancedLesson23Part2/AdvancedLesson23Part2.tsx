@@ -107,7 +107,7 @@ export function AdvancedLesson23Part2() {
           <TransExercise
             direction="ru-en"
             items={[
-              { ru: "Я люблю плавать.", en: "I {{like swimming.}}" },
+              { ru: "Мне нравится плавать.", en: "I {{like swimming.}}" },
               { ru: "Я хотел бы поплавать.", en: "I would {{like to swim.}}" },
               {
                 ru: "Я предпочитаю путешествия самолетом путешествиям на автомобиле.",
@@ -127,7 +127,7 @@ export function AdvancedLesson23Part2() {
               },
               { ru: "Я ненавижу ходить на лыжах.", en: "I {{hate skiing.}}" },
               {
-                ru: "Я не хочу это говорить, но у меня нет выбора.",
+                ru: "Мне неприятно это говорить, но у меня нет выбора.",
                 en: "I {{hate}} to say that, but I have no choice.",
               },
               { ru: "Я хочу с ним встретиться.", en: "I {{want to see}} him." },
@@ -211,7 +211,7 @@ export function AdvancedLesson23Part2() {
             },
             {
               en: "The murderer is still **unidentified**.",
-              ru: "Убийца до сих пор *не найден (досл.: не опознан)*.",
+              ru: "Личность убийцы до сих пор *не установлена*.",
             },
             {
               en: "Unknown **terrorists** kidnapped the president's son.",
@@ -407,7 +407,7 @@ export function AdvancedLesson23Part2() {
           items={[
             {
               en: "Broland's President has been in office for three years.",
-              ru: "{{Президент Броландии возглавляет свое правительство три года.}}",
+              ru: "{{Президент Броландии находится у власти три года.}}",
             },
             {
               en: "His major achievement was to unite the country.",
@@ -431,7 +431,7 @@ export function AdvancedLesson23Part2() {
             },
             {
               en: "Undoubtedly, the leaders meeting in Broland won't be discussing these speculative issues.",
-              ru: "{{Нет сомнения в том, что лидеры, которые встречаются в Броландии, не будут обсуждать эти далекие от реальной жизни (досл.: спекулятивные) вопросы.}}",
+              ru: "{{Несомненно, лидеры, встречающиеся в Броландии, не будут обсуждать эти предположительные вопросы.}}",
             },
           ]}
         />

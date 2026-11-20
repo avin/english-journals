@@ -30,7 +30,7 @@ export function AdvancedLesson01Part2() {
                 en: "The {{conductor}} is in the next compartment.",
               },
               {
-                ru: "Пассажиров просят оставаться в своих купе.",
+                ru: "Все пассажиры обязаны оставаться в своих купе.",
                 en: "All {{passengers}} are required to stay in their compartments.",
               },
               {
@@ -46,7 +46,7 @@ export function AdvancedLesson01Part2() {
                 en: "My car is {{insured}} against theft.",
               },
               {
-                ru: "Я провожу тебя на автостанцию.",
+                ru: "Я провожу тебя на автостанции.",
                 en: "I'll {{see you off}} at the bus station.",
               },
               { ru: "Автобус опаздывает.", en: "The bus is {{overdue}}." },
@@ -155,7 +155,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               en: "Why haven't you written your **curriculum vitae** yet?",
-              ru: "Почему ты еще не написал свою биографию?",
+              ru: "Почему ты еще не написал свое резюме?",
             },
             {
               en: "He is a **graduate** of Oxford University.",
@@ -163,7 +163,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               en: "Tom wants **to read** English.",
-              ru: "Том хочет читать по-английски (изучать английский).",
+              ru: "Том хочет изучать английский язык.",
             },
             {
               en: "Did you really read the **social sciences**?",
@@ -175,7 +175,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               en: "As you will see, a **considerable** number of people say “No”.",
-              ru: 'Как ты видишь, значительное количество людей говорят "Нет".',
+              ru: 'Как ты увидишь, значительное количество людей говорят "Нет".',
             },
             {
               en: "Is there anybody in this company who **deals with** complaints?",
@@ -342,7 +342,7 @@ export function AdvancedLesson01Part2() {
             работу на должность социального работника в Ваш Совет.
           </p>
           <p>
-            Как видно из прилагаемой автобиографии, мне 26 лет, я выпускник Кембриджского
+            Как видно из прилагаемого резюме, мне 26 лет, я выпускник Кембриджского
             университета, в котором изучал общественные науки.
           </p>
 
@@ -358,8 +358,8 @@ export function AdvancedLesson01Part2() {
             горизонтов в таком учреждении, как Ваше.
           </p>
           <p>
-            В случае положительного решения по моему заявлению, я готов пройти собеседование в
-            удобное для Вас время. Впрочем, Вы можете позвонить мне по телефону: (052) 62743892.
+            Если Вы пожелаете рассмотреть мое заявление, я готов пройти собеседование в
+            удобное для Вас время. Вы можете связаться со мной по телефону: (052) 62743892.
           </p>
           <p>
             С уважением,
@@ -396,7 +396,7 @@ export function AdvancedLesson01Part2() {
               en: "What else are you going to {{enclose with}} this letter?",
             },
             {
-              ru: "Могу ли я представить на рассмотрение свою биографию завтра?",
+              ru: "Могу ли я представить свое резюме завтра?",
               en: "Can I submit my {{curriculum vitae}} tomorrow?",
             },
             {
@@ -408,7 +408,7 @@ export function AdvancedLesson01Part2() {
               en: "Ann is {{reading}} law at the University of Oxford.",
             },
             {
-              ru: "Я не люблю общественные науки.",
+              ru: "Мне не нравятся общественные науки.",
               en: "I don't like {{the social sciences}}.",
             },
             { ru: "Когда ты закончил учебу?", en: "When did you {{graduate}}?" },

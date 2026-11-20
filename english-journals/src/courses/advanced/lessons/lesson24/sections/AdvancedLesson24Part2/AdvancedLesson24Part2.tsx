@@ -33,7 +33,7 @@ export function AdvancedLesson24Part2() {
               en: "{{He killed her with a kitchen knife.}}",
             },
             {
-              ru: "Я не удивлен ее отношением к искалеченным людям.",
+              ru: "Я не удивлен ее отношением к людям с инвалидностью.",
               en: "{{I am not surprised by her attitude to the disabled.}}",
             },
             {
@@ -49,11 +49,11 @@ export function AdvancedLesson24Part2() {
               en: "{{It took them a year to prepare the coup.}}",
             },
             {
-              ru: "Как долго Вы входите в состав этого правительства?",
+              ru: "Как долго Вы занимаете эту должность?",
               en: "{{How long have you been in office?}}",
             },
             {
-              ru: "Убийца еще не был раскрыт.",
+              ru: "Личность убийцы еще не установлена.",
               en: "{{The murderer has not been identified yet.}}",
             },
             {
@@ -66,7 +66,7 @@ export function AdvancedLesson24Part2() {
             },
             { ru: "Чем ты огорчен?", en: "{{What are you upset about?}}" },
             {
-              ru: "У меня когда-то был дом у самого моря.",
+              ru: "У меня когда-то был красивый дом у самого моря.",
               en: "{{I used to have a nice house by the sea.}}",
             },
             {
@@ -170,7 +170,7 @@ export function AdvancedLesson24Part2() {
               en: "{{You must enclose two photographs with your applications.}}",
             },
             {
-              ru: "Я действительно не понял его шутку.",
+              ru: "На самом деле я не понял его шутку.",
               en: "{{Actually, I didn't understand his joke.}}",
             },
             {

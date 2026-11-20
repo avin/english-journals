@@ -49,11 +49,11 @@ export function AdvancedLesson02Part2() {
               en: "{{Will you let me drive today?}}",
             },
             {
-              ru: "Я не могу удержаться от того, чтобы не есть эти яблоки. Они такие вкусные.",
+              ru: "Я не могу удержаться от этих яблок. Они такие вкусные.",
               en: "{{I can't help eating these apples. They're so delicious.}}",
             },
             {
-              ru: "Я думаю, что Вы будете не в состоянии контролировать такую сложную ситуацию.",
+              ru: "Я думаю, что Вы не сможете справиться с такой сложной ситуацией.",
               en: "{{I think you'll be unable to handle such a challenging situation.}}",
             },
             {
@@ -147,7 +147,7 @@ export function AdvancedLesson02Part2() {
               en: "{{I don't relish the prospect of hitch-hiking at night.}}",
             },
             {
-              ru: "Я не люблю разговаривать с такими людьми, как он.",
+              ru: "Мне не нравится разговаривать с такими людьми, как он.",
               en: "I don't {{like talking}} to people like him.",
             },
             {

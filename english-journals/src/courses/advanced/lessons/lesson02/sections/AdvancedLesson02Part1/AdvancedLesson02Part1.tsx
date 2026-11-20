@@ -71,7 +71,7 @@ export function AdvancedLesson02Part1() {
               en: "The sooner I make the decision {{the better}}.",
             },
             {
-              ru: "Ты мне надоела со своими извинениями.",
+              ru: "Я совсем потерял терпение из-за тебя и твоих оправданий.",
               en: "I've {{lost all patience}} with you and your excuses.",
             },
             {
@@ -79,7 +79,7 @@ export function AdvancedLesson02Part1() {
               en: "The enemy was {{put to flight}} by our army.",
             },
             {
-              ru: "Поступить на армейскую службу (досл.: в армию) — это не лучшая мысль.",
+              ru: "Поступить в армию — плохая идея.",
               en: "Joining the army isn't a good idea.",
             },
             {
@@ -349,7 +349,7 @@ export function AdvancedLesson02Part1() {
           </p>
           <p>
             <strong>1993 — по настоящее время:</strong> Работник социальной службы местных школ
-            Нортхэмптона. Руковожу неформальными группами, участвующими в общественной работе.
+            Нортхэмптона. Руковожу неформальными группами, участвующими в добровольной социальной работе.
           </p>
           <p>
             <strong>Дополнительная информация:</strong> Путешествовал по Франции. Бегло говорю

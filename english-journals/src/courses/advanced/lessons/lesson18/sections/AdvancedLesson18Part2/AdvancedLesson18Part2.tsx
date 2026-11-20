@@ -29,11 +29,11 @@ export function AdvancedLesson18Part2() {
               en: "{{He looks as if he were writing a letter.}}",
             },
             {
-              ru: "Это правда, что мне следует туда ехать?",
+              ru: "Правильно ли, что я туда поеду?",
               en: "{{Is it right that I should go there?}}",
             },
             {
-              ru: "Долгих тебе жизненных удовольствий!",
+              ru: "Пусть ты долго наслаждаешься своим состоянием!",
               en: "{{May you long enjoy your fortune!}}",
             },
             {
@@ -62,7 +62,7 @@ export function AdvancedLesson18Part2() {
               en: "{{He is disciplined and punctual.}}",
             },
             {
-              ru: "Я заметил, что мне трудно было сохранять равновесие.",
+              ru: "Мне было трудно сохранять равновесие.",
               en: "{{I found it difficult to keep my balance.}}",
             },
             {

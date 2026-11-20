@@ -372,7 +372,7 @@ export function AdvancedLesson29Part1() {
             },
             {
               en: "She is still weak and quite busy breastfeeding.",
-              ru: "{{Она еще слабая и полностью занята кормлением грудью.}}",
+              ru: "{{Она еще слаба и довольно занята кормлением грудью.}}",
             },
             {
               en: "Breast milk is nutritious and can help protect babies against some infections.",
@@ -498,7 +498,7 @@ export function AdvancedLesson29Part1() {
               <td>
                 He just <strong>called</strong> me.
               </td>
-              <td>Он как раз мне звонил.</td>
+              <td>Он только что мне позвонил.</td>
             </tr>
           </tbody>
         </table>
@@ -830,11 +830,11 @@ export function AdvancedLesson29Part1() {
               en: "{{We insist a new office should be opened in Moscow.}} {{We insist a new office be opened in Moscow.}}",
             },
             {
-              ru: "Я мечтал о великих путешествиях.",
+              ru: "Я мечтал много путешествовать.",
               en: "{{I dreamt of travelling widely.}} {{I dreamed of traveling widely.}}",
             },
             {
-              ru: "Он говорит так, как будто он был президентом.",
+              ru: "Он говорит так, как будто он президент.",
               en: "{{He is talking as if he was the president.}} {{He is talking like he was the president.}}",
             },
             {

@@ -130,7 +130,7 @@ export function AdvancedLesson03Part1() {
               en: "This child has been here for an hour. Nobody knows where {{its mother}} is.",
             },
             {
-              ru: "Я никогда не слушаю такую музыку, потому что я ее не люблю.",
+              ru: "Я никогда не слушаю такую музыку, потому что она мне не нравится.",
               en: "I never listen to this kind of music because I don't like {{it}}.",
             },
             {
@@ -318,7 +318,7 @@ export function AdvancedLesson03Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты хорошо знаешь, что я не люблю альпинизм. Более того, я боюсь высоты.",
+              ru: "Ты хорошо знаешь, что я ненавижу альпинизм. Более того, я боюсь высоты.",
               en: "You know well I hate climbing. {{Moreover}}, I'm {{afraid of heights}}.",
             },
             {
@@ -326,7 +326,7 @@ export function AdvancedLesson03Part1() {
               en: "I was at a travel agency today, where I {{collected}} a few {{leaflets}}.",
             },
             {
-              ru: 'Я боюсь, что мы невнимательно прочли эту брошюру: "цены снижены только в межсезонье."',
+              ru: 'Я боюсь, что мы невнимательно прочли эту брошюру: "специальные сниженные цены в межсезонье."',
               en: "I'm afraid we didn't look at the leaflet very carefully: \"special reduced {{off-season prices}}.\"",
             },
             {
@@ -356,7 +356,7 @@ export function AdvancedLesson03Part1() {
             },
             { ru: "Но ты скупец.", en: "But you're a {{scrooge}}." },
             {
-              ru: "Прошлым летом мы никуда не поехали, так как ты утверждал, что у нас не было денег.",
+              ru: "Прошлым летом мы никуда не поехали, так как ты утверждал, что нам не хватало денег.",
               en: "Last summer we didn't go anywhere because you claimed we {{were short of money}}.",
             },
             {
@@ -493,7 +493,7 @@ export function AdvancedLesson03Part1() {
               en: "{{How many years ago did she walk out on him?}}",
             },
             {
-              ru: "Я не люблю путешествовать в пик сезона.",
+              ru: "Мне не нравится путешествовать в пик сезона.",
               en: "{{I don't like travelling at the height of the season.}}",
             },
             {
@@ -501,7 +501,7 @@ export function AdvancedLesson03Part1() {
               en: "{{I won't climb up that tree because I'm afraid of heights.}}",
             },
             {
-              ru: "У тебя снова нет денег! В этот раз я не займу тебе ни гроша.",
+              ru: "Тебе снова не хватает денег! В этот раз я не одолжу тебе ни гроша.",
               en: "{{You're short of money again! This time I won't lend you a penny.}}",
             },
             {

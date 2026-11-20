@@ -255,7 +255,7 @@ export function AdvancedLesson23Part1() {
             },
             {
               en: "The policy of **non-alignment** has brought the country many political and economic benefits.",
-              ru: "Политика *нейтралитета* принесла этой стране много политических и экономических выгод.",
+              ru: "Политика *неприсоединения* принесла этой стране много политических и экономических выгод.",
             },
             {
               en: "They fight for the **cause** of world peace.",
@@ -674,7 +674,7 @@ export function AdvancedLesson23Part1() {
             },
             { ru: "Я часто тебя встречал.", en: "{{I would often meet you.}}" },
             {
-              ru: "Если бы Вы были так добры и поехали тем путем, мы бы могли избежать уличных пробок.",
+              ru: "Если бы Вы были так добры и поехали этим путем, мы могли бы избежать пробок.",
               en: "{{If you would drive this way, we would avoid traffic jams.}}",
             },
             {

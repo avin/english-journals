@@ -55,7 +55,7 @@ export function AdvancedLesson16Part2() {
               en: "{{I'll soon get this job - it's only a matter of time.}}",
             },
             {
-              ru: "Неважно, что ты говоришь, не критикуй его.",
+              ru: "Что бы ты ни говорил, не критикуй его.",
               en: "{{No matter what you say, don't criticize him.}}",
             },
             {
@@ -95,7 +95,7 @@ export function AdvancedLesson16Part2() {
               en: "{{The birds fly high, so you won't see them in the sky.}}",
             },
             {
-              ru: "Ты не должен уже больше втирать эту мазь.",
+              ru: "Тебе больше не нужно втирать эту мазь.",
               en: "{{You no longer need to rub in this ointment.}}",
             },
           ]}

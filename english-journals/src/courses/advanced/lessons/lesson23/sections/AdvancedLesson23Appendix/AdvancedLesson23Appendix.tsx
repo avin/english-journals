@@ -79,7 +79,7 @@ export function AdvancedLesson23Appendix() {
             },
             {
               en: "The motorbike **wouldn't** start.",
-              ru: "Мотор не хотел заводиться.",
+              ru: "Мотоцикл не хотел заводиться.",
             },
           ]}
         />

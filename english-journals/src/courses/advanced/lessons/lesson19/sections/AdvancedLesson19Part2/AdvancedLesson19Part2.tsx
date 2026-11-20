@@ -504,7 +504,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               en: "The issue is **beyond dispute**.",
-              ru: "Этот вопрос *не подлежит обсуждению*.",
+              ru: "Этот вопрос *не подлежит сомнению*.",
             },
             {
               en: "We'll finish it by the end of the week **beyond all doubt**.",
@@ -632,7 +632,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               en: "It is **by no means** certain that he is the person we're looking for.",
-              ru: "Это *совсем не означает*, что он именно тот человек, которого мы ищем.",
+              ru: "Вовсе не обязательно, что он именно тот человек, которого мы ищем.",
             },
             {
               en: "He is **by nature** a strange person.",
@@ -722,7 +722,7 @@ export function AdvancedLesson19Part2() {
               en: "{{Our company gets bigger month by month.}}",
             },
             {
-              ru: "Она сама путешествовала самолетом?",
+              ru: "Она путешествовала самолетом одна?",
               en: "{{Did she travel by air by herself?}}",
             },
             {
@@ -774,7 +774,7 @@ export function AdvancedLesson19Part2() {
               en: "{{I hoe my garden when I have a little free time.}}",
             },
             {
-              ru: "Я не люблю (уничтожать) полоть сорняки.",
+              ru: "Мне не нравится полоть сорняки.",
               en: "{{I don't like removing weeds.}}",
             },
             {

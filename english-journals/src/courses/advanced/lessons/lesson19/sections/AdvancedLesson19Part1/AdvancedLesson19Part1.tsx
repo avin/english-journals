@@ -209,7 +209,7 @@ export function AdvancedLesson19Part1() {
           items={[
             {
               en: "I couldn't talk to him because he was very **distracted**.",
-              ru: "Я не мог с ним поговорить, так как он был очень *расстроен*.",
+              ru: "Я не мог с ним поговорить, так как он был очень *рассеян*.",
             },
             {
               en: "Dogs usually **chase** cats.",
@@ -296,7 +296,7 @@ export function AdvancedLesson19Part1() {
               en: "He can't speak, he always {{yells}}.",
             },
             {
-              ru: "Трудно общаться с ним, так как он всегда расстроен.",
+              ru: "Трудно общаться с ним, так как он всегда рассеян.",
               en: "It's hard to communicate with him because he is always {{distracted}}.",
             },
             {
@@ -386,7 +386,7 @@ export function AdvancedLesson19Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "You look distracted.", ru: "{{Ты выглядишь расстроенным.}}" },
+            { en: "You look distracted.", ru: "{{Ты выглядишь рассеянным.}}" },
             {
               en: "Did Chappy chase our neighbours' cat around their garden again?",
               ru: "{{Чаппи снова гонял кота наших соседей по их саду?}}",
@@ -531,7 +531,7 @@ export function AdvancedLesson19Part1() {
           items={[
             {
               en: "Why didn't you keep the soup **at the boil**? Now it's cold.",
-              ru: "Почему ты не держал суп на огне? Теперь он холодный.",
+              ru: "Почему ты не поддерживал кипение супа? Теперь он холодный.",
             },
             {
               en: "She can leave **at will**. Nobody can stop her.",
@@ -695,7 +695,7 @@ export function AdvancedLesson19Part1() {
               en: "{{You must prevent him from contacting them at all costs.}}",
             },
             {
-              ru: "Мы были на море уже больше двух месяцев.",
+              ru: "Мы находимся в море уже больше двух месяцев.",
               en: "{{We've been at sea for over two months.}}",
             },
             {

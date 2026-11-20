@@ -149,7 +149,7 @@ export function AdvancedLesson09Part2() {
               en: "The place {{where}} we landed was a desert.",
             },
             {
-              ru: "Это гостиница, в которой я люблю останавливаться.",
+              ru: "Это гостиница, в которой мне очень нравится останавливаться.",
               en: "This is the hotel {{where}} I love staying.",
             },
             {
@@ -242,7 +242,7 @@ export function AdvancedLesson09Part2() {
             },
             {
               en: "Last month our house was **burgled**.",
-              ru: "В прошлом месяце наша квартира была ограблена.",
+              ru: "В прошлом месяце в наш дом проникли воры.",
             },
             {
               en: "They have just moved to a new **flat**.",
@@ -447,7 +447,7 @@ export function AdvancedLesson09Part2() {
               ru: "Держа его на мушке, я заставила его выйти из моего дома.",
               en: "I forced him out of my home at {{gunpoint}}.",
             },
-            { ru: "Грабитель вернулся.", en: "The {{assailant}} returned." },
+            { ru: "Нападавший вернулся.", en: "The {{assailant}} returned." },
             {
               ru: "Я думаю, что он хотел узнать, где лежали твои драгоценности.",
               en: "I think he wanted to find out where your {{jewels}} were.",

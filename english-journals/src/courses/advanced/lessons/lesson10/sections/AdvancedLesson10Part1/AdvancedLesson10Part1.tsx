@@ -23,7 +23,7 @@ export function AdvancedLesson10Part1() {
               en: "We spend too much money. {{So we do.}}",
             },
             {
-              ru: "Любишь ли ты военные фильмы? / Если да, я хотел бы тебя пригласить в кино сегодня.",
+              ru: "Нравятся ли тебе военные фильмы? / Если да, я хотел бы пригласить тебя сегодня в кино.",
               en: "Do you like war films? {{If so,}} I'd like to invite you to the cinema today.",
             },
             {
@@ -75,7 +75,7 @@ export function AdvancedLesson10Part1() {
               en: "He speaks {{neither Italian nor Spanish.}}",
             },
             {
-              ru: "Вы уже напоминали ему об этом, не так ли?",
+              ru: "Вы уже упоминали ему об этом, не так ли?",
               en: "You have already mentioned it to him, {{haven't you?}}",
             },
             {
@@ -83,7 +83,7 @@ export function AdvancedLesson10Part1() {
               en: "I've been working hard all day. {{Have you?}}",
             },
             {
-              ru: "Эта роскошная женщина, не так ли?",
+              ru: "Эта женщина великолепна, не так ли?",
               en: "This woman is gorgeous, {{isn't she?}}",
             },
             {
@@ -367,7 +367,7 @@ export function AdvancedLesson10Part1() {
             },
             {
               en: "Luckily, I didn't cause any damage or hurt anyone. I was only fined 200 pounds for reckless driving.",
-              ru: "К счастью, я не причинил никому никакого вреда. Я только был оштрафован на 200 фунтов за неосторожное вождение.",
+              ru: "К счастью, я не причинил ущерба и никого не ранил. Я только был оштрафован на 200 фунтов за безрассудное вождение.",
             },
           ]}
         />
@@ -570,8 +570,8 @@ export function AdvancedLesson10Part1() {
           перед подлежащим:
         </p>
         <p>
-          Must there be a reason why he resigned? — Должна ли быть причина, из-за которой он
-          отказался?
+          Must there be a reason why he resigned? — Должна ли быть причина, по которой он
+          ушел в отставку?
         </p>
         <p>
           May there have been about a hundred people there? — Могло ли там быть около ста человек?

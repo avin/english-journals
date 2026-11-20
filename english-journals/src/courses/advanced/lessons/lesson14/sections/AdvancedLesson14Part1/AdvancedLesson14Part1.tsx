@@ -37,7 +37,7 @@ export function AdvancedLesson14Part1() {
               en: "You shouldn't have bought such expensive {{equipment}}.",
             },
             {
-              ru: "Эта сцена очень маленькая для такого большого оркестра.",
+              ru: "Эта сцена слишком маленькая для такого большого оркестра.",
               en: "This {{stage}} is too small for such a big orchestra.",
             },
             {
@@ -69,7 +69,7 @@ export function AdvancedLesson14Part1() {
               en: "He can perfectly {{imitate}} animal voices.",
             },
             {
-              ru: "Тебе не нужно учить этот текст наизусть.",
+              ru: "Тебе не нужно знать этот текст наизусть.",
               en: "You don't have to know the text {{by heart}}.",
             },
             {
@@ -133,7 +133,7 @@ export function AdvancedLesson14Part1() {
               en: "{{We needn't work so hard.}}",
             },
             {
-              ru: "Мне было сказано, что я не должен писать ещё одно заявление.",
+              ru: "Мне сказали, что мне не нужно писать ещё одно заявление.",
               en: "{{I was told I needn't write another application.}}",
             },
             {
@@ -190,7 +190,7 @@ export function AdvancedLesson14Part1() {
               en: "{{He used to run in the park.}}",
             },
             {
-              ru: "Он когда-нибудь работал в этой фирме?",
+              ru: "Он раньше работал в этой фирме?",
               en: "{{Did he use to work for this company?}}",
             },
             {
@@ -259,7 +259,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               en: "I envy your enthusiasm and **serenity**.",
-              ru: "Я завидую твоему энтузиазму и ясности мысли.",
+              ru: "Я завидую твоему энтузиазму и спокойствию.",
             },
             {
               en: "She needs **inner** tranquillity.",
@@ -334,7 +334,7 @@ export function AdvancedLesson14Part1() {
               en: "Nobody will attain it no matter how hard they try.",
             },
             {
-              ru: "Я нигде не видел таких идеограмм.",
+              ru: "Я никогда не видел таких идеограмм.",
               en: "I've never seen such ideograms.",
             },
             {
@@ -354,7 +354,7 @@ export function AdvancedLesson14Part1() {
               en: "I'm still unable to understand this concept.",
             },
             {
-              ru: "Ясность его мысли помогает ему справляться с самыми трудными ситуациями.",
+              ru: "Его спокойствие помогает ему справляться с самыми трудными ситуациями.",
               en: "His serenity helps him to cope with the most difficult situations.",
             },
             {
@@ -437,11 +437,11 @@ export function AdvancedLesson14Part1() {
             },
             {
               en: "Inner tranquillity and the knowledge of self are linked to the concept of a mountain.",
-              ru: "Внутренний покой и знание самого себя связано с понятием горы.",
+              ru: "Внутренний покой и знание самого себя связаны с понятием горы.",
             },
             {
               en: "Ascending a mountain is not only a physical feat;",
-              ru: "Восхождение на гору является не только триумфом физического тела;",
+              ru: "Восхождение на гору — это не только физический подвиг;",
             },
             {
               en: "it is, above all, a spiritual attainment as man spiritually unites with nature.",
@@ -638,7 +638,7 @@ export function AdvancedLesson14Part1() {
               en: "{{Ideograms are written signs which represent an idea or thing.}}",
             },
             {
-              ru: "Никто не надеялся, что он прибудет в течение двух ближайших часов.",
+              ru: "Никто не ожидал, что он прибудет в течение ближайших двух часов.",
               en: "{{No one expected him to arrive within the next two hours.}}",
             },
             {
@@ -646,7 +646,7 @@ export function AdvancedLesson14Part1() {
               en: "{{In the face of serious difficulties he managed to attain his goals.}}",
             },
             {
-              ru: "Я должен был как раз начинать свою работу, когда зашёл мой сосед.",
+              ru: "Я как раз собирался начать работу, когда зашёл мой сосед.",
               en: "{{I was on the point of beginning my work when a neighbour of mine dropped by.}}",
             },
             {

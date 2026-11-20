@@ -398,7 +398,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "Watch out for that pedestrian! You might have knocked him down.",
-              ru: "Следи за этим пешеходом! Ты едва его не сбил.",
+              ru: "Осторожно, пешеход! Ты мог его сбить.",
             },
             {
               en: "But he wasn't on a crossing.",
@@ -447,7 +447,7 @@ export function AdvancedLesson07Part2() {
               ru: "Должен ли я позволить вначале проехать тому автомобилю?",
               en: "Shall I let that {{vehicle}} come first?",
             },
-            { ru: "Ты едва не сбил его.", en: "You might have {{knocked him down}}." },
+            { ru: "Ты мог его сбить.", en: "You might have {{knocked him down}}." },
             { ru: "Но он не был на переходе.", en: "But he wasn't on a {{crossing}}." },
             {
               ru: "Съедь на обочину и останови автомобиль.",

@@ -90,7 +90,7 @@ export function AdvancedLesson17Part1() {
             },
             { ru: "Что украшает его комнату?", en: "What {{adorns}} his room?" },
             {
-              ru: "Она всегда демонстрирует полное послушание.",
+              ru: "Она всегда демонстрирует столько послушания.",
               en: "She always {{exhibits}} so much obedience.",
             },
             {
@@ -342,7 +342,7 @@ export function AdvancedLesson17Part1() {
               en: "In the last match this {{forward}} scored three goals.",
             },
             { ru: "Судья прервал матч.", en: "The {{referee}} stopped the match." },
-            { ru: "Я не люблю футбол.", en: "I don't like {{soccer}}." },
+            { ru: "Мне не нравится футбол.", en: "I don't like {{soccer}}." },
             {
               ru: "Немного зрителей пришло на стадион.",
               en: "Few {{spectators}} came to the stadium.",
@@ -693,7 +693,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               en: "It is high time we went home.",
-              ru: "Сейчас самый подходящий момент, чтобы мы пошли домой.",
+              ru: "Нам давно пора домой.",
             },
             {
               en: "I would (= I'd) rather he went home.",
@@ -767,7 +767,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               en: "I am quite surprised that such a thing should have happened in my house.",
-              ru: "Я несколько удивлен тем, что такое произошло в моем доме.",
+              ru: "Я весьма удивлен тем, что такое произошло в моем доме.",
             },
             {
               en: "That she should have rejected your proposal astounds me.",

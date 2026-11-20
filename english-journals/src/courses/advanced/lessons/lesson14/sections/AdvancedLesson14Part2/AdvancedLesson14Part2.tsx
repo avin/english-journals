@@ -26,7 +26,7 @@ export function AdvancedLesson14Part2() {
               en: "{{We need a German-speaking employee.}}",
             },
             {
-              ru: "Он отказался отвечать на мои вопросы, но его молчание выражало всё.",
+              ru: "Он отказался отвечать на мои вопросы, но его молчание сказало о многом.",
               en: "{{He refused to answer my questions, but his silence spoke volumes.}}",
             },
             {
@@ -54,7 +54,7 @@ export function AdvancedLesson14Part2() {
               en: "{{Politics has never interested me.}}",
             },
             {
-              ru: "Правительство должно выработать новую тактику действий, чтобы уменьшить безработицу.",
+              ru: "Правительство должно выработать новые меры, чтобы уменьшить безработицу.",
               en: "{{The government must work out new policies in order to reduce unemployment.}}",
             },
             {

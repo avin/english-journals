@@ -180,7 +180,7 @@ export function AdvancedLesson16Part1() {
           items={[
             {
               en: "Why did you go to work **straightaway**?",
-              ru: "Почему ты пошёл *прямо* на работу?",
+              ru: "Почему ты пошёл на работу *сразу*?",
             },
             {
               en: "How many times a day do you **rub it in**?",
@@ -231,7 +231,7 @@ export function AdvancedLesson16Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Вы могли бы это сделать быстро, пожалуйста?",
+              ru: "Вы могли бы сделать это сразу, пожалуйста?",
               en: "Could you do it {{straightaway}}, please?",
             },
             {
@@ -267,7 +267,7 @@ export function AdvancedLesson16Part1() {
               en: "We'll have it {{in stock}} next week.",
             },
             {
-              ru: "Я не люблю вкуса чеснока.",
+              ru: "Мне не нравится вкус чеснока.",
               en: "I don't like the {{flavour}} of garlic.",
             },
             {
@@ -392,7 +392,7 @@ export function AdvancedLesson16Part1() {
             },
             {
               en: "There are a lot of red spots all over his body.",
-              ru: "{{На его теле много красных пятен.}}",
+              ru: "{{Всё его тело покрыто множеством красных пятен.}}",
             },
             {
               en: "We have a multitude of ointments and lotions in stock.",
@@ -478,7 +478,7 @@ export function AdvancedLesson16Part1() {
               en: "{{He talked about his experiences in a matter-of-fact way.}}",
             },
             {
-              ru: "Я буду с ним разговаривать, несмотря на то, что произойдет.",
+              ru: "Я поговорю с ним, что бы ни произошло.",
               en: "{{I'll talk to him no matter what happens.}}",
             },
             {
@@ -545,7 +545,7 @@ export function AdvancedLesson16Part1() {
               en: "{{This lotion is no longer prescribed by physicians.}}",
             },
             {
-              ru: "Эти пятна должны исчезнуть через несколько дней.",
+              ru: "Эти пятна должны исчезнуть в течение ближайших нескольких дней.",
               en: "{{These spots should disappear within the next few days.}}",
             },
           ]}

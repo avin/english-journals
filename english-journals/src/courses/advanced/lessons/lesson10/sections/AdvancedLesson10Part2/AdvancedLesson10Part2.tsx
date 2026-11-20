@@ -144,7 +144,7 @@ export function AdvancedLesson10Part2() {
               en: "{{You can stay with us on condition you are quiet.}}",
             },
             {
-              ru: "Я одеваю свитер на случай, если позже похолодает.",
+              ru: "Я надеваю свитер на случай, если позже похолодает.",
               en: "{{I'm putting on a sweater in case it gets cold later on.}}",
             },
             {
@@ -152,7 +152,7 @@ export function AdvancedLesson10Part2() {
               en: "{{I don't fancy going out alone tonight.}}",
             },
             {
-              ru: "Как только я поговорил с ним, я понял, какой он умный.",
+              ru: "Только после того, как я поговорил с ним, я понял, какой он умный.",
               en: "{{Not until I talked to him did I realize how wise he is.}}",
             },
             {
@@ -194,7 +194,7 @@ export function AdvancedLesson10Part2() {
               en: "{{Most girls are expected to get married when they grow up.}}",
             },
             {
-              ru: "Он не любит отвечать на телефонные звонки и часто просто оставляет телефон звонить.",
+              ru: "Он ненавидит отвечать на телефонные звонки и часто дает телефону звонить.",
               en: "{{He hates answering the phone and often lets it ring.}}",
             },
             {

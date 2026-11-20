@@ -66,7 +66,7 @@ export function AdvancedLesson13Appendix() {
             I support the government's educational policy. — Я поддерживаю политику правительства в
             области образования.
           </li>
-          <li>I like talking about politics. — Я люблю разговаривать о политике.</li>
+          <li>I like talking about politics. — Мне нравится разговаривать о политике.</li>
         </ul>
       </Group>
       <Group>

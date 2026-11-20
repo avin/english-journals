@@ -64,7 +64,7 @@ export function AdvancedLesson32Part2() {
               en: "{{The accident happened before my eyes.}}",
             },
             {
-              ru: "Доктор, я, должно быть, повредил свою связку.",
+              ru: "Доктор, я, должно быть, порвал связку.",
               en: "{{Doctor, I must have torn my ligament.}}",
             },
             {
@@ -170,7 +170,7 @@ export function AdvancedLesson32Part2() {
               en: "{{Will you be doing it with us?}}",
             },
             {
-              ru: "Сегодня ты капризный ребенок.",
+              ru: "Сегодня ты ведешь себя как непослушный ребенок.",
               en: "{{You’re being a naughty child today.}}",
             },
             {

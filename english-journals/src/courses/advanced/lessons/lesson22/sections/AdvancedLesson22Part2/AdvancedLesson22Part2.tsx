@@ -37,7 +37,7 @@ export function AdvancedLesson22Part2() {
               en: "{{Never have I talked to him.}}",
             },
             {
-              ru: "Мы их не любили. Они нас тоже.",
+              ru: "Они нам не нравились. Мы им тоже.",
               en: "{{We didn't like them. Neither did they like us.}}",
             },
             {
@@ -86,7 +86,7 @@ export function AdvancedLesson22Part2() {
               en: "{{He wanted to really be our friend.}}",
             },
             {
-              ru: "Он определенно хотел прибыть на эту встречу.",
+              ru: "Он хотел непременно прийти на эту встречу.",
               en: "{{He wanted to definitely come to the meeting.}}",
             },
             {
@@ -200,10 +200,10 @@ export function AdvancedLesson22Part2() {
               en: "{{You mustn't say things like that in front of my parents.}}",
             },
             {
-              ru: "Если бы я тогда изменил свое мнение, то не беспокоился бы сейчас.",
+              ru: "Если бы я тогда изменил свое мнение, то сейчас не был бы в беде.",
               en: "{{If I had changed my mind then, I wouldn't be in trouble now.}}",
             },
-            { ru: "Я - глупец!", en: "{{I am being silly!}}" },
+            { ru: "Я веду себя глупо!", en: "{{I am being silly!}}" },
             {
               ru: "Я боюсь подумать, что может случиться, если меня выгонят с работы.",
               en: "{{I dread to think what may happen if I get sacked.}}",

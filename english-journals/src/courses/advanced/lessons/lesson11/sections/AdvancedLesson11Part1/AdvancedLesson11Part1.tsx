@@ -143,7 +143,7 @@ export function AdvancedLesson11Part1() {
               en: "She spilled coffee {{all over herself}}.",
             },
             {
-              ru: "У каждого из нас было свое занятие.",
+              ru: "У каждого из нас есть свое занятие.",
               en: "{{Each of us}} has something different to do.",
             },
             {
@@ -151,7 +151,7 @@ export function AdvancedLesson11Part1() {
               en: "{{Each of our children}} speaks two foreign languages.",
             },
             {
-              ru: "Каждая дверь этого дома была закрыта (на ключ).",
+              ru: "Каждая дверь того здания была заперта.",
               en: "{{Each door}} of that building was locked.",
             },
             {

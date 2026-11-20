@@ -163,7 +163,7 @@ export function AdvancedLesson13Part1() {
               en: "The audience started to {{cheer}} when the musicians came onto the stage.",
             },
             {
-              ru: "Они были очень популярны, когда моя мама была еще девочкой.",
+              ru: "Они были очень популярны, когда моя мама была подростком.",
               en: "They used to be very {{popular}} when my mother was a teenager.",
             },
             {
@@ -205,7 +205,7 @@ export function AdvancedLesson13Part1() {
               en: "{{I'm not allowed to speak to those children.}}",
             },
             {
-              ru: "Я не могу ни с кем об этом говорить.",
+              ru: "Мне не разрешено ни с кем об этом говорить.",
               en: "{{I'm not allowed to talk to anybody about it.}}",
             },
             {
@@ -337,7 +337,7 @@ export function AdvancedLesson13Part1() {
               en: "I'm afraid this is an {{irreversible}} judgement.",
             },
             {
-              ru: "Бесконтрольная торговля оружием представляет опасность для всего мира.",
+              ru: "Бесконтрольная торговля оружием увеличивает опасность для всего мира.",
               en: "The {{unchecked}} trade in weapons contributes to the danger for the whole world.",
             },
             {
@@ -560,7 +560,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               en: "That one gesture **spoke volumes**.",
-              ru: "Этот единственный жест выразил всё.",
+              ru: "Этот единственный жест сказал о многом.",
             },
             {
               en: "Your behaviour **speaks for itself**.",
@@ -572,7 +572,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               en: "He will be upset. **Not to speak of** his wife.",
-              ru: "Он будет разочарован, не говоря уже о его жене.",
+              ru: "Он будет расстроен, не говоря уже о его жене.",
             },
             {
               en: "We're wrong. **Speak for yourself**.",
@@ -627,7 +627,7 @@ export function AdvancedLesson13Part1() {
               en: "{{I'm only speaking for myself.}}",
             },
             {
-              ru: "Твоё молчание выразило всё.",
+              ru: "Твоё молчание сказало о многом.",
               en: "{{Your silence spoke volumes.}}",
             },
             {
@@ -726,7 +726,7 @@ export function AdvancedLesson13Part1() {
               en: "{{Are you familiar with our party politics?}}",
             },
             {
-              ru: "Я люблю дискутировать о политике.",
+              ru: "Мне нравится обсуждать политику.",
               en: "{{I like discussing politics.}}",
             },
             {

@@ -40,7 +40,7 @@ export function AdvancedLesson19Appendix() {
           items={[
             {
               en: "Why didn't you **keep** the soup **at the boil**? Now it's cold.",
-              ru: "Почему ты не держал суп на огне? Теперь он холодный.",
+              ru: "Почему ты не поддерживал кипение супа? Теперь он холодный.",
             },
             {
               en: "She can leave **at will**. Nobody can stop her.",
@@ -110,7 +110,7 @@ export function AdvancedLesson19Appendix() {
             },
             {
               en: "The issue is **beyond dispute**.",
-              ru: "Этот вопрос *не подлежит обсуждению*.",
+              ru: "Этот вопрос *не подлежит сомнению*.",
             },
             {
               en: "His stupidity is **beyond question**.",

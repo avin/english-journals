@@ -112,7 +112,7 @@ export function AdvancedLesson11Part2() {
               en: "I have {{every reason}} to hate her.",
             },
             {
-              ru: "Родители в состоянии приглядеть за детьми.",
+              ru: "Каждый родитель может присмотреть за детьми.",
               en: "{{Every parent}} can look after the children.",
             },
             { ru: "Оба ее родителя умерли.", en: "{{Both}} her parents are dead." },
@@ -235,7 +235,7 @@ export function AdvancedLesson11Part2() {
             },
             {
               en: "The country has to **undergo** radical changes.",
-              ru: "Страна должна пережить большие перемены.",
+              ru: "Страна должна претерпеть коренные перемены.",
             },
             {
               en: "This is a **rehabilitation** centre for disabled people.",
@@ -549,7 +549,7 @@ export function AdvancedLesson11Part2() {
               en: "{{To tell the truth, I'm fed up with it.}}",
             },
             {
-              ru: "Я не люблю, когда меня отчитывает шеф.",
+              ru: "Я ненавижу, когда меня отчитывает шеф.",
               en: "{{I hate being told off by my boss.}}",
             },
             {

@@ -462,7 +462,7 @@ export function AdvancedLesson24Part1() {
             },
             {
               en: "Moreover, they have to reform unemployment and welfare benefits that act as disincentives to work and help entrepreneurs by cutting red tape for start-ups.",
-              ru: "{{Более того, они должны реформировать систему пособий по безработице и социального обеспечения, которые действуют как препятствия к получению работы, и помочь предпринимателям преодолеть бюрократические препоны в начале хозяйственной деятельности.}}",
+              ru: "{{Более того, они должны реформировать пособия по безработице и социальные выплаты, которые снижают стимул к работе, и помочь предпринимателям, сократив бюрократические препоны для начинающих компаний.}}",
             },
             {
               en: "The list includes many other suggestions, which, we should hope, can at least lead to a partial solution to the problem.",
@@ -597,7 +597,7 @@ export function AdvancedLesson24Part1() {
           items={[
             {
               en: "He opened the door **by** kicking it.",
-              ru: "Он открыл дверь, толкнув ее.",
+              ru: "Он открыл дверь, пнув ее.",
             },
             {
               en: "He opened the door **with** his foot.",
@@ -649,7 +649,7 @@ export function AdvancedLesson24Part1() {
               en: "{{The teacher is very patient with her pupils.}}",
             },
             {
-              ru: "Я не люблю писать карандашом.",
+              ru: "Мне не нравится писать карандашом.",
               en: "{{I don't like writing in pencil.}}",
             },
             {

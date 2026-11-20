@@ -150,7 +150,7 @@ export function AdvancedLesson21Part2() {
                 en: "He {{says}} his prayers early in the morning.",
               },
               {
-                ru: "Я не люблю есть мороженое.",
+                ru: "Мне не нравится есть мороженое.",
                 en: "I don't {{like}} eating ice cream.",
               },
               {
@@ -423,7 +423,7 @@ export function AdvancedLesson21Part2() {
             { en: "Did they extinguish it?", ru: "{{Они его потушили?}}" },
             {
               en: "However, in other parts of the museum the fire raged for over two hours and a couple of magnificent pictures were totally destroyed by the blaze.",
-              ru: "{{Но в остальных частях музея огонь свирепствовал более двух часов, и несколько великолепных картин были полностью уничтожены пламенем.}}",
+              ru: "{{Но в остальных частях музея огонь свирепствовал более двух часов, и две великолепные картины были полностью уничтожены пламенем.}}",
             },
           ]}
         />
@@ -577,7 +577,7 @@ export function AdvancedLesson21Part2() {
             },
             {
               en: "I find **it** difficult to talk to him.",
-              ru: "Я понял *то*, что мне с ним трудно говорить.",
+              ru: "Мне трудно с ним разговаривать.",
             },
             {
               en: "He made **it** clear that he was against it.",
@@ -620,11 +620,11 @@ export function AdvancedLesson21Part2() {
               en: "{{I imagine it to be hard work, teaching children.}}",
             },
             {
-              ru: "Она очень не любит, если я ей звоню рано утром.",
+              ru: "Она ненавидит, когда я звоню ей рано утром.",
               en: "{{She hates it if I phone her early in the morning.}}",
             },
             {
-              ru: "Мне никогда не приходило в голову (, чтобы) отдать автомобиль в ремонт.",
+              ru: "Мне никогда не приходило в голову отдать автомобиль на техническое обслуживание.",
               en: "{{It has never occurred to me to have my car serviced.}}",
             },
             {

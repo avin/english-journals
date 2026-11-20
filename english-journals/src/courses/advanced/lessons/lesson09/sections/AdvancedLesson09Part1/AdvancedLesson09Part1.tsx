@@ -15,7 +15,7 @@ export function AdvancedLesson09Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Он отказывается мне сказать, кто он по профессии.",
+              ru: "Он отказывается сказать мне, чем зарабатывает на жизнь.",
               en: "He refuses to tell me what he does {{for a living}}.",
             },
             { ru: "Докеры снова бастуют.", en: "{{Dockers}} are on strike again." },
@@ -197,7 +197,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               en: "He stayed there for the **duration** of the war.",
-              ru: "Он оставался здесь всю войну.",
+              ru: "Он оставался там всю войну.",
             },
             {
               en: "Read the **passage** and answer the questions below.",
@@ -510,7 +510,7 @@ export function AdvancedLesson09Part1() {
               en: "I'm not surprised you {{get behind}} — you don't do anything!",
             },
             {
-              ru: "Мне пришлось выплюнуть это...",
+              ru: "Мне пришлось выплюнуть это, потому что я не мог это проглотить.",
               en: "I had to spit it out because I couldn't {{get it down}}.",
             },
             {
@@ -550,7 +550,7 @@ export function AdvancedLesson09Part1() {
               en: "{{Your report should be longer and contain more facts.}}",
             },
             {
-              ru: "Прочти этот смешной отрывок еще раз.",
+              ru: "Прочти тот смешной отрывок еще раз.",
               en: "{{Read that funny passage again.}}",
             },
             {

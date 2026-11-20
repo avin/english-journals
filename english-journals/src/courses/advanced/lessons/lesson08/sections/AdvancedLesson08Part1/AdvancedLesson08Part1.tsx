@@ -29,13 +29,13 @@ export function AdvancedLesson08Part1() {
               en: "These {{whiskers}} need cutting.",
             },
             { ru: "Может ли попугай говорить?", en: "Is a {{parrot}} able to speak?" },
-            { ru: "Я не люблю ящериц.", en: "I don't like {{lizards}}." },
+            { ru: "Мне не нравятся ящерицы.", en: "I don't like {{lizards}}." },
             {
               ru: "У моего отца много голубей.",
               en: "My father has a lot of {{pigeons}}.",
             },
             {
-              ru: "Эта опасная пантера до сих пор на свободе.",
+              ru: "Та опасная пантера до сих пор на свободе.",
               en: "That dangerous {{panther}} is still at large.",
             },
             {
@@ -238,7 +238,7 @@ export function AdvancedLesson08Part1() {
             },
             {
               en: "I hate **motorists**.",
-              ru: "Я не люблю автомобилистов.",
+              ru: "Я ненавижу автомобилистов.",
             },
             {
               en: "I **detest** people who cheat on their spouses.",
@@ -516,7 +516,7 @@ export function AdvancedLesson08Part1() {
               en: "{{I have just had the most heavenly dish in my life.}}",
             },
             {
-              ru: "Это была очень живая дискуссия.",
+              ru: "Это была оживленная дискуссия.",
               en: "{{It was a lively discussion.}}",
             },
             {
@@ -643,7 +643,7 @@ export function AdvancedLesson08Part1() {
               ru: "Наш поезд опаздывает из-за плохих погодных условий.",
               en: "{{Our train is delayed owing to bad weather conditions.}}",
             },
-            { ru: "Этот фильм ужасный.", en: "{{That film is the pits.}}" },
+            { ru: "Тот фильм ужасный.", en: "{{That film is the pits.}}" },
             {
               ru: "Не будем терять времени и приступим к проекту.",
               en: "{{Let's not waste time and get down to the project.}}",

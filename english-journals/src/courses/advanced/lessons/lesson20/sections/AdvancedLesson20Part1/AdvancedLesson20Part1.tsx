@@ -142,11 +142,11 @@ export function AdvancedLesson20Part1() {
               en: "It {{caused him to}} change his mind.",
             },
             {
-              ru: "Я вынудил его изменить свою точку зрения.",
+              ru: "Я убедил его изменить свою точку зрения.",
               en: "I {{persuaded him to}} change his mind.",
             },
             {
-              ru: "Мы вынудили их присоединиться к нам.",
+              ru: "Мы добились того, чтобы они присоединились к нам.",
               en: "We {{got them to}} join us.",
             },
             {
@@ -178,7 +178,7 @@ export function AdvancedLesson20Part1() {
               en: "He {{caused}} them {{to be taken}} to the police station.",
             },
             {
-              ru: "Я уговорил его, чтобы ему помог кто-то другой.",
+              ru: "Я добился того, чтобы ему помог кто-то другой.",
               en: "I {{got}} him {{to be helped}} by someone else.",
             },
             {
@@ -610,7 +610,7 @@ export function AdvancedLesson20Part1() {
               en: "{{The outlook for tomorrow is very good.}}",
             },
             {
-              ru: "В самом худшем случае мы не пойдем в поход в горы.",
+              ru: "В самом худшем случае мы не пойдем в поход.",
               en: "{{If the worst comes to the worst we won't go hiking.}}",
             },
           ]}

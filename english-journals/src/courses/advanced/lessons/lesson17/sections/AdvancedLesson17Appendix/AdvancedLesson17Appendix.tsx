@@ -101,7 +101,7 @@ export function AdvancedLesson17Appendix() {
             { en: "I wish I knew her.", ru: "Жаль, что я ее не знаю." },
             {
               en: "It is high time we went home.",
-              ru: "Сейчас самый подходящий момент, чтобы мы пошли домой.",
+              ru: "Нам давно пора домой.",
             },
             { en: "You had (=you'd) better go home.", ru: "Лучше тебе идти домой." },
             {

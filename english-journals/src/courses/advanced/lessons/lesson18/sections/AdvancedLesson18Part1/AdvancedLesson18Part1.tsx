@@ -21,7 +21,7 @@ export function AdvancedLesson18Part1() {
               en: "He was both a novelist and a {{poet}}.",
             },
             {
-              ru: "Я люблю читать сказки моим детям.",
+              ru: "Мне нравится читать сказки моим детям.",
               en: "I like reading {{fairy-tales}} to my children.",
             },
             {
@@ -209,7 +209,7 @@ export function AdvancedLesson18Part1() {
             },
             {
               en: "I can't afford to buy a **brand-new** car.",
-              ru: "Я не могу позволить себе самый новый автомобиль.",
+              ru: "Я не могу позволить себе совершенно новый автомобиль.",
             },
             {
               en: "Who **installed** that fridge?",
@@ -282,7 +282,7 @@ export function AdvancedLesson18Part1() {
               en: "I'm not going to pay the {{bill}}.",
             },
             {
-              ru: "Хозяин попросил квартиросъемщиков покинуть дом.",
+              ru: "Хозяин велел квартиросъемщикам покинуть дом.",
               en: "The landlord told the {{tenants}} to leave the house.",
             },
             {
@@ -505,7 +505,7 @@ export function AdvancedLesson18Part1() {
             },
             {
               en: "I have several reasons for my conduct.",
-              ru: "У меня есть несколько причин, оправдывающих мое поведение.",
+              ru: "У меня есть несколько причин для моего поведения.",
             },
             {
               en: "These things might well conflict.",

@@ -59,7 +59,7 @@ export function AdvancedLesson05Part1() {
             },
             { ru: "Это могучая держава.", en: "This is a {{powerful}} country." },
             {
-              ru: "Я люблю пить натуральные соки.",
+              ru: "Мне нравится пить натуральные соки.",
               en: "I like drinking {{natural juices}}.",
             },
             {
@@ -212,7 +212,7 @@ export function AdvancedLesson05Part1() {
             },
             {
               en: "However, concern about social effects of television violence rests on the fact that realistic simulations of ferocious violence made possible by the use of film turn the viewer into a witness of, and an accomplice to, acts which in real life are never likely to be seen.",
-              ru: "Однако беспокойство о социальном аспекте телевизионного насилия связано с тем, что реалистичное моделирование жестокого насилия, возможное благодаря фильму, превращает зрителя в свидетеля и соучастника действий, которые в реальной жизни ему, вероятно, никогда не доведется увидеть.",
+              ru: "Однако беспокойство о социальных последствиях телевизионного насилия связано с тем, что реалистичное моделирование жестокого насилия, возможное благодаря фильму, превращает зрителя в свидетеля и соучастника действий, которые в реальной жизни ему, вероятно, никогда не доведется увидеть.",
             },
           ]}
         />
@@ -265,7 +265,7 @@ export function AdvancedLesson05Part1() {
               en: "...no such direct relationship existed or was {{provable}}.",
             },
             {
-              ru: "Однако беспокойство о социальном аспекте телевизионного насилия...",
+              ru: "Однако беспокойство о социальных последствиях телевизионного насилия...",
               en: "However, concern about social {{effects of television violence}}...",
             },
             {
@@ -404,7 +404,7 @@ export function AdvancedLesson05Part1() {
               ru: "Их дети плохо учатся в школе.",
               en: "{{Their children are now doing badly at school.}}",
             },
-            { ru: "Я не люблю мыть посуду.", en: "{{I hate doing the dishes.}}" },
+            { ru: "Я ненавижу мыть посуду.", en: "{{I hate doing the dishes.}}" },
             {
               ru: "Когда ты получил диплом по физике?",
               en: "{{When did you do a degree in physics?}}",

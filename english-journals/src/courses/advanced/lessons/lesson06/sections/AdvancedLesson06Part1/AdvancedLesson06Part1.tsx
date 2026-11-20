@@ -263,7 +263,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "It reaches a great number of viewers at the same moment in time, using both pictures and words.",
-              ru: "Оно достигает огромного количества зрителей одновременно, используя как изображение, так и звук.",
+              ru: "Оно охватывает огромное количество зрителей одновременно, используя как изображения, так и слова.",
             },
             {
               en: "Television appeals to literate and illiterate viewers.",
@@ -557,7 +557,7 @@ export function AdvancedLesson06Part1() {
               en: "{{It doesn't take long to become addicted to alcohol.}}",
             },
             {
-              ru: "Я люблю ловить рыбу в свободное время.",
+              ru: "Мне нравится ловить рыбу в свободное время.",
               en: "{{I like fishing in my spare time.}}",
             },
           ]}

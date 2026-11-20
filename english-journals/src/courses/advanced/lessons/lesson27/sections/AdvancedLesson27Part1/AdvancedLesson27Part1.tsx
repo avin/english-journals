@@ -124,7 +124,7 @@ export function AdvancedLesson27Part1() {
                 en: "{{Suppose something should go wrong, what would you say then?}}",
               },
               {
-                ru: "Я связался с ним, чтобы он мог знать, что затем произошло.",
+                ru: "Я связался с ним, чтобы он узнал, что произошло.",
                 en: "{{I contacted him so that he would know what had happened.}}",
               },
               {
@@ -368,7 +368,7 @@ export function AdvancedLesson27Part1() {
             },
             {
               en: "Cut it out! I need to be by myself tonight.",
-              ru: "{{Перестань! Я хочу побыть один сегодня вечером.}}",
+              ru: "{{Перестань! Мне нужно побыть одному сегодня вечером.}}",
             },
             {
               en: "I am fed up with those people and their silly views.",
@@ -573,7 +573,7 @@ export function AdvancedLesson27Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ну, я и глупец! Что я делаю?",
+              ru: "Я веду себя глупо! Что я делаю?",
               en: "{{I am being silly! What am I doing?}}",
             },
             {

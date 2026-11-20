@@ -264,7 +264,7 @@ export function AdvancedLesson22Part1() {
             },
             {
               en: "I like **discerning** readers.",
-              ru: "Я люблю *проницательных* читателей.",
+              ru: "Мне нравятся *проницательные* читатели.",
             },
             {
               en: "In his fiction he **captures** all these emotions.",
@@ -276,7 +276,7 @@ export function AdvancedLesson22Part1() {
             },
             {
               en: "Why does he **disparage** my success?",
-              ru: "Почему он *недооценивает* мой успех?",
+              ru: "Почему он *принижает* мой успех?",
             },
             {
               en: "I don't like his **disparaging** remarks.",
@@ -291,7 +291,7 @@ export function AdvancedLesson22Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я не люблю писателей, часто использующих аллюзии.",
+              ru: "Мне не нравятся писатели, часто использующие аллюзии.",
               en: "I don't like {{allusive}} writers.",
             },
             { ru: "Он известный ученый.", en: "He is a {{renowned}} scholar." },
@@ -433,7 +433,7 @@ export function AdvancedLesson22Part1() {
             },
             {
               en: "Don't overstate the importance of his fiction in the contemporary world.",
-              ru: "{{Не преувеличивай значение его художественного произведения для современного мира.}}",
+              ru: "{{Не преувеличивай значение его художественных произведений для современного мира.}}",
             },
             {
               en: "I don't want to listen to your disparaging remarks any more.",

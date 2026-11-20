@@ -50,7 +50,7 @@ export function AdvancedLesson13Part2() {
               en: "I've never heard such a nice {{melody}}.",
             },
             {
-              ru: "Я не люблю ходить на дискотеку, даже если мои друзья настаивают.",
+              ru: "Мне не нравится ходить на дискотеку, даже если мои друзья настаивают.",
               en: "I don't like going to a {{disco}} even if my friends insist.",
             },
             {
@@ -90,7 +90,7 @@ export function AdvancedLesson13Part2() {
               en: "It will take me some time to {{adapt}} to the new living conditions.",
             },
             {
-              ru: "Она говорит, что не любит, когда люди носят цветастую одежду.",
+              ru: "Она говорит, что ненавидит людей, которые носят цветастую одежду.",
               en: "She says she hates people wearing {{colourful}} clothes.",
             },
             {
@@ -223,7 +223,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "A change of wind **checked** the fire.",
-              ru: "Изменившийся ветер погасил огонь.",
+              ru: "Перемена ветра остановила распространение огня.",
             },
             {
               en: "Some **cancerous** cells were found in your blood.",
@@ -325,7 +325,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "How much is it going to cost us to **cut down** all the trees?",
-              ru: "Сколько нам будет стоить выкорчевать все деревья?",
+              ru: "Сколько нам будет стоить срубить все деревья?",
             },
             {
               en: "Most of our **timber** is imported from the neighbouring countries.",
@@ -395,7 +395,7 @@ export function AdvancedLesson13Part2() {
               en: "In the garage there is some {{fuel}}.",
             },
             {
-              ru: "В связи с индустриализацией пришлось вырубить тысячи молодых деревьев.",
+              ru: "В связи с индустриализацией пришлось вырубить тысячи деревьев.",
               en: "Due to {{industrialization}} thousands of trees had to be cut down.",
             },
             {
@@ -502,7 +502,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "To check the advance of desert sands, special plants that hold the soil together are planted on many slopes of foothills.",
-              ru: "Чтобы остановить наступление (пустынных) песков, специальные растения, которые удерживают почву, высаживаются на склонах многих холмов.",
+              ru: "Чтобы остановить наступление пустынных песков, на многих склонах предгорий высаживают специальные растения, которые удерживают почву.",
             },
             {
               en: "In some countries airplanes repeatedly seed slopes to reforest them.",
@@ -641,7 +641,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "Why did you talk back to your father?",
-              ru: "Почему ты невежливо отвечаешь своему отцу?",
+              ru: "Почему ты дерзил своему отцу?",
             },
             {
               en: "She is able to talk down all her friends.",
@@ -669,7 +669,7 @@ export function AdvancedLesson13Part2() {
               en: "{{We must be careful. I don't want my neighbours to start talking.}}",
             },
             {
-              ru: "Он утверждает, что знаком с экономическими проблемами, но он не имеет о них понятия.",
+              ru: "Он утверждает, что понимает экономические проблемы, но он не имеет о них понятия.",
               en: "{{He claims he understands economic problems, but he is talking through his hat.}}",
             },
             {
@@ -697,7 +697,7 @@ export function AdvancedLesson13Part2() {
               en: "{{We must talk these things out.}}",
             },
             {
-              ru: "Он отговорил мне записываться на этот курс.",
+              ru: "Он отговорил меня записываться на этот курс.",
               en: "{{He talked me out of taking this course.}}",
             },
             {
@@ -816,7 +816,7 @@ export function AdvancedLesson13Part2() {
               en: "{{Coal was very important a decade ago.}}",
             },
             {
-              ru: "Он повторно проваливает (этот) экзамен.",
+              ru: "Он раз за разом проваливает экзамен.",
               en: "{{He repeatedly fails to pass the exam.}}",
             },
             {
@@ -836,7 +836,7 @@ export function AdvancedLesson13Part2() {
               en: "{{Many politicians are graduates from this university.}}",
             },
             {
-              ru: "Это было невежливо — разговаривать с ней таким образом.",
+              ru: "Было неразумно разговаривать с ней таким образом.",
               en: "{{It wasn't politic to talk to her like this.}}",
             },
             {

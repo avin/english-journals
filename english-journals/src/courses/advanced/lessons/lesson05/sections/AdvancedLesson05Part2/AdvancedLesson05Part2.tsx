@@ -118,7 +118,7 @@ export function AdvancedLesson05Part2() {
             },
             { ru: "Наша команда выигрывает.", en: "Our {{team is/are}} winning." },
             {
-              ru: "Российское общественное мнение не интересуется этой проблемой.",
+              ru: "Российская общественность не интересуется этой проблемой.",
               en: "The Russian {{public is/are}} not interested in this problem.",
             },
             { ru: "Где эти бараки?", en: "Where are these {{barracks}}?" },
@@ -459,7 +459,7 @@ export function AdvancedLesson05Part2() {
               en: "{{I don't understand why you've made such a simple mistake.}}",
             },
             {
-              ru: "Это имеет для тебя какое-нибудь значение?",
+              ru: "Это имеет какое-нибудь значение?",
               en: "{{Does it make any difference?}}",
             },
             {
@@ -543,7 +543,7 @@ export function AdvancedLesson05Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Товар был доставлен в нужное время.",
+              ru: "Товар был доставлен надлежащим образом.",
               en: "{{The merchandise was duly delivered.}}",
             },
             {

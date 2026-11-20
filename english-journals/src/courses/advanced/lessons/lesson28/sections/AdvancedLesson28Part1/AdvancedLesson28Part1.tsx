@@ -115,7 +115,7 @@ export function AdvancedLesson28Part1() {
                 en: "{{What you suggest is reasonable.}}",
               },
               {
-                ru: "Это странно, что он отрицает это.",
+                ru: "Странно, что он отрицал это.",
                 en: "{{It is strange that he denied that.}}",
               },
               {
@@ -221,7 +221,7 @@ export function AdvancedLesson28Part1() {
             },
             {
               en: "This criminal was merely 17.",
-              ru: "Этому преступнику едва было 17 лет.",
+              ru: "Этому преступнику было всего 17 лет.",
             },
             {
               en: "There has been a steady increase in juvenile delinquency for a few years.",

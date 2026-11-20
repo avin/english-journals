@@ -56,7 +56,7 @@ export function AdvancedLesson26Part1() {
               },
               { ru: "Вытри свои ноги.", en: "{{Wipe}} your feet." },
               {
-                ru: "Мы не получили достаточных поставок продовольствия.",
+                ru: "У нас недостаточный запас продовольствия.",
                 en: "We haven't got an {{adequate}} supply of food.",
               },
               {
@@ -182,7 +182,7 @@ export function AdvancedLesson26Part1() {
                 en: "{{I found my money where I'd lost it.}}",
               },
               {
-                ru: "Где бы ты не путешествовал, бери с собой путеводители.",
+                ru: "Где бы ты ни путешествовал, бери с собой путеводители.",
                 en: "{{Wherever you travel, take some guide books with you.}}",
               },
             ]}
@@ -493,7 +493,7 @@ export function AdvancedLesson26Part1() {
               en: "{{Next week notaries public from all over the country will meet in our town.}}",
             },
             {
-              ru: "Любите ли вы своих тещ?",
+              ru: "Нравятся ли вам ваши тещи?",
               en: "{{Do you like your mothers-in-law?}}",
             },
             {

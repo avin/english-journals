@@ -422,7 +422,7 @@ export function AdvancedLesson04Part1() {
             },
             {
               en: "I'll **teach** you to tell lies!",
-              ru: "Я *покажу* тебе, как говорить неправду!",
+              ru: "Я тебя *отучу* говорить неправду!",
             },
           ]}
         />
@@ -538,7 +538,7 @@ export function AdvancedLesson04Part1() {
               en: "{{I would appreciate it very much if you could help me.}}",
             },
             {
-              ru: "Я тебя научу красть яблоки!",
+              ru: "Я тебя отучу красть яблоки!",
               en: "{{I'll teach you to steal apples!}}",
             },
             {
@@ -579,7 +579,7 @@ export function AdvancedLesson04Part1() {
               en: "{{I hope I'll miraculously pass this exam.}}",
             },
             {
-              ru: "Я не люблю ходить на балы-маскарады, так как люди на них выглядят идиотами.",
+              ru: "Мне не нравится ходить на балы-маскарады, так как люди на них выглядят глупо.",
               en: "{{I don't like going to fancy dress parties because people at those parties look like fools.}}",
             },
             {
@@ -595,7 +595,7 @@ export function AdvancedLesson04Part1() {
               en: "{{My sister adores that rock group.}}",
             },
             {
-              ru: "Я не люблю ездить в организованные путешествия, потому что они дорогие.",
+              ru: "Я ненавижу ездить в организованные путешествия, потому что они дорогие.",
               en: "{{I hate going on package tours because they're expensive.}}",
             },
             { ru: "Когда ты с ним столкнулся?", en: "{{When did you run into him?}}" },

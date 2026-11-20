@@ -50,7 +50,7 @@ export function AdvancedLesson15Part2() {
               en: "Do you know where {{hell}} is?",
             },
             {
-              ru: "Я не люблю произносить молитвы.",
+              ru: "Мне не нравится произносить молитвы.",
               en: "I don't like saying {{prayers}}.",
             },
             {
@@ -558,7 +558,7 @@ export function AdvancedLesson15Part2() {
         <p>hot — горячий, горячо, жаркий</p>
         <TransExercise
           direction="en-ru"
-          items={[{ en: "It's too hot in this room.", ru: "В этой комнате очень жарко." }]}
+          items={[{ en: "It's too hot in this room.", ru: "В этой комнате слишком жарко." }]}
         />
         <p>hotly — горячо</p>
         <ul>

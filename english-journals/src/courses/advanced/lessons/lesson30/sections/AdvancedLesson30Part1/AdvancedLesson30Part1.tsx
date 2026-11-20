@@ -53,7 +53,7 @@ export function AdvancedLesson30Part1() {
                 en: "What’s the result of this {{subtraction?}}",
               },
               {
-                ru: "Я вчера был свидетелем удивительного события.",
+                ru: "Я вчера был свидетелем странного события.",
                 en: "I witnessed an {{odd}} event yesterday.",
               },
               {
@@ -141,7 +141,7 @@ export function AdvancedLesson30Part1() {
                 en: "{{Who is playing against our team today?}}",
               },
               {
-                ru: "Я шел за ней до самой карусели.",
+                ru: "Я шел за ней до перекрестка с круговым движением.",
                 en: "{{I followed her as far as the roundabout.}}",
               },
             ]}
@@ -268,7 +268,7 @@ export function AdvancedLesson30Part1() {
               en: "He is not a sociable man. He {{keeps to himself.}}",
             },
             {
-              ru: "Его скромность иногда раздражает.",
+              ru: "Его застенчивость иногда раздражает.",
               en: "His {{shyness}} is sometimes irritating.",
             },
             {
@@ -362,7 +362,7 @@ export function AdvancedLesson30Part1() {
             },
             {
               en: "He no longer stammers or blushes.",
-              ru: "{{Он уже не заикается и не смущается.}}",
+              ru: "{{Он уже не заикается и не краснеет.}}",
             },
           ]}
         />

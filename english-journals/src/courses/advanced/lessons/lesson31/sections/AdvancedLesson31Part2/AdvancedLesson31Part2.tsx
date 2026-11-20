@@ -75,7 +75,7 @@ export function AdvancedLesson31Part2() {
                 en: "In cases like that we usually follow this {{procedure.}}",
               },
               {
-                ru: "Я не понимаю, почему ты любишь встречаться с теми лентяями.",
+                ru: "Я не понимаю, почему тебе нравится встречаться с теми лентяями.",
                 en: "I don’t understand why you like getting together with those {{idlers.}}",
               },
               {
@@ -132,7 +132,7 @@ export function AdvancedLesson31Part2() {
                 en: "{{Judging from}} his appearance, he seems to have had many adventures on his way back home.",
               },
               {
-                ru: "Он мешал ей совершить преступление.",
+                ru: "Он помешал ей совершить преступление.",
                 en: "He {{prevented her from}} committing a crime.",
               },
               {
@@ -689,7 +689,7 @@ export function AdvancedLesson31Part2() {
               en: "{{Their offices are dotted all over the world.}}",
             },
             {
-              ru: "У меня хорошие шансы быть представленным на должность директора этой корпорации.",
+              ru: "У меня хорошие шансы быть назначенным директором этой корпорации.",
               en: "{{I stand a good chance of being appointed the director of this corporation.}}",
             },
             {

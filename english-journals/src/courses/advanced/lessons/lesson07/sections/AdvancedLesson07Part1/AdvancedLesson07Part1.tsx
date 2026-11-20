@@ -126,7 +126,7 @@ export function AdvancedLesson07Part1() {
               en: "I'm {{at my wits' end}} what to do with my son.",
             },
             {
-              ru: "Видишь ли ты зубы этой собаки?",
+              ru: "Видишь ли ты зубы той собаки?",
               en: "Can you see {{that dog's teeth}}?",
             },
             {
@@ -219,7 +219,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "**To make things worse**, I was short of money.",
-              ru: "*Ко всем бедам*, у меня не было денег.",
+              ru: "*Ко всем бедам*, мне не хватало денег.",
             },
             {
               en: "Every morning I have trouble **getting my car started**.",
@@ -398,7 +398,7 @@ export function AdvancedLesson07Part1() {
           items={[
             {
               en: "Go ahead. I love listening to your incredible stories. I'm all ears.",
-              ru: "Начинай. Я люблю слушать твои невероятные истории. Я весь внимание.",
+              ru: "Начинай. Мне нравится слушать твои невероятные истории. Я весь внимание.",
             },
             {
               en: "I was in a bit of a hurry because I had overslept.",
@@ -646,7 +646,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "We **must** work hard.",
-              ru: "Мы должны много работать.",
+              ru: "Мы должны усердно работать.",
             },
             {
               en: "I **need** to stay here.",
@@ -654,7 +654,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "You **should (ought to)** work harder.",
-              ru: "Ты должен работать больше.",
+              ru: "Тебе следует работать усерднее.",
             },
             {
               en: "I **would** talk to him.",
@@ -684,7 +684,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "2. You could have worked harder.",
-              ru: "Ты мог бы работать больше. (но не работал)",
+              ru: "Ты мог бы работать усерднее. (но не работал)",
             },
             {
               en: "3. He may have missed the train.",

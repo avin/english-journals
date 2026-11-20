@@ -12,7 +12,7 @@ export function AdvancedLesson17Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Тебе давно пора встать из-за стола.",
+              ru: "Тебе давно пора идти.",
               en: "{{It's high time you made a move.}}",
             },
             {
@@ -24,7 +24,7 @@ export function AdvancedLesson17Part2() {
               en: "{{Try as I might, I failed this exam.}}",
             },
             {
-              ru: "Желаю Вам всего наилучшего!",
+              ru: "Пусть Вы долго наслаждаетесь всем самым лучшим!",
               en: "{{Long may you enjoy the best of everything!}}",
             },
             {
@@ -205,7 +205,7 @@ export function AdvancedLesson17Part2() {
             { ru: "Да, госпожа.", en: "{{Yes, madam.}}" },
             { ru: "Приятно с вами познакомиться.", en: "{{Pleased to meet you.}}" },
             {
-              ru: "Я жду этого с удовольствием.",
+              ru: "Я с нетерпением жду этого.",
               en: "{{I am looking forward to it.}}",
             },
             {
@@ -342,7 +342,7 @@ export function AdvancedLesson17Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Тебе не стоит покупать такой роскошный автомобиль.",
+              ru: "Тебе не нужно покупать такой роскошный автомобиль.",
               en: "You don't need to buy such a {{luxury}} car.",
             },
             {
@@ -399,7 +399,7 @@ export function AdvancedLesson17Part2() {
               en: "I am happy I can give my service {{free of charge}}.",
             },
             {
-              ru: "Эти туфли - действительно (случайный) товар по такой низкой цене.",
+              ru: "По такой низкой цене эти туфли — настоящая находка.",
               en: "These shoes are a real {{giveaway}} at such a low price.",
             },
             {

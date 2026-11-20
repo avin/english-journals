@@ -191,7 +191,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               en: "I hate **sunbathing** because my skin gets red.",
-              ru: "Я не люблю *загорать*, потому что моя кожа становится красной.",
+              ru: "Я ненавижу *загорать*, потому что моя кожа становится красной.",
             },
             {
               en: "I suggest we **go for a stroll** to watch the sunset.",
@@ -223,7 +223,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               en: "That cake looks **gorgeous**. I can't help eating it.",
-              ru: "Тот торт выглядит *великолепно*. Я не могу удержаться, чтобы его не есть.",
+              ru: "Тот торт выглядит *великолепно*. Я не могу удержаться, чтобы не съесть его.",
             },
             {
               en: "That child is a **trial** to his parents.",
@@ -431,7 +431,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               en: "I like **classical** literature.",
-              ru: "Я люблю *классическую литературу*.",
+              ru: "Мне нравится *классическая литература*.",
             },
           ]}
         />
@@ -590,7 +590,7 @@ export function AdvancedLesson03Part2() {
               ru: "Он очень упорно учится, чтобы стать инженером.",
               en: "{{He's studying very hard to become an engineer.}}",
             },
-            { ru: "У меня нет денег.", en: "{{I'm short of money.}}" },
+            { ru: "Мне не хватает денег.", en: "{{I'm short of money.}}" },
             {
               ru: "Я не совсем понимаю, почему ты боишься высоты. Ты должен что-нибудь сделать, чтобы преодолеть это.",
               en: "{{I don't really understand why you're afraid of heights. You must do something to overcome it.}}",
