@@ -1,0 +1,67 @@
+.menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 30;
+  width: 15rem;
+  max-width: calc(100vw - 16px);
+  max-height: calc(100vh - 16px);
+  overflow: auto;
+  padding: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 15%);
+  font-size: 0.875rem;
+
+  a {
+    display: block;
+    padding: 6px 8px;
+    border-radius: 3px;
+    color: #111;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      background: #eef4fb;
+    }
+  }
+}
+
+.query {
+  overflow: hidden;
+  padding: 4px 8px;
+  border-bottom: 1px solid #eee;
+  color: #555;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progress {
+  position: fixed;
+  z-index: 30;
+  overflow: hidden;
+  border: 1px solid #000;
+  background: #fff;
+  pointer-events: none;
+}
+
+.fill {
+  height: 100%;
+  background: #000;
+
+  @media (prefers-reduced-motion: no-preference) {
+    transform-origin: left;
+    animation: fill linear both;
+  }
+}
+
+@keyframes fill {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}

@@ -100,40 +100,6 @@
 
   .row {
     display: list-item;
-
-    &:hover,
-    &:has(:focus-visible) {
-      .dictionaryLinks {
-        opacity: 1;
-        pointer-events: auto;
-      }
-    }
-  }
-}
-
-.vocabLine {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 0.5rem;
-}
-
-.dictionaryLinks {
-  display: flex;
-  flex-shrink: 0;
-  gap: 0.4rem;
-  font-size: 0.85em;
-  opacity: 0;
-  pointer-events: none;
-
-  a {
-    color: #888;
-    text-decoration: none;
-
-    &:hover,
-    &:focus-visible {
-      color: #333;
-    }
   }
 }
 
