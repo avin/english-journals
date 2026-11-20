@@ -70,8 +70,8 @@ export function TransExercise(props: Props) {
           const item = pairs[index];
           const left = swapped ? item.right : item.left;
           const right = swapped ? item.left : item.right;
-          return (
-            <li key={index} className={styles.row}>
+          const rowText = (
+            <>
               <span>{renderTextParts(left, true)}</span>
               {vocabulary && " — "}
               <span key={maskVersion}>
@@ -81,6 +81,47 @@ export function TransExercise(props: Props) {
                   renderTextParts(right, translationVisibility === "revealed")
                 )}
               </span>
+            </>
+          );
+          const dictionarySlug = vocabulary
+            ? encodeURIComponent(items[index].en.trim().toLowerCase().replace(/\s+/g, "-"))
+            : null;
+
+          return (
+            <li key={index} className={styles.row}>
+              {dictionarySlug === null ? (
+                rowText
+              ) : (
+                <div className={styles.vocabLine}>
+                  <span>{rowText}</span>
+                  <span className={styles.dictionaryLinks}>
+                    <a
+                      href={`https://dictionary.cambridge.org/dictionary/english/${dictionarySlug}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Cambridge Dictionary"
+                    >
+                      [c]
+                    </a>
+                    <a
+                      href={`https://www.oxfordlearnersdictionaries.com/definition/english/${dictionarySlug}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Oxford Learner’s Dictionaries"
+                    >
+                      [o]
+                    </a>
+                    <a
+                      href={`https://www.lingvolive.com/ru-ru/translate/en-ru/${encodeURIComponent(items[index].en.trim())}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Lingvo Live"
+                    >
+                      [l]
+                    </a>
+                  </span>
+                </div>
+              )}
             </li>
           );
         })}
