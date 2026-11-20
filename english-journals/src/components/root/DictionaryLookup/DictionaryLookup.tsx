@@ -81,6 +81,10 @@ function dictionaryLinks(query: string) {
       label: "Reverso Context",
       href: `https://context.reverso.net/translation/english-russian/${encodeURIComponent(query).replaceAll("%20", "+")}`,
     },
+    {
+      label: "YouGlish",
+      href: `https://youglish.com/pronounce/${encodeURIComponent(query)}/english`,
+    },
   ];
 }
 
