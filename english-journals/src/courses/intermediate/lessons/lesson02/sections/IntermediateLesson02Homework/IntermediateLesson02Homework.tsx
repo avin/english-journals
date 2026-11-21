@@ -9,7 +9,7 @@ export function IntermediateLesson02Homework() {
         <Group>
           <p>Переведите на русский язык:</p>
           <ol>
-            <li>It is no longer the fashion to wear a hat.</li>
+            <li>Wearing a hat is no longer in fashion.</li>
             <li>He was chosen at the expense of his friend.</li>
             <li>We could put the enemy to flight.</li>
             <li>I have a half bottle of Spanish wine.</li>

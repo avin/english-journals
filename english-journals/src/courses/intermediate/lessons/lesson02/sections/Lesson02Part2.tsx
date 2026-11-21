@@ -51,7 +51,7 @@ export function IntermediateLesson02Part2() {
             },
             {
               ru: "Коммивояжеры всегда спешат.",
-              en: "{{Commercial travellers are always in a hurry.}}",
+              en: "{{Travelling salespeople are always in a hurry.}}",
             },
             {
               ru: "Большинство людей боится смерти.",
@@ -67,7 +67,7 @@ export function IntermediateLesson02Part2() {
             },
             {
               ru: "Цены больше не будут подниматься.",
-              en: "{{Prices will rise no more.}}",
+              en: "{{Prices will no longer rise.}}",
             },
             {
               ru: "Я не могу решить, что делать с двуспальной кроватью.",

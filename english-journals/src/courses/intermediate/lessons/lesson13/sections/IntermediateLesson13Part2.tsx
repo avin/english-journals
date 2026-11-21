@@ -82,7 +82,7 @@ export function IntermediateLesson13Part2() {
               },
               {
                 ru: "Мы ушли, потому что мы не могли больше ждать.",
-                en: "We left {{because}} we could wait no longer.",
+                en: "We left {{because}} we could no longer wait.",
               },
               {
                 ru: "Ты успел на последний поезд?",
@@ -223,7 +223,7 @@ export function IntermediateLesson13Part2() {
         <p>Познакомимся с новыми существительными. Прочитайте их внимательно вслух:</p>
         <VocabList
           items={[
-            { en: "disc jockey", ru: "диск-жокей" },
+            { en: "DJ (disc jockey)", ru: "диск-жокей" },
             { en: "disco", ru: "дискотека" },
             { en: "record-shop", ru: "магазин грампластинок" },
             { en: "melody", ru: "мелодия" },
@@ -246,7 +246,7 @@ export function IntermediateLesson13Part2() {
             { en: "tune", ru: "мелодия, мотив" },
             { en: "record-shop", ru: "магазин грампластинок" },
             { en: "composer", ru: "композитор" },
-            { en: "disc jockey", ru: "диск-жокей" },
+            { en: "DJ (disc jockey)", ru: "диск-жокей" },
             { en: "piano", ru: "пианино" },
             { en: "melody", ru: "мелодия" },
             { en: "disco", ru: "дискотека" },
@@ -277,7 +277,7 @@ export function IntermediateLesson13Part2() {
             },
             { en: "I am not a fan of that group.", ru: "Я не поклонник той группы." },
             {
-              en: "The disc jockey announces and plays the records.",
+              en: "The DJ announces and plays the records.",
               ru: "Диск-жокей объявляет и проигрывает пластинки.",
             },
             {
@@ -314,7 +314,7 @@ export function IntermediateLesson13Part2() {
           items={[
             {
               ru: "Диск-жокей объявил последнюю пластинку.",
-              en: "The {{disc-jockey}} announced the last record.",
+              en: "The {{DJ}} announced the last record.",
             },
             {
               ru: "Фестиваль поп-музыки длился три дня.",

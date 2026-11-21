@@ -95,7 +95,7 @@ export function BeginnerLesson06Part2() {
           The <strong>first</strong> is <strong>yours</strong>, the <strong>second</strong> one is{" "}
           <strong>his</strong> and the <strong>third</strong> one is <strong>ours</strong>.<br />
           <strong>Your house</strong> has a garden. <strong>His house</strong> has a{" "}
-          <strong>little garden</strong> and <strong>our house</strong> hasn’t got a{" "}
+          <strong>little garden</strong> and <strong>our house</strong> doesn’t have a{" "}
           <strong>garden</strong>.<br />
           <strong>We keep</strong> a <strong>dog</strong> and some <strong>fish</strong>. It’s{" "}
           <strong>nice</strong> to have some animals.

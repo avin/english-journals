@@ -129,7 +129,7 @@ export function BeginnerLesson27Part2() {
             },
             {
               ru: "Некоторые люди считают смертную казнь ненужной (бесполезной).",
-              en: "Some people think {{capital punishment}} useless.",
+              en: "Some people think {{capital punishment}} is useless.",
             },
             {
               ru: "Полицейский дал ему квитанцию.",

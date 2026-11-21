@@ -178,11 +178,11 @@ export function IntermediateLesson31Part2() {
             },
             {
               ru: "Пол нужно подмести (досл.: нуждается в подметании).",
-              en: "{{The floor wants sweeping.}}",
+              en: "{{The floor needs sweeping.}}",
             },
             {
               ru: "Скажи ему, что его ждут у телефона.",
-              en: "{{Tell him he is wanted on the phone.}}",
+              en: "{{Tell him someone is on the phone for him.}}",
             },
             {
               ru: "Я старался услышать, что он говорил, но было слишком шумно (досл.: много шума).",

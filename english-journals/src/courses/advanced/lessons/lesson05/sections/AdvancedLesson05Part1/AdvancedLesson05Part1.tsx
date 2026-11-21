@@ -84,7 +84,7 @@ export function AdvancedLesson05Part1() {
           items={[
             {
               ru: "В этом месяце много работниц будет уволено с работы.",
-              en: "This month many {{female workers}} will be discharged.",
+              en: "This month many {{female workers}} will be dismissed.",
             },
             { ru: "Нам нужны трое служащих.", en: "We need three {{employees}}." },
             {
@@ -93,7 +93,7 @@ export function AdvancedLesson05Part1() {
             },
             {
               ru: "Твоя невеста тоже была приглашена.",
-              en: "Your {{fiancee}} has been invited too.",
+              en: "Your {{fiancée}} has been invited too.",
             },
             {
               ru: "Сколько раз в день Вы доите коров?",
@@ -115,18 +115,18 @@ export function AdvancedLesson05Part1() {
               ru: "Когда ты купила эту прекрасную кобылу?",
               en: "When did you buy this beautiful {{mare}}?",
             },
-            { ru: "Нам нужна журналистка.", en: "We need a {{woman-journalist}}." },
+            { ru: "Нам нужна журналистка.", en: "We need a {{female journalist}}." },
             {
               ru: "Это самый быстрый жеребец в наших конюшнях.",
               en: "This is the fastest {{stallion}} in our stables.",
             },
             {
               ru: "В этой школе больше учительниц, чем учителей.",
-              en: "There are more {{women-teachers}} than {{men-teachers}} in this school.",
+              en: "There are more {{female teachers}} than {{male teachers}} in this school.",
             },
             {
               ru: "Давайте купим ей кенара на день рождения.",
-              en: "Let's buy her a {{cock-canary}} for her birthday.",
+              en: "Let's buy her a {{male canary}} for her birthday.",
             },
             {
               ru: "В этой больнице работает много медбратьев?",

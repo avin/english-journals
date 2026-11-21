@@ -143,7 +143,7 @@ export function BeginnerLesson10Appendix() {
           direction="en-ru"
           items={[
             { en: "**Look at** the Moon.", ru: "*Посмотри* на луну." },
-            { en: "Why do you **watch** her?", ru: "Почему ты *наблюдаешь* за ней?" },
+            { en: "Why do you **watch** it?", ru: "Почему ты *наблюдаешь* за ней?" },
           ]}
         />
       </Group>

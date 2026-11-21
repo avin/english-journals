@@ -87,7 +87,7 @@ export function AdvancedLesson0910Vocabulary() {
               { en: "to turn out", ru: "оказываться" },
               { en: "to tremble", ru: "дрожать, трястись" },
               { en: "vague", ru: "неясный, туманный" },
-              { en: "wounded", ru: "раненый" },
+              { en: "injured", ru: "раненый" },
             ]}
           />
         </div>

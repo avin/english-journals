@@ -68,7 +68,7 @@ export function AdvancedLesson20Part1() {
               ru: "Его постоянные вопросы раздражают меня.",
               en: "His {{persistent}} questions irritate me.",
             },
-            { ru: "Эта болезнь заразная?", en: "Is this disease {{catching}}?" },
+            { ru: "Эта болезнь заразная?", en: "Is this disease {{contagious}}?" },
             { ru: "Рана скоро заживет.", en: "The {{wound}} will soon heal." },
             {
               ru: "Это надежно (досл.: эффективно) удержало его от глупых вопросов.",
@@ -194,7 +194,7 @@ export function AdvancedLesson20Part1() {
           items={[
             { en: "to hike", ru: "путешествовать, ходить пешком" },
             { en: "to trim", ru: "подрезать, подстригать" },
-            { en: "to hump", ru: "носить, двигать (что-то тяжелое)" },
+            { en: "to lug", ru: "носить, двигать (что-то тяжелое)" },
             { en: "to go without", ru: "обойтись без" },
             { en: "rubber boots", ru: "резиновые сапоги" },
             { en: "thermal underwear", ru: "утепленное (нижнее) белье" },
@@ -219,7 +219,7 @@ export function AdvancedLesson20Part1() {
               ru: "Что он *подстриг*?",
             },
             {
-              en: "We **humped** the couch upstairs.",
+              en: "We **lugged** the couch upstairs.",
               ru: "Мы *внесли топчан* вверх по лестнице.",
             },
             {
@@ -270,7 +270,7 @@ export function AdvancedLesson20Part1() {
             },
             {
               ru: "Он часто носит большие грузы.",
-              en: "He often {{humps}} great weights.",
+              en: "He often {{lugs}} heavy loads.",
             },
             {
               ru: "Он не мог обойтись без своих любимых игрушек.",
@@ -326,7 +326,7 @@ export function AdvancedLesson20Part1() {
             <strong>J.:</strong> Here's the list of the things we need.
           </p>
           <p>
-            <strong>T.:</strong> Don't you think it needs to be trimmed? I won't hump such weights.
+            <strong>T.:</strong> Don't you think it needs to be trimmed? I won't lug heavy loads like that.
             I think we can go without rubber boots and thermal underwear. It's been sunny for over
             two weeks.
           </p>
@@ -356,7 +356,7 @@ export function AdvancedLesson20Part1() {
               ru: "{{Не думаешь ли ты, что это нужно сократить?}}",
             },
             {
-              en: "I won't hump such weights.",
+              en: "I won't lug heavy loads like that.",
               ru: "{{Я не буду носить такие тяжести.}}",
             },
             {
@@ -395,7 +395,7 @@ export function AdvancedLesson20Part1() {
               en: "What does Tom say about the list?",
               en2: "{{He says it needs to be trimmed.}}",
             },
-            { en: "Will he hump great weights?", en2: "{{No, he won't.}}" },
+            { en: "Will he lug heavy loads?", en2: "{{No, he won't.}}" },
             {
               en: "Why does he say they can go without rubber boots and thermal underwear?",
               en2: "{{He says they can go without rubber boots and thermal underwear because it's been sunny for over two weeks.}}",
@@ -415,7 +415,7 @@ export function AdvancedLesson20Part1() {
           items={[
             { ru: "ходить по горам", en: "{{to hike in the mountains}}" },
             { ru: "быть сокращенным, укороченным", en: "{{to be trimmed}}" },
-            { ru: "носить тяжести", en: "{{to hump weights}}" },
+            { ru: "носить тяжести", en: "{{to lug heavy loads}}" },
             {
               ru: "обойтись без резиновых сапог",
               en: "{{to go without rubber boots}}",
@@ -603,7 +603,7 @@ export function AdvancedLesson20Part1() {
             },
             {
               ru: "Почему ты согласился носить такие тяжелые грузы?",
-              en: "{{Why did you agree to hump such weights?}}",
+              en: "{{Why did you agree to lug such weights?}}",
             },
             {
               ru: "Прогноз погоды на завтра очень хороший.",

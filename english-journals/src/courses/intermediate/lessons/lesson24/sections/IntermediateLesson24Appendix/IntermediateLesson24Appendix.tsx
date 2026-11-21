@@ -79,7 +79,8 @@ export function IntermediateLesson24Appendix() {
         />
 
         <p>
-          2) после слов <strong>worth, beyond</strong> а также <strong>past</strong>, например:
+          2) после слов <strong>worth, beyond</strong> а также <strong>past</strong>. В последнем
+          примере первая форма звучит книжно, вторая обычная:
         </p>
         <TransExercise
           direction="en-ru"
@@ -93,7 +94,7 @@ export function IntermediateLesson24Appendix() {
               ru: "Тех преступников уже невозможно спасти.",
             },
             {
-              en: "The patient is **past** __operating on__.",
+              en: "The patient is **past** __operating on__. / The patient can no longer be operated on.",
               ru: "(Этого) пациента уже нельзя оперировать.",
             },
           ]}

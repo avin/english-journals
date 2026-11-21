@@ -125,7 +125,7 @@ export function AdvancedLesson01Part1() {
             { en: "resourceful", ru: "изобретательный, находчивый, инициативный" },
             { en: "degree", ru: "степень, звание, диплом" },
             { en: "master’s degree", ru: "звание/степень магистра" },
-            { en: "doctor’s degree (or: doctorate)", ru: "звание/степень доктора" },
+            { en: "doctorate", ru: "звание/степень доктора" },
             { en: "preferably", ru: "предпочтительно, лучше" },
             { en: "willing", ru: "готовый, охотно делающий что-то" },
             { en: "to take on", ru: "брать на себя, приниматься за дело" },
@@ -149,7 +149,7 @@ export function AdvancedLesson01Part1() {
               ru: "Заседания *Городского Совета* происходят каждые две недели.",
             },
             {
-              en: "The company is **seeking** commercial travellers.",
+              en: "The company is **seeking** travelling salespeople.",
               ru: "Фирма *ищет* коммивояжеров.",
             },
             {
@@ -165,7 +165,7 @@ export function AdvancedLesson01Part1() {
               ru: "У меня *степень магистра*.",
             },
             {
-              en: "Which of them has a **doctor's degree**?",
+              en: "Which of them has a **doctorate**?",
               ru: "Кто из них имеет *степень доктора*?",
             },
             {
@@ -332,7 +332,7 @@ export function AdvancedLesson01Part1() {
             },
             {
               ru: "Моя мама имеет степень доктора.",
-              en: "My mother has a {{doctor's degree}}.",
+              en: "My mother has a {{doctorate}}.",
             },
             {
               ru: "Я займусь этой проблемой на этой неделе, желательно в пятницу.",

@@ -63,7 +63,7 @@ export function BeginnerLesson04Part2() {
           <strong>I think</strong> I’ll <strong>go</strong> to the <strong>railway station</strong>.
           <br />
           <strong>There</strong> I’ll <strong>take</strong> that <strong>through</strong> train to{" "}
-          <strong>Kiev</strong>.<br />
+          <strong>Kyiv</strong>.<br />
           Do <strong>you have to go there</strong>? <strong>I think I do</strong>.<br />
           Do <strong>you often go</strong> by <strong>train</strong>? <strong>Yes, I often</strong>{" "}
           take a train.

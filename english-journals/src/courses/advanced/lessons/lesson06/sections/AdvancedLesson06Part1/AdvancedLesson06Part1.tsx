@@ -94,7 +94,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               ru: "Конференция состоялась шестьдесят лет назад.",
-              en: "The conference was held three {{score}} years ago.",
+              en: "The conference was held {{sixty}} years ago.",
             },
             {
               ru: "На митинге было множество людей.",
@@ -398,7 +398,7 @@ export function AdvancedLesson06Part1() {
             { en: "have a baby", ru: "родить ребенка" },
             { en: "have a bath", ru: "принимать ванну, купаться" },
             { en: "have a cold", ru: "простудиться" },
-            { en: "have a fit", ru: "получить удар, иметь приступ" },
+            { en: "have a fit", ru: "иметь приступ (в медицинском контексте о судорожном приступе; разговорное)" },
             { en: "have a headache", ru: "иметь головную боль" },
             { en: "have an idea", ru: "иметь мысль" },
             {

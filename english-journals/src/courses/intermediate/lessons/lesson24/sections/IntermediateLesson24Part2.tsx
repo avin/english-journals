@@ -37,7 +37,7 @@ export function IntermediateLesson24Part2() {
               ru: "{{Я должен найти несколько телефонных номеров.}}",
             },
             {
-              en: "This shirt wants ironing.",
+              en: "This shirt needs ironing.",
               ru: "{{Эту рубашку нужно прогладить. (досл.: Эта рубашка нуждается в проглаживании.)}}",
             },
             {

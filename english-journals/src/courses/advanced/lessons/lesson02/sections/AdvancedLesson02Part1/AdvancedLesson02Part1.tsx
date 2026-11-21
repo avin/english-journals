@@ -161,7 +161,7 @@ export function AdvancedLesson02Part1() {
               ru: "Он подходящий человек, чтобы *руководить* таким большим предприятием?",
             },
             {
-              en: "We're **raising** money for the needy.",
+              en: "We're **raising** money for people in need.",
               ru: "Мы *собираем* деньги для нуждающихся.",
             },
             {
@@ -642,7 +642,9 @@ export function AdvancedLesson02Part1() {
 
       <Group>
         <p>
-          Похоже ведут себя глаголы <strong>want</strong> и <strong>deserve</strong>, например:
+          Похоже ведут себя глаголы <strong>want</strong> и <strong>deserve</strong>. Вариант
+          <strong>want</strong> с герундием встречается в британской речи. В обычной речи
+          употребляют <strong>need</strong> с герундием.
         </p>
         <TransExercise
           direction="en-ru"
@@ -652,7 +654,7 @@ export function AdvancedLesson02Part1() {
               ru: "Он хочет *быть* нашим лидером.",
             },
             {
-              en: "My pen **wants** __filling__.",
+              en: "My pen **wants** __filling__. / My pen **needs** __filling__.",
               ru: "Моя ручка *нуждается в заправке*.",
             },
             {
@@ -788,7 +790,7 @@ export function AdvancedLesson02Part1() {
             },
             {
               ru: "Я не могу помочь Вам в сборе денег для нуждающихся.",
-              en: "{{I can't help you (to) raise money for the needy.}}",
+              en: "{{I can't help you (to) raise money for people in need.}}",
             },
             {
               ru: "Когда ты закончишь делать домашнюю работу, займись уборкой (досл.: перейди к уборке) квартиры.",

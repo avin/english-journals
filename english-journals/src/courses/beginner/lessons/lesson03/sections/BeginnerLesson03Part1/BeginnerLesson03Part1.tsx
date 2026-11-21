@@ -220,7 +220,7 @@ export function BeginnerLesson03Part1() {
             },
             { en: "This is the **first** building.", ru: "Это (есть) первое здание." },
             { en: "He drives a **big** car.", ru: "Он ведет большую машину." },
-            { en: "Kiev is **nice**.", ru: "Киев прекрасен." },
+            { en: "Kyiv is **nice**.", ru: "Киев прекрасен." },
           ]}
         />
       </Group>
@@ -280,7 +280,7 @@ export function BeginnerLesson03Part1() {
             { ru: "Мать входит в церковь.", en: "{{The mother enters a church.}}" },
             {
               ru: "(Этот) Город находится возле Киева.",
-              en: "{{The town is near Kiev.}}",
+              en: "{{The town is near Kyiv.}}",
             },
             {
               ru: "Они смотрят на красивые часы.",
@@ -440,7 +440,7 @@ export function BeginnerLesson03Part1() {
           items={[
             {
               ru: "Нам тоже нравится жить в Харькове.",
-              en: "We also like to {{live}} in Kharkov.",
+              en: "We also like to {{live}} in Kharkiv.",
             },
             {
               ru: "Я думаю, что он хочет быть первым.",

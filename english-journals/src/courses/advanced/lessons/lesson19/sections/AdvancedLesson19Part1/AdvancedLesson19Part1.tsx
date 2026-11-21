@@ -558,7 +558,7 @@ export function AdvancedLesson19Part1() {
               ru: "Я поднял книгу, которая как раз была под рукой.",
             },
             {
-              en: "I am going there **at the headmaster's expense**.",
+              en: "I am going there **at the head teacher's expense**.",
               ru: "Я еду туда за счет директора школы.",
             },
             {
@@ -626,7 +626,7 @@ export function AdvancedLesson19Part1() {
         </p>
         <ul>
           <li>below average — ниже среднего</li>
-          <li>below freezing-point — ниже температуры замерзания</li>
+          <li>below freezing point — ниже температуры замерзания</li>
           <li>a blow/to hit below the belt — удар/ударить ниже пояса</li>
           <li>below sea level — ниже уровня моря</li>
         </ul>
@@ -641,7 +641,7 @@ export function AdvancedLesson19Part1() {
               ru: "Его языковые способности *ниже среднего*.",
             },
             {
-              en: "What happens to these liquids **below freezing-point**?",
+              en: "What happens to these liquids **below freezing point**?",
               ru: "Что происходит с этими жидкостями *ниже точки замерзания*?",
             },
             {

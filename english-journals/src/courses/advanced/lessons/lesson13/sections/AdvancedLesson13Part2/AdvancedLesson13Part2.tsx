@@ -198,7 +198,7 @@ export function AdvancedLesson13Part2() {
         <VocabList
           items={[
             { en: "gruelling", ru: "изнурительный" },
-            { en: "erection", ru: "сооружение, возведение" },
+            { en: "building", ru: "сооружение, возведение" },
             { en: "to check", ru: "здесь: затормозить, удержать, приостановить" },
             { en: "cancerous", ru: "раковый; разрушительный (переносное значение)" },
             { en: "global", ru: "глобальный, всемирный" },
@@ -218,7 +218,7 @@ export function AdvancedLesson13Part2() {
               ru: "Все бегуны устали после изнурительной гонки.",
             },
             {
-              en: "The **erection** of the new sports centre took several years.",
+              en: "The **building** of the new sports centre took several years.",
               ru: "Возведение нового спортивного центра заняло несколько лет.",
             },
             {
@@ -271,7 +271,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               ru: "Сколько времени займёт возведение нового торгового центра?",
-              en: "How much time will the {{erection}} of the new shopping centre take?",
+              en: "How much time will the {{building}} of the new shopping centre take?",
             },
             { ru: "Это была изнурительная гонка.", en: "It was a {{gruelling}} race." },
             {
@@ -580,7 +580,7 @@ export function AdvancedLesson13Part2() {
       <Group>
         <p>А теперь выражения с глаголом talk:</p>
         <ul>
-          <li>talk of the devil — быть лёгким на помине (досл.: поминать чёрта)</li>
+          <li>talk of the devil (брит.) / speak of the devil — быть лёгким на помине (досл.: поминать чёрта)</li>
           <li>
             to talk through one's hat — говорить о чём-то, чего не понимаешь, или о чём-то, о чём не
             имеешь понятия
@@ -632,7 +632,7 @@ export function AdvancedLesson13Part2() {
               ru: "Как обычно, она говорит ерунду.",
             },
             {
-              en: "Talk of the devil! I've just been telling Kate about you!",
+              en: "Speak of the devil! I've just been telling Kate about you!",
               ru: "Легок на помине! (досл.: Помяни чёрта, и...!) Я как раз говорил Кэйт о тебе!",
             },
             {
@@ -717,7 +717,7 @@ export function AdvancedLesson13Part2() {
           <strong>politician</strong>.
         </p>
         <p>
-          <strong>politic</strong> — проницательный, благоразумный, расчётливый, обдуманный (это
+          <strong>politic</strong> — благоразумный, расчётливый (редкое формальное слово) (это
           слово не соответствует русскому политик.)
         </p>
         <p>It will be politic to tell him the truth. — Благоразумно будет сказать ему правду.</p>
@@ -765,7 +765,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               ru: "Он был уволен по политическим причинам.",
-              en: "{{He was discharged for political reasons.}}",
+              en: "{{He was dismissed for political reasons.}}",
             },
             { ru: "Он юрист и политик.", en: "{{He is a lawyer and a politician.}}" },
             {

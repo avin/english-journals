@@ -838,7 +838,7 @@ export function AdvancedLesson17Part2() {
             },
             {
               ru: "Мне никогда не удавалось достать билеты на тот фильм.",
-              en: "{{I've never managed to procure tickets for that film.}}",
+              en: "{{I've never managed to get tickets for that film.}}",
             },
             {
               ru: "Вряд ли матч закончится вничью.",

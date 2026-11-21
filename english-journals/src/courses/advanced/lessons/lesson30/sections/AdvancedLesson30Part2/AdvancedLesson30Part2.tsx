@@ -143,7 +143,7 @@ export function AdvancedLesson30Part2() {
             },
             {
               ru: "Было неразумно ссориться с шефом.",
-              en: "{{It wasn’t politic to quarrel with the boss.}}",
+              en: "{{It wasn’t wise to quarrel with the boss.}}",
             },
             {
               ru: "Учитывая то, что было сказано, я не думаю, что я могу здесь еще оставаться.",

@@ -196,18 +196,18 @@ export function IntermediateLesson24Part1() {
       <Group>
         <p>
           Познакомимся с первой группой новых слов этого урока. Читайте их вслух, стараясь запомнить
-          перевод:
+          перевод. Некоторые примеры относятся к стационарной телефонной связи:
         </p>
         <VocabList
           items={[
             { en: "directory inquiries", ru: "справочное бюро (телефонов)" },
             { en: "telephone conversation", ru: "телефонный разговор" },
             { en: "operator", ru: "телефонист(ка) на телефонной станции" },
-            { en: "cheap rates", ru: "льготный тариф (оплаты телефонного разговора)" },
+            { en: "reduced rates", ru: "льготный тариф (оплаты телефонного разговора)" },
             { en: "phone", ru: "телефон" },
             { en: "secret", ru: "секрет, тайна" },
             { en: "receiver", ru: "телефонная трубка" },
-            { en: "telephone kiosk", ru: "телефонная будка, телефон-автомат" },
+            { en: "phone box", ru: "телефонная будка, телефон-автомат" },
             { en: "telephone directory", ru: "телефонный справочник" },
             { en: "bug", ru: "подслушивающее устройство" },
             { en: "revolving door", ru: "вращающаяся дверь" },
@@ -220,13 +220,13 @@ export function IntermediateLesson24Part1() {
         <VocabList
           items={[
             { en: "telephone directory", ru: "телефонный справочник" },
-            { en: "cheap rates", ru: "льготный тариф (оплаты телефонного разговора)" },
+            { en: "reduced rates", ru: "льготный тариф (оплаты телефонного разговора)" },
             { en: "phone", ru: "телефон" },
             { en: "policy", ru: "политика, тактика" },
             { en: "directory inquiries", ru: "справочное бюро (телефонов)" },
             { en: "secret", ru: "секрет, тайна" },
             { en: "operator", ru: "телефонист(ка) на телефонной станции" },
-            { en: "telephone kiosk", ru: "телефонная будка, телефон-автомат" },
+            { en: "phone box", ru: "телефонная будка, телефон-автомат" },
             { en: "bug", ru: "подслушивающее устройство" },
             { en: "receiver", ru: "телефонная трубка" },
             { en: "revolving door", ru: "вращающаяся дверь" },
@@ -265,7 +265,7 @@ export function IntermediateLesson24Part1() {
             },
             { en: "The phone is ringing.", ru: "Звонит телефон." },
             {
-              en: "Call me in the evening: it is cheap rates then.",
+              en: "Call me in the evening, when reduced rates apply.",
               ru: "Позвони мне вечером: тогда действует льготный тариф.",
             },
             {
@@ -273,7 +273,7 @@ export function IntermediateLesson24Part1() {
               ru: "Когда я вошел, она положила трубку.",
             },
             {
-              en: "He phoned his wife from a telephone kiosk.",
+              en: "He phoned his wife from a phone box.",
               ru: "Он позвонил своей жене из телефона-автомата.",
             },
             {
@@ -312,7 +312,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               ru: "В определенное время действует льготный тариф.",
-              en: "At certain times it is {{cheap rates}}.",
+              en: "{{Reduced rates}} apply at certain times.",
             },
             { ru: "Мой телефон неисправен.", en: "My {{phone}} is out of order." },
             {
@@ -333,7 +333,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               ru: "Когда-то здесь был телефон-автомат.",
-              en: "There used to be a {{telephone kiosk}} here.",
+              en: "There used to be a {{phone box}} here.",
             },
             {
               ru: "Эти телефонные разговоры обошлись мне в целое состояние.",
@@ -689,14 +689,15 @@ export function IntermediateLesson24Part1() {
 
         <p>
           <em>
-            4) после наречия <strong>past</strong>, например:
+            4) после <strong>past</strong>. Первая форма звучит книжно. В обычной речи чаще
+            употребляют второй вариант:
           </em>
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "The patient is past operating on.",
+              en: "The patient is past operating on. / The patient can no longer be operated on.",
               ru: "(Этого) пациента уже нельзя оперировать.",
             },
           ]}

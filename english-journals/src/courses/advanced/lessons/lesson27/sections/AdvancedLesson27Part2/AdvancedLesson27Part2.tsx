@@ -162,6 +162,7 @@ export function AdvancedLesson27Part2() {
             { en: "happy-go-lucky", ru: "беззаботный (человек)" },
             { en: "commitment", ru: "обязательство" },
             { en: "tribe", ru: "племя" },
+            { en: "Indigenous peoples", ru: "коренные народы" },
             {
               en: "to drop out of school",
               ru: "бросить учебу в школе",
@@ -197,7 +198,7 @@ export function AdvancedLesson27Part2() {
               ru: "У меня слишком много обязательств.",
             },
             {
-              en: "How many Indian tribes used to live in Canada?",
+              en: "How many Indigenous peoples lived in what is now Canada?",
               ru: "Сколько индейских племен жило когда-то в Канаде?",
             },
             { en: "Why did he drop out of school?", ru: "Почему он бросил школу?" },
@@ -251,7 +252,7 @@ export function AdvancedLesson27Part2() {
             },
             {
               ru: "Они интересуются обычаями индейских племен.",
-              en: "They are interested in the customs of Indian {{tribes.}}",
+              en: "They are interested in the customs of {{Indigenous peoples}}.",
             },
             { ru: "Мне не нравятся книжные черви.", en: "I don't like {{bookworms.}}" },
             {

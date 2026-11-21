@@ -367,7 +367,7 @@ export function IntermediateLesson20Part1() {
             { en: "weak", ru: "слабый" },
             { en: "effective", ru: "эффективный, действенный" },
             { en: "to vomit", ru: "(вы)рвать, стошнить" },
-            { en: "catching", ru: "заразный" },
+            { en: "contagious", ru: "заразный" },
             { en: "to sneeze", ru: "чихать" },
             { en: "deadly", ru: "смертельный" },
             { en: "to cough", ru: "кашлять" },
@@ -416,7 +416,7 @@ export function IntermediateLesson20Part1() {
               en: "Immediate treatment is necessary.",
               ru: "Необходимо срочное лечение.",
             },
-            { en: "Flu is catching.", ru: "Грипп заразен." },
+            { en: "Flu is contagious.", ru: "Грипп заразен." },
             {
               en: "I hardly ever cough when I have a cold.",
               ru: "Я редко кашляю, когда простужен.",
@@ -448,7 +448,7 @@ export function IntermediateLesson20Part1() {
             { ru: "Время излечивает все раны.", en: "Time {{heals}} all wounds." },
             {
               ru: "Заразные болезни могут сделать миллионы людей больными.",
-              en: "{{Catching}} diseases can make millions of people ill.",
+              en: "{{Contagious}} diseases can make millions of people ill.",
             },
             {
               ru: "Это эффективно снизило безработицу.",
@@ -883,7 +883,7 @@ export function IntermediateLesson20Part1() {
         <p>weak　–　relief　–　sneeze　–　treat　–　heal</p>
         <p>deadly　–　effective　–　remedy　–　infection　–　ten</p>
         <p>pills　–　persistent　–　vomit　–　skin　–　limb</p>
-        <p>catching　–　hangover　–　cancer　–　factory　–　damage</p>
+        <p>catch　–　hangover　–　cancer　–　factory　–　damage</p>
       </Group>
     </>
   );

@@ -95,7 +95,7 @@ export function BeginnerLesson02Appendix() {
           предложения:
         </p>
         <p>
-          In the morning she goes to Kiev. She goes to Kiev in the morning.
+          In the morning she goes to Kyiv. She goes to Kyiv in the morning.
           <br />I often go by bus in the evening. In the evening I often go by bus.
         </p>
       </Group>

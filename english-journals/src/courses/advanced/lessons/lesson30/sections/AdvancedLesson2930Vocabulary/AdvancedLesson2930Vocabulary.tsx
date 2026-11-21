@@ -32,7 +32,7 @@ export function AdvancedLesson2930Vocabulary() {
               { en: "garbage", ru: "мусор (AE)" },
               { en: "gasoline", ru: "бензин (AE)" },
               { en: "to have an affair", ru: "иметь роман, быть в любовной связи с кем-либо" },
-              { en: "hobbyhorse", ru: "любимая тема, которую часто обсуждают" },
+              { en: "hobbyhorse", ru: "любимая тема, которую часто обсуждают (книжное; обычно favourite topic)" },
               { en: "home-made", ru: "кустарный, домашнего изготовления" },
               { en: "immunity", ru: "иммунитет" },
               { en: "janitor", ru: "дворник, сторож (AE)" },

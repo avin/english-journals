@@ -30,7 +30,7 @@ export function AdvancedLesson07Appendix() {
       <Group>
         <p>
           <strong>7.3.</strong> Наречия, заканчивающиеся на <strong>-ways/-wise</strong>: crosswise,
-          sidewise, moneywise, lengthways, например:
+          sideways, moneywise, lengthways, например:
         </p>
         <ul>
           <li>Let&apos;s carry it sideways through this door.</li>

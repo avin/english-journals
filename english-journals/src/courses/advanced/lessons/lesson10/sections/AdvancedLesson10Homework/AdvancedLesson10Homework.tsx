@@ -9,7 +9,7 @@ export function AdvancedLesson10Homework() {
         <ol>
           <li>The accident happened at the junction of Leicester Road and York Street.</li>
           <li>To my surprise he turned out to be an old friend of my parents&apos;.</li>
-          <li>He was only slightly wounded.</li>
+          <li>He was only slightly injured.</li>
           <li>I have a vague memory of visiting this place once as a child.</li>
           <li>You should have swerved off the road.</li>
           <li>There isn&apos;t any money left.</li>

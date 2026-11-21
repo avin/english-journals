@@ -44,7 +44,7 @@ export function AdvancedLesson1718Vocabulary() {
               { en: "to award a penalty kick", ru: "назначать штрафной удар (пенальти)" },
               { en: "to take a penalty kick", ru: "выполнить штрафной удар (пенальти)" },
               { en: "pond", ru: "пруд" },
-              { en: "to procure", ru: "получать, добывать, доставать" },
+              { en: "to procure", ru: "получать, добывать, доставать (формальное; обычно get)" },
               { en: "to presume", ru: "предполагать" },
               { en: "to push one's way", ru: "протискиваться через толпу" },
               { en: "referee", ru: "судья (спортивный)" },

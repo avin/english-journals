@@ -201,7 +201,7 @@ export function AdvancedLesson17Part1() {
         <VocabList
           items={[
             { en: "football (also: soccer)", ru: "футбол" },
-            { en: "to procure", ru: "получать, добывать, доставать" },
+            { en: "to procure", ru: "получать, добывать, доставать (формальное; обычно get)" },
             { en: "spectator", ru: "зритель" },
             { en: "to flock", ru: "идти, двигаться толпой, собираться в толпу, толпиться" },
             { en: "stadium", ru: "стадион" },
@@ -231,7 +231,7 @@ export function AdvancedLesson17Part1() {
               ru: "*Футбол* — такой захватывающий спорт.",
             },
             {
-              en: "How did you manage to **procure** these tickets?",
+              en: "How did you manage to **procure** these tickets? / How did you manage to **get** these tickets?",
               ru: "Как тебе удалось *достать* эти билеты?",
             },
             {
@@ -327,7 +327,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               ru: "Он хочет выйти, чтобы достать бутылку вина.",
-              en: "He wants to go out to {{procure a bottle of wine}}.",
+              en: "He wants to go out to {{get a bottle of wine}}.",
             },
             {
               ru: "Кто собирается выполнить штрафной удар?",
@@ -375,7 +375,7 @@ export function AdvancedLesson17Part1() {
             <strong>R:</strong> A soccer match? I didn't know you were a soccer fan.
           </p>
           <p>
-            <strong>J:</strong> I am not. But my husband had procured two tickets and insisted I
+            <strong>J:</strong> I am not. But my husband had managed to get two tickets and insisted I
             join him. I had no choice. I had to go.
           </p>
           <p>
@@ -439,8 +439,8 @@ export function AdvancedLesson17Part1() {
               en2: "{{She saw the soccer match yesterday.}}",
             },
             {
-              en: "What had her husband procured?",
-              en2: "{{Her husband procured two tickets.}}",
+              en: "What had her husband managed to get?",
+              en2: "{{Her husband managed to get two tickets.}}",
             },
             {
               en: "What did she see at first?",
@@ -489,7 +489,7 @@ export function AdvancedLesson17Part1() {
               ru: "{{Я не знал, что ты футбольная болельщица.}}",
             },
             {
-              en: "My husband had procured two tickets and insisted I join him.",
+              en: "My husband had managed to get two tickets and insisted I join him.",
               ru: "{{Мой муж достал два билета и настаивал, чтобы я пошла с ним (досл.: присоединилась к нему).}}",
             },
             {
@@ -531,7 +531,7 @@ export function AdvancedLesson17Part1() {
           excludeFromPractice
           items={[
             { ru: "футбольный матч", en: "{{a soccer match}}" },
-            { ru: "достать два билета", en: "{{to procure two tickets}}" },
+            { ru: "достать два билета", en: "{{to get two tickets}}" },
             { ru: "не иметь выбора", en: "{{to have no choice}}" },
             {
               ru: "люди, толпой движущиеся на стадион",

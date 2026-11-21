@@ -43,7 +43,7 @@ export function IntermediateLesson2526Vocabulary() {
               { en: "hint", ru: "подсказка, совет" },
               { en: "improvement", ru: "улучшение" },
               { en: "inaudible", ru: "неслышимый" },
-              { en: "infirmity", ru: "немощь, дряхлость, слабость" },
+              { en: "infirmity", ru: "немощь, дряхлость, слабость (книжное)" },
               { en: "insanity", ru: "умопомешательство, безумие" },
               { en: "insult", ru: "обида, оскорбление" },
               { en: "to insult", ru: "обижать, оскорблять" },
@@ -62,7 +62,7 @@ export function IntermediateLesson2526Vocabulary() {
                 en: "to mind",
                 ru: "иметь что-то против; остерегаться, обращать внимание; следить",
               },
-              { en: "mixture", ru: "микстура, смесь" },
+              { en: "liquid medicine", ru: "микстура" },
               { en: "mood", ru: "настроение" },
               {
                 en: "nerve",

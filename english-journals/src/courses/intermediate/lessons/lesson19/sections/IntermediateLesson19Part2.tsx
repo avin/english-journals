@@ -487,7 +487,7 @@ export function IntermediateLesson19Part2() {
             { en: "She has had a tooth out.", ru: "Ей вырвали зуб." },
             { en: "The child is a little feverish.", ru: "У ребенка легкая горячка." },
             { en: "Prevention is better than cure.", ru: "Профилактика лучше лечения." },
-            { en: "on the grounds of ill-health", ru: "из-за плохого состояния здоровья" },
+            { en: "on the grounds of ill-health", ru: "из-за плохого состояния здоровья (официальное)" },
           ]}
         />
       </Group>
@@ -533,7 +533,7 @@ export function IntermediateLesson19Part2() {
               ru: "Они заставили меня отдать им мои деньги.",
             },
             {
-              en: "I **wish** __you__ **to** wait a minute.",
+              en: "I **would like** __you__ **to** wait a minute.",
               ru: "Я хотел бы, чтобы Вы минутку подождали.",
             },
             {
@@ -673,7 +673,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               ru: "Он хотел остаться дома из-за плохого самочувствия.",
-              en: "{{He wanted to stay at home on the grounds of ill-health.}}",
+              en: "{{He wanted to stay at home because he wasn’t feeling well.}}",
             },
             {
               ru: "Вы не можете заставить его сдаться.",

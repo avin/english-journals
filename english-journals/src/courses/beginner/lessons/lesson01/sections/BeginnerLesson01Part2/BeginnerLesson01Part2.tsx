@@ -319,7 +319,7 @@ export function BeginnerLesson01Part2() {
           следующие предложения. Они Вам уже знакомы:
         </p>
         <p>
-          He <strong>goes</strong> to Kiev. He <strong>goes</strong> by train.
+          He <strong>goes</strong> to Kyiv. He <strong>goes</strong> by train.
           <br />
           The train <strong>enters</strong> the station.
           <br />
@@ -332,7 +332,7 @@ export function BeginnerLesson01Part2() {
           <br />
           He <strong>sees</strong> a church tower. The tower <strong>has</strong> a door.
           <br />
-          He <strong>visits</strong> the tower and he <strong>looks</strong> at Kiev.
+          He <strong>visits</strong> the tower and he <strong>looks</strong> at Kyiv.
           <br />
           Then he <strong>goes</strong> to a shop.
         </p>

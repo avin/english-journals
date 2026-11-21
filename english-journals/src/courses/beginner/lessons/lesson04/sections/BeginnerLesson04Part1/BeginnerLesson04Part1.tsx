@@ -293,7 +293,7 @@ export function BeginnerLesson04Part1() {
             },
             {
               ru: "Автобус будет в Харькове через 5 минут.",
-              en: "{{The bus will be in Kharkov in five minutes.}}",
+              en: "{{The bus will be in Kharkiv in five minutes.}}",
             },
           ]}
         />

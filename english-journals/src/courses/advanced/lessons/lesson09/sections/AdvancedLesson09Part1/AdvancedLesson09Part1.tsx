@@ -33,11 +33,11 @@ export function AdvancedLesson09Part1() {
             },
             {
               ru: "Мы должны вызвать водопроводчика, чтобы он отремонтировал трубы.",
-              en: "We must call a {{plumber}} to mend the pipes.",
+              en: "We must call a {{plumber}} to repair the pipes.",
             },
             {
               ru: "Новый управляющий собирается уволить несколько служащих.",
-              en: "The new manager intends to {{discharge}} a few employees.",
+              en: "The new manager intends to {{dismiss}} a few employees.",
             },
             {
               ru: "Видел ли ты почтальона сегодня утром?",
@@ -53,7 +53,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               ru: "В прошлом месяце были уволены еще сто фабричных рабочих.",
-              en: "Last month another hundred {{factory}} workers were discharged.",
+              en: "Last month another hundred {{factory}} workers were fired.",
             },
             {
               ru: "Какова производительность рабочих, занятых ручным трудом?",

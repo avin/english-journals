@@ -31,7 +31,7 @@ export function BeginnerLesson18Appendix() {
         <p>
           18.3. Примеры образования степеней сравнения наречий:
           <br />
-          often — oftener (more often) — oftenest (most often)
+          often — more often — most often
           <br />
           часто — чаще — чаще всего
           <br />

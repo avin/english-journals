@@ -131,7 +131,7 @@ export function AdvancedLesson23Part2() {
                 en: "I {{hate}} to say that, but I have no choice.",
               },
               { ru: "Я хочу с ним встретиться.", en: "I {{want to see}} him." },
-              { ru: "Дом нуждается в покраске.", en: "The house {{wants painting.}}" },
+              { ru: "Дом нуждается в покраске.", en: "The house {{needs painting}}." },
               { ru: "Я пытался с ним поговорить.", en: "I {{tried to talk}} to him." },
               {
                 ru: "Я пытался с ним поговорить (это был эксперимент).",
@@ -159,7 +159,7 @@ export function AdvancedLesson23Part2() {
                 en: "{{Drop me a line, please.}}",
               },
               { ru: "Ты говоришь по телефону?", en: "{{Are you on the phone?}}" },
-              { ru: "Тебя к телефону.", en: "{{You're wanted on the phone.}}" },
+              { ru: "Тебя к телефону.", en: "{{Someone is on the phone for you.}}" },
               { ru: "Не кладите трубку.", en: "{{Hold on a minute.}}" },
               {
                 ru: "Какой твой домашний телефонный номер?",

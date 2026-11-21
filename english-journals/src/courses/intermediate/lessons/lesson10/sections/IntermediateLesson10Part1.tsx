@@ -218,7 +218,7 @@ export function IntermediateLesson10Part1() {
             { en: "bookseller", ru: "продавец книг" },
             { en: "supply", ru: "поставки, запас" },
             { en: "stock", ru: "запас" },
-            { en: "writing-materials", ru: "канцтовары" },
+            { en: "stationery", ru: "канцтовары" },
             { en: "quality", ru: "качество" },
             { en: "medicine", ru: "лекарство" },
             { en: "advice", ru: "совет" },
@@ -239,7 +239,7 @@ export function IntermediateLesson10Part1() {
             { en: "stationer’s", ru: "магазин канцтоваров" },
             { en: "supply", ru: "поставки, запас" },
             { en: "chemist", ru: "аптекарь" },
-            { en: "writing-materials", ru: "канцтовары" },
+            { en: "stationery", ru: "канцтовары" },
             { en: "stock", ru: "запас" },
             { en: "shopping-centre", ru: "торговый центр" },
           ]}
@@ -290,7 +290,7 @@ export function IntermediateLesson10Part1() {
               ru: "Эти вещи продаются со скидкой.",
             },
             {
-              en: "**Writing-materials** are getting more and more expensive.",
+              en: "**Stationery** is getting more and more expensive.",
               ru: "Канцтовары становятся всё более дорогими.",
             },
             {
@@ -355,7 +355,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               ru: "В том офисе используют только лучшие канцелярские товары.",
-              en: "At that office they use only the best {{writing-materials}}.",
+              en: "At that office they use only the best {{stationery}}.",
             },
           ]}
         />

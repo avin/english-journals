@@ -172,7 +172,7 @@ export function AdvancedLesson11Part2() {
             { en: "yet", ru: "однако" },
             { en: "to aid", ru: "помогать, оказывать помощь" },
             { en: "to impair", ru: "ухудшать, ослаблять" },
-            { en: "wheelchair-bound", ru: "прикованный к инвалидному креслу" },
+            { en: "to use a wheelchair", ru: "пользоваться инвалидной коляской" },
             { en: "to undergo", ru: "перенести (операцию), пережить" },
             { en: "rehabilitation", ru: "реабилитация" },
             { en: "horseback", ru: "конный" },
@@ -230,7 +230,7 @@ export function AdvancedLesson11Part2() {
               ru: "Эта болезнь ослабила его работоспособность.",
             },
             {
-              en: "He has been **wheelchair-bound** for many years.",
+              en: "He has been **using a wheelchair** for many years.",
               ru: "Он прикован к инвалидному креслу много лет.",
             },
             {

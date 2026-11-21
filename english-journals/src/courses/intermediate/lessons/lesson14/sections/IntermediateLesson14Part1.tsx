@@ -162,7 +162,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               ru: "Три минус три - остаётся ноль.",
-              en: "Three minus three leaves {{nought}}.",
+              en: "Three minus three is {{zero}}.",
             },
             {
               ru: "22 декабря-самый короткий день в году.",
@@ -516,7 +516,8 @@ export function IntermediateLesson14Part1() {
       <Group>
         <p>
           «<u>Need</u>» может быть модальным глаголом перед инфинитивом без to.
-          Форма needn’t обозначает отсутствие необходимости; вопросительная форма более формальна.
+          Форма <u>needn’t</u> обозначает отсутствие необходимости. Вопросы с модальным <u>need</u>{" "}
+          звучат формальнее и встречаются реже. В обычной речи употребляют <u>do/does + need to</u>.
         </p>
         <p>Примеры:</p>
         <TransExercise
@@ -527,7 +528,7 @@ export function IntermediateLesson14Part1() {
               ru: "Тебе не нужно так торопиться.",
             },
             {
-              en: "**Need** you **work** so hard?",
+              en: "**Need** you **work** so hard? / **Do** you **need to work** so hard?",
               ru: "Тебе нужно так усердно работать?",
             },
           ]}
@@ -583,27 +584,31 @@ export function IntermediateLesson14Part1() {
           <em>
             <u>Модальный</u> глагол «<u>dare</u>» употребляется в отрицательных и вопросительных
             предложениях как в простом настоящем, так и в простом прошедшем времени. Модальная
-            форма употребляется реже, чем смысловая:
+            форма употребляется реже, чем смысловая. Вопросы с модальным <u>dare</u> особенно редки,{" "}
+            в том числе в прошедшем времени. В каждой строке после косой черты дан обычный вариант:
           </em>
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "He **dare not say** it.",
+              en: "He **dare not say** it. / He **doesn’t dare to say** it.",
               ru: "Он не осмеливается сказать это.",
             },
-            { en: "**Dare** he say it?", ru: "Он не смеет говорить это?" },
             {
-              en: "**Daren’t** he say it?",
+              en: "**Dare** he say it? / **Does** he **dare to say** it?",
+              ru: "Он осмеливается это сказать?",
+            },
+            {
+              en: "**Daren’t** he say it? / **Doesn’t** he **dare to say** it?",
               ru: "Не смеет ли он говорить это?",
             },
             {
-              en: "He **dared not say** it.",
+              en: "He **dared not say** it. / He **didn’t dare to say** it.",
               ru: "Он не осмелился это сказать.",
             },
             {
-              en: "**Dared** he say it?",
+              en: "**Dared** he say it? / **Did** he **dare to say** it?",
               ru: "Он осмелился это сказать?",
             },
           ]}
@@ -683,7 +688,7 @@ export function IntermediateLesson14Part1() {
               ru: "Он сказал, что мне ещё не нужно платить.",
               en: "{{He said I needn’t pay yet.}}",
             },
-            { ru: "Тебе нужно это завернуть?", en: "{{Need you wrap it up?}}" },
+            { ru: "Тебе нужно это завернуть?", en: "{{Do you need to wrap it up?}}" },
             {
               ru: "Ему нужно много путешествовать.",
               en: "{{He needs to travel a lot.}}",
@@ -700,7 +705,7 @@ export function IntermediateLesson14Part1() {
             { ru: "Как ты смеешь приходить сюда?", en: "{{How dare you come here?}}" },
             {
               ru: "Он осмелился обогнать другую машину?",
-              en: "{{Dared he overtake the other car?}}",
+              en: "{{Did he dare to overtake the other car?}}",
             },
             {
               ru: "Я говорил, что ему не было необходимости это делать.",
@@ -751,7 +756,7 @@ export function IntermediateLesson14Part1() {
       <Group>
         <p>
           <em>
-            В формальном стиле встречаются вопросительная форма с «used» перед подлежащим и
+            В старых текстах можно встретить вопросительную форму с «used» перед подлежащим и
             отрицательная «<u>used not</u>», например:
           </em>
         </p>
@@ -763,7 +768,7 @@ export function IntermediateLesson14Part1() {
               ru: "Он, бывало, ходил по утрам на прогулку?",
             },
             {
-              en: "He **used not (usen’t)** to say much.",
+              en: "He **used not** to say much.",
               ru: "Он обычно не говорил много.",
             },
           ]}
@@ -841,7 +846,7 @@ export function IntermediateLesson14Part1() {
           direction="ru-en"
           items={[
             { ru: "Ей не нужно об этом просить.", en: "She {{needn’t}} ask for it." },
-            { ru: "Нам нужно их поблагодарить?", en: "{{Need}} we thank them?" },
+            { ru: "Нам нужно их поблагодарить?", en: "{{Do}} we {{need}} to thank them?" },
             {
               ru: "Он сказал, что нам не нужно это возвращать.",
               en: "He said we {{needn’t}} return it.",

@@ -615,7 +615,7 @@ export function IntermediateLesson18Part1() {
           <em>
             В <strong>примерах группы B</strong> подчеркнутые выражения могут быть дополнены
             прилагательными или наречиями. В этом случае можно образовать{" "}
-            <u>два предложения страдательного залога</u>, например:
+            <u>предложение в страдательном залоге</u>. Иногда возможны две формы. Конструкция <strong>The poem has been found fault with</strong> звучит тяжеловесно. В обычной речи естественнее <strong>People have found fault with the poem</strong>.
           </em>
         </p>
         <TransExercise
@@ -626,7 +626,7 @@ export function IntermediateLesson18Part1() {
               ru: "Они не обратили особого (досл.: обратили мало) внимания на его слова.",
             },
             {
-              en: "1. His words were paid little attention to. 2. Little attention was paid to his words.",
+              en: "Little attention was paid to his words.",
               ru: "На его слова не обратили особого (досл.: обратили мало) внимания.",
             },
             {
@@ -634,7 +634,7 @@ export function IntermediateLesson18Part1() {
               ru: "Они достаточно хорошо подметили это.",
             },
             {
-              en: "1. It was taken sufficient notice of. 2. Sufficient notice was taken of it.",
+              en: "Sufficient notice was taken of it.",
               ru: "Это было достаточно хорошо подмечено.",
             },
             {
@@ -679,7 +679,7 @@ export function IntermediateLesson18Part1() {
             },
             {
               en: "They take no notice of his letters. Они не обращают (никакого) внимания на его письма.",
-              en2: "{{His letters are taken no notice of.}} {{No notice is taken of his letters.}}",
+              en2: "{{No notice is taken of his letters.}}",
             },
             {
               en: "The soldiers set fire to the farm. (Эти) Солдаты подожгли ферму.",
@@ -687,7 +687,7 @@ export function IntermediateLesson18Part1() {
             },
             {
               en: "They paid no attention to the news. Они (вообще) не обратили внимания на (эти) новости.",
-              en2: "{{The news was paid no attention to.}} {{No attention was paid to the news.}}",
+              en2: "{{No attention was paid to the news.}}",
             },
             {
               en: "We have found fault with their translation. Мы раскритиковали их перевод.",
@@ -757,7 +757,7 @@ export function IntermediateLesson18Part1() {
             { en: "It’s a shame.", ru: "Стыдно." },
             { en: "On the contrary.", ru: "Напротив. Наоборот." },
             { en: "You are mistaken.", ru: "Ты ошибаешься." },
-            { en: "I’m much obliged to you.", ru: "Премного Вам обязан." },
+            { en: "I’m much obliged to you. / Thank you very much.", ru: "Премного вам обязан (старомодное). / Большое спасибо (обычное)." },
           ]}
         />
       </Group>
@@ -810,7 +810,7 @@ export function IntermediateLesson18Part1() {
             { ru: "Это подожгли дети.", en: "{{It was set fire to by children.}}" },
             {
               ru: "На мои слова не обратили внимания.",
-              en: "{{My words were taken no notice of.}}",
+              en: "{{No notice was taken of my words.}}",
             },
             {
               ru: "Картину сняли со стены.",

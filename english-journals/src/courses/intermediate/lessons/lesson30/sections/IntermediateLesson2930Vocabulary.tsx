@@ -13,7 +13,7 @@ export function IntermediateLesson2930Vocabulary() {
               { en: "to add", ru: "прибавлять" },
               { en: "addition", ru: "сложение, дополнение" },
               { en: "additional", ru: "добавочный, дополнительный" },
-              { en: "to advertise (advertize)", ru: "рекламировать, дать объявление" },
+              { en: "to advertise", ru: "рекламировать, дать объявление" },
               { en: "advertisement", ru: "объявление, реклама" },
               {
                 en: "advertiser",
@@ -101,8 +101,8 @@ export function IntermediateLesson2930Vocabulary() {
               { en: "secrecy", ru: "секретность" },
               { en: "sensational", ru: "сенсационный" },
               { en: "sentence", ru: "предложение" },
-              { en: "solicitous", ru: "заботливый" },
-              { en: "solicitude", ru: "забота" },
+              { en: "solicitous", ru: "заботливый (книжное)" },
+              { en: "solicitude", ru: "забота (книжное)" },
               { en: "solitary", ru: "одинокий" },
               { en: "solitude", ru: "одиночество" },
               { en: "splendour", ru: "великолепие, величие" },
@@ -124,7 +124,7 @@ export function IntermediateLesson2930Vocabulary() {
               { en: "valour", ru: "доблесть" },
               { en: "vigorous", ru: "энергичный" },
               { en: "vigour", ru: "энергия" },
-              { en: "vulgar", ru: "обычный, привычный; вульгарный, простецкий" },
+              { en: "vulgar", ru: "вульгарный, простецкий" },
               { en: "warmth", ru: "тепло, теплота" },
               { en: "width", ru: "ширина" },
             ]}

@@ -9,7 +9,7 @@ export function IntermediateLesson18Homework() {
           <em>A. Переведите на русский язык:</em>
         </p>
         <ol>
-          <li>The others were taken no notice of.</li>
+          <li>No notice was taken of the others.</li>
           <li>She will be made fun of at the office.</li>
           <li>The child will be taken good care of.</li>
           <li>A time-table was hung on the door.</li>

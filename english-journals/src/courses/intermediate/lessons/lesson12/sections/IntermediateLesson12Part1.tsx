@@ -35,7 +35,7 @@ export function IntermediateLesson12Part1() {
               },
               {
                 ru: "(Этот) Диванчик достаточно широк для трех человек.",
-                en: "The {{settee}} is wide enough for three persons.",
+                en: "The {{settee}} is wide enough for three people.",
               },
               {
                 ru: "Пожалуйста, положи это в пепельницу.",
@@ -201,7 +201,10 @@ export function IntermediateLesson12Part1() {
         />
       </Group>
       <Group>
-        <p>Прочтите вслух новые существительные и их перевод:</p>
+        <p>
+          Прочтите вслух новые существительные и их перевод. В примерах этого блока речь идёт о
+          записях на кассетах и грампластинках.
+        </p>
         <VocabList
           items={[
             { en: "cassette recorder", ru: "магнитофон" },
@@ -585,7 +588,7 @@ export function IntermediateLesson12Part1() {
           ]}
         />
         <p>
-          2) в роли подлежащего в предложениях, соответствующих в русском языке безличным
+          2) в роли подлежащего в формальной речи, в предложениях, соответствующих в русском языке безличным
           предложениям:
         </p>
         <TransExercise

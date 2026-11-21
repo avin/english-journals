@@ -31,7 +31,7 @@ export function AdvancedLesson1314Vocabulary() {
               { en: "destruction", ru: "уничтожение, разрушение" },
               { en: "due to", ru: "в связи с, по причине, из-за, вследствие" },
               { en: "entire", ru: "весь, целый" },
-              { en: "erection", ru: "сооружение, возведение" },
+              { en: "building", ru: "сооружение, возведение" },
               { en: "erosion", ru: "эрозия" },
               { en: "existence", ru: "существование" },
               { en: "feat", ru: "подвиг" },

@@ -22,7 +22,7 @@ export function IntermediateLesson30Appendix() {
               ru: "Мы ждали *до* захода солнца.",
             },
             {
-              en: "He travelled with us **as far as** Kiev.",
+              en: "He travelled with us **as far as** Kyiv.",
               ru: "Он ехал с нами *до* Киева.",
             },
           ]}

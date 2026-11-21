@@ -510,7 +510,7 @@ export function AdvancedLesson32Part1() {
             <EnLine text={"{{The}} typewriter was largely replaced by {{the}} computer."} />
           </li>
           <li>
-            <EnLine text={"Have you ever met so handsome {{a}} man?"} />
+            <EnLine text={"Have you ever met such {{a}} handsome man?"} />
           </li>
           <li>
             <EnLine text={"Do you sell it by {{the}} pound?"} />

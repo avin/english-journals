@@ -21,7 +21,7 @@ export function IntermediateLesson10Part2() {
             },
             {
               ru: "Куда ты положил свои канцелярские принадлежности?",
-              en: "{{Where have you put these writing-materials of yours?}}",
+              en: "{{Where have you put that stationery of yours?}}",
             },
             {
               ru: "Я не знал, что это так ценно.",

@@ -101,7 +101,7 @@ export function IntermediateLesson0910Vocabulary() {
               { en: "Whitsun", ru: "Троица" },
               { en: "Whitsunday", ru: "Первый день Троицы (воскресенье)" },
               { en: "Whitmonday", ru: "Второй день Троицы (понедельник)" },
-              { en: "writing-materials", ru: "канцтовары" },
+              { en: "stationery", ru: "канцтовары" },
             ]}
           />
         </div>

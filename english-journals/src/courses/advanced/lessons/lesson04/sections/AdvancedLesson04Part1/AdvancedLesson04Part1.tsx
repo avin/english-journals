@@ -130,14 +130,14 @@ export function AdvancedLesson04Part1() {
           items={[
             { en: "to run into", ru: "столкнуться с кем-то, случайно встретить" },
             { en: "fancy dress party", ru: "бал в карнавальных костюмах, бал-маскарад" },
-            { en: "jolly", ru: "очень, чрезвычайно, весело, приятно" },
+            { en: "jolly", ru: "очень, чрезвычайно (старомодный британский усилитель)" },
             { en: "terrific", ru: "превосходный" },
             { en: "by the way", ru: "кстати говоря" },
             { en: "to talk into", ru: "уговорить кого-то (сделать что-то)" },
             { en: "to adore", ru: "обожать" },
             { en: "package tour", ru: "организованное путешествие, отдых по путевке" },
             { en: "miraculously", ru: "чудесно, чудом" },
-            { en: "to remember somebody to somebody", ru: "передать привет кому-то от кого-то" },
+            { en: "to say hello to somebody for me", ru: "передать привет кому-то от кого-то" },
             { en: "head-on", ru: "лобовой (удар), удар головой, носом (столкнуться)" },
           ]}
         />
@@ -156,7 +156,7 @@ export function AdvancedLesson04Part1() {
               ru: "У Джона сегодня *бал-маскарад*. Ты придешь?",
             },
             {
-              en: "That's **jolly** interesting.",
+              en: "That's **jolly** interesting. / That's **really** interesting.",
               ru: "Это *очень интересно*.",
             },
             {
@@ -214,7 +214,7 @@ export function AdvancedLesson04Part1() {
             },
             {
               ru: "Мы прекрасно провели время тогда.",
-              en: "We had a {{jolly}} good time then.",
+              en: "We had a {{really}} good time then.",
             },
             {
               ru: "Ты помнишь наши костюмы? Они были потрясающие.",
@@ -246,7 +246,7 @@ export function AdvancedLesson04Part1() {
             },
             {
               ru: "Передавай привет от меня своей жене.",
-              en: "{{Remember me to}} your wife.",
+              en: "{{Say hello to your wife for me.}}",
             },
           ]}
         />
@@ -264,7 +264,7 @@ export function AdvancedLesson04Part1() {
             { ru: "совершенно разбит", en: "{{completely wrecked}}" },
             { ru: "прогулки в горах", en: "{{hill-walking}}" },
             { ru: "бегло говорить по-французски", en: "{{to speak fluent French}}" },
-            { ru: "прекрасно провести время", en: "{{to have a jolly good time}}" },
+            { ru: "прекрасно провести время", en: "{{to have a really good time}}" },
             {
               ru: "ехать в организованное путешествие",
               en: "{{to go on a package tour}}",
@@ -572,7 +572,7 @@ export function AdvancedLesson04Part1() {
           items={[
             {
               ru: "Это очень интересная ситуация.",
-              en: "{{It's a jolly interesting situation.}}",
+              en: "{{It's a really interesting situation.}}",
             },
             {
               ru: "Я надеюсь, что я каким-то чудом сдам этот экзамен.",
@@ -601,7 +601,7 @@ export function AdvancedLesson04Part1() {
             { ru: "Когда ты с ним столкнулся?", en: "{{When did you run into him?}}" },
             {
               ru: "Передай привет от меня своим родителям.",
-              en: "{{Remember me to your parents.}}",
+              en: "{{Say hello to your parents for me.}}",
             },
           ]}
         />

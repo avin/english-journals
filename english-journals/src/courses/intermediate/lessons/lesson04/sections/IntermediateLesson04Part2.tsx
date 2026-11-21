@@ -14,11 +14,11 @@ export function IntermediateLesson04Part2() {
             { ru: "Ты помнишь, не правда ли?", en: "{{You remember, don’t you?}}" },
             {
               ru: "Об этом знали все, кроме него.",
-              en: "{{Everyone except himself knew that.}}",
+              en: "{{Everyone except him knew that.}}",
             },
             {
               ru: "Эта машина прекрасная. Я думаю, она стоит всех тех денег.",
-              en: "{{The car is beautiful. I think she is worth all that money.}}",
+              en: "{{The car is beautiful. I think it is worth all that money.}}",
             },
             {
               ru: "Ласки больше нет. Разве ты не видел, как она убежала?",
@@ -75,7 +75,7 @@ export function IntermediateLesson04Part2() {
           items={[
             {
               ru: "Вы знаете, сколько стоит проезд до Львова?",
-              en: "Do you know what the {{fare}} to Lvov is?",
+              en: "Do you know what the {{fare}} to Lviv is?",
             },
             {
               ru: "Вы можете этим воспользоваться только в чрезвычайной ситуации.",
@@ -119,7 +119,7 @@ export function IntermediateLesson04Part2() {
             },
             {
               ru: "Письмо было адресовано его жене и ему.",
-              en: "The letter was addressed to his wife and {{himself}}.",
+              en: "The letter was addressed to his wife and {{him}}.",
             },
             {
               ru: "Вы можете остановиться у меня. Я не возражаю.",
@@ -131,11 +131,11 @@ export function IntermediateLesson04Part2() {
             },
             {
               ru: "Я летаю на этом вертолете каждый день. Он очень быстрый.",
-              en: "I fly this helicopter every day. {{She}} is very fast.",
+              en: "I fly this helicopter every day. {{It}} is very fast.",
             },
             {
               ru: "Все, кроме меня, наслаждались видом.",
-              en: "Everyone but {{myself}} was enjoying the {{view}}.",
+              en: "Everyone but {{me}} was enjoying the {{view}}.",
             },
             {
               ru: "Этот самолет может взлетать вертикально.",

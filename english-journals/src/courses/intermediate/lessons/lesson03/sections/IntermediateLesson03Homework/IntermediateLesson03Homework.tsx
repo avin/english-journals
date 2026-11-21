@@ -10,7 +10,7 @@ export function IntermediateLesson03Homework() {
           <p>Переведите на русский язык:</p>
           <ol>
             <li>Will you tell me, please?</li>
-            <li>A horse is not stupid; he can remember things.</li>
+            <li>A horse is not stupid; it can remember things.</li>
             <li>I am not going to tell you.</li>
             <li>Is that a frog? It has such long legs!</li>
             <li>Don’t put it in the corridor; it is too narrow.</li>

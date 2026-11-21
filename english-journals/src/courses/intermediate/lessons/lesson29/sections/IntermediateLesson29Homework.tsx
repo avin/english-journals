@@ -36,7 +36,7 @@ export function IntermediateLesson29Homework() {
         <ol>
           <li>He has lived here during four years.</li>
           <li>The distance among your house and mine is 2 miles.</li>
-          <li>I haven’t much stronght left.</li>
+          <li>I don’t have much stronght left.</li>
           <li>He worked there like a secretary.</li>
           <li>My privasy is very important to me.</li>
         </ol>

@@ -139,7 +139,7 @@ export function AdvancedLesson10Part1() {
             { en: "climax", ru: "кульминационный момент, вершина, высшая точка" },
             { en: "to ram", ru: "таранить, ударить" },
             { en: "junction", ru: "перекресток, соединение дорог, развязка (дорог), развилка" },
-            { en: "wounded", ru: "раненый" },
+            { en: "injured", ru: "раненый" },
             { en: "nasty", ru: "отвратительный, неприятный, злой" },
             { en: "to turn out", ru: "оказываться" },
             { en: "to come to rest", ru: "задержаться, остановиться" },
@@ -187,7 +187,7 @@ export function AdvancedLesson10Part1() {
               ru: "Съедь с автострады на ближайшей развилке.",
             },
             {
-              en: "Luckily, you weren't **wounded**.",
+              en: "Luckily, you weren't **injured**.",
               ru: "К счастью, Вы не были ранены.",
             },
             {
@@ -263,7 +263,7 @@ export function AdvancedLesson10Part1() {
           </p>
           <p>
             <strong>T:</strong> Thank God I wasn&apos;t. I got out of the car to make sure that the
-            driver wasn&apos;t wounded. He was O.K., and so was his car. I apologized to him and
+            driver wasn&apos;t injured. He was O.K., and so was his car. I apologized to him and
             kept on driving. I hoped it would be the end of nasty things for that day. Later on it
             turned out that I was wrong. At the next crossroads I nearly crashed head-on into a van.
             To avoid that I swerved and came to rest on the petrol station forecourt.
@@ -325,7 +325,7 @@ export function AdvancedLesson10Part1() {
             },
             { en: "Were you hurt?", ru: "Ты был ранен?" },
             {
-              en: "Thank God I wasn't. I got out of the car to make sure that the driver wasn't wounded too. He was O.K., and so was the car.",
+              en: "Thank God I wasn't. I got out of the car to make sure that the driver wasn't injured too. He was O.K., and so was the car.",
               ru: "Слава Богу, нет. Я вышел из автомобиля, чтобы убедиться, что (другой) водитель тоже не был ранен. С ним было все в порядке, с автомобилем тоже.",
             },
             {
@@ -389,7 +389,7 @@ export function AdvancedLesson10Part1() {
               en2: "{{Tom rammed into the back of a car waiting at the junction of Church Road and Park Street.}}",
             },
             {
-              en: "Were Tom and the other driver wounded?",
+              en: "Were Tom and the other driver injured?",
               en2: "{{No, they weren't.}}",
             },
             {
@@ -446,7 +446,7 @@ export function AdvancedLesson10Part1() {
             },
             {
               ru: "Я вышел из автомобиля, чтобы убедиться, что (другой) водитель тоже не был ранен.",
-              en: "I got out of the car to make sure that the driver wasn't {{wounded}} too.",
+              en: "I got out of the car to make sure that the driver wasn't {{injured}} too.",
             },
             {
               ru: "Я надеялся, что на сегодня неприятности закончились.",
@@ -574,7 +574,7 @@ export function AdvancedLesson10Part1() {
           ушел в отставку?
         </p>
         <p>
-          May there have been about a hundred people there? — Могло ли там быть около ста человек?
+          Could there have been about a hundred people there? — Могло ли там быть около ста человек?
         </p>
         <TransExercise
           direction="ru-en"

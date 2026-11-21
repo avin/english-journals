@@ -78,7 +78,7 @@ export function AdvancedLesson13Appendix() {
           давать показания); 3) говорить, сплетничать; 4) что-то обсуждать, дискутировать.
         </p>
         <ul>
-          <li>talk of the devil — поминать чёрта (ср. с русск.: легок на помине)</li>
+          <li>talk of the devil (брит.) / speak of the devil — поминать чёрта (ср. с русск.: легок на помине)</li>
           <li>
             to talk through one's hat — говорить о чём-то, чего не понимаешь или о чём-то, о чём не
             имеешь понятия
@@ -107,7 +107,7 @@ export function AdvancedLesson13Appendix() {
         <p>
           <strong>13.4.</strong> Слова politic, political и politician и их употребление:
         </p>
-        <p>politic — проницательный, благоразумный, расчётливый, обдуманный</p>
+        <p>politic — благоразумный, расчётливый (редкое формальное слово)</p>
         <p>It will be politic to tell him the truth.</p>
         <p>political — политический</p>
         <p>She has strong political opinions.</p>

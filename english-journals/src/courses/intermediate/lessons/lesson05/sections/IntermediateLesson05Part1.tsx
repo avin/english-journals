@@ -345,7 +345,7 @@ export function IntermediateLesson05Part1() {
             },
             {
               ru: "Атмосфера засоряется человеком.",
-              en: "The {{atmosphere}} is polluted by man.",
+              en: "People pollute the {{atmosphere}}.",
             },
             {
               ru: "Военный самолет может быть вооружен ракетами.",
@@ -620,11 +620,11 @@ export function IntermediateLesson05Part1() {
               ru: "Мне помогла медсестра.",
             },
             {
-              en: "He has a **cock-canary**.",
+              en: "He has a **male canary**.",
               ru: "У него есть самец канарейки (кенар).",
             },
             {
-              en: "His **female cousin** has a **hen-canary**.",
+              en: "His **female cousin** has a **female canary**.",
               ru: "У его кузины есть самка канарейки.",
             },
           ]}
@@ -636,7 +636,8 @@ export function IntermediateLesson05Part1() {
             Если сложное существительное, в первой части которого имеется слово <strong>man</strong>{" "}
             или <strong>woman</strong>, стоит во множественном числе, то обе части данного
             существительного употребляются во множественном числе (при условии, что первая часть
-            такого существительного называет род данного существительного):
+            такого существительного обозначает пол). Первые варианты ниже встречаются реже.{" "}
+            В обычной речи используют <strong>male</strong> и <strong>female</strong>:
           </em>
         </p>
         <TransExercise
@@ -644,11 +645,11 @@ export function IntermediateLesson05Part1() {
           excludeFromPractice
           items={[
             {
-              en: "a **man** doctor　　three **men** doctors",
+              en: "a **man** doctor — three **men** doctors / a **male** doctor — three **male** doctors",
               ru: "врач-мужчина - три врача-мужчины",
             },
             {
-              en: "a **woman** teacher　　these **women** teachers",
+              en: "a **woman** teacher — these **women** teachers / a **female** teacher — these **female** teachers",
               ru: "учительница - эти учительницы",
             },
           ]}
@@ -707,7 +708,7 @@ export function IntermediateLesson05Part1() {
             },
             {
               ru: "Говорят, что поют только самцы канареек (кенары).",
-              en: "{{They say that only cock-canaries sing.}}",
+              en: "{{They say that only male canaries sing.}}",
             },
             {
               ru: "Одна из наших учительниц потеряла свою работу.",
@@ -715,7 +716,7 @@ export function IntermediateLesson05Part1() {
             },
             {
               ru: "(Какая-то) журналистка хотела меня видеть.",
-              en: "{{A woman-journalist wanted to see me.}}",
+              en: "{{A female journalist wanted to see me.}}",
             },
             {
               ru: "Хорошо иметь много друзей.",

@@ -265,7 +265,7 @@ export function BeginnerLesson10Part1() {
               ru: "Я *читала* книгу *вчера*.",
             },
             {
-              en: "He **was** in Kiev **last month**.",
+              en: "He **was** in Kyiv **last month**.",
               ru: "Он *был* в Киеве *в прошлом месяце*.",
             },
           ]}
@@ -287,7 +287,7 @@ export function BeginnerLesson10Part1() {
               ru: "Я прочитала эту книгу *на этой неделе (неделя еще длится)*.",
             },
             {
-              en: "He **has been** to Kiev **this month**.",
+              en: "He **has been** to Kyiv **this month**.",
               ru: "Он был в Киеве в этом месяце *(месяц еще продолжается)*.",
             },
           ]}

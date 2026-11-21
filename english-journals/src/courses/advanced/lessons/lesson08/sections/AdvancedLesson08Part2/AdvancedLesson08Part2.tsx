@@ -108,7 +108,7 @@ export function AdvancedLesson08Part2() {
             },
             {
               ru: "Я едва ли отважусь сказать ему правду.",
-              en: "{{I hardly dare tell him the truth.}}",
+              en: "{{I hardly dare to tell him the truth.}}",
             },
             {
               ru: "Когда тебе вырвали зуб?",

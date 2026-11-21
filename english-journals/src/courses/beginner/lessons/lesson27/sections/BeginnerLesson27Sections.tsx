@@ -481,7 +481,7 @@ export function BeginnerLesson27Part1() {
           items={[
             { en: "Who **has committed** the robbery?", ru: "Кто совершил грабёж?" },
             {
-              en: "The police **arrested** six persons.",
+              en: "The police **arrested** six people.",
               ru: "Полиция арестовала шесть человек.",
             },
             { en: "The bank **has been robbed**.", ru: "Банк был ограблен." },

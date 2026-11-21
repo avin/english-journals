@@ -175,7 +175,7 @@ export function IntermediateLesson01Part2() {
         <p>Поработайте над произношением и переводом новой группы существительных:</p>
         <VocabList
           items={[
-            { en: "commercial traveller", ru: "коммивояжёр" },
+            { en: "travelling salesperson", ru: "коммивояжёр" },
             { en: "carriage", ru: "вагон" },
             { en: "compartment", ru: "купе" },
             { en: "platform", ru: "платформа" },
@@ -201,7 +201,7 @@ export function IntermediateLesson01Part2() {
             { en: "platform", ru: "платформа" },
             { en: "tram", ru: "трамвай" },
             { en: "conductor", ru: "кондуктор" },
-            { en: "commercial traveller", ru: "коммивояжёр" },
+            { en: "travelling salesperson", ru: "коммивояжёр" },
             { en: "compartment", ru: "купе" },
             { en: "engine driver", ru: "машинист локомотива" },
             { en: "engine", ru: "двигатель, локомотив" },
@@ -222,7 +222,7 @@ export function IntermediateLesson01Part2() {
               ru: "Скорый поезд делает мало остановок.",
             },
             {
-              en: "A **commercial traveller** tries to sell things.",
+              en: "A **travelling salesperson** tries to sell things.",
               ru: "Коммивояжёр пытается продать изделия.",
             },
             {
@@ -303,7 +303,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Коммивояжер видит много интересных мест.",
-              en: "A {{commercial traveller}} sees lots of interesting places.",
+              en: "A {{travelling salesperson}} sees lots of interesting places.",
             },
             {
               ru: "Он находится в следующем за нами вагоне.",
@@ -328,14 +328,15 @@ export function IntermediateLesson01Part2() {
             { en: "to be due", ru: "быть по расписанию" },
             { en: "distant", ru: "отдаленный" },
             { en: "to insure", ru: "страховать" },
-            { en: "oriental", ru: "восточный" },
+            { en: "Asian", ru: "азиатский" },
+            { en: "Oriental carpet", ru: "восточный ковёр" },
             { en: "to see off", ru: "провожать" },
             { en: "native", ru: "родной" },
             { en: "to carry", ru: "перевозить" },
             { en: "overdue", ru: "опоздавший" },
             { en: "to meet", ru: "встречать" },
             { en: "careless", ru: "небрежный, неосторожный" },
-            { en: "to take leave of", ru: "прощаться" },
+            { en: "to say goodbye to", ru: "прощаться" },
           ]}
         />
       </Group>
@@ -346,14 +347,15 @@ export function IntermediateLesson01Part2() {
             { en: "native", ru: "родной" },
             { en: "to meet", ru: "встречать" },
             { en: "tropical", ru: "тропический" },
-            { en: "oriental", ru: "восточный" },
-            { en: "to take leave of", ru: "прощаться" },
+            { en: "Asian", ru: "азиатский" },
+            { en: "to say goodbye to", ru: "прощаться" },
             { en: "careless", ru: "небрежный, неосторожный" },
             { en: "to be due", ru: "быть по расписанию" },
             { en: "to insure", ru: "страховать" },
             { en: "to see off", ru: "провожать" },
             { en: "distant", ru: "отдаленный" },
             { en: "to carry", ru: "перевозить" },
+            { en: "Oriental carpet", ru: "восточный ковёр" },
             { en: "overdue", ru: "опоздавший" },
           ]}
         />
@@ -368,7 +370,7 @@ export function IntermediateLesson01Part2() {
               ru: "Какая твоя родная страна?",
             },
             {
-              en: "They are taking **leave of** their children.",
+              en: "They are **saying goodbye to** their children.",
               ru: "Они прощаются со своими детьми.",
             },
             {
@@ -384,7 +386,7 @@ export function IntermediateLesson01Part2() {
               ru: "(Этот) поезд опаздывает.",
             },
             {
-              en: "Have you ever been to an **oriental** country?",
+              en: "Have you ever been to an **Asian** country?",
               ru: "Ты когда-нибудь был в восточной стране?",
             },
             {
@@ -457,13 +459,13 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Даже не было времени попрощаться с ними.",
-              en: "There wasn’t even time to {{take leave}} of them.",
+              en: "There wasn’t even time to {{say goodbye}} to them.",
             },
             {
               ru: "Она моя дальняя родственница.",
               en: "She is a {{distant}} relative of mine.",
             },
-            { ru: "У него восточный ковер.", en: "He has an {{oriental}} carpet." },
+            { ru: "У него восточный ковер.", en: "He has an {{Oriental}} carpet." },
           ]}
         />
       </Group>
@@ -488,7 +490,7 @@ export function IntermediateLesson01Part2() {
             { en: "as a rule", ru: "как правило" },
             { en: "to go on a journey", ru: "пойти в поход, отправиться в поездку" },
             { en: "an average of", ru: "в среднем" },
-            { en: "to have a mind to", ru: "намереваться" },
+            { en: "to plan to", ru: "намереваться" },
             { en: "to earn a living", ru: "зарабатывать на жизнь" },
             { en: "to be at a loss what to say", ru: "быть в замешательстве, что сказать" },
             { en: "to have an opportunity to...", ru: "иметь возможность..." },
@@ -717,7 +719,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               ru: "Она намеревается съездить в Грецию.",
-              en: "{{She has a mind to take a trip to Greece.}}",
+              en: "{{She plans to take a trip to Greece.}}",
             },
             {
               ru: "У нас никогда не было возможности посетить Австрию.",

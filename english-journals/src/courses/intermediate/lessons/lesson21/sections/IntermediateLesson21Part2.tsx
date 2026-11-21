@@ -62,7 +62,7 @@ export function IntermediateLesson21Part2() {
               },
               {
                 ru: "Сколько литров нам нужно, чтобы доехать до Киева?",
-                en: "How many {{litres}} will we need to get to Kiev?",
+                en: "How many {{litres}} will we need to get to Kyiv?",
               },
             ]}
           />
@@ -89,7 +89,7 @@ export function IntermediateLesson21Part2() {
               },
               {
                 ru: "Заправлена ли она полностью?",
-                en: "Has she been {{filled up}} yet?",
+                en: "Has it been {{filled up}} yet?",
               },
               {
                 ru: "Должен ли ты обгонять каждый автомобиль, который видишь?",

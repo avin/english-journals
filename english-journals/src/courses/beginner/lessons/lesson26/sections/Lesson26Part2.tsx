@@ -57,7 +57,7 @@ export function BeginnerLesson26Part2() {
             },
             {
               ru: "Завтра они уезжают в Киев.",
-              en: "{{They are leaving for Kiev tomorrow.}}",
+              en: "{{They are leaving for Kyiv tomorrow.}}",
             },
             { ru: "Она может содержать себя?", en: "{{Can she support herself?}}" },
             {

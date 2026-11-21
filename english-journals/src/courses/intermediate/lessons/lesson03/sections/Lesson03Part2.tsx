@@ -470,7 +470,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               ru: "Я только что заказал билеты во Львов.",
-              en: "I have just {{booked}} for Lvov.",
+              en: "I have just {{booked}} for Lviv.",
             },
             {
               ru: "В данной ситуации он может действовать быстро.",
@@ -504,7 +504,7 @@ export function IntermediateLesson03Part2() {
               ru: "Где *Джон*? -*Он* в школе.",
             },
             {
-              en: "My **father** lives in Kiev. I’m going to visit **him**.",
+              en: "My **father** lives in Kyiv. I’m going to visit **him**.",
               ru: "Мой *отец* живет в Киеве. Я собираюсь посетить *его*.",
             },
             {

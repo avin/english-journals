@@ -33,7 +33,10 @@ export function BeginnerLesson09Appendix() {
       </Group>
       <Group>
         <p>
-          9.3. В выражениях in prison и in hospital артикль обычно опускается, когда речь идёт о заключённом или пациенте. Для самого здания употребляется the.
+          9.3. В выражениях <strong>in prison</strong> и <strong>in hospital</strong> артикль обычно{" "}
+          опускается, когда речь идёт о заключённом или пациенте. Для самого здания употребляется{" "}
+          <strong>the</strong>. В выражении <strong>go to the market</strong> (идти на рынок) артикль{" "}
+          обычно сохраняется.
         </p>
         <TransExercise
           direction="en-ru"
@@ -42,7 +45,7 @@ export function BeginnerLesson09Appendix() {
               en: "He went to **prison** for five years.",
               ru: "Он попал в *тюрьму* на пять лет.",
             },
-            { en: "They have gone to **market**.", ru: "Они ушли на *рынок*." },
+            { en: "They have gone to **the market**.", ru: "Они ушли на *рынок*." },
           ]}
         />
       </Group>

@@ -29,7 +29,7 @@ export function IntermediateLesson1314Vocabulary() {
               { en: "dare", ru: "осмеливаться, отваживаться" },
               { en: "deaf", ru: "глухой" },
               { en: "deafening", ru: "оглушительный, оглушающий" },
-              { en: "disc jockey", ru: "диск-жокей" },
+              { en: "DJ (disc jockey)", ru: "диск-жокей" },
               { en: "disco", ru: "дискотека" },
               { en: "drummer", ru: "ударник" },
               { en: "drums", ru: "ударные инструменты" },

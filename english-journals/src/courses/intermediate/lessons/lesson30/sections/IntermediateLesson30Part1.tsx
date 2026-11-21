@@ -58,7 +58,7 @@ export function IntermediateLesson30Part1() {
               },
               {
                 ru: "Человек вызывает много разрушений в своей среде обитания.",
-                en: "Man causes a lot of damage to his {{environment}}.",
+                en: "People cause a lot of damage to the {{environment}}.",
               },
               {
                 ru: "Его четвертая попытка была успешной.",
@@ -172,7 +172,7 @@ export function IntermediateLesson30Part1() {
             },
             {
               ru: "Доктор исследовал мой пульс, когда его позвали к телефону.",
-              en: "{{The doctor was feeling my pulse when he was called to the telephone.}}",
+              en: "{{The doctor was feeling my pulse when someone called him to the phone.}}",
             },
             {
               ru: "Я предполагаю, что несложно будет найти место для парковки.",
@@ -383,7 +383,7 @@ export function IntermediateLesson30Part1() {
             { en: "to divide by", ru: "делить на..." },
             { en: "minus", ru: "минус" },
             { en: "to multiply by", ru: "умножать на..." },
-            { en: "vulgar", ru: "обычный, привычный; вульгарный, простецкий" },
+            { en: "vulgar", ru: "вульгарный, простецкий" },
             { en: "to add", ru: "прибавлять" },
             { en: "decimal", ru: "десятичный" },
             { en: "to calculate", ru: "считать" },
@@ -424,7 +424,7 @@ export function IntermediateLesson30Part1() {
               en: "How much do I have to add to arrive at your gross income?",
               ru: "Сколько я должен добавить, чтобы получить твой общий доход (брутто) без уплаты налогов?",
             },
-            { en: "3/4 is a vulgar fraction.", ru: "3/4 - это простая дробь." },
+            { en: "3/4 is a common fraction.", ru: "3/4 - это простая дробь." },
             {
               en: "Multiply this by the number of months in a year.",
               ru: "Умножь это на число месяцев в году.",
@@ -508,7 +508,7 @@ export function IntermediateLesson30Part1() {
               ru: "Он ждал до захода солнца.",
             },
             {
-              en: "He travelled with me **as far as** Kiev.",
+              en: "He travelled with me **as far as** Kyiv.",
               ru: "Он ехал со мной до Киева.",
             },
           ]}

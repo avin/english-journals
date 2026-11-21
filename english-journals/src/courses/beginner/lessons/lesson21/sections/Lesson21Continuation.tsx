@@ -272,7 +272,7 @@ export function Lesson21Continuation() {
             { en: "Did you **brake** in time?", ru: "Ты притормозил вовремя?" },
             { en: "The car **accelerated** easily.", ru: "Машина легко набирала ход." },
             {
-              en: "They **overtook** us near Kiev.",
+              en: "They **overtook** us near Kyiv.",
               ru: "Они обогнали нас возле Киева.",
             },
             { en: "I have **filled it up**.", ru: "Я наполнила это доверху." },

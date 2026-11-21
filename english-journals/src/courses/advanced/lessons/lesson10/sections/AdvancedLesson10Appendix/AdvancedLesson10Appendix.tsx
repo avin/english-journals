@@ -39,7 +39,7 @@ export function AdvancedLesson10Appendix() {
           <strong>10.3.</strong> Вопросительные предложения с конструкцией <strong>there</strong>:
         </p>
         <p>Will there be any snow this winter?</p>
-        <p>May there have been more employees?</p>
+        <p>Could there have been more employees?</p>
       </Group>
     </>
   );

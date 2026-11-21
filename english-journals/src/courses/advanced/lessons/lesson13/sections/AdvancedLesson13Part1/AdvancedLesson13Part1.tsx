@@ -67,7 +67,7 @@ export function AdvancedLesson13Part1() {
               ru: "Не было времени, чтобы хоронить мертвых.",
               en: "There was no time to {{bury}} the dead.",
             },
-            { ru: "Я всегда встаю в 7 часов утра.", en: "I always rise at 7 {{a.m.}}" },
+            { ru: "Я всегда встаю в 7 часов утра.", en: "I always get up at 7 {{a.m.}}" },
             {
               ru: "Он вышел на пенсию недавно.",
               en: "He retired from his job {{recently}}.",
@@ -116,7 +116,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               ru: "Я не играю ни на каком инструменте.",
-              en: "I play no {{instrument}}.",
+              en: "I don't play an {{instrument}}.",
             },
             {
               ru: "Как давно ты знаешь этого ударника?",
@@ -393,7 +393,7 @@ export function AdvancedLesson13Part1() {
             activity threatens our future. Not only are the seas in peril but so are the mountains,
             from which the life-giving water we need for our existence flows. Many old people have
             personal memories of the harm done in their countries by unchecked and heedless
-            deforestation. A few years ago mankind became alarmed by the interlinked problems of
+            deforestation. A few years ago people around the world became alarmed by the interlinked problems of
             deforestation and soil erosion.
           </p>
         </div>
@@ -416,8 +416,8 @@ export function AdvancedLesson13Part1() {
               en2: "{{Many old people have personal memories of the harm done in their countries by unchecked and heedless deforestation.}}",
             },
             {
-              en: "What did mankind become alarmed by a few years ago?",
-              en2: "{{A few years ago mankind became alarmed by the interlinked problems of deforestation and soil erosion.}}",
+              en: "What did people around the world become alarmed by a few years ago?",
+              en2: "{{A few years ago people around the world became alarmed by the interlinked problems of deforestation and soil erosion.}}",
             },
           ]}
         />
@@ -437,7 +437,7 @@ export function AdvancedLesson13Part1() {
           and heedless deforestation.
         </p>
         <p>
-          A few years ago mankind became alarmed by the interlinked problems of deforestation and
+          A few years ago people around the world became alarmed by the interlinked problems of deforestation and
           soil erosion.
         </p>
       </Group>

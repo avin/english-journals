@@ -200,7 +200,7 @@ export function BeginnerLesson03Appendix() {
               <td />
               <td>We</td>
               <td>want to live</td>
-              <td>in Kharkov.</td>
+              <td>in Kharkiv.</td>
               <td />
             </tr>
             <tr>
@@ -237,7 +237,7 @@ export function BeginnerLesson03Appendix() {
         <p>
           We <strong>often</strong> visit the church. He is <strong>often</strong> at the station.
           <br />
-          They <strong>also</strong> go to Kharkov. You are <strong>also</strong> behind the table.
+          They <strong>also</strong> go to Kharkiv. You are <strong>also</strong> behind the table.
         </p>
       </Group>
       <Group>

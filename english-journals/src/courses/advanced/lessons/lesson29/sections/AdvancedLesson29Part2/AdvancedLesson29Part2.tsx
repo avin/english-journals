@@ -168,7 +168,7 @@ export function AdvancedLesson29Part2() {
             { en: "to drill", ru: "сверлить (дрелью)" },
             { en: "pantry", ru: "кладовая (для провизии)" },
             { en: "to fix", ru: "устанавливать, закреплять" },
-            { en: "hobbyhorse", ru: "любимая тема, которую часто обсуждают" },
+            { en: "hobbyhorse", ru: "любимая тема, которую часто обсуждают (книжное; обычно favourite topic)" },
             { en: "odd jobs", ru: "мелкий ремонт" },
             { en: "home-made", ru: "кустарный, домашнего изготовления" },
             { en: "to shake off", ru: "стряхнуть, стряхивать, избавиться" },
@@ -199,7 +199,7 @@ export function AdvancedLesson29Part2() {
               ru: "Я не имею понятия, как можно *закрепить* эту полку.",
             },
             {
-              en: "Gardening is his **hobbyhorse**; he talks about it all the time.",
+              en: "Gardening is his **hobbyhorse**; he talks about it all the time. / Gardening is his **favourite topic**.",
               ru: "Садоводство - его *любимая тема*: он все время о нем говорит.",
             },
             {
@@ -283,7 +283,7 @@ export function AdvancedLesson29Part2() {
             },
             {
               ru: "Политика — его любимая тема; он постоянно о ней говорит.",
-              en: "Politics is his {{hobbyhorse}}; he talks about it constantly.",
+              en: "Politics is his {{favourite topic}}; he talks about it constantly.",
             },
             { ru: "Жаль, что у нас нет кладовой.", en: "I wish we had a {{pantry.}}" },
             {
@@ -502,7 +502,7 @@ export function AdvancedLesson29Part2() {
               <td>сторож</td>
             </tr>
             <tr>
-              <td>centre</td>
+              <td>city centre</td>
               <td>downtown</td>
               <td>центр (города)</td>
             </tr>
@@ -602,8 +602,8 @@ export function AdvancedLesson29Part2() {
               <td>почта (письма)</td>
             </tr>
             <tr>
-              <td>postman</td>
-              <td>mailman</td>
+              <td>postman; postal worker</td>
+              <td>mailman; mail carrier</td>
               <td>почтальон</td>
             </tr>
             <tr>

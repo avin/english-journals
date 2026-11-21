@@ -199,7 +199,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               ru: "Кому ты дал билеты?",
-              en: "Whom {{have}} you {{given}} the tickets to?",
+              en: "Who {{have}} you {{given}} the tickets to?",
             },
             { ru: "Мы понимали друг друга.", en: "We {{understood}} each other." },
             {
@@ -408,7 +408,7 @@ export function IntermediateLesson17Part1() {
               ru: "(Эта) Книга о воображаемом мире.",
             },
             {
-              en: "His works **are exhibited** in Kiev now.",
+              en: "His works **are exhibited** in Kyiv now.",
               ru: "Его работы сейчас экспонируются в Киеве.",
             },
             {
@@ -789,8 +789,8 @@ export function IntermediateLesson17Part1() {
               en2: "{{It will be proposed to his employees.}}",
             },
             {
-              en: "За очередными новостями обращайтесь в наше бюро в Киеве. For further news we refer you to our Kiev office. За очередными новостями вас направляют (Вы направляетесь) в наше бюро в Киеве.",
-              en2: "{{For further news you are referred to our Kiev office.}}",
+              en: "За очередными новостями обращайтесь в наше бюро в Киеве. For further news we refer you to our Kyiv office. За очередными новостями вас направляют (Вы направляетесь) в наше бюро в Киеве.",
+              en2: "{{For further news you are referred to our Kyiv office.}}",
             },
             {
               en: "Кому он доложил об этом? To whom did he report it? Кому об этом доложено?",

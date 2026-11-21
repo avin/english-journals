@@ -84,7 +84,7 @@ export function AdvancedLesson03Part1() {
       <Group>
         <p>
           <strong>B.</strong> В этом упражнении мы повторим использование местоимений{" "}
-          <strong>it</strong> и <strong>its</strong>. Переведите предложения на английский язык:
+          <strong>it</strong>, <strong>its</strong> и <strong>their</strong>. Переведите предложения на английский язык:
         </p>
         <TransExercise
           direction="ru-en"
@@ -119,7 +119,7 @@ export function AdvancedLesson03Part1() {
             },
             {
               ru: "Тот ребенок ищет своих родителей.",
-              en: "That child is looking for {{its}} parents.",
+              en: "That child is looking for {{their}} parents.",
             },
             {
               ru: "В моей комнате живет мышь. Как мне от нее избавиться?",
@@ -127,7 +127,7 @@ export function AdvancedLesson03Part1() {
             },
             {
               ru: "Этот ребенок находится здесь уже час. Никто не знает, где его мать.",
-              en: "This child has been here for an hour. Nobody knows where {{its mother}} is.",
+              en: "This child has been here for an hour. Nobody knows where {{their mother}} is.",
             },
             {
               ru: "Я никогда не слушаю такую музыку, потому что она мне не нравится.",
@@ -157,7 +157,7 @@ export function AdvancedLesson03Part1() {
             { en: "height of the season", ru: "середина/пик сезона" },
             { en: "to miss", ru: "упускать (например, случай)" },
             { en: "to walk out on somebody", ru: "бросить кого-либо, порвать с кем-либо" },
-            { en: "to make both ends meet", ru: "свести концы с концами" },
+            { en: "to make ends meet", ru: "свести концы с концами" },
             {
               en: "to come to terms with something",
               ru: "согласиться с чем-либо, принять что-либо",
@@ -206,7 +206,7 @@ export function AdvancedLesson03Part1() {
               ru: "*Я порву с тобой*, если ты не купишь мне то кольцо.",
             },
             {
-              en: "Even though I work so hard, I can hardly **make both ends meet**.",
+              en: "Even though I work so hard, I can hardly **make ends meet**.",
               ru: "Несмотря на то, что я так много работаю, я едва *свожу концы с концами*.",
             },
             {
@@ -293,7 +293,7 @@ export function AdvancedLesson03Part1() {
           </p>
           <p>
             <strong>J:</strong> You know well that recently we've been finding it difficult to make
-            both ends meet. I hate to say it, but we can only afford to spend our holidays in
+            ends meet. I hate to say it, but we can only afford to spend our holidays in
             England. You must come to terms with it.
           </p>
           <p>
@@ -343,7 +343,7 @@ export function AdvancedLesson03Part1() {
             },
             {
               ru: "Ты хорошо знаешь, что в последнее время нам трудно было свести концы с концами.",
-              en: "You know well that recently we've been finding it difficult to {{make both ends meet}}.",
+              en: "You know well that recently we've been finding it difficult to {{make ends meet}}.",
             },
             {
               ru: "Ты должна с этим согласиться.",
@@ -379,7 +379,7 @@ export function AdvancedLesson03Part1() {
             { ru: "пик сезона", en: "{{the height of the season}}" },
             { ru: "упустить возможность", en: "{{to miss the opportunity}}" },
             { ru: "бросить кого-то", en: "{{to walk out on somebody}}" },
-            { ru: "свести концы с концами", en: "{{to make both ends meet}}" },
+            { ru: "свести концы с концами", en: "{{to make ends meet}}" },
             { ru: "согласиться с чем-то", en: "{{to come to terms with something}}" },
             { ru: "не иметь денег", en: "{{to be short of money}}" },
           ]}
@@ -482,7 +482,7 @@ export function AdvancedLesson03Part1() {
           items={[
             {
               ru: "Мне с трудом верится, что они не могут свести концы с концами.",
-              en: "{{I (can) hardly believe they can't make both ends meet.}}",
+              en: "{{I (can) hardly believe they can't make ends meet.}}",
             },
             {
               ru: "Когда я мог бы получить фотографии?",

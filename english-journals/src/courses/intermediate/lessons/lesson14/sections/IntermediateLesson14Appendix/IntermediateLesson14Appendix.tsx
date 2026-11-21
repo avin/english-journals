@@ -7,7 +7,8 @@ export function IntermediateLesson14Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 14</h2>
       <Group>
         <p>
-          14.1. Модальный глагол <u>«need»</u> в простом настоящем времени:
+          14.1. Модальный глагол <u>«need»</u> в простом настоящем времени. Вопросы с ним более{" "}
+          формальны и встречаются реже:
         </p>
         <TransExercise
           direction="en-ru"
@@ -16,7 +17,10 @@ export function IntermediateLesson14Appendix() {
               en: "She **needn’t** write.",
               ru: "Ей не нужно писать.",
             },
-            { en: "**Need** she write?", ru: "Ей нужно писать?" },
+            {
+              en: "**Need** she write? / **Does** she **need to** write?",
+              ru: "Ей нужно писать?",
+            },
           ]}
         />
       </Group>
@@ -75,8 +79,8 @@ export function IntermediateLesson14Appendix() {
       <Group>
         <p>
           14.5. Употребление глагола <u>«dare»</u> в отрицательных и вопросительных предложениях как
-          настоящего и прошедшего времени в роли как <u>смыслового</u>, так и <u>модального</u>{" "}
-          глагола:
+          настоящего и прошедшего времени в роли <u>смыслового</u> или, реже, <u>модального</u>{" "}
+          глагола. В обычной речи чаще используют формы с do, особенно в вопросах.
         </p>
         <TransExercise
           direction="en-ru"
@@ -166,7 +170,7 @@ export function IntermediateLesson14Appendix() {
       </Group>
       <Group>
         <p>
-          14.9. <u>«Used to»</u> в <u>отрицательных и вопросительных предложениях</u>:
+          14.9. <u>«Used to»</u> в <u>отрицательных и вопросительных предложениях</u>. Примеры даны парами: редкая форма из старых текстов, затем обычная форма с did.
         </p>
         <TransExercise
           direction="en-ru"
@@ -180,7 +184,7 @@ export function IntermediateLesson14Appendix() {
               ru: "",
             },
             {
-              en: "He **used not (usen’t) to** say much.",
+              en: "He **used not to** say much.",
               ru: "Когда-то он не говорил много.",
             },
             { en: "or: He **didn’t use to** say much.", ru: "" },

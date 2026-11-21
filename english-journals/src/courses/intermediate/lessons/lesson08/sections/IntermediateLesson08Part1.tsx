@@ -238,7 +238,8 @@ export function IntermediateLesson08Part1() {
           items={[
             { en: "pet", ru: "домашнее животное, любимец" },
             { en: "lamb", ru: "ягненок" },
-            { en: "whiskers", ru: "усы (у кошки и т.п.); бакенбарды" },
+            { en: "whiskers", ru: "усы (у кошки и т. п.)" },
+            { en: "sideburns", ru: "бакенбарды" },
             { en: "kitten", ru: "котенок" },
             { en: "puppy", ru: "щенок" },
             { en: "pigeon", ru: "голубь" },
@@ -263,7 +264,8 @@ export function IntermediateLesson08Part1() {
             { en: "drop", ru: "капля" },
             { en: "gnat", ru: "комар" },
             { en: "pigeon", ru: "голубь" },
-            { en: "whiskers", ru: "усы (у кошки и т.п.); бакенбарды" },
+            { en: "whiskers", ru: "усы (у кошки и т. п.)" },
+            { en: "sideburns", ru: "бакенбарды" },
             { en: "parrot", ru: "попугай" },
             { en: "kitten", ru: "котенок" },
             { en: "lizard", ru: "ящерица" },
@@ -360,7 +362,7 @@ export function IntermediateLesson08Part1() {
             },
             {
               ru: "Я попросил парикмахера также подстричь мои бакенбарды.",
-              en: "I asked the barber to cut my {{whiskers}} too.",
+              en: "I asked the barber to cut my {{sideburns}} too.",
             },
             {
               ru: "У многих попугаев очень красивые расцветки.",
@@ -459,6 +461,18 @@ export function IntermediateLesson08Part1() {
               en: "tired　　more tired　　the most tired",
               ru: "усталый　　более усталый　　самый усталый",
             },
+            {
+              en: "severe　　more severe　　the most severe",
+              ru: "суровый　　суровее　　наиболее суровый",
+            },
+            {
+              en: "sincere　　more sincere　　the most sincere",
+              ru: "искренний　　искреннее　　самый искренний",
+            },
+            {
+              en: "profound　　more profound　　the most profound",
+              ru: "глубокий (о знаниях и т.д.)　　глубже　　самый глубокий",
+            },
           ]}
         />
         <p>
@@ -474,18 +488,6 @@ export function IntermediateLesson08Part1() {
             {
               en: "polite　　politer　　politest",
               ru: "вежливый　　вежливее　　самый вежливый",
-            },
-            {
-              en: "severe　　severer　　severest",
-              ru: "суровый　　суровее　　наиболее суровый",
-            },
-            {
-              en: "sincere　　sincerer　　sincerest",
-              ru: "искренний　　искреннее　　самый искренний",
-            },
-            {
-              en: "profound　　profounder　　profoundest",
-              ru: "глубокий (о знаниях и т.д.)　　глубже　　самый глубокий",
             },
           ]}
         />
@@ -650,7 +652,8 @@ export function IntermediateLesson08Part1() {
             { en: "constantly", ru: "постоянно" },
             { en: "to growl", ru: "рычать, ворчать" },
             { en: "playful", ru: "игривый" },
-            { en: "to mew", ru: "мяукать" },
+            { en: "to meow", ru: "мяукать" },
+            { en: "to mew", ru: "тихо мяукать (особенно о котятах)" },
             { en: "seldom", ru: "редко" },
             { en: "to purr", ru: "мурлыкать" },
             { en: "cold-blooded", ru: "хладнокровный" },
@@ -709,7 +712,7 @@ export function IntermediateLesson08Part1() {
               ru: "Мы постоянно наблюдали за волками.",
             },
             {
-              en: "The cats **mewed** because they were hungry.",
+              en: "The cats **meowed** because they were hungry.",
               ru: "Кошки мяукали, потому что хотели есть.",
             },
             {
@@ -1056,7 +1059,7 @@ export function IntermediateLesson08Part1() {
             },
             {
               ru: "Пока это была *самая суровая* зима.",
-              en: "It was the {{severest}} winter so far.",
+              en: "It was the {{most severe}} winter so far.",
             },
             {
               ru: "Это часть страны, *наиболее* неблагоприятная для здоровья.",
@@ -1088,7 +1091,7 @@ export function IntermediateLesson08Part1() {
             },
             {
               ru: "Он *тем более* был удивлен, так как он уже заплатил.",
-              en: "He was {{the more surprised}} because he had already paid.",
+              en: "He was {{even more surprised}} because he had already paid.",
             },
             {
               ru: "*Богатых* не волнует цена.",

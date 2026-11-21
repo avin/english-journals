@@ -21,7 +21,7 @@ export function IntermediateLesson28Part2() {
               ru: "{{Я бы сделал это, если бы знал, что это необходимо.}}",
             },
             {
-              en: "She tried to think of other things lest she should lose her sanity.",
+              en: "She tried to think of other things so that she wouldn’t lose her sanity.",
               ru: "{{Она пробовала думать о других делах, чтобы не потерять здравомыслие.}}",
             },
             {

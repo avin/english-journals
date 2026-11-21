@@ -11,7 +11,7 @@ export function IntermediateLesson01Homework() {
           <ol>
             <li>They bought their tickets at the travel agency.</li>
             <li>All travellers have to change here.</li>
-            <li>We have just taken leave of them.</li>
+            <li>We have just said goodbye to them.</li>
             <li>He will see you off at the airport.</li>
             <li>Life is very pleasant here.</li>
             <li>I’ll buy her a season ticket for a present.</li>

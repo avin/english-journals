@@ -34,7 +34,7 @@ export function AdvancedLesson24Part2() {
             },
             {
               ru: "Я не удивлен ее отношением к людям с инвалидностью.",
-              en: "{{I am not surprised by her attitude to the disabled.}}",
+              en: "{{I am not surprised by her attitude towards disabled people.}}",
             },
             {
               ru: "Будьте добры, помогите мне, пожалуйста!",
@@ -175,7 +175,7 @@ export function AdvancedLesson24Part2() {
             },
             {
               ru: "Сейчас у нас работают три инвалида.",
-              en: "{{Currently we employ three disabled persons.}}",
+              en: "{{Currently we employ three disabled people.}}",
             },
             {
               ru: "Я жалею, что сказал им правду.",

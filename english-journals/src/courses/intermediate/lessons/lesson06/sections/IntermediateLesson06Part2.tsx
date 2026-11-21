@@ -25,7 +25,7 @@ export function IntermediateLesson06Part2() {
               ru: "Я еще не встречалась с девушкой моего сына.",
               en: "{{I haven’t met my son’s girlfriend yet.}}",
             },
-            { ru: "Ее племянница живет в Киеве.", en: "{{Her niece lives in Kiev.}}" },
+            { ru: "Ее племянница живет в Киеве.", en: "{{Her niece lives in Kyiv.}}" },
             {
               ru: "Среди сотрудников той газеты есть женщины-журналистки?",
               en: "{{Does that newspaper have any women journalists among its employees?}}",
@@ -142,7 +142,7 @@ export function IntermediateLesson06Part2() {
             },
             {
               ru: "Пожалуйста, можно мне двадцать ручек?",
-              en: "May I have a {{score}} pens, please?",
+              en: "May I have {{twenty}} pens, please?",
             },
             {
               ru: "Он обнаружил около двадцати небесных тел.",

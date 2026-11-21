@@ -146,7 +146,7 @@ export function IntermediateLesson31Part1() {
             },
             {
               ru: "Ты забыла отослать им письмо.",
-              en: "{{You have omitted to send a letter to them.}}",
+              en: "{{You forgot to send them a letter.}}",
             },
             { ru: "Они шли целый день.", en: "{{They kept on walking all day.}}" },
             {
@@ -395,7 +395,7 @@ export function IntermediateLesson31Part1() {
               ru: "Наивные люди верят всему, что им говорят.",
             },
             {
-              en: "These spectacles **enable** me to read the papers again.",
+              en: "These glasses **enable** me to read the papers again.",
               ru: "Эти очки позволяют мне снова читать газеты.",
             },
             {

@@ -369,7 +369,7 @@ export function AdvancedLesson31Part1() {
             dishes in the world are served. Many of our viewers would like to find out about how
             your career began and what your road to wealth looked like. Now, after twenty years or
             so, when you look back at your life, do you think you would do the same things? And what
-            sort of advice would you give to budding capitalists or businessmen?
+            sort of advice would you give to budding capitalists or entrepreneurs?
           </p>
           <p>
             <strong>Jack Whilby:</strong> If you want to become a millionaire there are certain
@@ -426,7 +426,7 @@ export function AdvancedLesson31Part1() {
           </p>
           <p>
             <strong>JW:</strong> Well, it depends. By saying that I am an honest man, I mean my
-            hands have always been clean, and the best advice I can give to budding businessmen is:
+            hands have always been clean, and the best advice I can give to budding entrepreneurs is:
             keep trying to succeed, but remember - life has its ups and downs.
           </p>
         </div>
@@ -445,7 +445,7 @@ export function AdvancedLesson31Part1() {
               ru: "{{Вам потребовалось почти два десятилетия, чтобы построить свою империю благосостояния.}}",
             },
             {
-              en: "And what sort of advice would you give to budding capitalists or businessmen?",
+              en: "And what sort of advice would you give to budding capitalists or entrepreneurs?",
               ru: "{{И какой совет Вы бы дали будущим капиталистам или бизнесменам?}}",
             },
             {
@@ -554,7 +554,7 @@ export function AdvancedLesson31Part1() {
               en2: "{{He sold the restaurant and as a last resort he decided to borrow some more money to buy another restaurant which was better situated.}}",
             },
             {
-              en: "What is his final advice to businessmen?",
+              en: "What is his final advice to entrepreneurs?",
               en2: "{{His final advice is to keep trying to succeed and remember that life has its ups and downs.}}",
             },
           ]}

@@ -66,14 +66,15 @@ export function BeginnerLesson11Appendix() {
         <p>
           in white　at work　East
           <br />
-          by car　at table　West
+          by car　West
           <br />
           by bus　in town　into English
           <br />
-          by tram　in Bond Street　to market
+          by tram　in Bond Street
           <br />
           by train　by bicycle
         </p>
+        <p>В выражениях <strong>at the table</strong> и <strong>go to the market</strong> артикль сохраняется.</p>
       </Group>
       <Group>
         <p>

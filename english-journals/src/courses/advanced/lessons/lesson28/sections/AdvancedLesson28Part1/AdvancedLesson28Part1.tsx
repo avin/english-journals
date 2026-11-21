@@ -62,7 +62,7 @@ export function AdvancedLesson28Part1() {
               },
               {
                 ru: "Почему ты завидуешь его достижениям?",
-                en: "Why do you {{grudge}} him his accomplishments?",
+                en: "Why do you {{envy}} him for his accomplishments?",
               },
               {
                 ru: "Он по-прежнему отрицает, что видел этих двух мужчин.",
@@ -124,7 +124,7 @@ export function AdvancedLesson28Part1() {
               },
               {
                 ru: "Ты считаешь, это необходимо, чтобы они присоединились к нам?",
-                en: "{{Do you think it necessary that they should join us?}}",
+                en: "{{Do you think it is necessary that they should join us?}}",
               },
               {
                 ru: "Мы обсуждали то, что нам было показано.",
@@ -659,7 +659,7 @@ export function AdvancedLesson28Part1() {
               ru: "Ни одна публикация этого рода не будет распространяться в этой стране.",
             },
             {
-              en: "No one shall be allowed in if he or she is under age.",
+              en: "No one shall be allowed in if they are underage.",
               ru: "Никто не имеет права войти, если он несовершеннолетний. (Несовершеннолетним вход будет запрещен.)",
             },
           ]}

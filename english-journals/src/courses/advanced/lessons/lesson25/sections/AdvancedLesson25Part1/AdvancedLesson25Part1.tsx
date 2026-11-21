@@ -19,7 +19,7 @@ export function AdvancedLesson25Part1() {
               },
               {
                 ru: "Взболтай микстуру перед употреблением.",
-                en: "Shake the {{mixture}} before use.",
+                en: "Shake the {{liquid medicine}} before use.",
               },
               {
                 ru: "Как долго у тебя эта сыпь?",
@@ -139,7 +139,7 @@ export function AdvancedLesson25Part1() {
               },
               {
                 ru: "Это офисное здание было воздвигнуто два года тому назад.",
-                en: "{{This office building was erected two years ago.}}",
+                en: "{{This office building was built two years ago.}}",
               },
               {
                 ru: "Он привык к городской жизни очень быстро.",
@@ -206,7 +206,7 @@ export function AdvancedLesson25Part1() {
               },
               {
                 ru: "Они справлялись о твоем здоровье.",
-                en: "{{They inquired after your health.}}",
+                en: "{{They asked how you were feeling.}}",
               },
             ]}
           />
@@ -339,7 +339,7 @@ export function AdvancedLesson25Part1() {
             },
             {
               ru: "Бизнесмены - путешественники на длинные расстояния.",
-              en: "Businessmen are {{long-haul}} travellers.",
+              en: "Businesspeople are {{long-haul}} travellers.",
             },
             {
               ru: "Мы делаем это для удобства клиентов.",
@@ -630,7 +630,7 @@ export function AdvancedLesson25Part1() {
         items={[
           { en: "an assembly of", ru: "собрание, сбор" },
           { en: "an assembly of senators", ru: "собрание сенаторов" },
-          { en: "an assembly of Churchmen", ru: "собрание верующих" },
+          { en: "an assembly of church members", ru: "собрание верующих" },
         ]}
       />
       <TransExercise
@@ -641,7 +641,7 @@ export function AdvancedLesson25Part1() {
             ru: "Это собрание сенаторов отменяется.",
           },
           {
-            en: "He delivered a speech to an assembly of Churchmen.",
+            en: "He delivered a speech to an assembly of church members.",
             ru: "Он произнес речь перед собранием верующих.",
           },
         ]}

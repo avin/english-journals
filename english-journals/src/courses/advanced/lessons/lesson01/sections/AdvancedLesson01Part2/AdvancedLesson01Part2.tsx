@@ -122,7 +122,7 @@ export function AdvancedLesson01Part2() {
             { en: "to enclose (with)", ru: "прилагать к" },
             { en: "curriculum vitae", ru: "автобиография" },
             { en: "graduate", ru: "выпускник" },
-            { en: "to read", ru: "учиться (в университете), изучать" },
+            { en: "to read", ru: "учиться (в университете), изучать (британское академическое употребление)" },
             { en: "the social sciences", ru: "общественные науки" },
             { en: "to graduate (from)", ru: "закончить (учебу), быть выпускником" },
             { en: "considerable", ru: "значительный, важный" },
@@ -142,7 +142,7 @@ export function AdvancedLesson01Part2() {
               ru: "Что ты написал в ответ на его предложение?",
             },
             {
-              en: "My mother is going **to apply for the position of** headmaster.",
+              en: "My mother is going **to apply for the position of** head teacher.",
               ru: "Моя мама собирается подать заявление на соискание должности директора школы.",
             },
             {
@@ -727,7 +727,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               ru: "Мама моей жены имеет степень доктора.",
-              en: "{{My wife's mother has a doctor's degree.}}",
+              en: "{{My wife's mother has a doctorate.}}",
             },
             {
               ru: "Если мы опоздаем на поезд, мы не сможем приехать в Лондон к десяти часам.",
@@ -735,7 +735,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               ru: "Я уверен, что директор выберет нас, чтобы мы представляли школу.",
-              en: "{{I'm sure the headmaster will choose us to represent the school.}}",
+              en: "{{I'm sure the head teacher will choose us to represent the school.}}",
             },
             {
               ru: "Вероятно, ты получишь эту работу.",

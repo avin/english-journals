@@ -77,7 +77,7 @@ export function AdvancedLesson16Part1() {
               ru: "Папа (Римский) должен посетить нашу страну в следующем году.",
               en: "The {{Pope}} is to visit our country next year.",
             },
-            { ru: "Дьявол - враг человека.", en: "The {{Devil}} is man's enemy." },
+            { ru: "Дьявол - враг человека.", en: "The {{Devil}} is the enemy of humanity." },
             { ru: "Нам нужно твое благословение.", en: "We need your {{blessing}}." },
             {
               ru: "Какое Евангелие ты сейчас читаешь?",

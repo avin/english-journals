@@ -28,7 +28,7 @@ export function IntermediateLesson26Part2() {
             },
             {
               ru: "Я не мог остаться на обед, так как у меня была встреча с друзьями в городе.",
-              en: "{{I couldn’t stay for dinner, for I was meeting friends in town.}}",
+              en: "{{I couldn’t stay for dinner because I was meeting friends in town.}}",
             },
             {
               ru: "Мэри и я были приглашены.",
@@ -133,7 +133,7 @@ export function IntermediateLesson26Part2() {
             },
             {
               ru: "Она не могла найти телефонный номер, потому что справочник унесли.",
-              en: "{{She couldn’t look up the number for the directory had been taken away.}}",
+              en: "{{She couldn’t look up the number because the directory had been taken away.}}",
             },
             {
               ru: "Когда бы я ни набрал номер, он занят.",

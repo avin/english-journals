@@ -198,7 +198,7 @@ export function BeginnerLesson22Part1() {
           items={[
             { ru: "Эта мебель новая?", en: "Is this {{furniture}} new?" },
             { ru: "Доходы выросли.", en: "The {{revenue}} has risen." },
-            { ru: "У него много собственности?", en: "Has he got much {{property}}?" },
+            { ru: "У него много собственности?", en: "Does he have much {{property}}?" },
             {
               ru: "У него достаточно сил для этой работы?",
               en: "Does he have enough {{strength}} for this work?",

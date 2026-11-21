@@ -77,7 +77,7 @@ export function IntermediateLesson28Part1() {
               },
               {
                 ru: "За кого она собирается выйти замуж?",
-                en: "Whom is she going to {{marry}}?",
+                en: "Who is she going to {{marry}}?",
               },
               {
                 ru: "Невероятно, как быстро он выздоровел.",
@@ -236,7 +236,7 @@ export function IntermediateLesson28Part1() {
           direction="en-ru"
           items={[
             {
-              en: "They believe in the **supremacy** of white-skinned people.",
+              en: "They believe in white **supremacy**.",
               ru: "Они верят в превосходство людей белой расы.",
             },
             {
@@ -356,7 +356,7 @@ export function IntermediateLesson28Part1() {
             { en: "to justify", ru: "оправдывать, объяснять" },
             { en: "to modify", ru: "модифицировать, видоизменять" },
             { en: "instantly", ru: "в мгновение ока, в тот же миг" },
-            { en: "to grudge", ru: "завидовать, жалеть (что-либо)" },
+            { en: "to envy someone for something", ru: "завидовать кому-либо из-за чего-либо" },
             { en: "for instance", ru: "например" },
           ]}
         />
@@ -383,7 +383,7 @@ export function IntermediateLesson28Part1() {
               ru: "Пуля мгновенно его убила.",
             },
             {
-              en: "Surely you don’t **grudge** him his success?",
+              en: "Surely you don’t **envy** him for his success?",
               ru: "Ведь ты, определенно, не завидуешь его успехам?",
             },
             {
@@ -428,7 +428,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               ru: "Он завидует мне из-за моего большого дома.",
-              en: "He {{grudges}} me my large house.",
+              en: "He {{envies}} me for my large house.",
             },
             {
               ru: "В тот день были приняты важные решения.",
@@ -584,7 +584,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               ru: "Ты думаешь, это важно, чтобы ему сделать предоплату?",
-              en: "{{Do you think it important that he should be paid in advance?}}",
+              en: "{{Do you think it is important that he should be paid in advance?}}",
             },
             {
               ru: "Он считает, что, делая это, можно заработать немного.",
@@ -617,7 +617,7 @@ export function IntermediateLesson28Part1() {
               ru: "Это не то, что мне обещали.",
             },
             {
-              en: "She doesn’t look **__what__**__ she really is__.",
+              en: "She isn’t **__what__**__ she seems__.",
               ru: "Она не выглядит такой, какой она есть на самом деле.",
             },
           ]}
@@ -642,7 +642,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               ru: "Она выглядит такой, какой она есть?",
-              en: "{{Does she look what she is?}}",
+              en: "{{Is she what she seems?}}",
             },
             {
               ru: "Ты по-прежнему являешься тем, кем был до войны?",

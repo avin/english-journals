@@ -520,7 +520,7 @@ export function IntermediateLesson11Part1() {
         />
         <p>
           <em>
-            2) в роли существительного со значением <strong>все, всё</strong>:
+            2) в роли существительного со значением <strong>все, всё</strong>. Во втором примере приведён книжный вариант. В обычной речи чаще говорят <strong>I know everything</strong>:
           </em>
         </p>
         <TransExercise

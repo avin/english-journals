@@ -15,7 +15,7 @@ export function AdvancedLesson19Homework() {
           <li>
             How he managed to get so many people and so much equipment at his disposal is beyond me.
           </li>
-          <li>In this country the air temperature is rarely below freezing-point.</li>
+          <li>In this country the air temperature is rarely below freezing point.</li>
           <li>
             I could tell at a glance that he was distracted and didn't pay attention to my words.
           </li>

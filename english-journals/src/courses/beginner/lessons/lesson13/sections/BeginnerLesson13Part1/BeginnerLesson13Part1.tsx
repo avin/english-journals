@@ -167,7 +167,7 @@ export function BeginnerLesson13Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "They **live** in Kharkov.", ru: "Они *живут* в Харькове." },
+            { en: "They **live** in Kharkiv.", ru: "Они *живут* в Харькове." },
             { en: "I **like** music.", ru: "Мне *нравится* музыка." },
             { en: "Snow **is** white.", ru: "Снег *(есть)* белый." },
           ]}

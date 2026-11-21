@@ -66,7 +66,7 @@ export function BeginnerLesson09Part2() {
             { en: "They see **the Moon**.", ru: "Они видят Луну." },
             { en: "I forget many **things**.", ru: "Я забываю многие вещи." },
             { en: "Is this your **child**?", ru: "Это твой ребенок?" },
-            { en: "We haven’t got a **television set**.", ru: "У нас нет телевизора." },
+            { en: "We don’t have a **television set**.", ru: "У нас нет телевизора." },
             {
               en: "I like a large **living-room**.",
               ru: "Мне нравится большая гостиная.",
@@ -142,6 +142,7 @@ export function BeginnerLesson09Part2() {
             { en: "market", ru: "рынок" },
           ]}
         />
+        <p>Слово <strong>market</strong> в значении «рынок» обычно употребляется с артиклем.</p>
         <p>
           The child goes to <strong>school</strong>.<br />
           On Sunday we go to <strong>church</strong>.<br />
@@ -506,7 +507,7 @@ export function BeginnerLesson09Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I have got a nice tie.", ru: "{{У меня красивый галстук.}}" },
+            { en: "I have a nice tie.", ru: "{{У меня красивый галстук.}}" },
             {
               en: "Has she spoken to you again?",
               ru: "{{Она говорила с тобой снова?}}",

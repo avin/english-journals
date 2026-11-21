@@ -88,16 +88,16 @@ export function IntermediateLesson14Part2() {
       <Group>
         <p>
           В последнем упражнении нужно заполнить пропуски в английских предложениях. У Вас не должно
-          быть трудностей с выбором необходимого модального глагола:
+          быть трудностей с выбором нужной формы глагола:
         </p>
         <TransExercise
           direction="ru-en"
           items={[
             {
               ru: "Разве им не нужно это сперва прочитать?",
-              en: "{{Needn’t}} they read it first?",
+              en: "{{Don’t}} they {{need}} to read it first?",
             },
-            { ru: "Мне нужно это сказать ещё раз?", en: "{{Need}} I say that again?" },
+            { ru: "Мне нужно это сказать ещё раз?", en: "{{Do}} I {{need}} to say that again?" },
             {
               ru: "Тебе не нужно ходить туда так часто.",
               en: "You {{needn’t}} go there so often.",
@@ -131,7 +131,7 @@ export function IntermediateLesson14Part2() {
               ru: "Им пришлось снова это проверить.",
               en: "They {{had to}} check it again.",
             },
-            { ru: "Ты посмел остаться там?", en: "{{Dared}} you stay there?" },
+            { ru: "Ты посмел остаться там?", en: "{{Did}} you {{dare}} to stay there?" },
             { ru: "Он не осмеливался летать.", en: "He {{didn’t dare}} (to) fly." },
             {
               ru: "Разве они не осмеливаются бастовать?",

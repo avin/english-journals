@@ -98,7 +98,7 @@ export function BeginnerLesson17Part1() {
               ru: "Переговоры остановились.",
               en: "The {{negotiations}} have stopped.",
             },
-            { ru: "Какая у тебя работа?", en: "What kind of {{job}} have you got?" },
+            { ru: "Какая у тебя работа?", en: "What kind of {{job}} do you have?" },
             { ru: "У нас меньше членов.", en: "We have fewer {{members}}." },
             {
               ru: "Они каждый год получают повышение.",

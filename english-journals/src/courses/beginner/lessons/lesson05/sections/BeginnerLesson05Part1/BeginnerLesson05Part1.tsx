@@ -224,7 +224,7 @@ export function BeginnerLesson05Part1() {
             },
             {
               ru: "Я был в Киеве в половине четвертого.",
-              en: "{{I was in Kiev at half past three.}}",
+              en: "{{I was in Kyiv at half past three.}}",
             },
             {
               ru: "Мы благодарим сына за письмо.",

@@ -168,7 +168,7 @@ export function AdvancedLesson05Part2() {
           direction="en-ru"
           items={[
             {
-              en: "He's **committed** to helping the needy.",
+              en: "He's **committed** to helping people in need.",
               ru: "Он участвует в оказании помощи нуждающимся.",
             },
             {
@@ -192,7 +192,7 @@ export function AdvancedLesson05Part2() {
               ru: "Отдаешь ли ты себе отчет в последствиях своего глупого поведения?",
             },
             {
-              en: "**As a consequence** of the changes I've been discharged.",
+              en: "**As a consequence** of the changes I've been dismissed.",
               ru: "В результате перемен я был уволен с работы.",
             },
             {

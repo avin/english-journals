@@ -38,11 +38,11 @@ export function IntermediateLesson22Appendix() {
           <u>сложных существительных</u>:
         </p>
         <p>
-          writing-paper
+          writing paper
           <br />
-          living-conditions
+          living conditions
           <br />
-          sleeping-pills
+          sleeping pills
         </p>
         <p>
           При произношении основное <u>ударение</u> падает на <u>герундий</u>.

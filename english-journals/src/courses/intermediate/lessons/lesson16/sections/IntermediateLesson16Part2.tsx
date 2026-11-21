@@ -21,7 +21,7 @@ export function IntermediateLesson16Part2() {
               ru: "Они останутся? -Я думаю, нет.",
               en: "Will they stay? -I {{think not}}.",
             },
-            { ru: "Ей нужно это сделать?", en: "{{Need}} she do this?" },
+            { ru: "Ей нужно это сделать?", en: "{{Does}} she {{need}} to do this?" },
             { ru: "Кто вам это сказал?", en: "Who {{told}} you that?" },
             {
               ru: "Кому не нравятся такие песни?",

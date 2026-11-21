@@ -27,7 +27,7 @@ export function AdvancedLesson25Part2() {
               },
               {
                 ru: "Как долго она находится в больнице для душевнобольных?",
-                en: "How long has she been in a {{mental}} home?",
+                en: "How long has she been in a {{psychiatric hospital}}?",
               },
               {
                 ru: "Она известна своим безумием.",
@@ -35,7 +35,7 @@ export function AdvancedLesson25Part2() {
               },
               {
                 ru: "Кто сейчас заботится об этих душевнобольных пациентах?",
-                en: "Who'll take care of the {{mental}} patients now?",
+                en: "Who'll take care of the {{psychiatric patients}} now?",
               },
               {
                 ru: "Я не верю в здравый смысл.",

@@ -369,7 +369,7 @@ export function BeginnerLesson21Part1() {
             },
             {
               ru: "У меня немного журналов, я вышлю тот старый.",
-              en: "I haven’t got many magazines; I will send the old {{one}}.",
+              en: "I don’t have many magazines; I will send the old {{one}}.",
             },
             {
               ru: "Я знаю, что очки дорогие. Сколько ты заплатил за эти новые?",

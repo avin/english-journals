@@ -261,7 +261,8 @@ export function BeginnerLesson11Part1() {
       <Group>
         <p>
           <em>
-            А это словосочетания, в которых не употребляется артикль <strong>the</strong>:
+            В примерах ниже артикль <strong>the</strong> обычно опускается. В выражениях{" "}
+            <strong>at the table</strong> и <strong>go to the market</strong> он сохраняется.
           </em>
         </p>
         <TransExercise
@@ -273,7 +274,7 @@ export function BeginnerLesson11Part1() {
             { en: "They are still __at work__.", ru: "Они еще *на работе*." },
             { en: "We will __drive East__.", ru: "Мы поедем *на восток*." },
             {
-              en: "They were __at table__ when we entered.",
+              en: "They were __at the table__ when we entered.",
               ru: "Они были *за столом*, когда мы вошли.",
             },
             {
@@ -285,7 +286,7 @@ export function BeginnerLesson11Part1() {
               ru: "Она живет *на Оксфордской улице*.",
             },
             {
-              en: "We __go to market__ every Friday.",
+              en: "We __go to the market__ every Friday.",
               ru: "Мы *ходим на рынок* каждую пятницу.",
             },
             {
@@ -433,7 +434,7 @@ export function BeginnerLesson11Part1() {
               ru: "{{Их сын хочет быть врачом.}}",
             },
             {
-              en: "Will they go to market by bus?",
+              en: "Will they go to the market by bus?",
               ru: "{{Они поедут на рынок автобусом?}}",
             },
             {

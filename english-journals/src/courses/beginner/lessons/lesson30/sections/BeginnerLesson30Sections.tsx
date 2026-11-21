@@ -108,7 +108,7 @@ export function BeginnerLesson30Part1() {
             },
             {
               ru: "В школе ты считал историю приятным предметом?",
-              en: "Did you think {{history}} a nice {{subject}} at school?",
+              en: "Did you think {{history}} was a nice {{subject}} at school?",
             },
             { ru: "Подписка дешевле.", en: "The {{subscription}} is cheaper." },
             {

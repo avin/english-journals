@@ -27,7 +27,7 @@ export function BeginnerLesson08Part2() {
           <br />
           Do <strong>not</strong> put your <strong>feet</strong> on the <strong>table</strong>.
           <br />
-          <strong>Do those families live</strong> in <strong>Kharkov</strong>?<br />
+          <strong>Do those families live</strong> in <strong>Kharkiv</strong>?<br />
           <strong>Cars</strong> are <strong>often faster</strong> than <strong>buses</strong>.<br />
           <strong>Have</strong> you <strong>seen</strong> her this <strong>week</strong>?<br />
           There <strong>was a lot of rain between August</strong> and <strong>December</strong>.

@@ -22,13 +22,14 @@ export function IntermediateLesson27Appendix() {
       <Group>
         <p>
           27.2. В обстоятельственных предложениях цели используются союзы{" "}
-          <strong>that, so that, in order that</strong> или <strong>lest:</strong>
+          <strong>so that</strong> и более формальное <strong>in order that</strong>. В книжной
+          речи встречаются также <strong>that</strong> и <strong>lest</strong>:
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             {
-              en: "He had changed his voice **lest** it should be recognized.",
+              en: "He had changed his voice **lest** he should be recognized. / He had changed his voice **so that** he wouldn’t be recognized.",
               ru: "Он изменил голос, чтобы его не узнали.",
             },
           ]}

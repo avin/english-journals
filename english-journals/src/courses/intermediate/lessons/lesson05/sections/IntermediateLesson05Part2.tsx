@@ -717,7 +717,7 @@ export function IntermediateLesson05Part2() {
             },
             {
               ru: "В этой школе есть учителя - женщины?",
-              en: "{{Are there any women teachers at this school?}}",
+              en: "{{Are there any female teachers at this school?}}",
             },
             {
               ru: "Его братья - женоненавистники.",

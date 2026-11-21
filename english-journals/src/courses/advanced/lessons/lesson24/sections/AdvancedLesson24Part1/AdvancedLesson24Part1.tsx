@@ -30,7 +30,7 @@ export function AdvancedLesson24Part1() {
               },
               {
                 ru: "В какие часы действуют низкие расценки на переговоры?",
-                en: "When does the {{cheap rate}} apply?",
+                en: "When does the {{reduced rate}} apply?",
               },
               {
                 ru: "Этот общественный телефон неисправен.",
@@ -54,7 +54,7 @@ export function AdvancedLesson24Part1() {
               },
               {
                 ru: "Здесь никогда не было телефонной будки.",
-                en: "There has never been a {{telephone kiosk}} here.",
+                en: "There has never been a {{phone box}} here.",
               },
               {
                 ru: "Их тактика заключается в том, что они обращаются к нам, когда у них проблемы.",
@@ -186,7 +186,7 @@ export function AdvancedLesson24Part1() {
             items={[
               { ru: "Он говорил тихим голосом.", en: "{{He spoke in a low voice.}}" },
               { ru: "Сейчас моя очередь.", en: "{{It's my turn now.}}" },
-              { ru: "Ничего подобного.", en: "{{Nothing of this kind.}}" },
+              { ru: "Ничего подобного.", en: "{{Nothing of the kind.}}" },
               { ru: "Это не повредит.", en: "{{It won't do any harm.}}" },
               { ru: "Как скучно!", en: "{{How boring!}}" },
               {

@@ -11,7 +11,7 @@ export function BeginnerLesson11Homework() {
             <em>Переведите на русский язык:</em>
           </p>
           <ol>
-            <li>We went to market on a windy day.</li>
+            <li>We went to the market on a windy day.</li>
             <li>They are at work outside.</li>
             <li>He is a baker.</li>
             <li>Is it cloudy or sunny?</li>

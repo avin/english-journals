@@ -54,7 +54,7 @@ export function IntermediateLesson1112Vocabulary() {
               { en: "none", ru: "ни одного" },
               { en: "old-fashioned", ru: "старомодный" },
               { en: "picture", ru: "картина, изображение" },
-              { en: "picture tube", ru: "телевизионная трубка" },
+              { en: "picture tube", ru: "кинескоп (в старых телевизорах)" },
               { en: "portable", ru: "переносной" },
               { en: "programme", ru: "программа" },
               { en: "to push", ru: "толкать, нажимать" },

@@ -129,7 +129,7 @@ export function AdvancedLesson22Part2() {
             },
             {
               ru: "Подлокотники этого старого кресла шатаются.",
-              en: "{{The arms of this old arm-chair are loose.}}",
+              en: "{{The arms of this old armchair are loose.}}",
             },
           ]}
         />

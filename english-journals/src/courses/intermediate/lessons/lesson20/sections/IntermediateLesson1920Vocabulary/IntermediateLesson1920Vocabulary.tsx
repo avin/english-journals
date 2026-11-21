@@ -18,7 +18,7 @@ export function IntermediateLesson1920Vocabulary() {
               { en: "bone", ru: "кость" },
               { en: "brain", ru: "мозг" },
               { en: "cancer", ru: "рак" },
-              { en: "catching", ru: "заразный" },
+              { en: "contagious", ru: "заразный" },
               { en: "to chew", ru: "жевать, грызть" },
               { en: "cough", ru: "кашель" },
               { en: "to cough", ru: "кашлять" },

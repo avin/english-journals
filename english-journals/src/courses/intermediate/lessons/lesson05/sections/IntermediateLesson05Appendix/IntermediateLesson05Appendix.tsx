@@ -61,9 +61,9 @@ export function IntermediateLesson05Appendix() {
           В случае необходимости для обозначения пола к существительному добавляется еще одно слово:
         </p>
         <p>
-          women doctors
+          female doctors
           <br />
-          men teachers
+          male teachers
           <br />
           female friend
           <br />

@@ -345,7 +345,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               ru: "Через час я *поеду* поездом в Киев.",
-              en: "{{I am taking a train to Kiev in an hour.}}",
+              en: "{{I am taking a train to Kyiv in an hour.}}",
             },
             {
               ru: "Я *встречусь* с ней в восемь.",

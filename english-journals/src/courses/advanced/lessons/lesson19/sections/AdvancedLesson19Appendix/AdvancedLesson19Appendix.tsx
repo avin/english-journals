@@ -59,7 +59,7 @@ export function AdvancedLesson19Appendix() {
         </p>
         <ul>
           <li>below average — ниже среднего</li>
-          <li>below freezing-point — ниже температуры замерзания</li>
+          <li>below freezing point — ниже температуры замерзания</li>
           <li>a blow/to hit below the belt — удар/ударить ниже пояса</li>
           <li>below sea level — ниже уровня моря</li>
         </ul>
@@ -88,7 +88,7 @@ export function AdvancedLesson19Appendix() {
           <li>beyond description — неописуемо</li>
           <li>beyond dispute — вне обсуждения, не подлежит обсуждению</li>
           <li>beyond (all) doubt — вне всякого сомнения</li>
-          <li>beyond expectation — больше, чем можно было ожидать</li>
+          <li>beyond expectations — больше, чем можно было ожидать</li>
           <li>beyond hope — безнадежный, безнадежно</li>
           <li>beyond measure — безмерно, сверх всякой меры</li>
           <li>beyond question — вне всякого сомнения</li>

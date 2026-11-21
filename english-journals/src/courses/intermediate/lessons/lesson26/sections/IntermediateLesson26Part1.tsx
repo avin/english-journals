@@ -167,7 +167,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Ну и сыпал снег, когда мы выехали в Киев!",
-              en: "{{How hard it snowed when we left for Kiev!}}",
+              en: "{{How hard it snowed when we left for Kyiv!}}",
             },
             {
               ru: "Как же мы работали, чтобы исправить это повреждение!",
@@ -209,7 +209,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Ему нужны другие очки.",
-              en: "{{He needs another pair of spectacles.}}",
+              en: "{{He needs another pair of glasses.}}",
             },
             {
               ru: "Как они радовались, когда узнали эти новости!",
@@ -470,7 +470,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               ru: "Этот застенчивый ребенок спрятал свое лицо в платье своей мамы.",
-              en: "The {{shy}} child hid its face in its mother’s dress.",
+              en: "The {{shy}} child hid their face in their mother’s dress.",
             },
             {
               ru: "Большую часть дороги мы прошли ночью.",
@@ -654,7 +654,8 @@ export function IntermediateLesson26Part1() {
         <p>
           <em>
             Сочинительный союз <strong>for</strong> может вводить объяснение причины —{" "}
-            <strong>так как, поскольку, потому что</strong>. Например:
+            <strong>так как, поскольку, потому что</strong>. Такой <strong>for</strong> характерен
+            для книжной речи. В разговоре обычно употребляют <strong>because</strong>. Например:
           </em>
         </p>
         <TransExercise

@@ -212,7 +212,7 @@ export function IntermediateLesson11Part2() {
           items={[
             { en: "viewer", ru: "зритель" },
             { en: "channel", ru: "канал" },
-            { en: "picture-tube", ru: "телевизионная трубка" },
+            { en: "picture tube", ru: "кинескоп (в старых телевизорах)" },
             { en: "component", ru: "компонент" },
             { en: "contrast", ru: "контраст" },
             { en: "switch", ru: "выключатель" },
@@ -236,7 +236,7 @@ export function IntermediateLesson11Part2() {
             { en: "listener", ru: "слушатель" },
             { en: "volume", ru: "громкость" },
             { en: "request programme", ru: "программа по заявкам" },
-            { en: "picture-tube", ru: "телевизионная трубка" },
+            { en: "picture tube", ru: "кинескоп (в старых телевизорах)" },
             { en: "switch", ru: "выключатель" },
             { en: "viewer", ru: "зритель" },
             { en: "contrast", ru: "контраст" },
@@ -611,7 +611,7 @@ export function IntermediateLesson11Part2() {
           direction="en-ru"
           items={[
             {
-              en: "He has two sisters. **Both** live in Kiev.",
+              en: "He has two sisters. **Both** live in Kyiv.",
               ru: "У него две сестры. Обе (они) живут в Киеве.",
             },
           ]}

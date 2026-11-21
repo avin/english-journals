@@ -150,7 +150,7 @@ export function BeginnerLesson03Part2() {
         </p>
         <TransExercise
           direction="en-ru"
-          items={[{ en: "**Does** he **live** in Kiev?", ru: "Он живет в Киеве?" }]}
+          items={[{ en: "**Does** he **live** in Kyiv?", ru: "Он живет в Киеве?" }]}
         />
       </Group>
       <Group>
@@ -249,7 +249,7 @@ export function BeginnerLesson03Part2() {
             },
             {
               ru: "Я хочу *быть два дня* в Киеве.",
-              en: "I want {{to be}} in Kiev {{for}} two {{days}}.",
+              en: "I want {{to be}} in Kyiv {{for}} two {{days}}.",
             },
             {
               ru: "*Ты видишь* Алекса *в* окно?",

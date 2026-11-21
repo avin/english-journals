@@ -20,7 +20,7 @@ export function AdvancedLesson07Part2() {
             { ru: "У него слабое зрение.", en: "He has poor {{eyesight}}." },
             {
               ru: "Как это животное сломало себе задние ноги?",
-              en: "How did this animal break its {{hind-legs}}?",
+              en: "How did this animal break its {{hind legs}}?",
             },
             {
               ru: "Эти кусты будут хорошим местом для того, чтобы спрятаться.",
@@ -36,7 +36,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               ru: "Кенгуру — большое австралийское животное, которое передвигается прыжками на задних лапах.",
-              en: "A {{kangaroo}} is a large Australian animal which moves forward by jumping on its hind-legs.",
+              en: "A {{kangaroo}} is a large Australian animal which moves forward by jumping on its hind legs.",
             },
             {
               ru: "Самый старый бегемот умер в нашем зоопарке вчера.",

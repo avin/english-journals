@@ -380,7 +380,7 @@ export function IntermediateLesson29Part2() {
             { en: "ridiculous", ru: "глупый, смешной, идиотский" },
             { en: "to insert", ru: "поместить (объявление)" },
             { en: "eventful", ru: "бурный, богатый событиями" },
-            { en: "to advertise (advertize)", ru: "рекламировать, дать объявление" },
+            { en: "to advertise", ru: "рекламировать, дать объявление" },
             { en: "eventually", ru: "в конце концов" },
             { en: "to ridicule", ru: "высмеивать, поднять на смех" },
           ]}
@@ -632,7 +632,7 @@ export function IntermediateLesson29Part2() {
             { en: "healthy — health", ru: "здоровый; здоровье" },
             { en: "grateful — gratitude", ru: "благодарный; благодарность" },
             { en: "solitary — solitude", ru: "одинокий; одиночество" },
-            { en: "solicitous — solicitude", ru: "заботливый; забота" },
+            { en: "solicitous — solicitude", ru: "заботливый; забота (книжные слова)" },
           ]}
         />
       </Group>

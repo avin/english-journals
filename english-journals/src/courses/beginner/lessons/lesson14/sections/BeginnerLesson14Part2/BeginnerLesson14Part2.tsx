@@ -38,7 +38,7 @@ export function BeginnerLesson14Part2() {
         </p>
         <p>
           <strong>I</strong> have <strong>never bought</strong> a <strong>new car</strong>.<br />I{" "}
-          <strong>haven’t got much</strong> money and an <strong>old</strong> car is{" "}
+          <strong>don’t have much</strong> money and an <strong>old</strong> car is{" "}
           <strong>cheap</strong>.<br />
           <strong>Have</strong> you <strong>ever had</strong> a <strong>car</strong> of your{" "}
           <strong>own</strong>?
@@ -173,7 +173,7 @@ export function BeginnerLesson14Part2() {
             { ru: "(Разве) Тот молоток не твой?", en: "{{Isn’t that hammer yours?}}" },
             {
               ru: "У меня нет собственного молотка.",
-              en: "{{I haven’t got a hammer of my own.}}",
+              en: "{{I don’t have a hammer of my own.}}",
             },
             {
               ru: "Те электроинструменты наши.",

@@ -116,7 +116,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               ru: "Я хочу, чтобы ты немного (минутку) подумал об этом.",
-              en: "{{I wish you to think about it for a while.}}",
+              en: "{{I want you to think about it for a while.}}",
             },
             {
               ru: "Я хотел бы, чтобы ты меня посетил.",
@@ -140,7 +140,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               ru: "Я терпеть не могу, когда ты разговариваешь с ней таким образом.",
-              en: "{{I hate you to speak to her like that.}}",
+              en: "{{I hate to hear you speak to her like that.}}",
             },
           ]}
         />
@@ -472,7 +472,7 @@ export function AdvancedLesson19Part2() {
 
         <ul>
           <li>beyond (all) doubt — вне всякого сомнения</li>
-          <li>beyond expectation — больше, чем можно было ожидать</li>
+          <li>beyond expectations — больше, чем можно было ожидать</li>
           <li>beyond hope — безнадежный, безнадежно</li>
           <li>beyond measure — безмерно, сверх всякой меры</li>
           <li>beyond question — вне всякого сомнения</li>

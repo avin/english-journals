@@ -298,7 +298,7 @@ export function BeginnerLesson02Part1() {
               en: "She is often near the station.",
               ru: "Она часто бывает возле станции.",
             },
-            { en: "He is also in Kiev.", ru: "Он также находится в Киеве." },
+            { en: "He is also in Kyiv.", ru: "Он также находится в Киеве." },
           ]}
         />
       </Group>
@@ -336,7 +336,7 @@ export function BeginnerLesson02Part1() {
               en: "He often waits near the school.",
             },
             { ru: "Я *разговариваю* с (этим) мальчиком.", en: "I speak to the boy." },
-            { ru: "Я *работаю* в Киеве.", en: "I work in Kiev." },
+            { ru: "Я *работаю* в Киеве.", en: "I work in Kyiv." },
             { ru: "Мы тоже *знаем* (это) здание.", en: "We also know the building." },
             { ru: "Мне *нравится* (этот) велосипед.", en: "I like the bicycle." },
           ]}
@@ -521,7 +521,7 @@ export function BeginnerLesson02Part1() {
             },
             {
               ru: "Она *утром* не в Киеве.",
-              en: "She’s not in Kiev {{in the morning}}.",
+              en: "She’s not in Kyiv {{in the morning}}.",
             },
             {
               ru: "Они также имеют *пять машин*.",

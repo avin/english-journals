@@ -333,7 +333,7 @@ export function AdvancedLesson15Part1() {
         <p>В английском языке есть два слова, соответствующих русскому грипп:</p>
         <ul>
           <li>
-            <strong>influenza</strong> — используется в литературном языке
+            <strong>influenza</strong> — медицинский термин
           </li>
           <li>
             <strong>flu</strong> — используется в разговорной речи

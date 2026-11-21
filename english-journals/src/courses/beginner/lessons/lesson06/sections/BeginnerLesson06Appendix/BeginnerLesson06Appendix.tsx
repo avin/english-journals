@@ -40,7 +40,7 @@ export function BeginnerLesson06Appendix() {
               ru: "В Лондоне интенсивное уличное движение?",
             },
             {
-              en: "I haven’t got much time.",
+              en: "I don’t have much time.",
               ru: "У меня не много времени. (досл.: У меня нет много времени.)",
             },
             { en: "I have many books.", ru: "У меня много книг." },

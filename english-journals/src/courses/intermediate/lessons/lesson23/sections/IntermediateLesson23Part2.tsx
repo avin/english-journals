@@ -38,7 +38,7 @@ export function IntermediateLesson23Part2() {
               },
               {
                 ru: "Сколько жителей в Киеве?",
-                en: "How many {{inhabitants}} are there in Kiev?",
+                en: "How many {{inhabitants}} are there in Kyiv?",
               },
               {
                 ru: "На главных магистралях движение было совершенно блокировано.",
@@ -527,7 +527,7 @@ export function IntermediateLesson23Part2() {
         <p>
           <i>
             Те же самые глаголы в сочетании с отглагольными существительными придают предложению{" "}
-            <b>страдательное</b> значение:
+            <b>страдательное</b> значение. Вариант с <b>want</b> встречается в британской речи. Обычная форма — с <b>need</b>:
           </i>
         </p>
         <TransExercise
@@ -585,8 +585,8 @@ export function IntermediateLesson23Part2() {
         <VocabList
           items={[
             { en: "Drop me a line, will you?", ru: "Напиши мне, хорошо?" },
-            { en: "Are you on the phone?", ru: "У тебя есть телефон?" },
-            { en: "You’re wanted on the phone.", ru: "Тебя к телефону." },
+            { en: "Do you have a phone?", ru: "У тебя есть телефон?" },
+            { en: "Someone is on the phone for you.", ru: "Тебя к телефону." },
             { en: "Hold on a minute.", ru: "Прошу не класть трубку." },
             { en: "What is your home number?", ru: "Какой твой домашний номер?" },
             { en: "He hung up.", ru: "Он положил трубку." },
@@ -635,7 +635,7 @@ export function IntermediateLesson23Part2() {
               ru: "Мне неприятно говорить вам об этом, но они хотят, чтобы ты сейчас ушел.",
               en: "{{I hate to say this to you but they want you to leave now.}}",
             },
-            { ru: "Пол нуждается в протирке.", en: "{{The floor wants mopping.}}" },
+            { ru: "Пол нуждается в протирке.", en: "{{The floor needs mopping.}}" },
             {
               ru: "Нет смысла прятаться: они тебя уже видели.",
               en: "{{It’s no use hiding: they have already seen you.}}",

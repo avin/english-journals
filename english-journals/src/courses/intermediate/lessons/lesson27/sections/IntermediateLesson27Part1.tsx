@@ -366,7 +366,7 @@ export function IntermediateLesson27Part1() {
             { en: "to persevere", ru: "упорно продолжать, стойко добиваться" },
             { en: "temporary", ru: "временный" },
             { en: "to accomplish", ru: "достичь, выполнить" },
-            { en: "today week", ru: "неделю спустя (после сегодняшнего дня)" },
+            { en: "a week from today", ru: "неделю спустя (после сегодняшнего дня)" },
             { en: "to predict", ru: "предсказывать" },
             { en: "to memorize", ru: "запомнить, выучить наизусть" },
           ]}
@@ -413,7 +413,7 @@ export function IntermediateLesson27Part1() {
               ru: "Мы устояли, чтобы ничего не сказать.",
             },
             {
-              en: "They are getting married **today week**.",
+              en: "They are getting married **a week from today**.",
               ru: "Они поженятся через неделю.",
             },
             {
@@ -450,7 +450,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Через неделю мы выезжаем в Швецию.",
-              en: "{{Today week}} we’re leaving for Sweden.",
+              en: "We’re leaving for Sweden {{a week from today}}.",
             },
             {
               ru: "Упорно продолжай, пока не достигнешь цели.",
@@ -654,8 +654,9 @@ export function IntermediateLesson27Part1() {
         </p>
         <p>
           <em>
-            Реже употребляется конструкция (исключительно в литературном языке){" "}
-            <strong>lest + should</strong> в значении <strong>чтобы не.</strong>
+            В книжной речи встречается редкая конструкция{" "}
+            <strong>lest + should</strong> в значении <strong>чтобы не</strong>. В обычной речи
+            используют <strong>so that</strong> с отрицанием.
           </em>
         </p>
 
@@ -672,7 +673,7 @@ export function IntermediateLesson27Part1() {
               ru: "Мы вышли из комнаты, чтобы она могла поспать пару часов.",
             },
             {
-              en: "He had changed his voice **lest** it **should** be recognized.",
+              en: "He had changed his voice **lest** he **should** be recognized. / He had changed his voice **so that** he wouldn’t be recognized.",
               ru: "Он изменил свой голос, чтобы его не узнали.",
             },
           ]}
@@ -741,7 +742,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Мы сожгли документы, чтобы они не были найдены неприятелем.",
-              en: "{{We burned the papers lest they should be found by the enemy.}}",
+              en: "{{We burned the papers so that they wouldn’t be found by the enemy.}}",
             },
             {
               ru: "Была такая большая толпа, что едва можно было отыскать моих друзей.",
@@ -777,7 +778,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               ru: "Она не рассказала об этом инциденте никому, чтобы над ней не смеялись.",
-              en: "{{She didn’t tell anybody about the incident lest she should be laughed at.}}",
+              en: "{{She didn’t tell anybody about the incident so that she wouldn’t be laughed at.}}",
             },
           ]}
         />

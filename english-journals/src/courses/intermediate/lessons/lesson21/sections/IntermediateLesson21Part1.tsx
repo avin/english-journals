@@ -11,7 +11,7 @@ export function IntermediateLesson21Part1() {
         <Group>
           <p>
             Дополните английские предложения одним из следующих слов: 1. situation　2. scenes　3.
-            film　4. disease　5. difference　6. gesture　7. persons　8. invention　9. play　10.
+            film　4. disease　5. difference　6. gesture　7. people　8. invention　9. play　10.
             task　11. struggle　12. spy
           </p>
           <TransExercise
@@ -39,7 +39,7 @@ export function IntermediateLesson21Part1() {
               },
               {
                 ru: "Он почти никого не знал из тех людей, которых там встретил.",
-                en: "He hardly knew any of the {{persons}} he met there.",
+                en: "He hardly knew any of the {{people}} he met there.",
               },
               {
                 ru: "Как мы оказались в этой ситуации?",
@@ -167,7 +167,7 @@ export function IntermediateLesson21Part1() {
             { ru: "Устанавливается оттепель.", en: "{{The thaw is setting in.}}" },
             {
               ru: "Мы задерживаемся в Харькове на ночь.",
-              en: "{{We are stopping in Kharkov for the night.}}",
+              en: "{{We are stopping in Kharkiv for the night.}}",
             },
             {
               ru: "Сегодня вечером они обедают с друзьями.",

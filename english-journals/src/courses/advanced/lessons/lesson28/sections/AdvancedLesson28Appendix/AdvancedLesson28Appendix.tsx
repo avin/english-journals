@@ -100,7 +100,7 @@ export function AdvancedLesson28Appendix() {
           direction="en-ru"
           items={[
             {
-              en: "No one shall be allowed in if he or she is under age.",
+              en: "No one shall be allowed in if they are underage.",
               ru: "Никто не имеет права войти, если он несовершеннолетний.",
             },
           ]}

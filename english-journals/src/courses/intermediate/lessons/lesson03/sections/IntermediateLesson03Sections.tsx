@@ -213,7 +213,7 @@ export function IntermediateLesson03Part1() {
               ru: "Теперь мы пойдем другим маршрутом.",
             },
             {
-              en: "What is the **fare** to Kiev?",
+              en: "What is the **fare** to Kyiv?",
               ru: "Сколько стоит проезд до Киева?",
             },
             {

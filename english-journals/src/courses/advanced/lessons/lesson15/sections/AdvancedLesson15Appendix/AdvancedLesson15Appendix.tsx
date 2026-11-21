@@ -48,7 +48,7 @@ export function AdvancedLesson15Appendix() {
             high — высокий, высоко; highly — очень, много (high time, highly skilled, highly
             amusing, highly unlikely, to think highly of)
           </li>
-          <li>hot — горячий, горячо, жаркий; hotly — горячо (hot room, hotly-debated issue)</li>
+          <li>hot — горячий, горячо, жаркий; hotly — горячо (hot room, hotly debated issue)</li>
           <li>late — поздний, поздно; lately — в последнее время</li>
         </ul>
 

@@ -531,11 +531,11 @@ export function IntermediateLesson04Part1() {
           direction="en-ru"
           items={[
             {
-              en: "I bought this car last week. **She’s** beautiful, isn’t she?",
+              en: "I bought this car last week. **It’s** beautiful, isn’t it?",
               ru: "Я купил эту машину на прошлой неделе. Она (машина) прекрасна, не так ли?",
             },
             {
-              en: "**She** can carry three hundred passengers across the Atlantic Ocean.",
+              en: "**It** can carry three hundred passengers across the Atlantic Ocean.",
               ru: "Он (самолет, корабль) может перевозить триста пассажиров через Атлантический океан.",
             },
             {
@@ -666,7 +666,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Такой мужчина, как Вы, может зарабатывать гораздо больше.",
-              en: "{{A man like yourself can earn a lot more.}}",
+              en: "{{A man like you can earn a lot more.}}",
             },
             {
               ru: "Он не смог уйти так же рано, как я.",
@@ -886,11 +886,11 @@ export function IntermediateLesson04Part1() {
           items={[
             {
               ru: "Ты собираешься продать свою машину? - Да, она у меня уже двенадцать лет.",
-              en: "{{Are you going to sell your car? - Yes, I’ve had her for twelve years.}}",
+              en: "{{Are you going to sell your car? - Yes, I’ve had it for twelve years.}}",
             },
             {
               ru: "Ее можно починить до полудня?",
-              en: "{{Can she be repaired before noon?}}",
+              en: "{{Can it be repaired before noon?}}",
             },
             {
               ru: "Мы с женой едем в Италию.",
@@ -902,7 +902,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Ее муж гораздо старше ее.",
-              en: "{{Her husband is much older than she.}}",
+              en: "{{Her husband is much older than she is.}}",
             },
             {
               ru: "Кто те люди, которые Вам машут?",
@@ -919,11 +919,11 @@ export function IntermediateLesson04Part1() {
             },
             {
               ru: "Об этом сказали всем, кроме нас.",
-              en: "{{It was told to everyone except ourselves.}}",
+              en: "{{It was told to everyone except us.}}",
             },
             {
               ru: "Те люди - путешественники - коммерсанты (коммивояжеры).",
-              en: "{{Those men are commercial travellers.}}",
+              en: "{{Those men are travelling salespeople.}}",
             },
             {
               ru: "Они останавливаются в дорогом отеле.",

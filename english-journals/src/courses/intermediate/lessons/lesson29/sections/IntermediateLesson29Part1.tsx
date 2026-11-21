@@ -82,7 +82,7 @@ export function IntermediateLesson29Part1() {
               },
               {
                 ru: "Я всегда встаю в 7 часов утра.",
-                en: "I always rise at 7 {{a.m}}.",
+                en: "I always get up at 7 {{a.m}}.",
               },
               {
                 ru: "Он вышел на пенсию недавно.",

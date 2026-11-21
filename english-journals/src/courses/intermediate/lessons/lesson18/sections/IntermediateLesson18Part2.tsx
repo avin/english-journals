@@ -101,7 +101,7 @@ export function IntermediateLesson18Part2() {
               en: "They look upon it as good poetry.",
               en2: "{{It is looked upon as good poetry.}}",
             },
-            { en: "Whom have you sent for?", en2: "{{Who has been sent for?}}" },
+            { en: "Who have you sent for?", en2: "{{Who has been sent for?}}" },
             { en: "What did you talk about?", en2: "{{What was talked about?}}" },
             {
               en: "We soon lost sight of our friends.",

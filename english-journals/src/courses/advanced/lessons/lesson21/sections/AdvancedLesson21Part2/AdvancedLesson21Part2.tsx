@@ -301,7 +301,7 @@ export function AdvancedLesson21Part2() {
             },
             {
               ru: "Сколько времени потребовалось пожарным, чтобы погасить пожар?",
-              en: "How long did it take the firemen to {{extinguish}} the fire?",
+              en: "How long did it take the firefighters to {{extinguish}} the fire?",
             },
             {
               ru: "Это была замечательная встреча ветеранов.",
@@ -373,7 +373,7 @@ export function AdvancedLesson21Part2() {
           </p>
           <p>
             <strong>J:</strong> Suddenly, I realized that I was surrounded by flames. I knew I was
-            trapped. I thought I'd never see my family again when the silhouettes of two firemen
+            trapped. I thought I'd never see my family again when the silhouettes of two firefighters
             appeared in the smoke. They were trying to put out the fire.
           </p>
           <p>
@@ -413,7 +413,7 @@ export function AdvancedLesson21Part2() {
             },
             { en: "I knew I was trapped.", ru: "{{Я понял, что я в ловушке.}}" },
             {
-              en: "The silhouettes of two firemen appeared in the smoke.",
+              en: "The silhouettes of two firefighters appeared in the smoke.",
               ru: "{{В дыму появились силуэты двух пожарных.}}",
             },
             {
@@ -459,7 +459,7 @@ export function AdvancedLesson21Part2() {
             },
             {
               en: "What appeared in the smoke?",
-              en2: "{{The silhouettes of two firemen appeared in the smoke.}}",
+              en2: "{{The silhouettes of two firefighters appeared in the smoke.}}",
             },
             {
               en: "What happened in other parts of the museum?",
@@ -557,8 +557,8 @@ export function AdvancedLesson21Part2() {
           ]}
         />
         <p>
-          Запомните, что формы из колонки A обычно используются в формальной речи, в то время как
-          формы из колонки B характерны для разговорной речи.
+          Запомните, что формы из колонки A редки и звучат очень формально.
+          В повседневной речи употребляют формы из колонки B.
         </p>
       </Group>
       <Group>

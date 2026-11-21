@@ -57,7 +57,7 @@ export function IntermediateLesson2728Vocabulary() {
           </p>
           <VocabList
             items={[
-              { en: "to grudge", ru: "завидовать, жалеть (о чем-либо)" },
+              { en: "to envy someone for something", ru: "завидовать кому-либо из-за чего-либо" },
               { en: "hospitality", ru: "гостеприимство, радушие" },
               { en: "immortality", ru: "бессмертие" },
               { en: "in case", ru: "на случай, если..." },
@@ -70,7 +70,7 @@ export function IntermediateLesson2728Vocabulary() {
               { en: "intensity", ru: "интенсивность" },
               { en: "justification", ru: "оправдание, извинение" },
               { en: "to justify", ru: "оправдывать, объяснять" },
-              { en: "lest", ru: "чтобы не" },
+              { en: "lest", ru: "чтобы не (книжное)" },
               { en: "margin", ru: "поле (страницы), прибыль" },
 
               { en: "meanwhile", ru: "тем временем" },
@@ -119,7 +119,7 @@ export function IntermediateLesson2728Vocabulary() {
               { en: "timely", ru: "своевременный, в нужный момент" },
               { en: "timid", ru: "застенчивый" },
               { en: "timidity", ru: "застенчивость" },
-              { en: "today week", ru: "неделю спустя (после сегодняшнего дня)" },
+              { en: "a week from today", ru: "неделю спустя (после сегодняшнего дня)" },
               { en: "treaty", ru: "трактат, договор" },
               { en: "unless", ru: "если не, кроме" },
               { en: "urge", ru: "толчок, побуждение, импульс, потребность" },

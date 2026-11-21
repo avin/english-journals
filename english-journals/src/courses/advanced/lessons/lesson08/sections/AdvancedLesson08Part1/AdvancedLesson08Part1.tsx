@@ -68,7 +68,7 @@ export function AdvancedLesson08Part1() {
             },
             {
               ru: "Кот мяукал, так как он не мог войти в дом.",
-              en: "The cat was {{mewing}} because it couldn't get inside the house.",
+              en: "The cat was {{meowing}} because it couldn't get inside the house.",
             },
             {
               ru: "Знаешь ли ты каких-нибудь холоднокровных животных?",
@@ -187,7 +187,7 @@ export function AdvancedLesson08Part1() {
         <VocabList
           items={[
             { en: "What's the matter?", ru: "Что случилось? Что происходит?" },
-            { en: "worn-out", ru: "уставший, измученный" },
+            { en: "worn out", ru: "уставший, измученный" },
             { en: "How come?", ru: "Как это получается?" },
             { en: "owing to", ru: "по причине, вследствие, благодаря, из-за" },
             { en: "hold-up", ru: "останавливать, задерживать, пробка, затор" },
@@ -213,7 +213,7 @@ export function AdvancedLesson08Part1() {
               ru: "Что с ним происходит? Он перестал со мной разговаривать.",
             },
             {
-              en: "I'm **worn-out**. I haven't slept for the last three days.",
+              en: "I'm **worn out**. I haven't slept for the last three days.",
               ru: "Я выдохся. Я не спал последние трое суток.",
             },
             {
@@ -283,7 +283,7 @@ export function AdvancedLesson08Part1() {
             <strong>M:</strong> Hello, John. I&apos;m sorry I&apos;ve kept you waiting.
           </p>
           <p>
-            <strong>J:</strong> What&apos;s the matter? You really look worn-out! How come
+            <strong>J:</strong> What&apos;s the matter? You really look worn out! How come
             you&apos;re so late?
           </p>
           <p>
@@ -321,7 +321,7 @@ export function AdvancedLesson08Part1() {
           direction="en-ru"
           items={[
             {
-              en: "What's the matter? You really look worn-out!",
+              en: "What's the matter? You really look worn out!",
               ru: "Что случилось? Ты действительно выглядишь усталой.",
             },
             {
@@ -381,7 +381,7 @@ export function AdvancedLesson08Part1() {
             { ru: "Что случилось?", en: "What's the {{matter}}?" },
             {
               ru: "Ты действительно выглядишь усталой.",
-              en: "You really look {{worn-out}}.",
+              en: "You really look {{worn out}}.",
             },
             {
               ru: "Как это произошло, что ты так опоздала?",
@@ -607,7 +607,7 @@ export function AdvancedLesson08Part1() {
             },
             {
               ru: "Она ежедневно консультируется со мной.",
-              en: "{{She is in daily consultation with me.}}",
+              en: "{{She consults me daily.}}",
             },
             {
               ru: "Знаешь ли ты какой-нибудь хороший еженедельник?",
@@ -628,7 +628,7 @@ export function AdvancedLesson08Part1() {
             },
             {
               ru: "Я вымотался после длительного путешествия.",
-              en: "{{I'm worn-out after a long journey.}}",
+              en: "{{I'm worn out after a long journey.}}",
             },
             {
               ru: "Как это произошло, что ты опоздал на поезд?",

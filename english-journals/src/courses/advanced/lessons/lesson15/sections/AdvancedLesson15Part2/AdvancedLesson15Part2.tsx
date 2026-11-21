@@ -562,7 +562,7 @@ export function AdvancedLesson15Part2() {
         />
         <p>hotly — горячо</p>
         <ul>
-          <li>hotly-debated issue — горячо обсуждаемый вопрос</li>
+          <li>hotly debated issue — горячо обсуждаемый вопрос</li>
         </ul>
       </Group>
       <Group>

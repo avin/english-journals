@@ -48,7 +48,7 @@ export function IntermediateLesson22Part2() {
             },
             {
               ru: "Когда она добралась до бюро заказов, там было уже закрыто.",
-              en: "{{When she got to the booking-office it was already closed.}}",
+              en: "{{When she got to the booking office it was already closed.}}",
             },
             {
               ru: "Мы потеряли из вида отъезжающих путешественников.",
@@ -56,7 +56,7 @@ export function IntermediateLesson22Part2() {
             },
             {
               ru: "Комната ожидания заполнена курящими людьми.",
-              en: "{{The waiting-room is full of smoking people.}}",
+              en: "{{The waiting room is full of smoking people.}}",
             },
           ]}
         />
@@ -74,7 +74,7 @@ export function IntermediateLesson22Part2() {
             },
             {
               ru: "Та лампа для чтения стоила больших денег.",
-              en: "{{That reading-lamp cost a lot of money.}}",
+              en: "{{That reading lamp cost a lot of money.}}",
             },
             {
               ru: "Время от времени мы получали весточки от моего кузена.",

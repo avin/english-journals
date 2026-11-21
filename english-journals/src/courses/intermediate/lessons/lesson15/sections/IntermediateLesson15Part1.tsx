@@ -294,7 +294,7 @@ export function IntermediateLesson15Part1() {
               ru: "Там есть небольшой церковный двор.",
             },
             {
-              en: "I have never thought it a **sin**.",
+              en: "I have never thought it was a **sin**.",
               ru: "Я никогда не думал, что это грех.",
             },
             {
@@ -696,7 +696,7 @@ export function IntermediateLesson15Part1() {
             },
             {
               ru: "Кто из вас заработал больше всего денег?",
-              en: "{{Who of you earned the most money?}}",
+              en: "{{Which of you earned the most money?}}",
             },
             {
               ru: "Какой мальчик не хочет быть летчиком?",

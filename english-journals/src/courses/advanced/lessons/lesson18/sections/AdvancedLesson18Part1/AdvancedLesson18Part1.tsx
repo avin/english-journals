@@ -135,7 +135,7 @@ export function AdvancedLesson18Part1() {
             },
             {
               ru: "Они смеялись над его игрой на пианино.",
-              en: "{{Fun was made of his playing the piano.}}",
+              en: "{{He was made fun of for the way he played the piano.}}",
             },
             {
               ru: "Они похожи на своих родителей.",

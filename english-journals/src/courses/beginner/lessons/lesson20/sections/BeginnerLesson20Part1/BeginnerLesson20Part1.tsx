@@ -308,7 +308,7 @@ export function BeginnerLesson20Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "4. Two minus two leaves nought.", ru: "Два минус два равно нулю." },
+            { en: "4. Two minus two is zero.", ru: "Два минус два равно нулю." },
             {
               en: "All her work was for nought.",
               ru: "Вся её работа дала нулевой результат.",
@@ -317,19 +317,18 @@ export function BeginnerLesson20Part1() {
         />
         <p>
           <em>
-            В математике ноль передается как <strong>nought</strong> или <strong>naught</strong> -
-            оба читаются <span data-transcription>[nɔːt]</span>. Эти же слова употребляются и в
-            литературном языке.
+            В математике употребляется <strong>zero</strong>. В британском английском также встречается{" "}
+            <strong>nought</strong>. В литературных выражениях употребляются <strong>nought</strong>{" "}
+            и <strong>naught</strong>. Оба слова произносятся <span data-transcription>[nɔːt]</span>.
           </em>
         </p>
         <p>
           <em>
-            В Америке чаще употребляется слово <strong>zero</strong>, в Англии -{" "}
-            <strong>nought</strong>, например:
+            Сравните <strong>zero</strong> и британский вариант <strong>nought</strong>:
           </em>
         </p>
         <p>
-          You have to write it with 6 zeros. (амер.)
+          You have to write it with 6 zeros.
           <br />
           You have to write it with 6 noughts. (англ.)
         </p>
@@ -770,7 +769,7 @@ export function BeginnerLesson20Part1() {
             },
             {
               ru: "40 минус 40 равно нулю.",
-              en: "{{Forty minus forty leaves nought.}}",
+              en: "{{Forty minus forty is zero.}}",
             },
           ]}
         />

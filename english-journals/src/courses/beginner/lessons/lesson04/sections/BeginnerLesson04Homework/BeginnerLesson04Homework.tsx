@@ -15,7 +15,7 @@ export function BeginnerLesson04Homework() {
             <em>Переведите на русский язык:</em>
           </p>
           <ol>
-            <li>Do you think she wants to go by train to Kiev?</li>
+            <li>Do you think she wants to go by train to Kyiv?</li>
             <li>It’s a nice day for a long walk to that square.</li>
             <li>She will be at work in her office at five.</li>
             <li>It takes three minutes to go by bus to the shopping street.</li>

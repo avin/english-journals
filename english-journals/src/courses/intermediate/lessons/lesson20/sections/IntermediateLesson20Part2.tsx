@@ -108,7 +108,7 @@ export function IntermediateLesson20Part2() {
               ru: "{{Им казалось, что мы почти ничего об этом не знаем.}}",
             },
             {
-              en: "I suppose they are Frenchmen.",
+              en: "I suppose they are French.",
               ru: "{{Я предполагаю, что они французы.}}",
             },
             {

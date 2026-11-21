@@ -10,7 +10,7 @@ export function AdvancedLesson08Homework() {
           <li>Let me give you some fatherly advice.</li>
           <li>He took a lively interest in everything.</li>
           <li>She may have queued at the checkout for a long time.</li>
-          <li>I feel worn-out after two sleepless nights.</li>
+          <li>I feel worn out after two sleepless nights.</li>
           <li>I nearly missed my ship owing to a traffic hold-up.</li>
           <li>I&apos;ve bought a lot of stuff in that department store.</li>
         </ol>

@@ -247,7 +247,7 @@ export function AdvancedLesson29Appendix() {
               <td>печенье, пирожное</td>
             </tr>
             <tr>
-              <td>centre</td>
+              <td>city centre</td>
               <td>downtown</td>
               <td>центр (города)</td>
             </tr>

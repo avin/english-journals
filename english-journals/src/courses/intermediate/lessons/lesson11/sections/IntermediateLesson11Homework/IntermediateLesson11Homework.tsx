@@ -38,7 +38,7 @@ export function IntermediateLesson11Homework() {
             <li>All of people want to be happy.</li>
             <li>We go there each days.</li>
             <li>This set is no longer for sale. Neither has that one.</li>
-            <li>Either of those five persons will be asked to help.</li>
+            <li>Either of those five people will be asked to help.</li>
             <li>It weared out soon.</li>
           </ol>
         </Group>

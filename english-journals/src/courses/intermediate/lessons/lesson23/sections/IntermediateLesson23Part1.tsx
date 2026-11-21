@@ -212,7 +212,7 @@ export function IntermediateLesson23Part1() {
         <VocabList
           items={[
             { en: "postcard", ru: "открытка" },
-            { en: "telegram", ru: "телеграмма" },
+            { en: "telegram", ru: "телеграмма (традиционная телеграфная связь)" },
             { en: "envelope", ru: "конверт" },
             { en: "addressee", ru: "адресат" },
             { en: "sender", ru: "отправитель" },
@@ -235,7 +235,7 @@ export function IntermediateLesson23Part1() {
             { en: "mail-service", ru: "почтовые услуги" },
             { en: "postcard", ru: "открытка" },
             { en: "letter box", ru: "почтовый ящик" },
-            { en: "telegram", ru: "телеграмма" },
+            { en: "telegram", ru: "телеграмма (традиционная телеграфная связь)" },
             { en: "counter clerk", ru: "почтовый служащий" },
             { en: "post", ru: "почта (как учреждение, институт)" },
             { en: "postage", ru: "почтовая оплата" },
@@ -616,7 +616,7 @@ export function IntermediateLesson23Part1() {
               ru: "Я забыл закрыть дверь.",
             },
             {
-              en: "She **proposed** __to send/sending__ a telegram.",
+              en: "She **proposed** __sending__ a telegram.",
               ru: "Она предложила послать телеграмму.",
             },
             {
@@ -692,7 +692,7 @@ export function IntermediateLesson23Part1() {
             },
             {
               ru: "Я предлагаю выслать им это заявление.",
-              en: "{{I propose to mail/mailing the statement to them.}}",
+              en: "{{I suggest mailing the statement to them.}}",
             },
             {
               ru: "Он отрицал, что сказал это кому-нибудь.",

@@ -141,11 +141,11 @@ export function AdvancedLesson27Part1() {
               },
               {
                 ru: "Он изменил свою прическу, чтобы его не узнали.",
-                en: "{{He had changed his hairstyle lest he should be recognized.}}",
+                en: "{{He had changed his hairstyle so that he wouldn’t be recognized.}}",
               },
               {
                 ru: "Возьми зонт (для того), чтобы не промокнуть.",
-                en: "{{Take the umbrella in order that you may not get wet.}}",
+                en: "{{Take the umbrella so that you don't get wet.}}",
               },
               {
                 ru: "Я вышел раньше, чтобы они могли поговорить между собой.",
@@ -308,7 +308,7 @@ export function AdvancedLesson27Part1() {
             },
             {
               ru: "Я не верю, чтобы у него было какое-нибудь криминальное прошлое.",
-              en: "I don't believe him to have a {{criminal record.}}",
+              en: "I don't believe he has a {{criminal record.}}",
             },
           ]}
         />

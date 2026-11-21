@@ -434,7 +434,7 @@ export function IntermediateLesson01Part1() {
               ru: "Они поедут поездом.",
             },
             {
-              en: "She will **leave** for Kharkov tomorrow.",
+              en: "She will **leave** for Kharkiv tomorrow.",
               ru: "Она завтра уедет в Харьков.",
             },
           ]}

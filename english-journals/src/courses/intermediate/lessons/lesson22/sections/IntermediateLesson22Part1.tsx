@@ -680,18 +680,18 @@ export function IntermediateLesson22Part1() {
         </p>
         <VocabList
           items={[
-            { en: "a sleeping-pill", ru: "снотворная таблетка" },
-            { en: "a reading-lamp", ru: "лампа для чтения" },
-            { en: "writing-paper", ru: "писчая бумага" },
-            { en: "the living-room", ru: "гостиная, общая комната" },
-            { en: "the waiting-room", ru: "комната (зал) ожидания" },
-            { en: "living-conditions", ru: "условия жизни" },
-            { en: "a warning-light", ru: "предупредительные огни" },
+            { en: "a sleeping pill", ru: "снотворная таблетка" },
+            { en: "a reading lamp", ru: "лампа для чтения" },
+            { en: "writing paper", ru: "писчая бумага" },
+            { en: "the living room", ru: "гостиная, общая комната" },
+            { en: "the waiting room", ru: "комната (зал) ожидания" },
+            { en: "living conditions", ru: "условия жизни" },
+            { en: "a warning light", ru: "предупредительные огни" },
             { en: "a shopping centre", ru: "торговый центр" },
             { en: "a removal van", ru: "мебельный фургон" },
-            { en: "a booking-office", ru: "бюро заказов" },
-            { en: "a drinking-song", ru: "застольная песня" },
-            { en: "a parking-space", ru: "место для стоянки" },
+            { en: "a booking office", ru: "бюро заказов" },
+            { en: "a drinking song", ru: "застольная песня" },
+            { en: "a parking space", ru: "место для стоянки" },
           ]}
         />
         <p>
@@ -723,14 +723,14 @@ export function IntermediateLesson22Part1() {
           </i>
         </p>
         <p>
-          <i>Употребление дефиса может помочь понять значение словосочетания, например:</i>
+          <i>Сложное существительное и словосочетание с причастием могут обозначать разные вещи:</i>
         </p>
         <TransExercise
           direction="en-ru"
           excludeFromPractice
           items={[
             {
-              en: "a singing-bird",
+              en: "a songbird",
               ru: "певчая птица (*умеет петь вообще*)",
             },
             {
@@ -741,8 +741,8 @@ export function IntermediateLesson22Part1() {
         />
         <p>
           <i>
-            Часто дефис в сложных существительных не ставится. Это характерно для случаев, когда их
-            значение устойчиво. Например, нельзя перевести словосочетание{" "}
+            Сложные существительные могут писаться слитно, раздельно или через дефис. У них может быть
+            особое значение. Например, нельзя перевести словосочетание{" "}
             <b>writing paper　писчая бумага</b> как «бумага, которая пишет».
           </i>
         </p>
@@ -758,7 +758,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               ru: "Иногда трудно найти место для стоянки.",
-              en: "{{Sometimes it is difficult to find a parking-space.}}",
+              en: "{{Sometimes it is difficult to find a parking space.}}",
             },
             {
               ru: "Водитель сказал, что он не видел играющего ребенка.",
@@ -774,11 +774,11 @@ export function IntermediateLesson22Part1() {
             },
             {
               ru: "Ты найдешь газету в гостиной.",
-              en: "{{You will find the newspaper in the living-room.}}",
+              en: "{{You will find the newspaper in the living room.}}",
             },
             {
               ru: "Этот предупредительный огонь совсем не работает.",
-              en: "{{The warning-light does not work at all.}}",
+              en: "{{The warning light does not work at all.}}",
             },
             {
               ru: "На обочине дороги лежит горящий автомобиль.",
@@ -786,7 +786,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               ru: "Это одна из самых старых застольных песен, мне известных.",
-              en: "{{This is one of the oldest drinking-songs I know.}}",
+              en: "{{This is one of the oldest drinking songs I know.}}",
             },
             {
               ru: "Улицы были заполнены танцующими людьми.",
@@ -837,7 +837,7 @@ export function IntermediateLesson22Part1() {
             { ru: "Слышишь ли ты тот шум?", en: "{{Do you hear that noise?}}" },
             {
               ru: "То, что ты слышал, было мяуканием кота.",
-              en: "{{What you heard was a mewing cat.}}",
+              en: "{{What you heard was a meowing cat.}}",
             },
             {
               ru: "Они думают о переезде в другой город.",
@@ -849,7 +849,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               ru: "Я думаю, что тебе нужны очки для чтения.",
-              en: "{{I think you need reading spectacles.}}",
+              en: "{{I think you need reading glasses.}}",
             },
           ]}
         />

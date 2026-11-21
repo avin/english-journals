@@ -115,7 +115,7 @@ export function IntermediateLesson0506Vocabulary() {
               { en: "Romania", ru: "Румыния" },
               { en: "Russia", ru: "Россия" },
               { en: "satellite", ru: "спутник" },
-              { en: "score", ru: "счет, два десятка" },
+              { en: "score", ru: "счёт; два десятка (устар.)" },
               { en: "series", ru: "серия, ряд, последовательность" },
               { en: "servant", ru: "слуга" },
               { en: "several", ru: "несколько" },

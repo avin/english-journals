@@ -44,7 +44,7 @@ export function IntermediateLesson06Appendix() {
         <p>
           <strong>five gross of</strong> pens
           <br />
-          <strong>a few score</strong> years
+          <strong>a few score</strong> years (устар.)
         </p>
       </Group>
       <Group>

@@ -18,7 +18,7 @@ export function IntermediateLesson32Appendix() {
               en: "to be capable of",
               ru: "быть способным к..., быть в состоянии что-либо сделать",
             },
-            { en: "to be in want of", ru: "нуждаться в ком-либо, чем-либо" },
+            { en: "to be in want of", ru: "нуждаться в ком-либо, чем-либо (книжное; обычно need)" },
           ]}
         />
       </Group>

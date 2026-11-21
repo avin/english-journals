@@ -40,7 +40,7 @@ export function AdvancedLesson32Homework() {
                 prompt: "I haven’t seen him since _____ 1950s.",
                 options: ["a. the", "b. a", "c. —"],
               },
-              { prompt: "You’re wanted on _____ phone.", options: ["a. the", "b. a", "c. —"] },
+              { prompt: "Someone is on _____ phone for you.", options: ["a. the", "b. a", "c. —"] },
               { prompt: "Would you like _____ potatoes?", options: ["a. some", "b. any", "c. —"] },
               {
                 prompt: "She was _____ Johnson before she got married.",

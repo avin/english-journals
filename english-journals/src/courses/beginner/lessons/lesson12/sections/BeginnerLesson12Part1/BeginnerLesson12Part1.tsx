@@ -100,7 +100,7 @@ export function BeginnerLesson12Part1() {
               en: "Give me that {{ashtray}}, please.",
             },
             { ru: "Это на полу.", en: "It is on the {{floor}}." },
-            { ru: "У тебя тоже есть камин?", en: "Have you got a {{fireplace}} too?" },
+            { ru: "У тебя тоже есть камин?", en: "Do you have a {{fireplace}} too?" },
           ]}
         />
       </Group>

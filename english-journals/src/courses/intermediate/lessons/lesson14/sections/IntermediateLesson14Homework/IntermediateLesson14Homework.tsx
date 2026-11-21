@@ -9,10 +9,10 @@ export function IntermediateLesson14Homework() {
         <Group>
           <p>Переведите на русский язык:</p>
           <ol>
-            <li>Need you listen to them?</li>
+            <li>Do you need to listen to them?</li>
             <li>You needn’t have read all of it.</li>
             <li>They had to believe what they were told.</li>
-            <li>Dare you be late for work?</li>
+            <li>Do you dare to be late for work?</li>
             <li>They are used to earning much.</li>
             <li>He used to be fond of it.</li>
           </ol>
@@ -36,9 +36,9 @@ export function IntermediateLesson14Homework() {
           <p>В каждом предложении найдите ошибку:</p>
           <ol>
             <li>You needn’t have borrow so much money.</li>
-            <li>Needs he know?</li>
-            <li>He dare not say that yesterday.</li>
-            <li>Used he go there?</li>
+            <li>Does he needs to know?</li>
+            <li>He doesn’t dare to say that yesterday.</li>
+            <li>Did he use go there?</li>
             <li>He didn’t used to work hard.</li>
           </ol>
         </Group>

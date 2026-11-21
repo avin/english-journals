@@ -594,7 +594,7 @@ export function IntermediateLesson17Part2() {
             },
             {
               en: "How do you do?",
-              ru: "Здравствуйте (официальное приветствие при знакомстве).",
+              ru: "Здравствуйте (традиционное формальное приветствие при знакомстве, сейчас редкое).",
             },
             { en: "I’m looking forward to it.", ru: "Я рад этому (ожидаю это с нетерпением)." },
             {
@@ -717,7 +717,7 @@ export function IntermediateLesson17Part2() {
               ru: "Об их разводе много говорили.",
               en: "{{Their divorce was much talked about.}}",
             },
-            { ru: "Кому посвящён роман?", en: "{{Whom is the novel dedicated to?}}" },
+            { ru: "Кому посвящён роман?", en: "{{Who is the novel dedicated to?}}" },
             {
               ru: "Я скоро увижусь с вами снова?",
               en: "{{Will I be seeing you again soon?}}",

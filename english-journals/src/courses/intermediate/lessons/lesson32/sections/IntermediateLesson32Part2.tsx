@@ -100,7 +100,7 @@ export function IntermediateLesson32Part2() {
             },
             {
               ru: "Мы снабдим тебя всеми письменными принадлежностями, в которых ты нуждаешься.",
-              en: "{{We shall supply you with all the writing materials you need.}}",
+              en: "{{We will supply you with all the stationery you need.}}",
             },
             {
               ru: "Дети с нетерпением ждут рождественских каникул.",

@@ -121,7 +121,7 @@ export function AdvancedLesson12Part2() {
               en: "{{I'd rather we stopped working now.}}",
             },
             { ru: "Будет ли у нас сейчас ланч?", en: "{{Shall we have lunch now?}}" },
-            { ru: "Должно ли это случиться?", en: "{{Need it happen?}}" },
+            { ru: "Должно ли это случиться?", en: "{{Does it need to happen?}}" },
             { ru: "Боже, храни Королеву!", en: "{{God save the Queen!}}" },
             {
               ru: "Если бы только я послушал своих родителей!",

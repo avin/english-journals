@@ -10,7 +10,7 @@ export function IntermediateLesson04Homework() {
           <p>Переведите на русский язык:</p>
           <ol>
             <li>The mechanic says she needs a new engine.</li>
-            <li>These pens are for your brother and yourself.</li>
+            <li>These pens are for your brother and you.</li>
             <li>They will have to resign themselves to it.</li>
             <li>The new time-table is now lying in front of you.</li>
             <li>She can do ninety miles an hour.</li>

@@ -193,11 +193,11 @@ export function IntermediateLesson25Part1() {
           items={[
             { en: "food poisoning", ru: "пищевое отравление" },
             { en: "heart attack", ru: "сердечный удар, приступ, инфаркт" },
-            { en: "infirmity", ru: "немощь, дряхлость, слабость" },
+            { en: "infirmity", ru: "немощь, дряхлость, слабость (книжное)" },
             { en: "hearing aid", ru: "слуховой аппарат" },
             { en: "ulcer", ru: "язва, нарыв" },
             { en: "rash", ru: "сыпь" },
-            { en: "mixture", ru: "микстура, смесь" },
+            { en: "liquid medicine", ru: "микстура" },
             { en: "first aid", ru: "первая помощь" },
             { en: "victim", ru: "жертва" },
             { en: "scratch", ru: "царапина" },
@@ -210,13 +210,13 @@ export function IntermediateLesson25Part1() {
         <p>А теперь в другом порядке:</p>
         <VocabList
           items={[
-            { en: "mixture", ru: "микстура, смесь" },
+            { en: "liquid medicine", ru: "микстура" },
             { en: "ulcer", ru: "язва, нарыв" },
             { en: "food poisoning", ru: "пищевое отравление" },
             { en: "first aid", ru: "первая помощь" },
             { en: "rash", ru: "сыпь" },
             { en: "stroke", ru: "инсульт" },
-            { en: "infirmity", ru: "немощь, дряхлость, слабость" },
+            { en: "infirmity", ru: "немощь, дряхлость, слабость (книжное)" },
             { en: "heart attack", ru: "сердечный удар, приступ, инфаркт" },
             { en: "scratch", ru: "царапина" },
             { en: "hearing", ru: "слух" },
@@ -269,7 +269,7 @@ export function IntermediateLesson25Part1() {
               ru: "У него не было ничего серьезнее нескольких царапин.",
             },
             {
-              en: "Take this **mixture** twice a day.",
+              en: "Take this **liquid medicine** twice a day.",
               ru: "Принимай эту микстуру дважды в день.",
             },
             {
@@ -298,7 +298,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               ru: "Эта микстура имеет ужасный вкус.",
-              en: "This {{mixture}} tastes horrible.",
+              en: "This {{liquid medicine}} tastes horrible.",
             },
             {
               ru: "Знаешь ли ты, что вызывает эту сыпь?",
@@ -462,7 +462,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               ru: "Это было слышно только людям в нескольких первых рядах.",
-              en: "It was {{audible}} only to the persons in the first few rows.",
+              en: "It was {{audible}} only to the people in the first few rows.",
             },
             {
               ru: "Косоглазая девочка была осмеяна другими детьми.",
@@ -586,7 +586,7 @@ export function IntermediateLesson25Part1() {
         </p>
         <VocabList
           items={[
-            { en: "the Kiev museums", ru: "киевские музеи" },
+            { en: "the Kyiv museums", ru: "киевские музеи" },
             { en: "the London docks", ru: "лондонские доки" },
             { en: "the Amsterdam canals", ru: "амстердамские каналы" },
             { en: "the Paris traffic", ru: "парижское уличное движение" },
@@ -632,7 +632,7 @@ export function IntermediateLesson25Part1() {
             { en: "This is a great improvement.", ru: "Это большое улучшение." },
             { en: "She was scared out of her wits.", ru: "Она ужасно испугалась." },
             { en: "The situation is rather hopeless.", ru: "Ситуация скорее безнадежная." },
-            { en: "They inquired after your health.", ru: "Они интересовались твоим здоровьем." },
+            { en: "They asked how you were feeling.", ru: "Они интересовались твоим здоровьем." },
           ]}
         />
       </Group>
@@ -700,7 +700,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               ru: "Киевские газеты сегодня не выйдут.",
-              en: "{{The Kiev papers won’t come out today.}}",
+              en: "{{The Kyiv papers won’t come out today.}}",
             },
             {
               ru: "Такой шелковый галстук слишком дорогой для меня.",

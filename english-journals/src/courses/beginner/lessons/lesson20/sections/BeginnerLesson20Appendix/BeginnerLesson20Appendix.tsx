@@ -28,7 +28,7 @@ export function BeginnerLesson20Appendix() {
           <br />
           -6° C: six degrees below zero (меры, напр., температура)
           <br />
-          5-5=0: Five minus five leaves nought. (математика)
+          5-5=0: Five minus five is zero. (математика)
           <br />
           All her work was for nought. (литературный язык)
         </p>

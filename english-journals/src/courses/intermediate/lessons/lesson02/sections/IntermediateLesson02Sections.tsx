@@ -109,7 +109,7 @@ export function IntermediateLesson02Part1() {
               },
               {
                 ru: "Они едут *в Киев*.",
-                en: "They are going {{to}} Kiev.",
+                en: "They are going {{to}} Kyiv.",
               },
               { ru: "В стакане есть вода.", en: "There is water {{in}} the glass." },
               {
@@ -195,7 +195,7 @@ export function IntermediateLesson02Part1() {
             },
             {
               ru: "Мы ходим на рынок каждую неделю.",
-              en: "We go to {{market}} every week.",
+              en: "We go to {{the market}} every week.",
             },
             {
               ru: "Если мы пойдем пешком, то дорога обойдётся дешевле всего.",
@@ -314,7 +314,7 @@ export function IntermediateLesson02Part1() {
               ru: "Самолеты ремонтируют в ангарах.",
             },
             {
-              en: "The **crew** consists of eight persons.",
+              en: "The **crew** consists of eight people.",
               ru: "Экипаж состоит из восьми человек.",
             },
             {
@@ -330,7 +330,7 @@ export function IntermediateLesson02Part1() {
               ru: "Пилот управляет самолетом.",
             },
             {
-              en: "They took leave of us in the **departure lounge**.",
+              en: "They said goodbye to us in the **departure lounge**.",
               ru: "Они попрощались с нами в зале вылета.",
             },
           ]}
@@ -387,7 +387,7 @@ export function IntermediateLesson02Part1() {
             },
             {
               ru: "Мы сменим экипаж в Харькове.",
-              en: "We will get another {{crew}} at Kharkov.",
+              en: "We will get another {{crew}} at Kharkiv.",
             },
           ]}
         />
@@ -628,7 +628,7 @@ export function IntermediateLesson02Part1() {
             { en: "to lose sight of", ru: "потерять из виду" },
             { en: "to lose patience", ru: "потерять терпение" },
             { en: "to declare war on", ru: "объявить войну" },
-            { en: "to put to flight", ru: "обращать в бегство" },
+            { en: "to put to flight", ru: "обращать в бегство (книжн.)" },
             { en: "to be on duty", ru: "быть на посту, дежурить" },
           ]}
         />
@@ -937,7 +937,7 @@ export function IntermediateLesson02Part1() {
         <p>
           cr<u>ew</u> — y<u>ou</u> — bl<u>ue</u> — t<u>oo</u> — s<u>oo</u>n<br />b<u>oa</u>rd — l
           <u>aw</u> — s<u>aw</u> — d<u>aw</u>n — t<u>a</u>ll
-          <br />h<u>o</u>stess — g<u>o</u> — kn<u>ow</u> — s<u>o</u> — al<u>o</u>ne
+          <br />h<u>o</u>me — g<u>o</u> — kn<u>ow</u> — s<u>o</u> — al<u>o</u>ne
           <br />
           cr<u>a</u>sh — b<u>a</u>ck — st<u>a</u>mp — bl<u>a</u>ck — att<u>a</u>ck
         </p>

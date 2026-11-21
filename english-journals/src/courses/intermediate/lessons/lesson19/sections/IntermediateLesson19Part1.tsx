@@ -308,7 +308,7 @@ export function IntermediateLesson19Part1() {
             },
             {
               ru: "На наши предупреждения не обращали внимания.",
-              en: "Our {{warnings}} were not paid attention to.",
+              en: "No attention was paid to our {{warnings}}.",
             },
             {
               ru: "Вы действительно можете умереть от разрыва сердца?",
@@ -449,7 +449,7 @@ export function IntermediateLesson19Part1() {
             },
             {
               ru: "Он имеет солидное предприятие в Киеве.",
-              en: "He has a {{sound}} business in Kiev.",
+              en: "He has a {{sound}} business in Kyiv.",
             },
             {
               ru: "Не глотай таких больших кусков!",

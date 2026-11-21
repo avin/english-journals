@@ -232,7 +232,7 @@ export function IntermediateLesson07Part1() {
             { en: "bear", ru: "медведь" },
             { en: "shark", ru: "акула" },
             { en: "prey", ru: "добыча" },
-            { en: "beast of prey", ru: "хищник" },
+            { en: "beast of prey", ru: "хищник (книжн.)" },
             { en: "tusks", ru: "клыки, бивни" },
             { en: "cheetah", ru: "гепард" },
             { en: "vulture", ru: "стервятник, хищник" },
@@ -248,7 +248,7 @@ export function IntermediateLesson07Part1() {
             { en: "beetle", ru: "жук" },
             { en: "vulture", ru: "стервятник, хищник" },
             { en: "crocodile", ru: "крокодил" },
-            { en: "beast of prey", ru: "хищник" },
+            { en: "beast of prey", ru: "хищник (книжн.)" },
             { en: "bear", ru: "медведь" },
             { en: "tusks", ru: "клыки, бивни" },
             { en: "cheetah", ru: "гепард" },
@@ -284,8 +284,8 @@ export function IntermediateLesson07Part1() {
               ru: "Хорошо ли держать диких животных в клетках?",
             },
             {
-              en: "«**Beast of prey**» is another name for «predators».",
-              ru: "«Бист ов прэй» - это еще одно название хищников.",
+              en: "“**Beast of prey**” is an older name for a predator.",
+              ru: "Beast of prey — старое название хищника.",
             },
             {
               en: "Many **bears** live in cold climates.",
@@ -353,7 +353,7 @@ export function IntermediateLesson07Part1() {
             },
             {
               ru: "Хищники убивают только тогда, когда они голодны?",
-              en: "Do {{beasts}} of prey kill only when they are hungry?",
+              en: "Do {{predators}} kill only when they are hungry?",
             },
             {
               ru: "Смотри! Крокодил входит в воду.",
@@ -376,7 +376,7 @@ export function IntermediateLesson07Part1() {
           items={[
             { en: "savage", ru: "дикий, свирепый" },
             { en: "to sting", ru: "жалить" },
-            { en: "beastly", ru: "грубый, ужасный, отвратительный" },
+            { en: "beastly", ru: "грубый, ужасный, отвратительный (брит., разг.)" },
             { en: "to outrun", ru: "опережать, обгонять" },
             { en: "striped", ru: "полосатый" },
             { en: "to tear", ru: "рвать, царапать, ранить" },
@@ -409,8 +409,8 @@ export function IntermediateLesson07Part1() {
           direction="en-ru"
           items={[
             {
-              en: "«**Beastly**» is another word for «brutal».",
-              ru: "«Бистли» - это синоним слова «брутал» - «жестокий».",
+              en: "“**Beastly**” can mean “very unpleasant” in British English.",
+              ru: "В британском английском beastly может означать «очень неприятный».",
             },
             {
               en: "Wasps **sting** when they are made angry.",

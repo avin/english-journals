@@ -394,7 +394,7 @@ export function AdvancedLesson14Part1() {
             In China the ideogram for a man who has attained wisdom and serenity is a combination of
             the word for "man" and "mountain". Inner tranquillity and the knowledge of self are
             linked to the concept of a mountain. Ascending a mountain is not only a physical feat;
-            it is, above all, a spiritual attainment as man spiritually unites with nature.
+            it is, above all, a spiritual attainment as people spiritually unite with nature.
           </p>
           <p>
             In view of it, humans must learn that they should not "conquer" all things around them.
@@ -417,7 +417,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               en: "What does ascending a mountain mean?",
-              en2: "{{Ascending a mountain is not only a physical feat; it is, above all, a spiritual attainment as man spiritually unites with nature.}}",
+              en2: "{{Ascending a mountain is not only a physical feat; it is, above all, a spiritual attainment as people spiritually unite with nature.}}",
             },
             {
               en: "What must humans learn?",
@@ -444,7 +444,7 @@ export function AdvancedLesson14Part1() {
               ru: "Восхождение на гору — это не только физический подвиг;",
             },
             {
-              en: "it is, above all, a spiritual attainment as man spiritually unites with nature.",
+              en: "it is, above all, a spiritual attainment as people spiritually unite with nature.",
               ru: "это, прежде всего, духовное достижение, когда человек духовно объединяется с природой.",
             },
             {
@@ -511,18 +511,18 @@ export function AdvancedLesson14Part1() {
           имя, именем (закона)
         </p>
         <p>
-          A woman by the name Brown called you yesterday. — Женщина по фамилии Браун звонила вчера
+          A woman by the name of Brown called you yesterday. — Женщина по фамилии Браун звонила вчера
           тебе.
         </p>
         <p>Stop it in the name of the law! — Именем закона, прекрати это!</p>
       </Group>
       <Group>
         <p>
-          <strong>at the point of</strong> — буквально перед; <strong>to be on the point of</strong>{" "}
+          <strong>at the point of</strong> — буквально перед (книжное); <strong>to be on the point of</strong>{" "}
           — как раз собираться что-то сделать
         </p>
         <p>
-          He is at the point of death. — Он при смерти. (досл.: Он уже буквально перед смертью.)
+          He is at the point of death. — Он при смерти. (досл.: Он уже буквально перед смертью; книжное выражение.)
         </p>
         <p>
           I was on the point of going to bed when my mother phoned. — Я как раз собирался пойти

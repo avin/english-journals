@@ -23,7 +23,7 @@ export function IntermediateLesson02Appendix() {
         <p>
           to lose patience
           <br />
-          to put to flight
+          to put to flight (книжн.)
           <br />
           to be at stake
         </p>

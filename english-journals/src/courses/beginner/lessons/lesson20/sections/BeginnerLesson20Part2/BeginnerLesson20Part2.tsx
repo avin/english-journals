@@ -191,7 +191,7 @@ export function BeginnerLesson20Part2() {
             },
             {
               ru: "У них почти нет подушек.",
-              en: "{{They have hardly got any pillows.}}",
+              en: "{{They have hardly any pillows.}}",
             },
             {
               ru: "Никому не нравится эта душная жара.",

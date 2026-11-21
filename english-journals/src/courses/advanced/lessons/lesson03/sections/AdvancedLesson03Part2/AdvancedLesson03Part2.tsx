@@ -161,7 +161,7 @@ export function AdvancedLesson03Part2() {
             { en: "watchful", ru: "внимательный, бдительный" },
             { en: "gorgeous", ru: "прекрасный, великолепный, пышный" },
             { en: "to be a trial", ru: "быть проблемой, доставлять беспокойство" },
-            { en: "life-guard", ru: "спасатель" },
+            { en: "lifeguard", ru: "спасатель" },
             { en: "to drag", ru: "тянуть" },
             { en: "to go sightseeing", ru: "посещать (достопримечательности)" },
           ]}
@@ -230,7 +230,7 @@ export function AdvancedLesson03Part2() {
               ru: "Этот ребенок *сущее наказание* для его родителей.",
             },
             {
-              en: "His son will work as a **life-guard** during his summer holidays.",
+              en: "His son will work as a **lifeguard** during his summer holidays.",
               ru: "Его сын будет работать *спасателем* во время его летнего отпуска.",
             },
           ]}
@@ -279,7 +279,7 @@ export function AdvancedLesson03Part2() {
           </p>
           <p>
             <strong>J:</strong> OK. Look at the notice over there. It says: &quot;Guarded
-            Beach&quot;. That&apos;s what we need. I must be sure there are life-guards on the beach
+            Beach&quot;. That&apos;s what we need. I must be sure there are lifeguards on the beach
             to keep a watchful eye on us when we&apos;re in the water.
           </p>
           <p>
@@ -344,7 +344,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               ru: "Я должен быть уверен, что на пляже есть спасатели, которые следят за нами, когда мы в воде.",
-              en: "I must be sure there are {{life-guards}} on the beach to {{keep a watchful eye on us}} when we're in the water.",
+              en: "I must be sure there are {{lifeguards}} on the beach to {{keep a watchful eye on us}} when we're in the water.",
             },
             {
               ru: "Любимая, ты прекрасно выглядишь со своим загаром.",

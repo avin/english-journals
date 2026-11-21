@@ -169,7 +169,7 @@ export function IntermediateLesson32Part1() {
             },
             {
               ru: "Эту болезнь уже нельзя вылечить.",
-              en: "{{The illness is past treating now.}}",
+              en: "{{The illness can no longer be cured.}}",
             },
             {
               ru: "Ты забыл поменять деньги?",
@@ -335,7 +335,7 @@ export function IntermediateLesson32Part1() {
             },
             {
               ru: "Невежество - злейший враг человечества.",
-              en: "{{Ignorance}} is the worst enemy of mankind.",
+              en: "{{Ignorance}} is the worst enemy of humanity.",
             },
             {
               ru: "На прочтение этого резюме требуется немного времени.",
@@ -488,12 +488,12 @@ export function IntermediateLesson32Part1() {
           items={[
             { en: "to approve of", ru: "одобрять" },
             { en: "to dispose of", ru: "распорядиться, отделаться (от чего-либо)" },
-            { en: "to be in want of", ru: "нуждаться в ком-либо, чем-либо" },
+            { en: "to be in want of", ru: "нуждаться в ком-либо, чем-либо (книжное; обычно need)" },
             { en: "to be innocent of", ru: "быть невиновным" },
             { en: "to die of", ru: "умереть от..." },
             { en: "to despair of", ru: "потерять надежду" },
             { en: "to accuse of", ru: "обвинять в чем-либо" },
-            { en: "to avail oneself of", ru: "пользоваться, воспользоваться" },
+            { en: "to avail oneself of", ru: "пользоваться, воспользоваться (официальное)" },
             { en: "to boast of", ru: "хвастаться, хвалиться" },
             { en: "to complain of", ru: "жаловаться на..." },
             { en: "to be convinced of", ru: "быть уверенным в..., убежденным в..." },
@@ -621,7 +621,7 @@ export function IntermediateLesson32Part1() {
             },
             {
               ru: "Я воспользовался случаем, чтобы с ней познакомиться.",
-              en: "I {{jumped at}} the opportunity to make her acquaintance.",
+              en: "I {{jumped at}} the opportunity to meet her.",
             },
           ]}
         />
@@ -771,7 +771,7 @@ export function IntermediateLesson32Part1() {
           items={[
             {
               ru: "Мы нуждаемся в хорошем секретаре.",
-              en: "{{We are in want of a good secretary.}}",
+              en: "{{We need a good secretary.}}",
             },
             {
               ru: "Я надеюсь, что ты одобряешь изменения, которые я сделал.",

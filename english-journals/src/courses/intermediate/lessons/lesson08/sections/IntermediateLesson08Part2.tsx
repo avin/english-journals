@@ -62,7 +62,7 @@ export function IntermediateLesson08Part2() {
             },
             {
               ru: "Я никогда не слышал более искренней речи.",
-              en: "{{I have never heard a sincerer speech.}}",
+              en: "{{I have never heard a more sincere speech.}}",
             },
             {
               ru: "У нее глубокие знания о земноводных.",
@@ -177,7 +177,7 @@ export function IntermediateLesson08Part2() {
             },
             {
               ru: "Я тем более разочарован, так как он мой родной брат.",
-              en: "I am {{the more disappointed}} because he is my own brother.",
+              en: "I am {{even more disappointed}} because he is my own brother.",
             },
             {
               ru: "Это радио работает только на электричестве.",

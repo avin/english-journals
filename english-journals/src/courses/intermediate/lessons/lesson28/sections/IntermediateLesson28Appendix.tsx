@@ -44,7 +44,7 @@ export function IntermediateLesson28Appendix() {
               ru: "Она является такой, какой она всегда хотела быть.",
             },
             {
-              en: "She doesn’t look what she really is.",
+              en: "She isn’t what she seems.",
               ru: "Она не выглядит такой, какой есть на самом деле.",
             },
           ]}

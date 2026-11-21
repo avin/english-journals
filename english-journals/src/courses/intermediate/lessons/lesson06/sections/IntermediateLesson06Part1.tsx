@@ -316,7 +316,7 @@ export function IntermediateLesson06Part1() {
             },
             {
               ru: "Человек - это тоже млекопитающее.",
-              en: "A man is a {{mammal}} too.",
+              en: "People are {{mammals}} too.",
             },
             {
               ru: "Большинство китов живет в холодных морях и океанах.",
@@ -681,7 +681,7 @@ export function IntermediateLesson06Part1() {
           items={[
             { en: "dozen", ru: "дюжина" },
             { en: "gross", ru: "гросс (12 дюжин), множество" },
-            { en: "score", ru: "два десятка, множество" },
+            { en: "score", ru: "два десятка (устар.); scores of — множество" },
             { en: "team", ru: "упряжка (лошадей)" },
           ]}
         />
@@ -691,8 +691,9 @@ export function IntermediateLesson06Part1() {
             <strong>score</strong> стоят в единственном числе, а <strong>team</strong> после
             числительных больше единицы — во множественном. После слов <strong>gross</strong> и{" "}
             <strong>team</strong> употребляется предлог <strong>of</strong>, а после слов{" "}
-            <strong>dozen</strong> и <strong>score</strong> предлог <strong>of</strong> не
-            употребляется:
+            <strong>dozen</strong> предлог <strong>of</strong> не употребляется. Без <strong>of</strong>{" "}
+            встречается и старинная форма <strong>score</strong> с числительным. В обычной речи{" "}
+            говорят <strong>sixty years</strong> вместо <strong>three score years</strong>:
           </em>
         </p>
         <TransExercise

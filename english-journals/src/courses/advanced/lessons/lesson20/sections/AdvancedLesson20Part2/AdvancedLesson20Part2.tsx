@@ -38,7 +38,7 @@ export function AdvancedLesson20Part2() {
             },
             {
               ru: "Он сдал экзамен лучше, чем ожидалось.",
-              en: "{{He passed the exam beyond expectation.}}",
+              en: "{{He passed the exam beyond expectations.}}",
             },
             {
               ru: "Они были игроками без всяких шансов на победу.",

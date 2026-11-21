@@ -28,7 +28,7 @@ export function AdvancedLesson1920Vocabulary() {
               { en: "to hike", ru: "путешествовать, ходить пешком" },
               { en: "to hoe", ru: "выпалывать мотыгой" },
               { en: "homeless", ru: "бездомный" },
-              { en: "to hump", ru: "носить, двигать (что-то тяжелое)" },
+              { en: "to lug", ru: "носить, двигать (что-то тяжелое)" },
               { en: "if the worst comes to the worst", ru: "в самом худшем случае" },
               { en: "to let down", ru: "подвести, отказать в помощи" },
               { en: "to loathe", ru: "ненавидеть, чувствовать отвращение" },

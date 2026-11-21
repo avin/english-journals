@@ -109,7 +109,7 @@ export function AdvancedLesson08Vocabulary() {
               { en: "weekly", ru: "1) еженедельник; 2) недельный; 3) еженедельно, понедельно" },
               { en: "What's the matter?", ru: "Что случилось? Что происходит?" },
               { en: "womanly", ru: "женский, женственный" },
-              { en: "worn-out", ru: "уставший, измученный" },
+              { en: "worn out", ru: "уставший, измученный" },
               { en: "yearly", ru: "1) ежегодник; 2) годовой; 3) ежегодно" },
               { en: "tusk", ru: "бивень, клык" },
               { en: "reptile", ru: "рептилия" },

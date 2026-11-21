@@ -19,7 +19,7 @@ export function BeginnerLesson07Part2() {
               ru: "Её мать - *бедная* женщина.",
             },
             { en: "My sister is **rich**.", ru: "Моя сестра *богата*." },
-            { en: "I was in Kiev **long ago**.", ru: "Я *давно* был в Киеве." },
+            { en: "I was in Kyiv **long ago**.", ru: "Я *давно* был в Киеве." },
             { en: "Is a **cat** a nice animal?", ru: "*Кот* милое животное?" },
             {
               en: "We will visit her **tonight**.",
@@ -199,7 +199,7 @@ export function BeginnerLesson07Part2() {
             { en: "We **have looked** at him.", ru: "{{Мы посмотрели на него.}}" },
             { en: "She **entered** the building.", ru: "{{Она вошла в здание.}}" },
             {
-              en: "They always **lived** in Kiev.",
+              en: "They always **lived** in Kyiv.",
               ru: "{{Они всегда жили в Киеве.}}",
             },
             {
@@ -474,7 +474,7 @@ export function BeginnerLesson07Part2() {
             },
             { en: "A garden **without** trees.", ru: "Сад без деревьев." },
             {
-              en: "Did you **ever** visit Kharkov?",
+              en: "Did you **ever** visit Kharkiv?",
               ru: "Вы посещали когда-нибудь Харьков?",
             },
             { en: "I see **something** in the water.", ru: "Я вижу что-то в воде." },

@@ -14,7 +14,7 @@ export function IntermediateLesson23Homework() {
             <li>If it’s all the same to you I will continue seeing her.</li>
             <li>They prefer to stay at home, so I’ll come with you.</li>
             <li>Have you tried going to bed a little earlier?</li>
-            <li>I want to know if they are on the phone.</li>
+            <li>I want to know if they have a phone.</li>
           </ol>
         </Group>
       </ExerciseSection>
@@ -36,7 +36,7 @@ export function IntermediateLesson23Homework() {
           <p>Исправьте ошибку в каждом английском предложении:</p>
           <ol>
             <li>He resented to be disinherited by his father.</li>
-            <li>You are wanted to the phone.</li>
+            <li>Someone are on the phone for you.</li>
             <li>I wanted to hear more about it, but he hanged up.</li>
             <li>He tried hearing what they were saying, but there was too much noise.</li>
             <li>He had omited to switch off the lights.</li>

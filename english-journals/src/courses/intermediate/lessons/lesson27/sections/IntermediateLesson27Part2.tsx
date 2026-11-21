@@ -656,7 +656,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               ru: "Они умерли ради того, чтобы другие могли жить.",
-              en: "{{They died that others might live.}}",
+              en: "{{They died so that others could live.}}",
             },
             {
               ru: "Она не смеялась бы, если бы знала правду.",
