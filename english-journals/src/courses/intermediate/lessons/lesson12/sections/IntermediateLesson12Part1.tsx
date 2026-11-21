@@ -579,7 +579,7 @@ export function IntermediateLesson12Part1() {
           direction="en-ru"
           items={[
             {
-              en: "I haven’t a dictionary. I must buy **one** (=dictionary).",
+              en: "I don’t have a dictionary. I must buy **one** (=dictionary).",
               ru: "У меня нет словаря. Я должен купить его (=словарь).",
             },
           ]}

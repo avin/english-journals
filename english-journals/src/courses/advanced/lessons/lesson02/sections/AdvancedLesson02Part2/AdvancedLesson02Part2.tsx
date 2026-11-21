@@ -156,7 +156,7 @@ export function AdvancedLesson02Part2() {
             },
             {
               ru: "Сейчас мы не имеем определенных планов в отношении этого проекта.",
-              en: "{{Currently we haven't any specific plans about this project.}}",
+              en: "{{Currently we don't have any specific plans about this project.}}",
             },
             {
               ru: "Исследования, которые Вы проводите, очень дорогие.",

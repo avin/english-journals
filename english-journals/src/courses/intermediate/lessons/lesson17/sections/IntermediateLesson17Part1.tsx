@@ -340,7 +340,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               ru: "Я думаю, у него нет особого (досл.: много) таланта.",
-              en: "He hasn’t much {{talent}}, I think.",
+              en: "He doesn’t have much {{talent}}, I think.",
             },
             {
               ru: "Некоторые произведения искусства стоят очень дорого (досл.: огромные деньги).",
@@ -428,7 +428,7 @@ export function IntermediateLesson17Part1() {
               ru: "Вам следует развивать ваши способности.",
             },
             {
-              en: "Has it any **artistic** value?",
+              en: "Does it have any **artistic** value?",
               ru: "Это имеет какую-нибудь художественную ценность?",
             },
             {

@@ -169,10 +169,10 @@ export function BeginnerLesson11Part2() {
             <strong>Is he</strong> your brother? - No, <strong>he isn’t</strong>.
           </li>
           <li>
-            <strong>Have you</strong> a sister? - Yes, <strong>I have</strong>.
+            <strong>Do you</strong> have a sister? - Yes, <strong>I do</strong>.
           </li>
           <li>
-            <strong>Has he</strong> many books? - Yes, <strong>he has</strong>.
+            <strong>Does he</strong> have many books? - Yes, <strong>he does</strong>.
           </li>
           <li>
             <strong>Do you</strong> drive a car? - No, <strong>I don’t</strong>.
@@ -195,10 +195,10 @@ export function BeginnerLesson11Part2() {
         </p>
         <p>
           <em>
-            1) глагол <strong>to have</strong> или <strong>to be</strong> (примеры 1, 2, 4, 5, 6, 7,
-            9, 10);
+            1) глагол <strong>to be</strong> (примеры 1, 2, 4, 5) или вспомогательный глагол{" "}
+            <strong>to have</strong> (примеры 9, 10);
             <br />
-            2) вспомогательный глагол <strong>to do</strong> (примеры 3, 8);
+            2) вспомогательный глагол <strong>to do</strong> (примеры 3, 6, 7, 8);
             <br />
             3) другие вспомогательные глаголы (примеры 11, 12).
           </em>

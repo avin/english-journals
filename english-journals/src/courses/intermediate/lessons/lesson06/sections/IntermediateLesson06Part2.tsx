@@ -28,7 +28,7 @@ export function IntermediateLesson06Part2() {
             { ru: "Ее племянница живет в Киеве.", en: "{{Her niece lives in Kiev.}}" },
             {
               ru: "Среди сотрудников той газеты есть женщины-журналистки?",
-              en: "{{Has that newspaper any women journalists among its employees?}}",
+              en: "{{Does that newspaper have any women journalists among its employees?}}",
             },
             {
               ru: "Моя учительница одолжит мне одну из своих книг.",
@@ -36,7 +36,7 @@ export function IntermediateLesson06Part2() {
             },
             {
               ru: "Его слуги приручили тигра.",
-              en: "{{His men-servants have tamed a tiger.}}",
+              en: "{{His male servants have tamed a tiger.}}",
             },
             {
               ru: "Некоторые виды змей - людоеды.",

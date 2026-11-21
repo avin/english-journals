@@ -102,7 +102,7 @@ export function BeginnerLesson23Part2() {
               ru: "Мы знаем, что это улица с односторонним движением.",
             },
             {
-              en: "How many **inhabitants** has Paris?",
+              en: "How many **inhabitants** does Paris have?",
               ru: "Сколько жителей в Париже?",
             },
           ]}

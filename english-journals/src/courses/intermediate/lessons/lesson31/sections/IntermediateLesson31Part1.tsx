@@ -534,7 +534,7 @@ export function IntermediateLesson31Part1() {
             },
             {
               ru: "У тебя есть какие-нибудь соображения?",
-              en: "{{Have you any idea?}}",
+              en: "{{Do you have any ideas?}}",
             },
             {
               ru: "Мы должны регулярно снабжать их этими товарами.",

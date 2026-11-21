@@ -112,7 +112,7 @@ export function IntermediateLesson01Part1() {
           items={[
             {
               ru: "В этом поселке есть железнодорожная станция?",
-              en: "Has this village {{a}} railway station?",
+              en: "Does this village have {{a}} railway station?",
             },
             {
               ru: "Она собирается купить машину.",
@@ -179,7 +179,7 @@ export function IntermediateLesson01Part1() {
               en: "Do you want to sit in {{an}} easy chair?",
             },
             { ru: "Ну и тяжелый же это стол!", en: "What {{a}} heavy table this is!" },
-            { ru: "В этом городе есть аэропорт?", en: "Has this town {{an}} airport?" },
+            { ru: "В этом городе есть аэропорт?", en: "Does this town have {{an}} airport?" },
             {
               ru: "На ней был шерстяной свитер.",
               en: "She was wearing {{a}} woollen jersey.",

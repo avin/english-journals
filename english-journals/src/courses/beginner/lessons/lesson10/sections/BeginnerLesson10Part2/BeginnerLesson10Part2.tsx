@@ -52,7 +52,7 @@ export function BeginnerLesson10Part2() {
           <strong>He had</strong> to <strong>go</strong> to a <strong>shop</strong> to{" "}
           <strong>buy</strong> them.
           <br />
-          <strong>They were expensive</strong> and <strong>he had not much money</strong>.<br />
+          <strong>They were expensive</strong> and <strong>he didn’t have much money</strong>.<br />
           <strong>He cannot</strong> buy lamps <strong>every day</strong>.
         </p>
         <p>
@@ -112,7 +112,7 @@ export function BeginnerLesson10Part2() {
           In <strong>summer many</strong> people <strong>fly</strong> to the <strong>sea</strong>.
           <br />
           But <strong>that</strong> is <strong>expensive</strong>, I <strong>think</strong>.<br />I{" "}
-          <strong>haven’t</strong> so <strong>much money</strong>.<br />
+          <strong>don’t have</strong> <strong>much money</strong>.<br />
           <strong>They have</strong> money, but <strong>they don’t want</strong> to fly.
           <br />
           <strong>They think</strong> it is <strong>better</strong> to <strong>go</strong> by{" "}

@@ -174,7 +174,7 @@ export function IntermediateLesson15Part2() {
             },
             {
               ru: "Я бы не знал, что делать, если бы они прекратили платить.",
-              en: "I shouldn’t know what to do if they {{stopped}} paying.",
+              en: "I wouldn’t know what to do if they {{stopped}} paying.",
             },
             { ru: "Допустим, он узнал тебя.", en: "Suppose he {{recognised}} you." },
             {
@@ -239,7 +239,7 @@ export function IntermediateLesson15Part2() {
           direction="en-ru"
           items={[
             {
-              en: "Have you any **faith** in what he says?",
+              en: "Do you have any **faith** in what he says?",
               ru: "Ты хоть немного веришь в то, что он говорит?",
             },
             {

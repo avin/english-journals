@@ -858,7 +858,7 @@ export function IntermediateLesson14Part1() {
             { ru: "Ей пришлось там остаться.", en: "She {{had to}} stay there." },
             {
               ru: "Они не смеют навести справки.",
-              en: "They {{daren’t}} make enquiries.",
+              en: "They {{don’t dare}} make enquiries.",
             },
             {
               ru: "Я не смел вести машину так быстро.",

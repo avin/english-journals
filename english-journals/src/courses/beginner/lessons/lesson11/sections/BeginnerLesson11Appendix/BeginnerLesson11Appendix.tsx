@@ -82,7 +82,7 @@ export function BeginnerLesson11Appendix() {
         </p>
         <p>
           <strong>Is she</strong> a nurse? - Yes, <strong>she is</strong>.<br />
-          <strong>Has he</strong> a dog? - No, <strong>he hasn’t</strong>.<br />
+          <strong>Does he</strong> have a dog? - No, <strong>he doesn’t</strong>.<br />
           <strong>Can he</strong> keep it? - Yes, <strong>he can</strong>.<br />
           <strong>Does she</strong> smoke? - Yes, <strong>she does</strong>.
         </p>

@@ -126,7 +126,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               ru: "Должен ли ты найти ещё одного человека?",
-              en: "{{Need you find another person?}}",
+              en: "{{Do you need to find another person?}}",
             },
             {
               ru: "Нам не нужно работать так усердно.",
@@ -146,7 +146,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               ru: "Он осмеливается опаздывать на работу?",
-              en: "{{Dare he come late for work?}}",
+              en: "{{Does he dare to come to work late?}}",
             },
             {
               ru: "Как она смеет говорить так (таким образом)?",
@@ -154,7 +154,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               ru: "Он что, не осмеливается поговорить со своим боссом?",
-              en: "{{Daren't he talk to his boss?}}",
+              en: "{{Doesn't he dare to talk to his boss?}}",
             },
             {
               ru: "Он осмелился изменить своё мнение.",

@@ -83,7 +83,7 @@ export function BeginnerLesson04Part2() {
           <strong>Then</strong> he <strong>wants</strong> to go for a <strong>walk</strong>.{" "}
           <strong>Today</strong> he <strong>does</strong> this for the <strong>second time</strong>.
           <br />
-          <strong>Have</strong> you <strong>no time</strong> for a walk?
+          <strong>Don’t</strong> you <strong>have time</strong> for a walk?
           <br />
           <strong>No, thank you, I want to go home</strong>.
         </p>

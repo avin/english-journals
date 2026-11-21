@@ -393,14 +393,9 @@ export function BeginnerLesson03Part2() {
           <strong>aren’t</strong>.
         </p>
         <p>
-          В сокращенном виде употребляются также отрицательные формы глаголов{" "}
-          <strong>to have</strong> и <strong>to do</strong>:
+          Сокращаются также отрицательные формы вспомогательного глагола <strong>to do</strong>:
         </p>
         <p>
-          have not = <strong>haven’t</strong>
-          <br />
-          has not = <strong>hasn’t</strong>
-          <br />
           do not = <strong>don’t</strong>
           <br />
           does not = <strong>doesn’t</strong>
@@ -410,9 +405,9 @@ export function BeginnerLesson03Part2() {
           Alex <strong>isn’t</strong> in his house.
           <br />
           They <strong>aren’t</strong> nice boys.
-          <br />I <strong>haven’t</strong> a good car.
+          <br />I <strong>don’t</strong> have a good car.
           <br />
-          The church <strong>hasn’t</strong> a tower.
+          The church <strong>doesn’t</strong> have a tower.
           <br />
           <strong>Don’t</strong> they know?
           <br />

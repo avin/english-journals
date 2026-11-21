@@ -84,9 +84,9 @@ export function AdvancedLesson05Part1() {
           items={[
             {
               ru: "В этом месяце много работниц будет уволено с работы.",
-              en: "This month many {{women-workers}} will be discharged.",
+              en: "This month many {{female workers}} will be discharged.",
             },
-            { ru: "Нам нужны трое служащих.", en: "We need three {{men-servants}}." },
+            { ru: "Нам нужны трое служащих.", en: "We need three {{employees}}." },
             {
               ru: "Она когда-то была известной актрисой.",
               en: "She used to be a famous {{actress}}.",

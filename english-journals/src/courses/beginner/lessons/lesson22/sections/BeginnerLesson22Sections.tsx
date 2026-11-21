@@ -201,7 +201,7 @@ export function BeginnerLesson22Part1() {
             { ru: "У него много собственности?", en: "Has he got much {{property}}?" },
             {
               ru: "У него достаточно сил для этой работы?",
-              en: "Has he enough {{strength}} for this work?",
+              en: "Does he have enough {{strength}} for this work?",
             },
             {
               ru: "Мы имеем с ним много дел.",

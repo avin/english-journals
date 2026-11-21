@@ -261,7 +261,7 @@ export function IntermediateLesson13Part1() {
               ru: "Подростки любят такую музыку.",
             },
             {
-              en: "How many members has that group?",
+              en: "How many members does that group have?",
               ru: "Сколько в той группе членов?",
             },
             { en: "My nephew is a drummer.", ru: "Мой племянник-ударник." },

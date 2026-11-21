@@ -84,7 +84,7 @@ export function BeginnerLesson23Part1() {
             },
             { en: "What **oceans** do you know?", ru: "Какие ты знаешь океаны?" },
             { en: "I have never seen the **sea**.", ru: "Я никогда не видела моря." },
-            { en: "Has London a **harbour**?", ru: "В Лондоне есть порт?" },
+            { en: "Does London have a **harbour**?", ru: "В Лондоне есть порт?" },
           ]}
         />
       </Group>
@@ -99,7 +99,7 @@ export function BeginnerLesson23Part1() {
             { ru: "Существует много источников.", en: "There are many {{sources}}." },
             {
               ru: "В Украине есть современные порты?",
-              en: "Has Ukraine modern {{harbours}}?",
+              en: "Does Ukraine have modern {{harbours}}?",
             },
             {
               ru: "Это животное живёт (обитает) на суше.",

@@ -111,7 +111,7 @@ export function BeginnerLesson16Part1() {
             { ru: "Она хочет черные пуговицы.", en: "She wants black {{buttons}}." },
             {
               ru: "Почему у (этой) блузки нет рукавов?",
-              en: "Why has the blouse no {{sleeves}}?",
+              en: "Why doesn’t the blouse have {{sleeves}}?",
             },
             { ru: "Она взяла твою блузку.", en: "She has taken your {{blouse}}." },
           ]}

@@ -120,16 +120,16 @@ export function BeginnerLesson03Appendix() {
       </Group>
       <Group>
         <p>
-          3.6. Часто сокращаются и отрицательные формы глаголов <strong>to be (are not</strong> и{" "}
-          <strong>is not), to have (has not</strong> и <strong>have not)</strong> и{" "}
-          <strong>to do (do not</strong> и <strong>does not)</strong>:
+          3.6. Часто сокращаются отрицательные формы глагола <strong>to be</strong> (<strong>are not</strong> и{" "}
+          <strong>is not</strong>) и вспомогательного глагола <strong>to do</strong> (
+          <strong>do not</strong> и <strong>does not</strong>):
         </p>
         <TransExercise
           direction="en-ru"
           items={[
             { en: "They **aren’t** there.", ru: "Их там нет." },
             { en: "He **isn’t** at school.", ru: "Он не в школе." },
-            { en: "She **hasn’t** a car.", ru: "У нее нет машины." },
+            { en: "She **doesn’t** have a car.", ru: "У нее нет машины." },
             { en: "**Don’t** they know?", ru: "(Разве) Они не знают?" },
             { en: "**Doesn’t** he wait?", ru: "(Разве) Он не ждет?" },
           ]}

@@ -87,7 +87,7 @@ export function BeginnerLesson06Part2() {
           She <strong>always asks</strong> for money. She <strong>thinks I have more</strong> money
           than <strong>she</strong> has.
           <br />
-          <strong>Have</strong> you? <strong>Yes, I have</strong>.
+          <strong>Do</strong> you? <strong>Yes, I do</strong>.
         </p>
         <p>
           On the <strong>right side</strong> of the <strong>street there are red houses</strong>.

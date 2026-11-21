@@ -128,7 +128,7 @@ export function BeginnerLesson13Part2() {
             },
             {
               ru: "У собаки тоже есть *пальцы на ногах*?",
-              en: "Has a dog {{toes}} too?",
+              en: "Does a dog have {{toes}} too?",
             },
           ]}
         />
@@ -203,7 +203,7 @@ export function BeginnerLesson13Part2() {
               ru: "Я открываю дверь, *потому что* я хочу выйти.",
             },
             {
-              en: "Have they **electric** tools?",
+              en: "Do they have **electric** tools?",
               ru: "У них есть *электро*инструменты?",
             },
             { en: "I am **tired**.", ru: "Я *устал(а)*." },

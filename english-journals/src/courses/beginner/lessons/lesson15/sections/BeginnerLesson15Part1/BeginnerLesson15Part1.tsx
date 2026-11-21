@@ -108,7 +108,7 @@ export function BeginnerLesson15Part1() {
             },
             { ru: "Мы оставили продукты (еду).", en: "We have left the {{food}}." },
             { ru: "Изменений немного.", en: "There isn’t much {{change}}." },
-            { ru: "У Вас хорошие соседи?", en: "Have you nice {{neighbours}}?" },
+            { ru: "У Вас хорошие соседи?", en: "Do you have nice {{neighbours}}?" },
             { ru: "Мне не нравятся груши.", en: "I don’t like {{pears}}." },
             { ru: "У нас был долгий перерыв.", en: "We had a long {{break}}." },
             {

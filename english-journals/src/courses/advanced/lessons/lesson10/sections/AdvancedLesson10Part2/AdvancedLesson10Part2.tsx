@@ -220,7 +220,7 @@ export function AdvancedLesson10Part2() {
             },
             {
               ru: "Скалы были покрыты льдом, и она боялась поскользнуться.",
-              en: "{{The rocks were icy and she was afraid lest she should slip.}}",
+              en: "{{The rocks were icy and she was afraid that she might slip.}}",
             },
             {
               ru: "Последний месяц у нас была хорошая погода.",
