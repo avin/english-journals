@@ -177,10 +177,7 @@
   color: #c99521;
   font-size: 1.5rem;
   line-height: 1;
-
-  @media (prefers-reduced-motion: no-preference) {
-    animation: floatStars 650ms ease-out;
-  }
+  animation: floatStars 650ms ease-out;
 }
 
 .centerStar {

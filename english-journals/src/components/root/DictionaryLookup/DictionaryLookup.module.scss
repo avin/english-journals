@@ -49,11 +49,8 @@
 .fill {
   height: 100%;
   background: #000;
-
-  @media (prefers-reduced-motion: no-preference) {
-    transform-origin: left;
-    animation: fill linear both;
-  }
+  transform-origin: left;
+  animation: fill linear both;
 }
 
 @keyframes fill {
