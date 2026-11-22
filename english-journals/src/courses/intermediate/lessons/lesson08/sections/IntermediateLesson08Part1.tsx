@@ -672,7 +672,7 @@ export function IntermediateLesson08Part1() {
           direction="en-ru"
           items={[
             {
-              en: "The cat lay **purring** on the easy chair.",
+              en: "The cat lay **purring** on the armchair.",
               ru: "Кошка лежала, мурлыкая, в мягком кресле.",
             },
             {

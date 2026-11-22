@@ -48,14 +48,14 @@ export function BeginnerLesson12Part2() {
           He <strong>sits</strong> on the <strong>floor</strong> by the <strong>fireplace</strong>.
           <br />
           <strong>Is</strong> it <strong>not better</strong> to <strong>sit</strong> in an{" "}
-          <strong>easy chair</strong>?<br />
+          <strong>armchair</strong>?<br />
           From my <strong>chair I look</strong> at the <strong>picture</strong> across the room.
           <br />
           It <strong>is</strong> on the <strong>wall</strong> without wallpaper.
           <br />I <strong>see</strong> there is an <strong>expensive carpet</strong> under my{" "}
           <strong>feet</strong>.<br />
           <strong>Who</strong> has <strong>put</strong> it <strong>there</strong>?<br />
-          The <strong>dog</strong> is <strong>under</strong> the settee.
+          The <strong>dog</strong> is <strong>under</strong> the sofa.
         </p>
         <p>
           Our <strong>secretary</strong> wants an <strong>ashtray</strong>.<br />
@@ -84,7 +84,7 @@ export function BeginnerLesson12Part2() {
           <br />
           <strong>I</strong> have <strong>put</strong> them in the <strong>living-room</strong>.
           <br />
-          An <strong>easy chair</strong> and a <strong>table lamp</strong> are{" "}
+          An <strong>armchair</strong> and a <strong>table lamp</strong> are{" "}
           <strong>there too</strong>.<br />
           <strong>I always drink</strong> a <strong>cup</strong> of <strong>tea</strong> when I{" "}
           <strong>read</strong>.<br />
@@ -185,7 +185,7 @@ export function BeginnerLesson12Part2() {
             },
             {
               ru: "(Это) Кресло около (этого) камина.",
-              en: "{{The easy chair is next to the fireplace.}}",
+              en: "{{The armchair is next to the fireplace.}}",
             },
             {
               ru: "(Эта) Почтовая марка под (этим) письмом.",
@@ -212,7 +212,7 @@ export function BeginnerLesson12Part2() {
               ru: "Можешь положить (эти) сигареты в (эту) пепельницу?",
               en: "{{Can you put the cigarettes in the ashtray?}}",
             },
-            { ru: "Он купил диван.", en: "{{He has bought a settee.}}" },
+            { ru: "Он купил диван.", en: "{{He has bought a sofa.}}" },
             { ru: "Сегодня мы встали рано.", en: "{{Today we got up early.}}" },
             {
               ru: "Эта температура для меня слишком высока.",

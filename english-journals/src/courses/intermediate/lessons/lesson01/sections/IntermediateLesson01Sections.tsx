@@ -176,7 +176,7 @@ export function IntermediateLesson01Part1() {
             },
             {
               ru: "Ты хочешь сесть в мягкое кресло?",
-              en: "Do you want to sit in {{an}} easy chair?",
+              en: "Do you want to sit in {{an}} armchair?",
             },
             { ru: "Ну и тяжелый же это стол!", en: "What {{a}} heavy table this is!" },
             { ru: "В этом городе есть аэропорт?", en: "Does this town have {{an}} airport?" },

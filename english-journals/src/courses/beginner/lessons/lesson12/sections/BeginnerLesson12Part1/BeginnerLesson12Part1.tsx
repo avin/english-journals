@@ -23,8 +23,8 @@ export function BeginnerLesson12Part1() {
             { en: "socket", ru: "розетка" },
             { en: "picture", ru: "картина" },
             { en: "table lamp", ru: "настольная лампа" },
-            { en: "easy chair", ru: "кресло" },
-            { en: "settee", ru: "диван, софа" },
+            { en: "armchair", ru: "кресло" },
+            { en: "sofa", ru: "диван, софа" },
           ]}
         />
       </Group>
@@ -33,7 +33,7 @@ export function BeginnerLesson12Part1() {
         <VocabList
           items={[
             { en: "curtains", ru: "шторы, занавес" },
-            { en: "settee", ru: "диван, софа" },
+            { en: "sofa", ru: "диван, софа" },
             { en: "ashtray", ru: "пепельница" },
             { en: "floor", ru: "пол" },
             { en: "fireplace", ru: "камин" },
@@ -41,7 +41,7 @@ export function BeginnerLesson12Part1() {
             { en: "carpet", ru: "ковер" },
             { en: "ceiling", ru: "потолок" },
             { en: "wallpaper", ru: "обои" },
-            { en: "easy chair", ru: "кресло" },
+            { en: "armchair", ru: "кресло" },
             { en: "table lamp", ru: "настольная лампа" },
             { en: "picture", ru: "картина" },
           ]}
@@ -56,7 +56,7 @@ export function BeginnerLesson12Part1() {
           direction="en-ru"
           items={[
             { en: "The **carpet** is on the floor.", ru: "(Этот) Ковер на полу." },
-            { en: "I like this **settee**.", ru: "Мне нравится этот диван." },
+            { en: "I like this **sofa**.", ru: "Мне нравится этот диван." },
             { en: "The **curtains** are brown.", ru: "(Эти) Шторы коричневые." },
             { en: "We have a **fireplace**.", ru: "У нас есть камин." },
             { en: "This is cheap **wallpaper**.", ru: "Это дешевые обои." },
@@ -65,7 +65,7 @@ export function BeginnerLesson12Part1() {
               en: "Is the **table lamp** on the floor?",
               ru: "(Эта) Настольная лампа на полу?",
             },
-            { en: "We have two **easy chairs**.", ru: "У нас два кресла." },
+            { en: "We have two **armchairs**.", ru: "У нас два кресла." },
             { en: "This **ceiling** is very high.", ru: "Этот потолок очень высокий." },
             { en: "Is there a **socket** here?", ru: "Тут есть розетка?" },
             {
@@ -94,7 +94,7 @@ export function BeginnerLesson12Part1() {
             },
             { ru: "Посмотри на эту картину.", en: "Look at this {{picture}}." },
             { ru: "(Эта) Девушка купила шторы.", en: "The girl bought {{curtains}}." },
-            { ru: "Мы сидели на их диване.", en: "We sat on their {{settee}}." },
+            { ru: "Мы сидели на их диване.", en: "We sat on their {{sofa}}." },
             {
               ru: "Пожалуйста, дай мне ту пепельницу.",
               en: "Give me that {{ashtray}}, please.",
@@ -110,7 +110,7 @@ export function BeginnerLesson12Part1() {
           direction="ru-en"
           excludeFromPractice
           items={[
-            { ru: "диван, софа", en: "{{settee}}" },
+            { ru: "диван, софа", en: "{{sofa}}" },
             { ru: "настольная лампа", en: "{{table lamp}}" },
             { ru: "розетка", en: "{{socket}}" },
             { ru: "обои", en: "{{wallpaper}}" },
@@ -121,7 +121,7 @@ export function BeginnerLesson12Part1() {
             { ru: "камин", en: "{{fireplace}}" },
             { ru: "пепельница", en: "{{ashtray}}" },
             { ru: "картина", en: "{{picture}}" },
-            { ru: "кресло", en: "{{easy chair}}" },
+            { ru: "кресло", en: "{{armchair}}" },
           ]}
         />
       </Group>
@@ -331,7 +331,7 @@ export function BeginnerLesson12Part1() {
             },
             {
               ru: "Мы сделали несколько кресел.",
-              en: "{{We have made a few easy chairs.}}",
+              en: "{{We have made a few armchairs.}}",
             },
             { ru: "У Вас много обоев.", en: "{{You have a lot of wallpaper.}}" },
             {
@@ -344,7 +344,7 @@ export function BeginnerLesson12Part1() {
             },
             {
               ru: "(Эта) Лампа висит над (этим) диваном.",
-              en: "{{The lamp hangs over the settee.}}",
+              en: "{{The lamp hangs over the sofa.}}",
             },
             {
               ru: "Он когда-либо сидит возле (этого) окна?",

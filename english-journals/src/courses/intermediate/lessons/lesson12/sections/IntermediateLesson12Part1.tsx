@@ -12,7 +12,7 @@ export function IntermediateLesson12Part1() {
           <p>Дополните предложения одним из следующих слов:</p>
           <p>
             1. floor　2. carpet　3. curtains　4. ceiling　5. fireplace　6. wallpaper　7.
-            ashtray　8. socket　9. picture　10. table-lamp　11. easy chair　12. settee
+            ashtray　8. socket　9. picture　10. table-lamp　11. armchair　12. sofa
           </p>
           <TransExercise
             direction="ru-en"
@@ -35,7 +35,7 @@ export function IntermediateLesson12Part1() {
               },
               {
                 ru: "(Этот) Диванчик достаточно широк для трех человек.",
-                en: "The {{settee}} is wide enough for three people.",
+                en: "The {{sofa}} is wide enough for three people.",
               },
               {
                 ru: "Пожалуйста, положи это в пепельницу.",

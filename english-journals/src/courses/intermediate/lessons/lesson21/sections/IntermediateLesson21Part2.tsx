@@ -489,7 +489,7 @@ export function IntermediateLesson21Part2() {
               ru: "Я обычно иду за покупками утром.",
             },
             {
-              en: "He **lay watching** television in an easy chair.",
+              en: "He **lay watching** television in an armchair.",
               ru: "Он лежал в удобном кресле, смотря телевизор.",
             },
             {
