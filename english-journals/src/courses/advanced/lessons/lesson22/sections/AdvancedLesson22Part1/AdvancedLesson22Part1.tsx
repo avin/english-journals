@@ -90,7 +90,7 @@ export function AdvancedLesson22Part1() {
                 en: "When we arrived there their bodies had already started to {{decay.}}",
               },
               {
-                ru: "Дети были глубоко взволнованы смертью их отца.",
+                ru: "Дети были глубоко потрясены смертью своего отца.",
                 en: "The children were deeply {{affected}} by the death of their father.",
               },
               {
@@ -141,7 +141,7 @@ export function AdvancedLesson22Part1() {
                 en: "We {{feel}} we have to change our policy.",
               },
               {
-                ru: "Он считает, что это фальшиво.",
+                ru: "Он считает, что это ложно.",
                 en: "He {{believes}} it is false.",
               },
               {
@@ -328,7 +328,7 @@ export function AdvancedLesson22Part1() {
               ru: "Мы не нуждаемся в твоих пренебрежительных замечаниях.",
               en: "We don't need your {{disparaging}} remarks.",
             },
-            { ru: "Весь его доклад - фикция.", en: "All his account is {{fiction.}}" },
+            { ru: "Весь его рассказ — вымысел.", en: "All his account is {{fiction.}}" },
             {
               ru: "Вчера были пойманы все заключенные, которые убежали из тюрьмы штата.",
               en: "All the prisoners who had escaped from the state prison were {{captured}} yesterday.",
@@ -581,7 +581,7 @@ export function AdvancedLesson22Part1() {
             },
             {
               en: "**The fact that** he lost all his fortune made him commit suicide.",
-              ru: "*То*, что он потерял все свое состояние, привело его к самоубийству.",
+              ru: "*То*, что он потерял все свое состояние, заставило его совершить самоубийство.",
             },
             {
               en: "**The fact that** she married young surprised everybody.",
@@ -674,7 +674,7 @@ export function AdvancedLesson22Part1() {
               en: "{{I'd like to really talk to him.}}",
             },
             {
-              ru: "Его задание заключается в том, чтобы полностью закончить этот проект.",
+              ru: "Его работа заключается в том, чтобы полностью закончить этот проект.",
               en: "{{His job is to completely finish the project.}}",
             },
             {

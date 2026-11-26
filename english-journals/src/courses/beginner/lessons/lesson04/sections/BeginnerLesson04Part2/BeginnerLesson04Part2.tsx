@@ -182,7 +182,7 @@ export function BeginnerLesson04Part2() {
               en: "{{They go for a walk in the afternoon.}}",
             },
             {
-              ru: "В 5 часов Джон открывает (это) окно.",
+              ru: "Джон открывает (это) окно в 5 часов.",
               en: "{{John opens the window at five (o’clock).}}",
             },
             {
@@ -261,7 +261,7 @@ export function BeginnerLesson04Part2() {
               en: "{{The boy and the girl walk along the sidewalk.}}",
             },
             {
-              ru: "(Этот) Поезд приходит на (эту) станцию?",
+              ru: "(Этот) Поезд входит на (эту) станцию?",
               en: "{{Does the train enter (go into) the station?}}",
             },
             {

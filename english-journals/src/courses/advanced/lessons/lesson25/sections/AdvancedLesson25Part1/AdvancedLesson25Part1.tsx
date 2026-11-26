@@ -61,7 +61,7 @@ export function AdvancedLesson25Part1() {
                 ru: "Она была жертвой обстоятельств.",
                 en: "She was a {{victim}} of circumstances.",
               },
-              { ru: "У него волчий аппетит.", en: "He has a {{hearty}} appetite." },
+              { ru: "У него здоровый аппетит.", en: "He has a {{hearty}} appetite." },
               {
                 ru: "Рана должна быть забинтована.",
                 en: "The wound needs to be {{bandaged.}}",
@@ -138,7 +138,7 @@ export function AdvancedLesson25Part1() {
                 en: "{{I don't like country life.}}",
               },
               {
-                ru: "Это офисное здание было воздвигнуто два года тому назад.",
+                ru: "Это офисное здание было построено два года тому назад.",
                 en: "{{This office building was built two years ago.}}",
               },
               {
@@ -205,7 +205,7 @@ export function AdvancedLesson25Part1() {
                 en: "{{The situation is rather hopeless.}}",
               },
               {
-                ru: "Они справлялись о твоем здоровье.",
+                ru: "Они спросили, как ты себя чувствуешь.",
                 en: "{{They asked how you were feeling.}}",
               },
             ]}
@@ -271,7 +271,7 @@ export function AdvancedLesson25Part1() {
             },
             {
               en: "I admire the way they can **shrug off** their problems.",
-              ru: "Я восхищаюсь тем, как (досл.: способом, с помощью которого) они могут избавляться от своих проблем.",
+              ru: "Я восхищаюсь тем, как они могут отмахиваться от своих проблем.",
             },
             {
               en: "I usually suffer **jet lag** after a long air trip.",
@@ -638,7 +638,7 @@ export function AdvancedLesson25Part1() {
         items={[
           {
             en: "The meeting of this assembly of senators has been cancelled.",
-            ru: "Это собрание сенаторов отменяется.",
+            ru: "Заседание этого собрания сенаторов было отменено.",
           },
           {
             en: "He delivered a speech to an assembly of church members.",

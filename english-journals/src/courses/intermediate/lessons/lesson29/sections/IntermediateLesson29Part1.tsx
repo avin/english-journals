@@ -97,7 +97,7 @@ export function IntermediateLesson29Part1() {
                 en: "The sun will set today at 8.30 {{p.m}}.",
               },
               {
-                ru: "Оказалось, что не было ничего серьезного.",
+                ru: "Казалось, ничего серьезного нет.",
                 en: "It {{appeared}} to be nothing serious.",
               },
               {
@@ -174,7 +174,7 @@ export function IntermediateLesson29Part1() {
               en: "{{For the crop to be abundant the soil has to be fertile.}}",
             },
             {
-              ru: "Вот немного денег на твои затраты.",
+              ru: "Вот немного денег, чтобы ты потратил.",
               en: "{{Here is some money for you to spend.}}",
             },
             { ru: "Сейчас нам уже время идти.", en: "{{It’s time for us to go now.}}" },
@@ -303,7 +303,7 @@ export function IntermediateLesson29Part1() {
               en: "It is difficult to give a {{definition}} of art.",
             },
             {
-              ru: "Его окрик был услышан всеми нами.",
+              ru: "Его восклицание было услышано всеми нами.",
               en: "His {{exclamation}} was heard by all of us.",
             },
             {
@@ -311,7 +311,7 @@ export function IntermediateLesson29Part1() {
               en: "Write it down in your {{exercise books}}.",
             },
             {
-              ru: "Это объяснено в следующем параграфе.",
+              ru: "Это объяснено в следующем абзаце.",
               en: "It is explained in the next {{paragraph}}.",
             },
             {

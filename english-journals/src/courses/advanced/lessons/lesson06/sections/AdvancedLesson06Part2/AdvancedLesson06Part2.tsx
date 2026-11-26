@@ -28,7 +28,7 @@ export function AdvancedLesson06Part2() {
               en: "{{I hope it won't make any difference to you.}}",
             },
             {
-              ru: "Ты сделал невежливое замечание о ней.",
+              ru: "Ты сделал грубое замечание о ней.",
               en: "{{You made a rude remark about her.}}",
             },
             {
@@ -44,7 +44,7 @@ export function AdvancedLesson06Part2() {
               en: "{{Occasionally, he has a fit of laughter.}}",
             },
             {
-              ru: "Я попытаюсь изменить свое поведение.",
+              ru: "Я предприму попытку изменить свое поведение.",
               en: "{{I'll make an attempt to change my behaviour.}}",
             },
             {
@@ -52,7 +52,7 @@ export function AdvancedLesson06Part2() {
               en: "{{I have no idea how it happened.}}",
             },
             {
-              ru: "Вчера мы организовали вечеринку. Она удалась.",
+              ru: "Вчера у нас была вечеринка. Она была потрясающей.",
               en: "{{Yesterday we had a party. It was terrific.}}",
             },
             {
@@ -76,7 +76,7 @@ export function AdvancedLesson06Part2() {
               en: "{{We believe his accomplice will be arrested within the next few hours.}}",
             },
             {
-              ru: "Я рад, что ты вовлечен в приготовление еды для бедных.",
+              ru: "Я рад, что ты привержен приготовлению еды для бедных.",
               en: "{{I'm glad you are committed to preparing meals for the poor.}}",
             },
             {
@@ -92,7 +92,7 @@ export function AdvancedLesson06Part2() {
               en: "{{Who lent him so much money?}}",
             },
             {
-              ru: "Это самое удивительное явление, которое я когда-нибудь видел.",
+              ru: "Это самое странное явление, которое я когда-нибудь видел.",
               en: "{{This is the strangest phenomenon that I've ever seen.}}",
             },
             {
@@ -127,7 +127,7 @@ export function AdvancedLesson06Part2() {
               en: "{{Nothing will stop him from committing the crime.}}",
             },
             {
-              ru: "Что заставило тебя сказать это?",
+              ru: "Что заставило тебя сказать такую вещь?",
               en: "{{What made you say such a thing?}}",
             },
             {
@@ -156,7 +156,7 @@ export function AdvancedLesson06Part2() {
               en: "{{The more I know him, the less I like him.}}",
             },
             { ru: "Ты осмелился сделать это?", en: "{{Did you dare to do it?}}" },
-            { ru: "Нет смысла его просить.", en: "{{It's no use asking him.}}" },
+            { ru: "Нет смысла его спрашивать.", en: "{{It's no use asking him.}}" },
             {
               ru: "Если бы только у меня было больше денег, я купил бы новый автомобиль.",
               en: "{{If only I had more money, I would buy a new car.}}",
@@ -221,7 +221,7 @@ export function AdvancedLesson06Part2() {
               en: "{{The weather is getting better and better.}}",
             },
             {
-              ru: "Автомобиль должен быть вымыт как можно быстрее.",
+              ru: "Автомобиль должен быть вычищен как можно быстрее.",
               en: "{{The car has to be cleaned as quickly as possible.}}",
             },
           ]}

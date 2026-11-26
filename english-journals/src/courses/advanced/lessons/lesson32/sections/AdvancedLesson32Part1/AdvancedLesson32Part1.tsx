@@ -14,7 +14,7 @@ export function AdvancedLesson32Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Между нами огромная пропасть.",
+                ru: "Между нами широкий разрыв.",
                 en: "There’s a wide {{gap}} between us.",
               },
               {
@@ -141,7 +141,7 @@ export function AdvancedLesson32Part1() {
                 en: "The land will be {{divided into}} two equal parts.",
               },
               {
-                ru: "Тебе не следует рассуждать над этим вопросом слишком долго.",
+                ru: "Тебе не следует слишком долго останавливаться на этом вопросе.",
                 en: "You shouldn’t {{dwell on}} this issue too long.",
               },
               {
@@ -165,7 +165,7 @@ export function AdvancedLesson32Part1() {
                 en: "During the crisis meat and bread were {{hard to come by.}}",
               },
               {
-                ru: "Они были возмущены твоими грубыми замечаниями.",
+                ru: "Им было противно от твоих грубых замечаний.",
                 en: "They were {{disgusted at}} your rude remarks.",
               },
               {
@@ -266,7 +266,7 @@ export function AdvancedLesson32Part1() {
               ru: "Не прыгай вниз головой в тот пруд.",
               en: "Don’t {{jump headlong into}} that pond.",
             },
-            { ru: "Не растяни связки запястья.", en: "Don’t {{sprain}} your wrist." },
+            { ru: "Не растяни запястье.", en: "Don’t {{sprain}} your wrist." },
             { ru: "Связка была порвана.", en: "The {{ligament}} has been torn." },
             {
               ru: "Дети необычайно легко подвергаются несчастным случаям.",

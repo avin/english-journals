@@ -87,7 +87,7 @@ export function IntermediateLesson07Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Жаль, что я *ничего* не могу сделать.",
+              ru: "Хотел бы я *что-нибудь* сделать.",
               en: "I wish I could do {{something}}.",
             },
             {
@@ -500,7 +500,7 @@ export function IntermediateLesson07Part2() {
               en: "The cat {{curled up}} in front of the fireplace.",
             },
             {
-              ru: "Тигр приближался с подветренной стороны.",
+              ru: "Тигр приближался против ветра.",
               en: "The tiger was {{approaching}} against the wind.",
             },
             {
@@ -734,7 +734,7 @@ export function IntermediateLesson07Part2() {
           items={[
             {
               en: "Going by car made me **feel sick**.",
-              ru: "Движение машины вызвало у меня тошноту.",
+              ru: "Поездка на машине вызвала у меня тошноту.",
             },
           ]}
         />

@@ -140,7 +140,7 @@ export function BeginnerLesson14Part2() {
               en: "{{Are you still thirsty?}}",
             },
             {
-              ru: "Так я налью Вам еще один стакан.",
+              ru: "Тогда я налью Вам еще один стакан.",
               en: "{{Then I will pour you another glass.}}",
             },
             { ru: "Этот хлеб вкусный.", en: "{{This bread is delicious.}}" },
@@ -163,7 +163,7 @@ export function BeginnerLesson14Part2() {
               en: "{{Because I am hungry.}}",
             },
             {
-              ru: "Ты умеешь ходить на цыпочках (досл.: на пальцах)?",
+              ru: "Ты можешь ходить на цыпочках (досл.: на пальцах)?",
               en: "{{Can you walk on your toes?}}",
             },
             {
@@ -232,7 +232,7 @@ export function BeginnerLesson14Part2() {
               en: "{{Can you pass me the butter?}}",
             },
             {
-              ru: "(Этот) Ребёнок выпал из (этого) окна.",
+              ru: "(Этот) Ребёнок упал из (этого) окна.",
               en: "{{The baby fell from the window.}}",
             },
             {
@@ -243,7 +243,7 @@ export function BeginnerLesson14Part2() {
               ru: "Он забыл мне сообщить (эти) новости.",
               en: "{{He forgot to tell me the news.}}",
             },
-            { ru: "Надень чистую сорочку.", en: "{{Put on a clean shirt.}}" },
+            { ru: "Надень чистую рубашку.", en: "{{Put on a clean shirt.}}" },
             {
               ru: "Они когда-либо продавали обои?",
               en: "{{Have they ever sold wallpaper?}}",

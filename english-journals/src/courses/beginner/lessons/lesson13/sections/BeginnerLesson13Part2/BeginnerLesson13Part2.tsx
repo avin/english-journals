@@ -232,7 +232,7 @@ export function BeginnerLesson13Part2() {
               en: "Why was he {{tired}} yesterday?",
             },
             {
-              ru: "*Потому что* опоздал поезд.",
+              ru: "*Потому что* поезд опоздал.",
               en: "{{Because}} the train was late.",
             },
             { ru: "Есть *только* две овцы.", en: "There are {{only}} two sheep." },
@@ -334,7 +334,7 @@ export function BeginnerLesson13Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Он *строил* этот офис.", en: "He {{built}} this office." },
+            { ru: "Он *построил* этот офис.", en: "He {{built}} this office." },
             {
               ru: "Я никогда не *чувствовал* себя лучше.",
               en: "I have never {{felt}} better.",

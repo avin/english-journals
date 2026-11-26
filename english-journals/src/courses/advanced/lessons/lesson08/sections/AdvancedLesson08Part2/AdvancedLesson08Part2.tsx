@@ -61,7 +61,7 @@ export function AdvancedLesson08Part2() {
               en: "{{Presumably, you won't have to talk to him any more.}}",
             },
             {
-              ru: "Возможно, Мэри поехала в универмаг.",
+              ru: "Возможно, Мэри пошла в универмаг.",
               en: "{{Mary may have gone to the department store.}}",
             },
             {
@@ -78,7 +78,7 @@ export function AdvancedLesson08Part2() {
               en: "{{It's futile to complain when he is in charge of the project.}}",
             },
             {
-              ru: "Ты должен был обратить внимание на тот автомобиль.",
+              ru: "Тебе следовало остерегаться того автомобиля.",
               en: "{{You should have watched out for that car.}}",
             },
             {
@@ -137,7 +137,7 @@ export function AdvancedLesson08Part2() {
               en: "{{He asked me whether I knew anything about that.}}",
             },
             {
-              ru: "Не позволяй детям дразнить его.",
+              ru: "Не позволяй детям раздражать его.",
               en: "{{Don't let the children annoy him.}}",
             },
             {
@@ -182,7 +182,7 @@ export function AdvancedLesson08Part2() {
               en: "{{You are going to work on it, aren't you?}}",
             },
             {
-              ru: "Он плохо говорит по-английски. Я тоже.",
+              ru: "Он не говорит хорошо по-английски. Я тоже.",
               en: "{{He doesn't speak good English. Neither do I.}}",
             },
             {
@@ -206,7 +206,7 @@ export function AdvancedLesson08Part2() {
               en: "{{We'll have our windows painted brown.}}",
             },
             {
-              ru: "Много лет назад тот ангар был подожжен.",
+              ru: "Много лет назад тот сарай был подожжен.",
               en: "{{Many years ago that shed was set fire to.}}",
             },
             {

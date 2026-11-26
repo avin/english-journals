@@ -171,7 +171,7 @@ export function BeginnerLesson22Part1() {
           items={[
             {
               en: "**Business** is good this year.",
-              ru: "В этом году дела идут хорошо.",
+              ru: "Бизнес в этом году хорош.",
             },
             { en: "The **furniture** was cheap.", ru: "Мебель была дешёвой." },
             {
@@ -327,7 +327,7 @@ export function BeginnerLesson22Part1() {
             },
             { ru: "Почему ты дал им в долг?", en: "Why have you {{lent}} it to them?" },
             {
-              ru: "Позови меня, когда я буду тебе нужен.",
+              ru: "Позови меня, когда я тебе нужен.",
               en: "{{Call}} me when you need me.",
             },
             {
@@ -488,7 +488,7 @@ export function BeginnerLesson22Part1() {
             },
             {
               en: "What is the **present** rate of interest?",
-              ru: "Какие ставки процента в данный момент?",
+              ru: "Какова нынешняя ставка процента?",
             },
             {
               en: "Are you **sure** that your balance is high enough?",
@@ -746,12 +746,12 @@ export function BeginnerLesson22Part1() {
               en: "{{We all used our own bicycles.}}",
             },
             {
-              ru: "Ты уверен, что одолжить им деньги рискованно?",
+              ru: "Ты уверен, что давать им деньги в долг рискованно?",
               en: "{{Are you sure that lending them money is risky?}}",
             },
             { ru: "Легко сделать вклад.", en: "{{Making a deposit is easy.}}" },
             {
-              ru: "Ты знаешь настоящий процент?",
+              ru: "Ты знаешь нынешнюю ставку процента?",
               en: "{{Do you know the present rate of interest?}}",
             },
             {
@@ -760,7 +760,7 @@ export function BeginnerLesson22Part1() {
             },
             { ru: "Мне не нравится брать в долг.", en: "{{I don't like borrowing.}}" },
             {
-              ru: "Сколько людей умерло (досл.: лишилось своих жизней)?",
+              ru: "Сколько людей погибло (досл.: лишилось своих жизней)?",
               en: "{{How many people lost their lives?}}",
             },
             {

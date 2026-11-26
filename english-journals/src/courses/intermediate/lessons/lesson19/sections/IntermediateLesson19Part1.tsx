@@ -680,7 +680,7 @@ export function IntermediateLesson19Part1() {
               en: "{{We heard them stop in front of our door.}}",
             },
             {
-              ru: "Я увидел, что он появился снова через полчаса.",
+              ru: "Я увидел, как он снова появился через полчаса.",
               en: "{{I saw him appear again after half an hour.}}",
             },
             {

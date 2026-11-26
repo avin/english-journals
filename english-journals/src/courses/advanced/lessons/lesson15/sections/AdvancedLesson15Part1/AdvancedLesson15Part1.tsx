@@ -158,11 +158,11 @@ export function AdvancedLesson15Part1() {
               en: "{{Only yesterday did}} he talk to me.",
             },
             {
-              ru: "Было уже очень поздно, когда он пришел.",
+              ru: "Только очень поздно он пришёл.",
               en: "{{Not until very late did}} he come.",
             },
             {
-              ru: "Ты почти не знаешь, что мы должны делать.",
+              ru: "Ты мало знаешь о том, что нам следует делать.",
               en: "{{Little do}} you know what we should do.",
             },
             { ru: "Он едва меня узнал.", en: "{{Hardly did}} he recognize me." },
@@ -221,7 +221,7 @@ export function AdvancedLesson15Part1() {
             },
             {
               en: "How long **have you been feeling shivery**?",
-              ru: "Как долго у тебя озноб?",
+              ru: "Как долго ты чувствуешь озноб?",
             },
             {
               en: "What's **going on** here?",
@@ -275,7 +275,7 @@ export function AdvancedLesson15Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "У меня озноб. Я должен идти домой.",
+              ru: "Я чувствую озноб. Я должен идти домой.",
               en: "I {{feel shivery}}. I must go home.",
             },
             {
@@ -443,7 +443,7 @@ export function AdvancedLesson15Part1() {
           direction="en-ru"
           items={[
             { en: "Next patient, please.", ru: "{{Следующий пациент, пожалуйста.}}" },
-            { en: "What's wrong with you?", ru: "{{Что Вас беспокоит?}}" },
+            { en: "What's wrong with you?", ru: "{{Что с Вами не так?}}" },
             {
               en: "I have a runny nose and I feel shivery.",
               ru: "{{У меня насморк, и я чувствую озноб.}}",
@@ -572,7 +572,7 @@ export function AdvancedLesson15Part1() {
           items={[
             { en: "He was bored doing nothing.", ru: "Он скучал без дела." },
             { en: "I'm bored to death.", ru: "Я смертельно скучаю." },
-            { en: "I'm bored with my life.", ru: "Мне скучно жить." },
+            { en: "I'm bored with my life.", ru: "Мне скучно с моей жизнью." },
           ]}
         />
         <p>boring — скучный</p>
@@ -596,15 +596,15 @@ export function AdvancedLesson15Part1() {
           items={[
             {
               en: "She was disgusted at their behaviour.",
-              ru: "Она была возмущена их поведением.",
+              ru: "Она испытывала отвращение к их поведению.",
             },
             {
               en: "I am disgusted that he is present.",
-              ru: "Я возмущён тем, что он присутствует.",
+              ru: "Я испытываю отвращение от того, что он присутствует.",
             },
             {
               en: "I was disgusted to see him drunk.",
-              ru: "Я был возмущён, когда увидел его пьяным.",
+              ru: "Мне было противно видеть его пьяным.",
             },
           ]}
         />
@@ -614,7 +614,7 @@ export function AdvancedLesson15Part1() {
           items={[
             {
               en: "It's disgusting that he wants to talk to you.",
-              ru: "Это возмутительно, что он хочет с тобой говорить.",
+              ru: "Отвратительно, что он хочет с тобой говорить.",
             },
           ]}
         />
@@ -633,7 +633,7 @@ export function AdvancedLesson15Part1() {
             },
             {
               en: "She was excited to hear the news.",
-              ru: "Она была возбуждена, когда услышала новости.",
+              ru: "Она была взволнована, услышав новости.",
             },
           ]}
         />
@@ -672,7 +672,7 @@ export function AdvancedLesson15Part1() {
             },
             {
               en: "I am interested to know what happened there then.",
-              ru: "Я хотел бы знать, что потом там случилось.",
+              ru: "Мне интересно знать, что тогда там случилось.",
             },
           ]}
         />
@@ -737,7 +737,7 @@ export function AdvancedLesson15Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Он был разозлен, когда обнаружил, что магазин закрыт.",
+              ru: "Он был раздражён, обнаружив, что магазин закрыт.",
               en: "{{He was annoyed to find the shop closed.}}",
             },
             {
@@ -771,7 +771,7 @@ export function AdvancedLesson15Part1() {
               en: "{{It was exciting to meet the Queen.}}",
             },
             {
-              ru: "Я хотел бы узнать, достигнуто ли соглашение?",
+              ru: "Мне интересно знать, достигнуто ли соглашение.",
               en: "{{I'm interested to know if the agreement has been reached.}}",
             },
             { ru: "Чем ты утомлен?", en: "{{What are you tired of?}}" },

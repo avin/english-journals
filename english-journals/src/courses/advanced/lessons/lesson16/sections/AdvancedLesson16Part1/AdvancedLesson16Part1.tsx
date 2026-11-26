@@ -50,11 +50,11 @@ export function AdvancedLesson16Part1() {
             },
             { ru: "Зло распространяется.", en: "{{Evil}} spreads." },
             {
-              ru: "Их предложение нельзя было отвергнуть.",
+              ru: "Их предложение было неотразимым.",
               en: "Their offer was {{irresistible}}.",
             },
             {
-              ru: "Я часто соблазняюсь тем, чтобы есть сладости.",
+              ru: "Меня часто соблазняет есть сладости.",
               en: "I'm often {{tempted}} to eat sweets.",
             },
             {
@@ -107,7 +107,7 @@ export function AdvancedLesson16Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я сделаю это на протяжении следующих трех недель.",
+              ru: "Я сделаю это в течение следующих трех недель.",
               en: "{{I will do it within the next three weeks.}}",
             },
             {
@@ -115,7 +115,7 @@ export function AdvancedLesson16Part1() {
               en: "{{Shall I help you with your homework this afternoon?}}",
             },
             { ru: "Должен ли я закрыть глаза?", en: "{{Shall I close my eyes?}}" },
-            { ru: "Мы должны ему позвонить?", en: "{{Shall we phone him?}}" },
+            { ru: "Нам позвонить ему?", en: "{{Shall we phone him?}}" },
             {
               ru: "Они должны написать ему письмо?",
               en: "{{Should they write a letter to him?}}",
@@ -192,7 +192,7 @@ export function AdvancedLesson16Part1() {
             },
             {
               en: "Let me **clear up** this misunderstanding.",
-              ru: "Позволь мне *объяснить* это недоразумение.",
+              ru: "Позволь мне *прояснить* это недоразумение.",
             },
             {
               en: "When did you **come out in** this rash?",
@@ -374,7 +374,7 @@ export function AdvancedLesson16Part1() {
             },
             {
               en: "Remember to rub in the ointment.",
-              ru: "{{Помните о втирании мази.}}",
+              ru: "{{Помните о том, чтобы втирать мазь.}}",
             },
             { en: "It'll clear up my trouble.", ru: "{{Это решит мою проблему.}}" },
             {
@@ -474,7 +474,7 @@ export function AdvancedLesson16Part1() {
               en: "{{He'll forgive you; it's just a matter of time.}}",
             },
             {
-              ru: "Он говорил о своем опыте очень трезво.",
+              ru: "Он говорил о своем опыте будничным тоном.",
               en: "{{He talked about his experiences in a matter-of-fact way.}}",
             },
             {
@@ -486,7 +486,7 @@ export function AdvancedLesson16Part1() {
               en: "{{I love her, but that's another matter.}}",
             },
             {
-              ru: "Я не соглашусь на это, и здесь не о чем говорить.",
+              ru: "Я не соглашусь на это, и на этом вопрос закрыт.",
               en: "{{I won't agree to it and that's an end to the matter.}}",
             },
             {
@@ -494,7 +494,7 @@ export function AdvancedLesson16Part1() {
               en: "{{What's the matter with your hand?}}",
             },
             {
-              ru: "И что еще хуже, никто не пришел.",
+              ru: "Что еще хуже, никто не пришел.",
               en: "{{To make matters worse, no one came.}}",
             },
             {

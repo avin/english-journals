@@ -20,7 +20,7 @@ export function AdvancedLesson03Part2() {
               en: "There's a superb {{view}} of the sea from here.",
             },
             {
-              ru: "Самолет только что выполнил аварийную посадку.",
+              ru: "Самолет только что совершил аварийную посадку.",
               en: "The plane has just made an {{emergency landing}}.",
             },
             {
@@ -36,7 +36,7 @@ export function AdvancedLesson03Part2() {
               en: "Excuse me, where is the {{dining-car}}?",
             },
             {
-              ru: "Лучше станем в очередь.",
+              ru: "Нам лучше встать в очередь.",
               en: "We'd better join the {{queue}}.",
             },
             {
@@ -48,7 +48,7 @@ export function AdvancedLesson03Part2() {
               en: "I can't find the {{emergency exit}}.",
             },
             {
-              ru: "Все его ответы ошибочны.",
+              ru: "Все его ответы неправильные.",
               en: "All his answers are {{incorrect}}.",
             },
             {
@@ -199,7 +199,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               en: "I've never seen a nicer **tan**.",
-              ru: "Я никогда не видел лучшего *загара*.",
+              ru: "Я никогда не видел более красивого *загара*.",
             },
             {
               en: "I prefer **going sightseeing** to lying on the beach.",
@@ -207,7 +207,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               en: 'I didn\'t see that **notice**: "Beware of the dog."',
-              ru: 'Я не видел той надписи *"Осторожно! Злая собака."*',
+              ru: "Я не видел той надписи *\"Остерегайтесь собаки.\"*",
             },
             {
               en: "How can you **drag** me out to the theatre tonight? You know well I'm tired.",
@@ -215,11 +215,11 @@ export function AdvancedLesson03Part2() {
             },
             {
               en: "Will you **keep an eye on** my luggage, please?",
-              ru: "Последи за моим багажом, *ладно*?",
+              ru: "*Присмотришь* ли ты за моим багажом, пожалуйста?",
             },
             {
               en: "You must always keep a **watchful** eye on that kid or else he'll get hurt.",
-              ru: "Ты всегда должен внимательно следить за тем ребенком, иначе он *навредит себе*.",
+              ru: "Ты всегда должен *внимательно* следить за тем ребенком, иначе он пострадает.",
             },
             {
               en: "That cake looks **gorgeous**. I can't help eating it.",
@@ -310,7 +310,7 @@ export function AdvancedLesson03Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Номер-люкс действительно прекрасный.",
+              ru: "Номер-люкс действительно хороший.",
               en: "The {{suite}} is really nice.",
             },
             {
@@ -323,7 +323,7 @@ export function AdvancedLesson03Part2() {
             },
             { ru: "Это изумительная идея!", en: "That's a {{marvellous}} idea!" },
             {
-              ru: "Когда мы закончим загорать и купаться в море, мы можем пойти на прогулку по пляжу ближе к вечеру.",
+              ru: "Позагорав и поплавав в море, мы можем пойти на прогулку по пляжу ближе к вечеру.",
               en: "After {{sunbathing}} and swimming in the sea we can {{go for a stroll}} along the beach towards the evening.",
             },
             {
@@ -331,15 +331,15 @@ export function AdvancedLesson03Part2() {
               en: "I'll never get a nice {{tan}} in England.",
             },
             {
-              ru: "Ох, Джон, какой же ты зануда!",
+              ru: "Ох, Джон, какое же ты наказание!",
               en: "Oh, John, what a {{trial}} you are!",
             },
             {
-              ru: "Ты тащишь меня вдоль берега, пытаясь найти самый лучший пляж.",
+              ru: "Ты тащил меня вдоль побережья, пытаясь найти самый лучший пляж.",
               en: "You've been {{dragging}} me along the coast, trying to find the best beach.",
             },
             {
-              ru: "Посмотри на это объявление.",
+              ru: "Посмотри на надпись там.",
               en: "Look at the {{notice}} there.",
             },
             {
@@ -351,7 +351,7 @@ export function AdvancedLesson03Part2() {
               en: "Darling, you look {{gorgeous}} with your tan.",
             },
             {
-              ru: "Я обещаю тебе, что в следующий раз мы осмотрим больше достопримечательностей.",
+              ru: "В следующий раз, обещаю тебе, мы будем больше осматривать достопримечательности.",
               en: "Next time I promise you we'll be {{doing more sightseeing}}.",
             },
           ]}
@@ -412,7 +412,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               en: "This is a **classic** example.",
-              ru: "Это *типичный* пример.",
+              ru: "Это *классический* пример.",
             },
           ]}
         />
@@ -532,11 +532,11 @@ export function AdvancedLesson03Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Это классический пример любви с первого взгляда.",
+              ru: "Это классический случай любви с первого взгляда.",
               en: "This is a {{classic}} case of love at first sight.",
             },
             {
-              ru: "Ты не сделал этого? Ну вот, как всегда!",
+              ru: "Ты этого не сделал? Это классика!",
               en: "You haven't done that? That's {{classic}}!",
             },
             {
@@ -600,7 +600,7 @@ export function AdvancedLesson03Part2() {
               en: "{{We spent our honeymoon in a five-star hotel.}}",
             },
             {
-              ru: "На этот раз я даю себе слово купить автомобиль с кондиционером.",
+              ru: "На этот раз я обещаю купить себе автомобиль с кондиционером.",
               en: "{{This time I promise to buy myself an air-conditioned car.}}",
             },
             {

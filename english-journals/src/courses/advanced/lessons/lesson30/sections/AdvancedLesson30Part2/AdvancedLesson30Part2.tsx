@@ -53,7 +53,7 @@ export function AdvancedLesson30Part2() {
               en: "{{Do antibiotics impair immunity?}}",
             },
             {
-              ru: "Этот комбинезон надо просушить.",
+              ru: "Эти комбинезоны надо просушить.",
               en: "{{These overalls need to be dried.}}",
             },
           ]}
@@ -79,7 +79,7 @@ export function AdvancedLesson30Part2() {
               en: "{{They are protesting the construction of a new nuclear power plant in their country.}}",
             },
             { ru: "Он обжег свою руку.", en: "{{He burned his hand.}}" },
-            { ru: "Она как раз бросила работу.", en: "{{She just quit her job.}}" },
+            { ru: "Она только что бросила работу.", en: "{{She just quit her job.}}" },
             { ru: "Он где-то здесь.", en: "{{He’s someplace around here.}}" },
             {
               ru: "Вчера вечером наши дети оставались дома одни.",
@@ -102,7 +102,7 @@ export function AdvancedLesson30Part2() {
               en: "{{He was told off for coming late to work.}}",
             },
             {
-              ru: "Мне будет не хватать присутствия моих друзей.",
+              ru: "Мне будет не хватать общества моих друзей.",
               en: "{{I’ll be missing my friends’ companionship.}}",
             },
             {
@@ -118,7 +118,7 @@ export function AdvancedLesson30Part2() {
               en: "{{It goes without saying that you must go to see a doctor.}}",
             },
             {
-              ru: "Его обвиняли в сексуальном насилии над детьми.",
+              ru: "Ему было предъявлено обвинение в сексуальном насилии над детьми.",
               en: "{{He was charged with child sexual abuse.}}",
             },
             {
@@ -134,7 +134,7 @@ export function AdvancedLesson30Part2() {
               en: "{{At the sight of him she burst out laughing.}}",
             },
             {
-              ru: "Он не прислушивался к нашему совету.",
+              ru: "Он не обращал внимания на наш совет.",
               en: "{{He was heedless of our advice.}}",
             },
             {
@@ -178,7 +178,7 @@ export function AdvancedLesson30Part2() {
               en: "{{I must have picked up the infection when I was at his place.}}",
             },
             {
-              ru: "По такой цене это почти даром. Нельзя упускать такую покупку.",
+              ru: "По такой цене это даром. Вы не можете этого упустить.",
               en: "{{At that price, it’s a giveaway. You can’t miss it.}}",
             },
             {

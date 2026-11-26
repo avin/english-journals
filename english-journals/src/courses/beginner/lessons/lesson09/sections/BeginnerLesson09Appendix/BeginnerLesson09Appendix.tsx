@@ -17,7 +17,7 @@ export function BeginnerLesson09Appendix() {
               en: "I like to smoke after **dinner**.",
               ru: "Мне нравится *курить* после обеда.",
             },
-            { en: "Have you had **breakfast**?", ru: "Ты уже *позавтракал*?" },
+            { en: "Have you had **breakfast**?", ru: "Ты *позавтракал*?" },
           ]}
         />
       </Group>

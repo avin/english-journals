@@ -96,7 +96,7 @@ export function AdvancedLesson17Part2() {
               en: "I've never liked his {{sculptures}}.",
             },
             {
-              ru: "Критики говорят, что это фильм, не заслуживающий внимания.",
+              ru: "Критики говорят, что этот фильм — хуже некуда.",
               en: "Critics say that this film is {{the pits}}.",
             },
             {
@@ -124,11 +124,11 @@ export function AdvancedLesson17Part2() {
               en: "He is sitting in the first {{row}}.",
             },
             {
-              ru: "На его мнение нельзя полагаться.",
+              ru: "Его суждение ненадёжно.",
               en: "His {{judgement}} is not reliable.",
             },
             {
-              ru: "Это - знаменитый оперный певец.",
+              ru: "Это выдающийся оперный певец.",
               en: "This is an {{outstanding}} opera singer.",
             },
             {
@@ -209,11 +209,11 @@ export function AdvancedLesson17Part2() {
               en: "{{I am looking forward to it.}}",
             },
             {
-              ru: "Будьте добры, откройте окно.",
+              ru: "Не будете ли Вы так добры открыть окно?",
               en: "{{Will you be kind enough to open the window?}}",
             },
             { ru: "Желаю Вам приятно провести время.", en: "{{Have a good time.}}" },
-            { ru: "Я отлично провел время.", en: "{{I had the time of my life.}}" },
+            { ru: "Это было лучшее время в моей жизни.", en: "{{I had the time of my life.}}" },
             { ru: "Вы совершенно правы.", en: "{{You're quite right.}}" },
             {
               ru: "Когда я снова Вас увижу?",
@@ -321,7 +321,7 @@ export function AdvancedLesson17Part2() {
             },
             {
               en: "The garage is in the **basement**.",
-              ru: "Гараж находится в *самой нижней части* здания.",
+              ru: "Гараж находится в *подвале*.",
             },
             {
               en: "The service is **free of charge**.",
@@ -346,7 +346,7 @@ export function AdvancedLesson17Part2() {
               en: "You don't need to buy such a {{luxury}} car.",
             },
             {
-              ru: "Мне позарез нужно с кем-нибудь поговорить.",
+              ru: "Мне отчаянно нужно поговорить с кем-нибудь.",
               en: "I {{desperately}} need to talk to someone.",
             },
             {
@@ -504,7 +504,7 @@ export function AdvancedLesson17Part2() {
           items={[
             {
               en: "I desperately need accommodation.",
-              ru: "{{Я крайне нуждаюсь в жилье.}}",
+              ru: "{{Я отчаянно нуждаюсь в жилье.}}",
             },
             {
               en: "I've heard about two vacant rooms in a luxury flat on the outskirts of London.",
@@ -516,7 +516,7 @@ export function AdvancedLesson17Part2() {
             },
             {
               en: "It's in the vicinity of the station.",
-              ru: "{{Это недалеко от вокзала.}}",
+              ru: "{{Это по соседству с вокзалом.}}",
             },
             {
               en: "There are also some shops nearby.",
@@ -524,7 +524,7 @@ export function AdvancedLesson17Part2() {
             },
             {
               en: "And the landlord's a very nice bloke.",
-              ru: "{{И хозяин - очень приятная личность.}}",
+              ru: "{{И хозяин — очень приятный парень.}}",
             },
             { en: "What about his terms?", ru: "{{А как насчет его условий?}}" },
             {
@@ -537,7 +537,7 @@ export function AdvancedLesson17Part2() {
             },
             {
               en: "There's also a basement garage which is free of charge.",
-              ru: "{{В самой нижней части здания есть также гараж, который предоставляется бесплатно.}}",
+              ru: "{{В подвале есть также гараж, который предоставляется бесплатно.}}",
             },
             { en: "Not at all.", ru: "{{Не за что.}}" },
           ]}
@@ -821,7 +821,7 @@ export function AdvancedLesson17Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Ожидают, что цена превысит десять миллионов долларов.",
+              ru: "Ожидают, что стоимость превысит десять миллионов долларов.",
               en: "{{The cost is expected to exceed ten million dollars.}}",
             },
             {

@@ -80,7 +80,7 @@ export function IntermediateLesson27Part1() {
                 ru: "Его приговорили к пяти годам.",
                 en: "He was {{sentenced}} to five years in prison.",
               },
-              { ru: "Внимание, злая собака.", en: "{{Beware}} of the dog." },
+              { ru: "Остерегайтесь собаки.", en: "{{Beware}} of the dog." },
               {
                 ru: "Полиции не удалось вынудить его сознаться.",
                 en: "The police could not make him {{confess}}.",
@@ -180,7 +180,7 @@ export function IntermediateLesson27Part1() {
               en: "{{The moon moves round the earth.}}",
             },
             {
-              ru: "Какое самое маленькое расстояние между двумя пунктами?",
+              ru: "Какое самое короткое расстояние между двумя пунктами?",
               en: "{{What is the shortest distance between two points?}}",
             },
             {
@@ -410,7 +410,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               en: "We **persevered** in saying nothing.",
-              ru: "Мы устояли, чтобы ничего не сказать.",
+              ru: "Мы упорно продолжали ничего не говорить.",
             },
             {
               en: "They are getting married **a week from today**.",
@@ -769,7 +769,7 @@ export function IntermediateLesson27Part1() {
               en: "{{Let’s buy him a dog so that he won’t feel so lonely.}}",
             },
             {
-              ru: "Я занял ей деньги, чтобы она могла купить новый холодильник.",
+              ru: "Я одолжил ей немного денег, чтобы она могла купить новый холодильник.",
               en: "{{I lent her some money so that she could buy a new fridge.}}",
             },
             {

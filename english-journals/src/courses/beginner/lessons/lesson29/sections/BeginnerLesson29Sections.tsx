@@ -122,7 +122,7 @@ export function BeginnerLesson29Part1() {
             },
             { ru: "Минутку, пожалуйста.", en: "A {{moment}}, please." },
             {
-              ru: "Ты работаешь во все будние дни?",
+              ru: "Ты работаешь в будние дни?",
               en: "Do you work on {{weekdays}}?",
             },
             {
@@ -216,7 +216,7 @@ export function BeginnerLesson29Part1() {
               en: "{{Standing on the mountain}}, we could see the sea.",
             },
             {
-              ru: "Ожидая автобус, она видела, что движение было оживлённым.",
+              ru: "Ожидая автобус, она увидела, что было много движения.",
               en: "{{Waiting for the bus}}, she saw that there was a lot of traffic.",
             },
             {
@@ -228,7 +228,7 @@ export function BeginnerLesson29Part1() {
               en: "{{Listening to the music}}, he forgot the time.",
             },
             {
-              ru: "По дороге домой за рулём он услышал новости по радио.",
+              ru: "Ведя машину домой, он услышал новости по радио.",
               en: "{{Driving home}}, he heard the news on the radio.",
             },
           ]}

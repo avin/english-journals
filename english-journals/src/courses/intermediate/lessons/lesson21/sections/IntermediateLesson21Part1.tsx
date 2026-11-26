@@ -97,7 +97,7 @@ export function IntermediateLesson21Part1() {
               },
               { ru: "Где ты спрятал это?", en: "Where have you {{hidden}} it?" },
               {
-                ru: "Кажется, это будет впечатляющее путешествие.",
+                ru: "Это звучит как волнующее путешествие.",
                 en: "That sounds like an {{exciting}} journey.",
               },
               {
@@ -403,7 +403,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "I **can’t bear** listening to him any more.",
-              ru: "Я не могу больше выносить его слова.",
+              ru: "Мне больше невыносимо слушать его.",
             },
             {
               en: "She is a very **lively** child.",

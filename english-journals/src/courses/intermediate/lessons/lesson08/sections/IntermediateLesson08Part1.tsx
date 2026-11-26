@@ -622,7 +622,7 @@ export function IntermediateLesson08Part1() {
               ru: "Это был самый скучный фильм, который я когда-либо видел.",
               en: "{{That was the most boring film I’ve ever seen.}}",
             },
-            { ru: "Я больше не могу работать.", en: "{{I can’t work any further.}}" },
+            { ru: "Я не могу работать дальше.", en: "{{I can’t work any further.}}" },
             {
               ru: "Ее любимый писатель - Хемингуэй.",
               en: "{{Her favourite writer is Hemingway.}}",
@@ -631,7 +631,7 @@ export function IntermediateLesson08Part1() {
               ru: "Чем больше у него было, тем больше он хотел иметь.",
               en: "{{The more he had, the more he wanted to have.}}",
             },
-            { ru: "Это очень полезная книга.", en: "{{It’s a most useful book.}}" },
+            { ru: "Это в высшей степени полезная книга.", en: "{{It’s a most useful book.}}" },
             {
               ru: "Она говорит, что она самая несчастная девушка в мире.",
               en: "{{She says she is the unhappiest girl in the world.}}",
@@ -975,7 +975,7 @@ export function IntermediateLesson08Part1() {
           items={[
             {
               en: "We **cannot possibly tell** you.",
-              ru: "Мы не можем Вам рассказать.",
+              ru: "Мы никак не можем Вам сказать.",
             },
           ]}
         />
@@ -1090,7 +1090,7 @@ export function IntermediateLesson08Part1() {
               en: "The richer he grew, {{the less}} he spent.",
             },
             {
-              ru: "Он *тем более* был удивлен, так как он уже заплатил.",
+              ru: "Он был *еще более удивлен*, так как он уже заплатил.",
               en: "He was {{even more surprised}} because he had already paid.",
             },
             {

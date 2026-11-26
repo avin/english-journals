@@ -348,7 +348,7 @@ export function BeginnerLesson11Part2() {
               en: "We have **sat** here all day.",
               ru: "Мы просидели здесь весь день.",
             },
-            { en: "She **showed** her coat.", ru: "Она показывала свое пальто." },
+            { en: "She **showed** her coat.", ru: "Она показала свое пальто." },
             { en: "What have you **bought**?", ru: "Что ты купил?" },
             { en: "They **sang** together.", ru: "Они пели вместе." },
             { en: "Have you **drunk** your tea?", ru: "Ты выпила свой чай?" },
@@ -377,7 +377,7 @@ export function BeginnerLesson11Part2() {
               en: "I {{have shown}} him my car.",
             },
             {
-              ru: "Он сел на мой письменный стол. (*прост. прош. вр.*)",
+              ru: "Он сидел на моем письменном столе. (*прост. прош. вр.*)",
               en: "He {{sat}} on my desk.",
             },
             {
@@ -473,7 +473,7 @@ export function BeginnerLesson11Part2() {
             },
             {
               en: "It is too late to work.",
-              ru: "{{Уже слишком поздно, чтобы работать.}}",
+              ru: "{{Слишком поздно, чтобы работать.}}",
             },
             { en: "Is the office open now?", ru: "{{(Этот) Офис сейчас открыт?}}" },
             { en: "She has an expensive purse.", ru: "{{У нее дорогой кошелек.}}" },
@@ -504,12 +504,12 @@ export function BeginnerLesson11Part2() {
               ru: "(Эта) Секретарь села в (этот) автобус.",
               en: "{{The secretary has got on the bus.}}",
             },
-            { ru: "Он выпил много воды.", en: "{{He drank much water.}}" },
+            { ru: "Он пил много воды.", en: "{{He drank much water.}}" },
             {
-              ru: "Он показывал мне свои инструменты.",
+              ru: "Он показал мне свои инструменты.",
               en: "{{He showed me his tools.}}",
             },
-            { ru: "Зимой я читаю романы.", en: "{{I read novels in winter.}}" },
+            { ru: "Я читаю романы зимой.", en: "{{I read novels in winter.}}" },
             { ru: "Он пьет чай в 5.", en: "{{He drinks tea at five.}}" },
             {
               ru: "(Эти) Деньги в моем кошельке.",

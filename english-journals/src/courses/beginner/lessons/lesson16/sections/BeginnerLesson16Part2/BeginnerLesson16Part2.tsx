@@ -108,7 +108,7 @@ export function BeginnerLesson16Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Я всегда употребляю мало соли.",
+              ru: "Я всегда использую мало соли.",
               en: "{{I always use little salt.}}",
             },
             { ru: "Он разменял (эту) банкноту.", en: "{{He changed the bill.}}" },
@@ -122,7 +122,7 @@ export function BeginnerLesson16Part2() {
               en: "{{It is more difficult when it is dark.}}",
             },
             {
-              ru: "(Эта) Библиотека находится рядом с кондитерской.",
+              ru: "(Эта) Библиотека находится рядом с пекарней.",
               en: "{{The library is next to the baker’s.}}",
             },
             { ru: "Мы стали соседями.", en: "{{We have become neighbours.}}" },
@@ -152,7 +152,7 @@ export function BeginnerLesson16Part2() {
               en: "{{I wear woollen socks in winter.}}",
             },
             {
-              ru: "Ему нравится носить одежду светлых тонов.",
+              ru: "Ему нравится носить светлые цвета.",
               en: "{{He likes to wear light colours.}}",
             },
             {
@@ -164,7 +164,7 @@ export function BeginnerLesson16Part2() {
               ru: "Мой отец - владелец бакалейного магазина.",
               en: "{{My father is a grocer.}}",
             },
-            { ru: "Он такого же возраста, что и ты.", en: "{{He is as old as you.}}" },
+            { ru: "Он такой же старый, как ты.", en: "{{He is as old as you.}}" },
             {
               ru: "Мы проводили наши перерывы на улице.",
               en: "{{We spent our breaks outside.}}",
@@ -181,12 +181,12 @@ export function BeginnerLesson16Part2() {
               ru: "Я положила (эти) серьги на стол.",
               en: "{{I have put the earrings on the table.}}",
             },
-            { ru: "Свитера не модны?", en: "{{Are jerseys out of fashion?}}" },
+            { ru: "Свитера немодные?", en: "{{Are jerseys out of fashion?}}" },
             { ru: "Ты встретил мою сестру?", en: "{{Have you met my sister?}}" },
             { ru: "Они примеряли туфли.", en: "{{They were trying on shoes.}}" },
             { ru: "Они подошли?", en: "{{Did they fit?}}" },
             {
-              ru: "У мальчиков в карманах находятся самые удивительные вещи.",
+              ru: "У мальчиков в карманах находятся самые странные вещи.",
               en: "{{Boys have the strangest things in their pockets.}}",
             },
             { ru: "Он наслаждался матчем.", en: "{{He enjoyed the match.}}" },

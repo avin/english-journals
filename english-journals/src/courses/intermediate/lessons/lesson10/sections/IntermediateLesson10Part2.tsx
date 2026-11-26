@@ -28,7 +28,7 @@ export function IntermediateLesson10Part2() {
               en: "{{I didn’t know it was this valuable.}}",
             },
             {
-              ru: "Они нам не сказали, что (эта) фабрика так устарела.",
+              ru: "Они нам не сказали, что (этот) завод так устарел.",
               en: "{{They didn’t tell us the plant was that obsolete.}}",
             },
             {
@@ -52,7 +52,7 @@ export function IntermediateLesson10Part2() {
               en: "{{This is the street where I saw them at twenty minutes to five.}}",
             },
             {
-              ru: "Это хорошее качество. Хорошее.",
+              ru: "Это хорошее качество. Так оно и есть.",
               en: "{{This is good quality. So it is.}}",
             },
             {
@@ -123,7 +123,7 @@ export function IntermediateLesson10Part2() {
               en: "It is sold out, {{which}} is very disappointing.",
             },
             {
-              ru: "Я бы хотел знать, как конкурировать.",
+              ru: "То, что я хотел бы знать, — это как конкурировать.",
               en: "{{What}} I would like to know is how to compete.",
             },
             {

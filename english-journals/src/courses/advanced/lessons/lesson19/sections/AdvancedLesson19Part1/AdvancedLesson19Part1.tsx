@@ -42,7 +42,7 @@ export function AdvancedLesson19Part1() {
               en: "The {{bodies}} of the soldiers were found in the forest.",
             },
             {
-              ru: "Его ум уже не тот, что был когда-то.",
+              ru: "Его ум не работает так хорошо, как раньше.",
               en: "His {{mind}} doesn't work as well as it used to.",
             },
             {
@@ -114,11 +114,11 @@ export function AdvancedLesson19Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я слышал, что он играл на гитаре.",
+              ru: "Я слышал, как он играл на гитаре.",
               en: "I {{heard him play}} the guitar.",
             },
             {
-              ru: "Мы видели, что они вышли из магазина.",
+              ru: "Мы видели, как они вышли из магазина.",
               en: "We {{saw them come out}} of the shop.",
             },
             {
@@ -691,7 +691,7 @@ export function AdvancedLesson19Part1() {
               en: "{{I am always at your disposal.}}",
             },
             {
-              ru: "Любой ценой не позволяйте ему вступать в контакт с ними.",
+              ru: "Вы должны любой ценой помешать ему связаться с ними.",
               en: "{{You must prevent him from contacting them at all costs.}}",
             },
             {

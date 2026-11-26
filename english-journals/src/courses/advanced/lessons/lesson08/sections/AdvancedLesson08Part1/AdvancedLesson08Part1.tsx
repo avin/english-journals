@@ -132,7 +132,7 @@ export function AdvancedLesson08Part1() {
               en: "Do you think there will be any {{further}} delays?",
             },
             {
-              ru: "В целях получения дополнительной информации Вам следует связаться с их лондонским офисом.",
+              ru: "Для дополнительной информации Вы должны связаться с их офисом в Лондоне.",
               en: "For {{further}} information you must contact their office in London.",
             },
             {
@@ -210,11 +210,11 @@ export function AdvancedLesson08Part1() {
           items={[
             {
               en: "**What's the matter** with him? He's stopped talking to me.",
-              ru: "Что с ним происходит? Он перестал со мной разговаривать.",
+              ru: "Что с ним такое? Он перестал со мной разговаривать.",
             },
             {
               en: "I'm **worn out**. I haven't slept for the last three days.",
-              ru: "Я выдохся. Я не спал последние трое суток.",
+              ru: "Я выдохся. Я не спал последние три дня.",
             },
             {
               en: "**How come** you didn't find him?",
@@ -246,7 +246,7 @@ export function AdvancedLesson08Part1() {
             },
             {
               en: "That dictionary **is the pits**.",
-              ru: "Этот словарь ни к чему.",
+              ru: "Этот словарь — хуже некуда.",
             },
             {
               en: "Is this **department store** open on Sunday?",
@@ -258,7 +258,7 @@ export function AdvancedLesson08Part1() {
             },
             {
               en: "I can't carry that **stuff** alone.",
-              ru: "Я не могу нести это барахло сам.",
+              ru: "Я не могу нести эти вещи один.",
             },
             {
               en: "Let's stop talking and **get down to** work.",
@@ -322,7 +322,7 @@ export function AdvancedLesson08Part1() {
           items={[
             {
               en: "What's the matter? You really look worn out!",
-              ru: "Что случилось? Ты действительно выглядишь усталой.",
+              ru: "Что случилось? Ты действительно выглядишь измотанной!",
             },
             {
               en: "How come you're so late?",
@@ -346,7 +346,7 @@ export function AdvancedLesson08Part1() {
             },
             {
               en: "But I detest the sales. They're the pits.",
-              ru: "Но я ненавижу распродажи. Они ни к чему.",
+              ru: "Но я ненавижу распродажи. Они хуже некуда.",
             },
             {
               en: "I don't mind shopping in small shops.",
@@ -380,7 +380,7 @@ export function AdvancedLesson08Part1() {
           items={[
             { ru: "Что случилось?", en: "What's the {{matter}}?" },
             {
-              ru: "Ты действительно выглядишь усталой.",
+              ru: "Ты действительно выглядишь измотанной.",
               en: "You really look {{worn out}}.",
             },
             {
@@ -512,7 +512,7 @@ export function AdvancedLesson08Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я только что съел самое прекрасное блюдо в своей жизни.",
+              ru: "Я только что съел самое божественное блюдо в моей жизни.",
               en: "{{I have just had the most heavenly dish in my life.}}",
             },
             {
@@ -520,7 +520,7 @@ export function AdvancedLesson08Part1() {
               en: "{{It was a lively discussion.}}",
             },
             {
-              ru: "Он говорил низким мужским голосом.",
+              ru: "Он говорил глубоким мужским голосом.",
               en: "{{He spoke in a deep, manly voice.}}",
             },
             {
@@ -587,7 +587,7 @@ export function AdvancedLesson08Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Мой пол ежедневно.", en: "{{Clean the floor daily.}}" },
+            { ru: "Убирай пол ежедневно.", en: "{{Clean the floor daily.}}" },
             {
               ru: "Я не читаю (никаких) ежемесячников.",
               en: "{{I don't read any monthlies.}}",
@@ -643,7 +643,7 @@ export function AdvancedLesson08Part1() {
               ru: "Наш поезд опаздывает из-за плохих погодных условий.",
               en: "{{Our train is delayed owing to bad weather conditions.}}",
             },
-            { ru: "Тот фильм ужасный.", en: "{{That film is the pits.}}" },
+            { ru: "Тот фильм — хуже некуда.", en: "{{That film is the pits.}}" },
             {
               ru: "Не будем терять времени и приступим к проекту.",
               en: "{{Let's not waste time and get down to the project.}}",

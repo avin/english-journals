@@ -54,11 +54,11 @@ export function AdvancedLesson14Part2() {
               en: "{{Politics has never interested me.}}",
             },
             {
-              ru: "Правительство должно выработать новые меры, чтобы уменьшить безработицу.",
+              ru: "Правительство должно выработать новую политику, чтобы уменьшить безработицу.",
               en: "{{The government must work out new policies in order to reduce unemployment.}}",
             },
             {
-              ru: "Это был пик его политической карьеры.",
+              ru: "Это была кульминация его политической карьеры.",
               en: "{{It was the climax of his political career.}}",
             },
             {
@@ -74,7 +74,7 @@ export function AdvancedLesson14Part2() {
               en: "{{My parents should arrive within the next two hours.}}",
             },
             {
-              ru: "Я могу тебя заверить, что мы не изменим свою стратегию действий.",
+              ru: "Я могу тебя заверить, что мы не изменим свою политику.",
               en: "{{I can assure you that we won't change our policy.}}",
             },
             {
@@ -164,7 +164,7 @@ export function AdvancedLesson14Part2() {
               en: "{{Should you see him, let him know that I'll be away next week.}}",
             },
             {
-              ru: "Если бы этот город был больше, то он был бы лучше.",
+              ru: "Если бы этот город был больше, он был бы приятнее.",
               en: "{{If this town were larger, it would be nicer.}}",
             },
             {

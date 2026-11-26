@@ -128,7 +128,7 @@ export function IntermediateLesson24Appendix() {
           items={[
             {
               en: "In 1939 the Second World War **begins**.",
-              ru: "В 1939 году началась Вторая Мировая война.",
+              ru: "В 1939 году начинается Вторая Мировая война.",
             },
           ]}
         />

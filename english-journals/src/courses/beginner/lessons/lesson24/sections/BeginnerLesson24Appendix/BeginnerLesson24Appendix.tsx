@@ -15,7 +15,7 @@ export function BeginnerLesson24Appendix() {
           items={[
             {
               en: "**How** __nice__ of them to help!",
-              ru: "**Как** *приятно*, что они могут помочь!",
+              ru: "**Как** *приятно* с их стороны помочь!",
             },
             { en: "**How** they __work__!", ru: "**Как** они *работают!*" },
           ]}

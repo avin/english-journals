@@ -149,7 +149,7 @@ export function BeginnerLesson18Part2() {
               ru: "Он показал мне своё богатство.",
               en: "{{He showed his riches to me.}}",
             },
-            { ru: "У нас нет на складе овса.", en: "{{Oats are not stocked here.}}" },
+            { ru: "Здесь нет на складе овса.", en: "{{Oats are not stocked here.}}" },
             { ru: "Мы начали поздно.", en: "{{We started late.}}" },
             {
               ru: "Их поддержали меньше всех.",
@@ -159,7 +159,7 @@ export function BeginnerLesson18Part2() {
               ru: "Нам было задано много вопросов.",
               en: "{{We were asked many questions.}}",
             },
-            { ru: "Упал мой список покупок.", en: "{{My shopping list has fallen.}}" },
+            { ru: "Мой список покупок упал.", en: "{{My shopping list has fallen.}}" },
             {
               ru: "Им было позволено уйти раньше.",
               en: "{{They were permitted to leave earlier.}}",
@@ -202,10 +202,10 @@ export function BeginnerLesson18Part2() {
               en: "{{I have been offered a cheap room.}}",
             },
             {
-              ru: "Эти клиенты пришли раньше.",
+              ru: "Эти покупатели пришли раньше.",
               en: "{{These customers have come earlier.}}",
             },
-            { ru: "Он пришел раньше всего?", en: "{{Did he come earliest?}}" },
+            { ru: "Он пришел раньше всех?", en: "{{Did he come earliest?}}" },
             { ru: "У неё тяжёлая работа.", en: "{{She has a hard job.}}" },
             {
               ru: "Стол был хорошо вытерт от пыли.",
@@ -221,7 +221,7 @@ export function BeginnerLesson18Part2() {
             },
             { ru: "Ему была дана квитанция.", en: "{{He was given a receipt.}}" },
             {
-              ru: "Я легко смог увидеть корабль.",
+              ru: "Я легко мог увидеть корабль.",
               en: "{{I could easily see the ship.}}",
             },
             {

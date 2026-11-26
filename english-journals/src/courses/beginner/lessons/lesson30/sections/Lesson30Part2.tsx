@@ -78,11 +78,11 @@ export function BeginnerLesson30Part2() {
               en: "{{Getting up late, I heard the news only in the afternoon.}}",
             },
             {
-              ru: "Застёгивая на молнию свой плащ, я поспешно вышел из дому.",
+              ru: "Застёгивая на молнию своё пальто, я поспешно вышел из дому.",
               en: "{{Zipping up my coat, I left the house in a hurry.}}",
             },
             {
-              ru: "Он отложил книгу и спросил, чего она хочет.",
+              ru: "Отложив книгу, он спросил, чего она хочет.",
               en: "{{Putting down his book, he asked what she wanted.}}",
             },
             {
@@ -102,7 +102,7 @@ export function BeginnerLesson30Part2() {
               en: "{{She sang the song in a silly manner.}}",
             },
             {
-              ru: "Вкус еще более странный, чем на прошлой неделе.",
+              ru: "На вкус это ещё страннее, чем на прошлой неделе.",
               en: "{{It tastes even stranger than last week.}}",
             },
             {
@@ -121,7 +121,7 @@ export function BeginnerLesson30Part2() {
               ru: "Время от времени ему разрешали уйти раньше.",
               en: "{{He was occasionally permitted to leave early.}}",
             },
-            { ru: "Два раза произошла задержка.", en: "{{Twice there was a delay.}}" },
+            { ru: "Дважды была задержка.", en: "{{Twice there was a delay.}}" },
             {
               ru: "В будущем время не будет растрачиваться попусту.",
               en: "{{In future no time will be wasted.}}",
@@ -175,7 +175,7 @@ export function BeginnerLesson30Part2() {
               en: "{{Cars pollute the environment.}}",
             },
             {
-              ru: "В будущем будет больше благоприятных возможностей.",
+              ru: "В будущем будет больше возможностей.",
               en: "{{There will be more opportunities in the future.}}",
             },
             {

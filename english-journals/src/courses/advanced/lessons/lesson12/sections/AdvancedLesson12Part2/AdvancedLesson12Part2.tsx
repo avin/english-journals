@@ -21,7 +21,7 @@ export function AdvancedLesson12Part2() {
               en: "{{Tell me all about your new boyfriend.}}",
             },
             {
-              ru: "Шутки никогда не были моим коньком.",
+              ru: "Я никогда не был хорош в рассказывании шуток.",
               en: "{{I've never been good at telling jokes.}}",
             },
             {
@@ -33,11 +33,11 @@ export function AdvancedLesson12Part2() {
               en: "{{Why isn't he allowed to keep pets?}}",
             },
             {
-              ru: "Это лекарство должно быть эффективным при лечении неврологических болезней.",
+              ru: "Это лекарство должно быть эффективным при лечении неврологических расстройств.",
               en: "{{This medicine should be effective in treating neurological disorders.}}",
             },
             {
-              ru: "Какая тебе была выгода от этого?",
+              ru: "Какую пользу ты получил от этого?",
               en: "{{How did you benefit from it?}}",
             },
             { ru: "Почему ты его отчитывал?", en: "{{Why did you tell him off?}}" },
@@ -120,8 +120,8 @@ export function AdvancedLesson12Part2() {
               ru: "Я предпочел бы, чтобы мы перестали работать сейчас.",
               en: "{{I'd rather we stopped working now.}}",
             },
-            { ru: "Будет ли у нас сейчас ланч?", en: "{{Shall we have lunch now?}}" },
-            { ru: "Должно ли это случиться?", en: "{{Does it need to happen?}}" },
+            { ru: "Будем ли мы сейчас обедать?", en: "{{Shall we have lunch now?}}" },
+            { ru: "Нужно ли, чтобы это произошло?", en: "{{Does it need to happen?}}" },
             { ru: "Боже, храни Королеву!", en: "{{God save the Queen!}}" },
             {
               ru: "Если бы только я послушал своих родителей!",
@@ -136,7 +136,7 @@ export function AdvancedLesson12Part2() {
               en: "{{He waited for ten minutes or so.}}",
             },
             {
-              ru: "Не мог бы ты помочь мне найти моего брата?",
+              ru: "Попробуешь ли ты помочь мне найти моего брата, пожалуйста?",
               en: "{{Will you try and help me to find my brother, please?}}",
             },
             {

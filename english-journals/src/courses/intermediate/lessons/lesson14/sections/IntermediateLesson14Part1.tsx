@@ -23,7 +23,7 @@ export function IntermediateLesson14Part1() {
                 en: "She always watches the eight o’clock {{news}}.",
               },
               {
-                ru: "Положи в костер ещё немного дров.",
+                ru: "Положи в огонь ещё немного дров.",
                 en: "Put some more {{wood}} on the fire.",
               },
               {
@@ -78,7 +78,7 @@ export function IntermediateLesson14Part1() {
                 en: "You could have helped that {{old}} man.",
               },
               {
-                ru: "Пожалуйста, выключи это теперь.",
+                ru: "Пожалуйста, выключи это сейчас.",
                 en: "Please {{switch}} it {{off}} now.",
               },
               {
@@ -104,12 +104,12 @@ export function IntermediateLesson14Part1() {
                 ru: "Они всё оставили (забыли).",
                 en: "They have left {{everything}} behind.",
               },
-              { ru: "Ты это ещё не вычистила.", en: "You haven’t {{cleaned}} it yet." },
+              { ru: "Ты еще не вычистил это.", en: "You haven’t {{cleaned}} it yet." },
               {
                 ru: "Все думают, что это не имеет значения.",
                 en: "{{Everybody}} thinks it doesn’t matter.",
               },
-              { ru: "Генри ударил коленку.", en: "Henry has {{hurt}} his knee." },
+              { ru: "Генри ушиб колено.", en: "Henry has {{hurt}} his knee." },
             ]}
           />
         </Group>
@@ -161,7 +161,7 @@ export function IntermediateLesson14Part1() {
               en: "He will be {{eighteen}} next week.",
             },
             {
-              ru: "Три минус три - остаётся ноль.",
+              ru: "Три минус три — ноль.",
               en: "Three minus three is {{zero}}.",
             },
             {
@@ -279,7 +279,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "Most modern groups have one or more keyboards.",
-              ru: "У большинства современных групп есть один или несколько синтезаторов.",
+              ru: "У большинства современных групп есть один или несколько клавишных инструментов.",
             },
           ]}
         />
@@ -398,7 +398,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "She knows the lyrics of this song by heart.",
-              ru: "Она знает стихи этой песни на память.",
+              ru: "Она знает слова этой песни наизусть.",
             },
             {
               en: "In the factory the noise was deafening.",
@@ -653,7 +653,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "**Did** he **dare** (to) say it?",
-              ru: "Он не осмелился это сказать?",
+              ru: "Он осмелился это сказать?",
             },
           ]}
         />
@@ -874,7 +874,7 @@ export function IntermediateLesson14Part1() {
               en: "{{Did}} they {{dare}} (to) speak to him?",
             },
             { ru: "Мы осмелились их атаковать.", en: "We {{dared}} to attack them." },
-            { ru: "Он смеет не соглашаться.", en: "He {{dares}} to refuse." },
+            { ru: "Он осмеливается отказываться.", en: "He {{dares}} to refuse." },
             {
               ru: "Как она смеет приходить без денег?",
               en: "How {{dare}} she come without the money?",

@@ -32,10 +32,10 @@ export function AdvancedLesson26Part1() {
                 ru: "Я не нашел никаких орфографических ошибок в его очерке.",
                 en: "I've found no spelling {{errors}} in his essay.",
               },
-              { ru: "Я должен перед ним извиниться.", en: "I owe him an {{apology.}}" },
+              { ru: "Я обязан ему извинением.", en: "I owe him an {{apology.}}" },
               { ru: "Я ненавижу ее тщеславие.", en: "I hate her {{vanity.}}" },
               {
-                ru: "Я нашел облегчение в его словах.",
+                ru: "Я нашел успокоение в его словах.",
                 en: "I found {{reassurance}} in his words.",
               },
               {
@@ -64,7 +64,7 @@ export function AdvancedLesson26Part1() {
                 en: "They are willing to {{acknowledge}} that they were wrong.",
               },
               {
-                ru: "Несмелые дети боятся разговаривать с незнакомцами.",
+                ru: "Застенчивые дети боятся разговаривать с незнакомцами.",
                 en: "{{Shy}} children are afraid of talking to strangers.",
               },
               {
@@ -92,7 +92,7 @@ export function AdvancedLesson26Part1() {
                 en: "Those {{vain}} boys don't want to go to school.",
               },
               {
-                ru: "В сущности, мне не следовало говорить такое.",
+                ru: "Вообще-то, мне не следовало это говорить.",
                 en: "{{Actually}}, I shouldn't have said that.",
               },
             ]}
@@ -118,7 +118,7 @@ export function AdvancedLesson26Part1() {
                 en: "{{Do you have sugar in your tea?}}",
               },
               {
-                ru: "У меня нет сейчас никакой работы.",
+                ru: "У меня нет никакой работы, которую нужно делать.",
                 en: "{{I don't have any work to do.}}",
               },
               {

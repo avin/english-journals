@@ -26,7 +26,7 @@ export function AdvancedLesson16Part2() {
               en: "{{He thinks highly of his boss.}}",
             },
             {
-              ru: "Я устал от его отвратительных шуток.",
+              ru: "Мне скучны его отвратительные шутки.",
               en: "{{I'm bored with his disgusting jokes.}}",
             },
             {
@@ -43,7 +43,7 @@ export function AdvancedLesson16Part2() {
               en: "{{Give my best regards to your parents.}}",
             },
             {
-              ru: "У нас на складе нет никаких этих вещей.",
+              ru: "У нас на складе нет ни одной из этих вещей.",
               en: "{{We haven't got any of these things in stock.}}",
             },
             {
@@ -87,7 +87,7 @@ export function AdvancedLesson16Part2() {
               en: "{{Help yourself to the cakes. They are free.}}",
             },
             {
-              ru: "Я был очень удовлетворен, когда огласили результаты.",
+              ru: "Я был очень доволен, когда были объявлены результаты.",
               en: "{{I was highly pleased when the results were announced.}}",
             },
             {
@@ -122,7 +122,7 @@ export function AdvancedLesson16Part2() {
               en: "{{Could you give me some advice, please?}}",
             },
             {
-              ru: "Я вернусь перед его уходом.",
+              ru: "Я вернусь до того, как он уйдёт.",
               en: "{{I'll be back before he's left.}}",
             },
             {
@@ -174,7 +174,7 @@ export function AdvancedLesson16Part2() {
               en: "{{My eyes are the same colour as my mother's.}}",
             },
             {
-              ru: "Важно то, чтобы все они имели одинаковые шансы.",
+              ru: "Важно то, чтобы все они имели одинаковые возможности.",
               en: "{{It's important that all of them have the same opportunities.}}",
             },
             {

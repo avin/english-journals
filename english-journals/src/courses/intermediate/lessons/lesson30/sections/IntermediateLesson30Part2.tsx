@@ -131,7 +131,7 @@ export function IntermediateLesson30Part2() {
               en: "{{This book shows the depth of his thinking.}}",
             },
             {
-              ru: "Пытайся приобретать здоровые привычки.",
+              ru: "Старайся выработать ряд здоровых привычек.",
               en: "{{Try to develop a number of healthy habits.}}",
             },
             {

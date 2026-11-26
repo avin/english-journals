@@ -54,7 +54,7 @@ export function BeginnerLesson15Part2() {
           items={[
             {
               en: "Have you done your homework?",
-              ru: "Ты уже сделал свою домашнюю работу?",
+              ru: "Ты сделал свою домашнюю работу?",
             },
             { en: "He has a long beard.", ru: "У него длинная борода." },
             { en: "It is a great loss to me.", ru: "Это для меня большая утрата." },
@@ -245,7 +245,7 @@ export function BeginnerLesson15Part2() {
               ru: "Ты прочитал ту странную книгу?",
               en: "Have you read that {{strange}} book?",
             },
-            { ru: "Небо было очень ясное.", en: "The sky was very {{light}}." },
+            { ru: "Небо было очень светлое.", en: "The sky was very {{light}}." },
             {
               ru: "Эти часы слишком тяжёлые для меня.",
               en: "This clock is too {{heavy}} for me.",
@@ -384,7 +384,7 @@ export function BeginnerLesson15Part2() {
             { ru: "Эти фрукты свежее.", en: "This fruit is {{fresher}}." },
             { ru: "Здесь улицы шире.", en: "The streets are {{wider}} here." },
             {
-              ru: "Она самый способный ребенок.",
+              ru: "Она самый умный ребенок.",
               en: "She is the {{cleverest}} child.",
             },
             {
@@ -468,7 +468,7 @@ export function BeginnerLesson15Part2() {
             { en: "We lost the keys yesterday.", ru: "Мы вчера потеряли (эти) ключи." },
             { en: "He met her in the street.", ru: "Он встретил её на улице." },
             { en: "Have they risen yet?", ru: "Они уже встали?" },
-            { en: "She shut the window.", ru: "Она захлопнула (это) окно." },
+            { en: "She shut the window.", ru: "Она закрыла (это) окно." },
             { en: "Where did you spend the day?", ru: "Где ты провел (этот) день?" },
           ]}
         />
@@ -497,7 +497,7 @@ export function BeginnerLesson15Part2() {
             },
             { ru: "Она всё потеряла.", en: "She has {{lost}} everything." },
             { ru: "Его волосы стали тёмными.", en: "His hair {{grew}} dark." },
-            { ru: "Уже взошёл месяц.", en: "The moon has {{risen}} already." },
+            { ru: "Уже взошла луна.", en: "The moon has {{risen}} already." },
             {
               ru: "Они много истратили в тот день.",
               en: "They {{spent}} a lot that day.",
@@ -582,7 +582,7 @@ export function BeginnerLesson15Part2() {
               ru: "Я буду рад, если это случится.",
               en: "{{I will be glad if it happens.}}",
             },
-            { ru: "Фургон кондитера шире.", en: "{{The baker’s van is wider.}}" },
+            { ru: "Фургон пекаря шире.", en: "{{The baker’s van is wider.}}" },
             {
               ru: "Тебе понравился матч вчера?",
               en: "{{Did you enjoy the match yesterday?}}",

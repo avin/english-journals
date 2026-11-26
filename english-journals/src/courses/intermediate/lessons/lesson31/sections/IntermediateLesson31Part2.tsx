@@ -50,7 +50,7 @@ export function IntermediateLesson31Part2() {
                 en: "We got much needed help from our {{allies}}.",
               },
               {
-                ru: "Эти снаряды применяются против бронированных самолетов.",
+                ru: "Эти патроны применяются против бронированных самолетов.",
                 en: "These {{cartridges}} are used against armoured planes.",
               },
               {
@@ -97,7 +97,7 @@ export function IntermediateLesson31Part2() {
                 en: "He is going to {{join}} the army.",
               },
               {
-                ru: "Будь внимателен: это боевые снаряды.",
+                ru: "Будь внимателен: это боевые патроны.",
                 en: "Watch out: these are {{live}} cartridges.",
               },
               {
@@ -165,7 +165,7 @@ export function IntermediateLesson31Part2() {
               en: "{{I would love to see those photographs now.}}",
             },
             {
-              ru: "Мне жаль покидать тебя сейчас.",
+              ru: "Мне неприятно покидать тебя сейчас.",
               en: "{{I hate to leave you now.}}",
             },
             {

@@ -410,7 +410,7 @@ export function IntermediateLesson03Part2() {
             },
             {
               en: "Is it easy to **smuggle** things?",
-              ru: "Легко заниматься контрабандой товаров?",
+              ru: "Легко ли провозить контрабандой вещи?",
             },
             {
               en: "The people in our compartment were very **talkative**.",

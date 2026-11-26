@@ -426,9 +426,9 @@ export function BeginnerLesson23Part2() {
             { ru: "*Какой* дорогой стул!", en: "{{What an}} expensive chair!" },
             { ru: "*Какие* красивые брюки!", en: "{{What}} nice trousers!" },
             { ru: "*Какой* трудный вопрос!", en: "{{What a}} difficult question!" },
-            { ru: "*Какая* сильная холодина!", en: "{{What}} terrible cold!" },
+            { ru: "*Какой* ужасный холод!", en: "{{What}} terrible cold!" },
             { ru: "*Что* за погода!", en: "{{What}} weather!" },
-            { ru: "*Что* за ужасные краски!", en: "{{What}} ugly colours!" },
+            { ru: "*Какие* уродливые цвета!", en: "{{What}} ugly colours!" },
             { ru: "*Какая* быстрая машина!", en: "{{What a}} fast car!" },
             { ru: "*Какая* спокойная улица!", en: "{{What a}} quiet street!" },
             { ru: "*Какие* вкусные яблоки!", en: "{{What}} delicious apples!" },
@@ -496,7 +496,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               en: "We **have** often **crossed** the sea.",
-              ru: "Мы часто переплывали море.",
+              ru: "Мы часто пересекали море.",
             },
             { en: "He **departed** in a hurry.", ru: "Он уехал в спешке." },
             { en: "**Have** you **broken** anything?", ru: "Ты что-нибудь разбила?" },
@@ -650,7 +650,7 @@ export function BeginnerLesson23Part2() {
               en: "{{He hates living in an industrial town.}}",
             },
             {
-              ru: "Мы напишем письмо, как только будем дома.",
+              ru: "Мы напишем письмо, как только доберёмся домой.",
               en: "{{We will write a letter as soon as we have reached home.}}",
             },
           ]}

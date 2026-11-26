@@ -257,7 +257,7 @@ export function IntermediateLesson03Part1() {
               en: "Go and get a newspaper at that {{bookstall}}.",
             },
             {
-              ru: "В то время поезда туда не ходили.",
+              ru: "В то время не было железнодорожного сообщения.",
               en: "There was no railway {{connection}} at that time.",
             },
             {
@@ -356,7 +356,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               en: "Does it **connect with** a fast train?",
-              ru: "Его расписание позволяет успеть на скорый поезд?",
+              ru: "Он соединяется со скорым поездом?",
             },
             {
               en: "She is **fluent** in English.",
@@ -403,11 +403,11 @@ export function IntermediateLesson03Part1() {
               en: "You can {{break}} your journey once.",
             },
             {
-              ru: "Этот поезд позволяет успеть на последний автобус.",
+              ru: "Этот поезд соединяется с последним автобусом.",
               en: "This train {{connects with}} the last bus.",
             },
             {
-              ru: "Она уже почти собралась идти в офис.",
+              ru: "Она собирается пойти в офис.",
               en: "She {{is about to}} go to the office.",
             },
             {

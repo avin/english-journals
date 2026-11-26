@@ -34,7 +34,7 @@ export function IntermediateLesson12Part1() {
                 en: "We burn only wood in our {{fireplace}}.",
               },
               {
-                ru: "(Этот) Диванчик достаточно широк для трех человек.",
+                ru: "(Этот) Диван достаточно широк для трех человек.",
                 en: "The {{sofa}} is wide enough for three people.",
               },
               {

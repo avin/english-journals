@@ -99,7 +99,7 @@ export function BeginnerLesson23Appendix() {
             },
             {
               en: "**What** oppressive heat!",
-              ru: "*Какая (неисчисляемое)* удручающая жара!",
+              ru: "*Какая (неисчисляемое)* душная жара!",
             },
             {
               en: "**What** expensive scissors!",
@@ -122,7 +122,7 @@ export function BeginnerLesson23Appendix() {
           items={[
             {
               en: "I **have done** much work __today__.",
-              ru: "Я *сегодня* много потрудился.",
+              ru: "Я *сегодня* сделал много работы.",
             },
             {
               en: "Strange things **have happened** __this year__.",

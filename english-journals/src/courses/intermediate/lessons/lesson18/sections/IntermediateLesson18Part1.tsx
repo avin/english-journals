@@ -128,7 +128,7 @@ export function IntermediateLesson18Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Он почувствовал (досл.: начал чувствовать) себя уставшим.",
+              ru: "Он начал чувствовать себя уставшим.",
               en: "He has {{begun}} to feel tired.",
             },
             {
@@ -464,7 +464,7 @@ export function IntermediateLesson18Part1() {
               en: "That biblical line has often been {{quoted}}.",
             },
             {
-              ru: "У него хороший голос для декламации.",
+              ru: "У него хороший голос для декламации стихов.",
               en: "He has a good voice for {{reciting}} poems.",
             },
             {
@@ -472,7 +472,7 @@ export function IntermediateLesson18Part1() {
               en: "Will you please {{translate}} that into Polish for me?",
             },
             {
-              ru: "Мы должны заботиться (досл.: стараться) о качестве продуктов, которые мы продаём.",
+              ru: "Нам всем следует стремиться к качеству продуктов, которые мы продаём.",
               en: "We should all {{strive}} for quality in the products we sell.",
             },
             {

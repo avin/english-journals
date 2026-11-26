@@ -282,7 +282,7 @@ export function BeginnerLesson04Part1() {
               en: "{{In ten minutes it’s half past six.}}",
             },
             {
-              ru: "Я думаю, что сейчас три часа.",
+              ru: "Я думаю, что три часа.",
               en: "{{I think it’s three o’clock.}}",
             },
             { ru: "Они пойдут через полчаса.", en: "{{They’ll go in half an hour.}}" },

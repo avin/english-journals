@@ -78,7 +78,7 @@ export function BeginnerLesson26Part1() {
               en: "Can we work after **sunset**?",
               ru: "Мы можем работать после захода солнца?",
             },
-            { en: "The **heatwave** started in June.", ru: "Жара началась в июне." },
+            { en: "The **heatwave** started in June.", ru: "Период жары начался в июне." },
             {
               en: "The **hailstones** were very big.",
               ru: "Градины были очень большие.",
@@ -114,12 +114,12 @@ export function BeginnerLesson26Part1() {
             },
             { ru: "Мне нравится гулять на рассвете.", en: "I like going for a walk at {{dawn}}." },
             {
-              ru: "Какие животные живут в (этом) рве?",
+              ru: "Какие животные живут в (этой) канаве?",
               en: "What animals live in a {{ditch}}?",
             },
             { ru: "Мы не видели молнию.", en: "We didn't see the {{lightning}}." },
             {
-              ru: "Здесь не часто бывает жара.",
+              ru: "Здесь мы редко получаем периоды жары.",
               en: "We rarely get {{heatwaves}} here.",
             },
             {
@@ -365,7 +365,7 @@ export function BeginnerLesson26Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Если бы я знал, что делать.", en: "I wish I {{knew}} what to do." },
+            { ru: "Хотел бы я знать, что делать.", en: "I wish I {{knew}} what to do." },
             {
               ru: "Пора было бы ему написать письмо тебе.",
               en: "It is time he {{wrote}} a letter to you.",
@@ -473,7 +473,7 @@ export function BeginnerLesson26Part1() {
               ru: "Они страдали уже слишком долго.",
               en: "They have already {{suffered}} too long.",
             },
-            { ru: "Она погибла в аварии.", en: "She {{died}} in an accident." },
+            { ru: "Она умерла в аварии.", en: "She {{died}} in an accident." },
             {
               ru: "Мороз повредил много деревьев.",
               en: "The frost has {{damaged}} many trees.",
@@ -568,12 +568,12 @@ export function BeginnerLesson26Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "It is going to rain.", ru: "Кажется, пойдет дождь." },
+            { en: "It is going to rain.", ru: "Собирается пойти дождь." },
             {
               en: "She is not going to be satisfied with you.",
-              ru: "Думается, она не будет довольна тобою.",
+              ru: "Она не собирается быть довольной тобой.",
             },
-            { en: "The boy is going to fall down.", ru: "Мальчик сейчас упадёт." },
+            { en: "The boy is going to fall down.", ru: "Мальчик собирается упасть." },
             { en: "The rye is going to be harvested.", ru: "Рожь собираются убирать." },
           ]}
         />
@@ -603,7 +603,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "These are the highest wages that any farm here pays.",
-              ru: "Это самые высокие зарплаты на здешних фермах.",
+              ru: "Это самые высокие зарплаты, которые платит любая здешняя ферма.",
             },
             {
               en: "This is the fastest plane that has ever flown.",
@@ -626,7 +626,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "Is there anything that I have forgotten?",
-              ru: "Может быть, я что-то забыл?",
+              ru: "Есть ли что-то, что я забыл?",
             },
             {
               en: "Don't tell me anything that isn't true.",
@@ -638,7 +638,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "There is little that I can do for you.",
-              ru: "Я могу для Вас сделать лишь немногое.",
+              ru: "Есть мало того, что я могу сделать для Вас.",
             },
             {
               en: "There was much that was worth seeing there.",
@@ -715,7 +715,7 @@ export function BeginnerLesson26Part1() {
               en: "{{I will do everything that is necessary.}}",
             },
             {
-              ru: "Чтобы ты ни просил, у меня этого нет.",
+              ru: "Что бы ты ни просил, у меня этого нет.",
               en: "{{Whatever you ask for, I haven't got it.}}",
             },
             {
@@ -739,7 +739,7 @@ export function BeginnerLesson26Part1() {
               en: "{{If only the weather weren't so gloomy!}}",
             },
             {
-              ru: "Что она ни говорит, я не буду её слушать.",
+              ru: "Что бы она ни говорила, я не буду её слушать.",
               en: "{{Whatever she says, I will not listen to her.}}",
             },
             {
@@ -760,7 +760,7 @@ export function BeginnerLesson26Part1() {
               en: "{{Whatever they say, go on working.}}",
             },
             {
-              ru: "Лучше бы погода не была такой переменчивой.",
+              ru: "Хотел бы я, чтобы погода не была такой переменчивой.",
               en: "{{I wish the weather were not so unsettled.}}",
             },
             {

@@ -92,7 +92,7 @@ export function BeginnerLesson10Part1() {
               en: "The {{baker}} works in a cellar.",
             },
             {
-              ru: "(Эта) Медсестра пошла вниз по лестнице.",
+              ru: "(Эта) Медсестра пошла вниз.",
               en: "The {{nurse}} went downstairs.",
             },
             {
@@ -618,7 +618,7 @@ export function BeginnerLesson10Part1() {
               ru: "Он читает разные газеты.",
               en: "He reads {{all kinds of}} newspapers.",
             },
-            { ru: "Пей молоко! Это полезно.", en: "Drink {{milk}}. {{It}} is good." },
+            { ru: "Пей молоко! Это хорошо.", en: "Drink {{milk}}. {{It}} is good." },
             { ru: "Как у него дела?", en: "{{How}} is he?" },
             { ru: "Он писал в журнале.", en: "He wrote in a {{magazine}}." },
             { ru: "Она сделала (эту) работу.", en: "She has {{done}} the work." },
@@ -626,7 +626,7 @@ export function BeginnerLesson10Part1() {
             { ru: "Мы останемся до апреля.", en: "We will stay {{till}} April." },
             { ru: "Я смотрю за детьми.", en: "I {{watch}} the children." },
             {
-              ru: "Она летала в июне в Лондон.",
+              ru: "Она летела в Лондон в июне.",
               en: "She {{flew}} to London in June.",
             },
             { ru: "Он хочет другие туфли.", en: "He wants {{other}} shoes." },
@@ -655,13 +655,13 @@ export function BeginnerLesson10Part1() {
             },
             {
               en: "There are all kinds of trees there.",
-              ru: "{{Там растут всякие деревья.}}",
+              ru: "{{Там есть всякие деревья.}}",
             },
             { en: "Do all cats like milk?", ru: "{{Всем кошкам нравится молоко?}}" },
             { en: "The match was in the evening.", ru: "{{(Этот) Матч был вечером.}}" },
             {
               en: "I knew the room was full.",
-              ru: "{{Я знал, что комната заполнена.}}",
+              ru: "{{Я знал, что комната полна.}}",
             },
             {
               en: "She often watches the birds.",
@@ -733,7 +733,7 @@ export function BeginnerLesson10Part1() {
               ru: "Я был в этом городе прошлой осенью.",
               en: "{{I was in this town last autumn.}}",
             },
-            { ru: "Посмотри на того зверя!", en: "{{Look at that animal.}}" },
+            { ru: "Посмотри на то животное!", en: "{{Look at that animal.}}" },
             { ru: "Это - гусь.", en: "{{It is a goose.}}" },
             {
               ru: "(Эти) Инструменты - в (этом) сарае.",
@@ -785,7 +785,7 @@ export function BeginnerLesson10Part1() {
             },
             { ru: "Это картофель?", en: "{{Is it a potato?}}" },
             {
-              ru: "Она водила быстроходный автомобиль.",
+              ru: "Она водила быструю машину.",
               en: "{{She drove a fast car.}}",
             },
           ]}

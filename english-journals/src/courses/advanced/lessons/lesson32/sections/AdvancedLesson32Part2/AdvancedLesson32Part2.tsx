@@ -15,7 +15,7 @@ export function AdvancedLesson32Part2() {
             { ru: "Что им было доставлено?", en: "{{What were they supplied with?}}" },
             { ru: "О чем его спросили?", en: "{{What was he asked about?}}" },
             {
-              ru: "Сказали, что он провел два года в Африке.",
+              ru: "Говорят, что он провел два года в Африке.",
               en: "{{He is said to have spent two years in Africa.}}",
             },
             {
@@ -23,7 +23,7 @@ export function AdvancedLesson32Part2() {
               en: "{{He said he would never agree to her journey to Russia.}}",
             },
             {
-              ru: "Прежде чем он скажет что-то, они закончат собрание.",
+              ru: "К тому времени, как он что-либо скажет, они закончат собрание.",
               en: "{{By the time he says anything, they’ll have ended the meeting.}}",
             },
             { ru: "Он начинающий ученый.", en: "{{He is a budding scholar.}}" },

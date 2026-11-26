@@ -236,7 +236,7 @@ export function BeginnerLesson20Part1() {
               en: "She has been {{unconscious}} for two days now.",
             },
             {
-              ru: "Мой отец задал важный вопрос.",
+              ru: "Мой отец задал серьёзный вопрос.",
               en: "My father asked a {{serious}} question.",
             },
             {
@@ -602,11 +602,11 @@ export function BeginnerLesson20Part1() {
               en: "{{Which}} is John’s, the coat or the hat?",
             },
             {
-              ru: "Кто погиб в том случае?",
+              ru: "Кто был убит в том случае?",
               en: "{{Who}} was killed in that accident?",
             },
             {
-              ru: "К каким друзьям ты часто ходишь?",
+              ru: "Каких друзей ты часто посещаешь?",
               en: "{{What}} friends do you often visit?",
             },
             { ru: "Что ты делаешь?", en: "{{What}} are you doing?" },

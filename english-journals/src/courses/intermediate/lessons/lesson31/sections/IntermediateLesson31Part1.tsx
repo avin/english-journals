@@ -269,7 +269,7 @@ export function IntermediateLesson31Part1() {
             },
             {
               en: "His only **companion** was his dog.",
-              ru: "Его единственным другом была его собака.",
+              ru: "Его единственным спутником была его собака.",
             },
             {
               en: "News of their **engagement** appeared in all the papers.",
@@ -321,7 +321,7 @@ export function IntermediateLesson31Part1() {
               en: "Their {{engagement}} was a very short one.",
             },
             {
-              ru: "Мой товарищ молчал всю дорогу.",
+              ru: "Мой спутник молчал всю дорогу.",
               en: "My {{companion}} was silent throughout the journey.",
             },
             {
@@ -435,7 +435,7 @@ export function IntermediateLesson31Part1() {
               en: "Take care not to {{run out of}} fuel in the desert.",
             },
             {
-              ru: "Он с легкостью принял трудное задание.",
+              ru: "Он весело принял тяжелое задание.",
               en: "He {{cheerfully}} accepted the heavy task.",
             },
             {
@@ -545,7 +545,7 @@ export function IntermediateLesson31Part1() {
               en: "{{I hope you’re not angry with me.}}",
             },
             {
-              ru: "Ей пришлось преодолеть и другие трудности.",
+              ru: "Ей пришлось справиться с несколькими другими трудностями.",
               en: "{{She had to cope with several other difficulties.}}",
             },
           ]}
@@ -604,7 +604,7 @@ export function IntermediateLesson31Part1() {
               en: "You will have to {{make up for}} the time you have wasted.",
             },
             {
-              ru: "Я собираюсь обратиться за той работой.",
+              ru: "Я собираюсь подать заявление на ту работу.",
               en: "I’m going to {{apply for}} that job.",
             },
             {

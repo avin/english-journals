@@ -53,11 +53,11 @@ export function Lesson21Continuation() {
             },
             {
               en: "She is the **cleverer** of their two children.",
-              ru: "Из их двоих детей она *смышленее.*",
+              ru: "Из их двоих детей она *умнее.*",
             },
             {
               en: "Which is the **stranger** of these two stories?",
-              ru: "Какая из этих двух историй *удивительнее?*",
+              ru: "Какая из этих двух историй *страннее?*",
             },
           ]}
         />
@@ -262,14 +262,14 @@ export function Lesson21Continuation() {
           items={[
             {
               en: "Will you **fill it up**, please?",
-              ru: "Вы можете заполнить это доверху?",
+              ru: "Вы заполните это доверху, пожалуйста?",
             },
             { en: "Have you **checked** the oil?", ru: "Ты проверил масло?" },
             {
               en: "They **repaired** the bus in a hurry.",
               ru: "Они в спешке ремонтировали автобус.",
             },
-            { en: "Did you **brake** in time?", ru: "Ты притормозил вовремя?" },
+            { en: "Did you **brake** in time?", ru: "Ты затормозил вовремя?" },
             { en: "The car **accelerated** easily.", ru: "Машина легко набирала ход." },
             {
               en: "They **overtook** us near Kyiv.",
@@ -461,7 +461,7 @@ export function Lesson21Continuation() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "То изобретение впечатляет.", en: "{{That invention is exciting.}}" },
+            { ru: "То изобретение волнующее.", en: "{{That invention is exciting.}}" },
             { ru: "Это задание трудное.", en: "{{This task is a difficult one.}}" },
             {
               ru: "(Этот) Фильм очень разочаровал.",
@@ -496,7 +496,7 @@ export function Lesson21Continuation() {
               en: "{{This situation is an alarming one.}}",
             },
             {
-              ru: "Ты умеешь делать себе прическу (досл.: делать свои волосы)?",
+              ru: "Ты можешь сделать себе свою собственную прическу (досл.: волосы)?",
               en: "{{Can you do your own hair?}}",
             },
             {

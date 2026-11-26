@@ -51,7 +51,7 @@ export function AdvancedLesson07Part2() {
               en: "There are five {{senses}}. They are the {{senses}} of sight, smell, hearing, touch and taste.",
             },
             {
-              ru: "Вам не разрешают подходить к тем животным.",
+              ru: "Вам не разрешается подходить к тем животным.",
               en: "You are not allowed to {{approach}} those animals.",
             },
             {
@@ -80,7 +80,7 @@ export function AdvancedLesson07Part2() {
               en: "In this country there are three million {{stray}} dogs.",
             },
             {
-              ru: "Трудно управлять лошадью, когда она встала на дыбы.",
+              ru: "Трудно управлять лошадью, встающей на дыбы.",
               en: "It's difficult to control a {{rearing}} horse.",
             },
           ]}
@@ -125,9 +125,9 @@ export function AdvancedLesson07Part2() {
               en: "I can assure you I'm not {{afraid}}.",
             },
             { ru: "С каких пор ты болен?", en: "Since when have you been {{ill}}?" },
-            { ru: "Я не пойду туда сам.", en: "I won't go there {{alone}}." },
+            { ru: "Я не пойду туда один.", en: "I won't go there {{alone}}." },
             {
-              ru: "Я никогда не видел удовлетворенную улыбку на его лице.",
+              ru: "Я никогда не видел довольную улыбку на его лице.",
               en: "I have never seen {{a contented smile}} on his face.",
             },
             {
@@ -151,7 +151,7 @@ export function AdvancedLesson07Part2() {
               en: "{{A few guests of his}} got drunk.",
             },
             {
-              ru: "Тот подчиненный моей мамы всегда опаздывает.",
+              ru: "Тот работник моей мамы всегда опаздывает.",
               en: "{{That employee of my mother's}} always comes late.",
             },
           ]}
@@ -206,7 +206,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "He **indicated** that he was turning right.",
-              ru: "Он *включил правый указатель поворота*.",
+              ru: "Он *указал*, что поворачивает направо.",
             },
             {
               en: "You have forty minutes to do the task. **Off you go.**",
@@ -226,7 +226,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "Let out the **clutch** slowly.",
-              ru: "Плавно отпускай *сцепление*.",
+              ru: "Медленно отпускай *сцепление*.",
             },
             {
               en: "**Ease off** the **accelerator**.",
@@ -234,7 +234,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "You'd better **keep a watch out for** these children.",
-              ru: "На всякий случай *следи* за этими детьми.",
+              ru: "Тебе лучше *следить* за этими детьми.",
             },
             {
               en: "You're a **jaywalker**. You may cause an accident.",
@@ -350,7 +350,7 @@ export function AdvancedLesson07Part2() {
           items={[
             {
               en: "Put the car into first gear, and check your mirror.",
-              ru: "Включай первую передачу и посмотри в зеркало (заднего вида).",
+              ru: "Включи первую передачу и проверь зеркало.",
             },
             {
               en: "Don't forget to indicate, and off you go.",
@@ -358,7 +358,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "Keep going steadily. Hold your hands on the steering wheel.",
-              ru: "Поезжай спокойно. Держи руки на руле.",
+              ru: "Продолжай ехать ровно. Держи руки на руле.",
             },
             {
               en: "Shall I change up into second?",
@@ -386,7 +386,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "Yes. Let him cross safely before we turn right.",
-              ru: "Да. Дай ему спокойно перейти дорогу, прежде чем мы повернём направо.",
+              ru: "Да. Дай ему безопасно перейти дорогу, прежде чем мы повернем направо.",
             },
             {
               en: "Shall I let that vehicle come first?",
@@ -394,7 +394,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "Indicate. And keep going steadily.",
-              ru: "Включи поворот. И поезжай спокойно.",
+              ru: "Включи поворот. И продолжай ехать ровно.",
             },
             {
               en: "Watch out for that pedestrian! You might have knocked him down.",
@@ -442,7 +442,7 @@ export function AdvancedLesson07Part2() {
               ru: "Какой из автомобилей имеет преимущество?",
               en: "Which of the cars has {{right of way}}?",
             },
-            { ru: "Должен ли я пропустить его?", en: "Shall I {{pull up}} for him?" },
+            { ru: "Должен ли я остановиться из-за него?", en: "Shall I {{pull up}} for him?" },
             {
               ru: "Должен ли я позволить вначале проехать тому автомобилю?",
               en: "Shall I let that {{vehicle}} come first?",
@@ -511,7 +511,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "You shouldn't look downward(s) but upward(s).",
-              ru: "Тебе не следует смотреть вниз, а только вверх.",
+              ru: "Тебе не следует смотреть вниз, а следует смотреть вверх.",
             },
           ]}
         />
@@ -554,7 +554,7 @@ export function AdvancedLesson07Part2() {
             },
             {
               en: "Moneywise, I think you owe me ten pounds.",
-              ru: "Кстати, говоря о деньгах, я думаю, что ты должен мне десять фунтов.",
+              ru: "Что касается денег, я думаю, ты должен мне десять фунтов.",
             },
           ]}
         />
@@ -610,7 +610,7 @@ export function AdvancedLesson07Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Вам следует внимательней наблюдать за этим мальчиком.",
+              ru: "Вам лучше остерегаться этого мальчика.",
               en: "{{You'd better watch out for this boy.}}",
             },
             {
@@ -618,11 +618,11 @@ export function AdvancedLesson07Part2() {
               en: "{{That factory produces two thousand vehicles per year.}}",
             },
             {
-              ru: "Это автомобиль с пятью скоростями.",
+              ru: "Это автомобиль с пятью передачами.",
               en: "{{It's a car with five gears.}}",
             },
             {
-              ru: "Его здоровье устойчиво ухудшается.",
+              ru: "Его здоровье неуклонно ухудшается.",
               en: "{{His health is steadily getting worse.}}",
             },
             {
@@ -639,7 +639,7 @@ export function AdvancedLesson07Part2() {
               en: "{{Pull over and check the oil.}}",
             },
             {
-              ru: "Он потерял контроль над рулевым управлением и врезался в дерево.",
+              ru: "Он потерял контроль над автомобилем и врезался в дерево.",
               en: "{{He lost control of the car and crashed into a tree.}}",
             },
             {
@@ -647,7 +647,7 @@ export function AdvancedLesson07Part2() {
               en: "{{I have known that bloke for many years.}}",
             },
             {
-              ru: "Будь внимателен с детьми на пешеходном переходе.",
+              ru: "Остерегайся детей на переходе.",
               en: "{{Watch out for the children on the crossing.}}",
             },
           ]}

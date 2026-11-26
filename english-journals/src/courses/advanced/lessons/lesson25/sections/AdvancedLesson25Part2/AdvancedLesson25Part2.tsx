@@ -169,7 +169,7 @@ export function AdvancedLesson25Part2() {
                 en: "{{He had a swollen leg after he was bitten by a mosquito.}}",
               },
               {
-                ru: "Все любовались ее кожей цвета воска.",
+                ru: "Все любовались ее восковой кожей.",
                 en: "{{Everybody admired her waxen skin.}}",
               },
               {
@@ -238,7 +238,7 @@ export function AdvancedLesson25Part2() {
             },
             {
               en: "How many stopovers will you have during your tour?",
-              ru: "Сколько привалов у вас будет во время путешествия?",
+              ru: "Сколько остановок у вас будет во время путешествия?",
             },
             {
               en: "A new terminal will be built at this airport.",
@@ -664,7 +664,7 @@ export function AdvancedLesson25Part2() {
               en: "{{I must have mislaid my glasses.}}",
             },
             {
-              ru: "Она потеряла свой (прекрасный) вид.",
+              ru: "Она потеряла свою красоту.",
               en: "{{She has lost her looks.}}",
             },
             {
@@ -703,11 +703,11 @@ export function AdvancedLesson25Part2() {
               en: "{{How can I stop my feet from swelling?}}",
             },
             {
-              ru: "Я не имею понятия, как избавиться от этой проблемы.",
+              ru: "Я не имею понятия, как отмахнуться от этой проблемы.",
               en: "{{I have no idea how to shrug off the problem.}}",
             },
             {
-              ru: "Этот увлажняющий крем ни к чему.",
+              ru: "Этот увлажняющий крем ни на что не годится.",
               en: "{{This moisturizer is good for nothing.}}",
             },
             {

@@ -47,7 +47,7 @@ export function AdvancedLesson31Part2() {
                 en: "I don’t know how to {{proceed}} with the matter.",
               },
               {
-                ru: "Эти мошенники могут тебя обмануть.",
+                ru: "Эти нечестные люди могут тебя обмануть.",
                 en: "These {{dishonest}} people may cheat you.",
               },
               {
@@ -108,7 +108,7 @@ export function AdvancedLesson31Part2() {
             direction="ru-en"
             items={[
               {
-                ru: "Эти картины созданы на юге Франции.",
+                ru: "Эти картины происходят с юга Франции.",
                 en: "These pictures {{originate from}} the south of France.",
               },
               {
@@ -180,7 +180,7 @@ export function AdvancedLesson31Part2() {
                 en: "You’re {{entitled to}} do whatever you think is right.",
               },
               {
-                ru: "Я хотел бы сказать тебе один секрет.",
+                ru: "Я хотел бы доверить тебе секрет.",
                 en: "I’d like to {{confide}} a secret {{to}} you.",
               },
             ]}
@@ -445,7 +445,7 @@ export function AdvancedLesson31Part2() {
             },
             {
               en: "And the position we were talking about seems to be interesting, particularly in terms of salary.",
-              ru: "{{Должность, о которой мы говорили, кажется особенно привлекательной с точки зрения зарплаты.}}",
+              ru: "{{Должность, о которой мы говорили, кажется интересной, особенно с точки зрения зарплаты.}}",
             },
             {
               en: "I think I stand a good chance of getting it.",
@@ -591,7 +591,7 @@ export function AdvancedLesson31Part2() {
               en: "{{He confirmed that they mustn’t enter that room.}}",
             },
             {
-              ru: "Он сказал, что если бы я его случайно встретил, то мне нужно было посоветовать ему, чтобы он обдумал дело снова.",
+              ru: "Он сказал, что если я случайно его встречу, мне следует посоветовать ему пересмотреть дело.",
               en: "{{He said that if I happened to meet him, I should advise him to reconsider the matter.}}",
             },
             {

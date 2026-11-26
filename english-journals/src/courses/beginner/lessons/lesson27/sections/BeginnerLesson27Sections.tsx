@@ -142,7 +142,7 @@ export function BeginnerLesson27Part1() {
             },
             { ru: "Нам пришлось заплатить штраф.", en: "We had to pay a {{fine}}." },
             {
-              ru: "Магазинного вора схватили, когда он выходил из магазина.",
+              ru: "Магазинного вора поймали, когда он выходил из магазина.",
               en: "The {{shoplifter}} was caught when he was leaving the shop.",
             },
           ]}

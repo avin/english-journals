@@ -136,7 +136,7 @@ export function BeginnerLesson27Part2() {
               en: "The policeman gave him a {{ticket}}.",
             },
             {
-              ru: "Бывает ли смертная казнь за воровство?",
+              ru: "Есть ли смертный приговор за воровство?",
               en: "Is there a {{death sentence}} for theft?",
             },
             {
@@ -535,7 +535,7 @@ export function BeginnerLesson27Part2() {
           items={[
             {
               en: "We didn’t know what he was **accused of**.",
-              ru: "Мы не знали, какое обвинение ему предъявили.",
+              ru: "Мы не знали, в чём он был обвинён.",
             },
             { en: "They soon **released** them.", ru: "Они вскоре их освободили." },
             {
@@ -701,7 +701,7 @@ export function BeginnerLesson27Part2() {
               en: "{{In the morning we could see that it had snowed for hours.}}",
             },
             {
-              ru: "В ту неделю выпало уже много дождей.",
+              ru: "В ту неделю уже выпало много дождя.",
               en: "{{A lot of rain had already fallen that week.}}",
             },
             {
@@ -709,11 +709,11 @@ export function BeginnerLesson27Part2() {
               en: "{{The prisoner will be released as soon as he has paid a fine.}}",
             },
             {
-              ru: "Нам вчера сообщили, что убийца признал свою вину накануне.",
+              ru: "Нам вчера сообщили, что убийца признался накануне.",
               en: "{{We were told yesterday that the murderer had confessed the day before.}}",
             },
             {
-              ru: "Он почувствовал облегчение, когда не получил штраф за превышение скорости.",
+              ru: "Он почувствовал облегчение, когда не получил штрафную квитанцию за превышение скорости.",
               en: "{{He was relieved when he did not get a ticket for speeding.}}",
             },
             {

@@ -512,7 +512,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "She can drive well. **So** she can.",
-              ru: "Она может хорошо водить машину. Это (так) она может.",
+              ru: "Она может хорошо водить машину. Так она и может.",
             },
             {
               en: "He drives too fast. **So** he does.",
@@ -830,7 +830,7 @@ export function IntermediateLesson10Part1() {
               en: "{{That plumber often charges too much. So he does.}}",
             },
             {
-              ru: "Их бизнес процветающий. Он действительно такой.",
+              ru: "Их бизнес процветает. Так оно и есть.",
               en: "{{Their business is thriving. So it is.}}",
             },
             {

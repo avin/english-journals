@@ -41,7 +41,7 @@ export function IntermediateLesson13Part1() {
               },
               { ru: "Поставь чашку на блюдце.", en: "Put the cup on the {{saucer}}." },
               {
-                ru: "Эти яйца слишком большие для наших подставок.",
+                ru: "Эти яйца слишком большие для наших подставок для яиц.",
                 en: "These eggs are too big for our {{egg-cups}}.",
               },
               {
@@ -303,7 +303,7 @@ export function IntermediateLesson13Part1() {
               en: "Would you like to be in an {{orchestra}}?",
             },
             {
-              ru: "Не думай, что на барабане просто играть.",
+              ru: "Не думай, что на ударных просто играть.",
               en: "Don’t think that the {{drums}} are easy to play.",
             },
             {
@@ -492,7 +492,7 @@ export function IntermediateLesson13Part1() {
             },
             {
               en: "May you live to see it happen.",
-              ru: "Доживи до тех пор, пока это случится.",
+              ru: "Пусть ты доживешь до того, чтобы увидеть, как это случится.",
             },
             { en: "Long may she live!", ru: "Пусть она живет долго!" },
           ]}

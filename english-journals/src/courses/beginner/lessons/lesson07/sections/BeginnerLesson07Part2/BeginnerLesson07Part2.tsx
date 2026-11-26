@@ -31,7 +31,7 @@ export function BeginnerLesson07Part2() {
             },
             {
               en: "Can you **drink** out of that cup?",
-              ru: "Ты можешь *выпить* из той чашки?",
+              ru: "Ты можешь *пить* из той чашки?",
             },
           ]}
         />
@@ -208,7 +208,7 @@ export function BeginnerLesson07Part2() {
             },
             {
               en: "**Have** you **walked** through that street?",
-              ru: "{{Ты уже ходила по той улице?}}",
+              ru: "{{Ты прошел по той улице?}}",
             },
             { en: "They **waited** for us.", ru: "{{Они ждали нас.}}" },
             { en: "I **liked** their kitchen.", ru: "{{Мне понравилась их кухня.}}" },
@@ -305,7 +305,7 @@ export function BeginnerLesson07Part2() {
             { en: "I **do not smoke**.", ru: "Я *не курю*." },
             {
               en: "It **does not take** long. (*3 лицо ед. ч.*)",
-              ru: "Это *не требует* много времени.",
+              ru: "Это *не занимает* много времени.",
             },
           ]}
         />
@@ -420,7 +420,7 @@ export function BeginnerLesson07Part2() {
               en: "She {{does not pay}} the money.",
             },
             {
-              ru: "Ты *можешь* почитать эту книгу.",
+              ru: "Ты *можешь* читать эту книгу.",
               en: "You {{can}} read this book.",
             },
             { ru: "Это было в *летний* день.", en: "It was on a {{summer}} day." },
@@ -466,7 +466,7 @@ export function BeginnerLesson07Part2() {
           items={[
             {
               en: "**Between** the desk and the table.",
-              ru: "Между письменным и обеденным столами.",
+              ru: "Между письменным столом и столом.",
             },
             {
               en: "This chair is **too** expensive.",
@@ -478,7 +478,7 @@ export function BeginnerLesson07Part2() {
               ru: "Вы посещали когда-нибудь Харьков?",
             },
             { en: "I see **something** in the water.", ru: "Я вижу что-то в воде." },
-            { en: "I cannot wait **forever**!", ru: "Я не могу ждать без конца." },
+            { en: "I cannot wait **forever**!", ru: "Я не могу ждать вечно!" },
             {
               en: "**Good night**, I have to go home.",
               ru: "Спокойной ночи, я должен идти домой.",
@@ -591,7 +591,7 @@ export function BeginnerLesson07Part2() {
             { ru: "Они хотят что-то купить.", en: "{{They want to buy something.}}" },
             { ru: "Этот конь быстрый?", en: "{{Is this horse fast?}}" },
             {
-              ru: "(Это) Яблоко между моими ступнями.",
+              ru: "(Это) Яблоко между моими ногами.",
               en: "{{The apple is between my feet.}}",
             },
             { ru: "Мы говорим о прошлом годе.", en: "{{We talk about last year.}}" },
@@ -602,11 +602,11 @@ export function BeginnerLesson07Part2() {
               en: "{{The fourth tree is too tall.}}",
             },
             {
-              ru: "Меньше воды, чем вчера.",
+              ru: "Есть меньше воды, чем вчера.",
               en: "{{There is less water than yesterday.}}",
             },
             { ru: "Эта музыка лучше?", en: "{{Is this music better?}}" },
-            { ru: "Ты не можешь работать всегда.", en: "{{You cannot work forever.}}" },
+            { ru: "Ты не можешь работать вечно.", en: "{{You cannot work forever.}}" },
             { ru: "Ты должен меня слушать.", en: "{{You have to listen to me.}}" },
           ]}
         />

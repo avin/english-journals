@@ -91,7 +91,7 @@ export function IntermediateLesson32Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Наши заработки не держатся на уровне стоимости жизни.",
+              ru: "Наши заработки не поспевают за стоимостью жизни.",
               en: "{{Our wages have not kept up with the cost of living.}}",
             },
             {
@@ -107,7 +107,7 @@ export function IntermediateLesson32Part2() {
               en: "{{The children are longing for the Christmas holidays.}}",
             },
             {
-              ru: "Ты обращался по поводу той работы?",
+              ru: "Ты подавал заявление на ту работу?",
               en: "{{Have you applied for that job?}}",
             },
             {

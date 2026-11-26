@@ -140,7 +140,7 @@ export function IntermediateLesson29Part2() {
               ru: "Луна движется вокруг Земли.",
               en: "{{The Moon moves round the Earth.}}",
             },
-            { ru: "У них много земли.", en: "{{They possess lots of land.}}" },
+            { ru: "Они владеют большим количеством земли.", en: "{{They possess lots of land.}}" },
             {
               ru: "Мы сидели и курили до позднего вечера.",
               en: "{{We sat smoking until very late in the evening.}}",
@@ -462,7 +462,7 @@ export function IntermediateLesson29Part2() {
               en: "His character has {{contributed}} greatly to his success.",
             },
             {
-              ru: "Это идиотизм - просить такие большие деньги за старый дом.",
+              ru: "Смешно просить так много денег за старый дом.",
               en: "It’s {{ridiculous}} to ask for so much money for an old house.",
             },
             {
@@ -642,7 +642,7 @@ export function IntermediateLesson29Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "По крайней мере, ты мог хотя бы быть благодарен мне за то, что я для тебя сделал.",
+              ru: "Ты мог бы проявить хотя бы немного благодарности за то, что я для тебя сделал.",
               en: "You could show at least some {{gratitude}} for what I have done for you.",
             },
             {

@@ -135,7 +135,7 @@ export function BeginnerLesson10Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Он приходил в тюрьму каждое воскресенье. (*прост. прош. время*)",
+              ru: "Он ходил в тюрьму каждое воскресенье. (*прост. прош. время*)",
               en: "{{He went to the prison every Sunday.}}",
             },
             { ru: "Его жена тоже ходила?", en: "{{Did his wife go too?}}" },
@@ -162,7 +162,7 @@ export function BeginnerLesson10Part2() {
               en: "{{Have you ever seen deer?}}",
             },
             {
-              ru: "Мы увидели животных всех видов.",
+              ru: "Мы видели животных всех видов.",
               en: "{{We have seen all kinds of animals.}}",
             },
             {
@@ -187,7 +187,7 @@ export function BeginnerLesson10Part2() {
               en: "{{He has written a book about England}}",
             },
             {
-              ru: "Медсестра может принести мне чай?",
+              ru: "Медсестра может принести мне немного чая?",
               en: "{{Can the nurse bring me some tea?}}",
             },
             {
@@ -281,7 +281,7 @@ export function BeginnerLesson10Part2() {
             { ru: "Они готовы идти.", en: "{{They are ready to go.}}" },
             { ru: "Это в газете.", en: "{{It is in the newspaper.}}" },
             {
-              ru: "Эти зелёные предметы - помидоры?",
+              ru: "Эти зелёные вещи - помидоры?",
               en: "{{Are these green things tomatoes?}}",
             },
             {

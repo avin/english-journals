@@ -35,7 +35,7 @@ export function IntermediateLesson06Part2() {
               en: "{{My teacher will lend me one of her books.}}",
             },
             {
-              ru: "Его слуги приручили тигра.",
+              ru: "Его слуги-мужчины приручили тигра.",
               en: "{{His male servants have tamed a tiger.}}",
             },
             {
@@ -129,7 +129,7 @@ export function IntermediateLesson06Part2() {
               en: "We spent our holidays on the {{Baltic Sea}}.",
             },
             {
-              ru: "Они идут в трехнедельный поход в Карпаты.",
+              ru: "Они отправляются в трехнедельную поездку в Карпаты.",
               en: "They are going on a three weeks’ trip to the {{Carpathian Mountains}}.",
             },
             {

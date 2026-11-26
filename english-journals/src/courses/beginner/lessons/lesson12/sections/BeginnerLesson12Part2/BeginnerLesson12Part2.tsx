@@ -151,7 +151,7 @@ export function BeginnerLesson12Part2() {
             },
             { ru: "До пяти будет дождь?", en: "{{Will there be rain before five?}}" },
             {
-              ru: "Этот торговый день есть в календаре?",
+              ru: "Этот рыночный день есть в календаре?",
               en: "{{Is this market day on the calendar?}}",
             },
             {
@@ -164,7 +164,7 @@ export function BeginnerLesson12Part2() {
               en: "{{There was much sugar on the floor.}}",
             },
             {
-              ru: "Она забрала свой кошелек со стола.",
+              ru: "Она взяла свой кошелек со стола.",
               en: "{{She took her purse off the table.}}",
             },
             {
@@ -200,7 +200,7 @@ export function BeginnerLesson12Part2() {
               en: "{{They got on the bus too.}}",
             },
             {
-              ru: "Уже слишком поздно, чтобы прийти.",
+              ru: "Сейчас слишком поздно, чтобы прийти.",
               en: "{{It is too late now to come.}}",
             },
             { ru: "Они забыли купить билеты.", en: "{{They forgot to buy tickets.}}" },
@@ -228,7 +228,7 @@ export function BeginnerLesson12Part2() {
               en: "{{I can’t smoke when I am at work.}}",
             },
             {
-              ru: "Мы слышали его шаги по полу.",
+              ru: "Мы слышали его туфли на полу.",
               en: "{{We heard his shoes on the floor.}}",
             },
             {
@@ -298,7 +298,7 @@ export function BeginnerLesson12Part2() {
             { en: "I have put it there.", ru: "{{Я положила это туда.}}" },
             { en: "He made a table.", ru: "{{Он сделал стол.}}" },
             { en: "Have you cut your leg?", ru: "{{Ты порезал (себе) ногу?}}" },
-            { en: "The moon shone last night.", ru: "{{Вчера ночью светил месяц.}}" },
+            { en: "The moon shone last night.", ru: "{{Вчера вечером светила луна.}}" },
             { en: "John came from Paris.", ru: "{{Джон приехал из Парижа.}}" },
             { en: "Did you put it on the floor?", ru: "{{Ты положил это на пол?}}" },
             { en: "Have you made this?", ru: "{{Ты это сделал?}}" },

@@ -155,7 +155,7 @@ export function BeginnerLesson21Part1() {
             { en: "The work is tiring.", ru: "Эта работа утомительна." },
             { en: "His gesture was inviting.", ru: "Его жест был приглашающим." },
             { en: "This disease is catching.", ru: "Эта болезнь заразна." },
-            { en: "This news is surprising.", ru: "Эти новости неожиданны." },
+            { en: "This news is surprising.", ru: "Эта новость удивительна." },
           ]}
         />
       </Group>
@@ -230,7 +230,7 @@ export function BeginnerLesson21Part1() {
           items={[
             { en: "I have heard alarming news.", ru: "Я слышал тревожные новости." },
             { en: "We saw an exciting match.", ru: "Мы видели волнующий матч." },
-            { en: "His speech was moving.", ru: "Его речь была волнующей." },
+            { en: "His speech was moving.", ru: "Его речь была трогательной." },
             { en: "She is a foreign spy.", ru: "Она иностранный шпион." },
             { en: "This is a useless tool.", ru: "Это ненужный инструмент." },
             { en: "This is a remarkable story.", ru: "Это замечательная история." },
@@ -326,7 +326,7 @@ export function BeginnerLesson21Part1() {
           items={[
             {
               en: "Have you ever seen cheaper ones?",
-              ru: "Ты когда-нибудь видела дешевле?",
+              ru: "Ты когда-нибудь видела более дешевые?",
             },
             { en: "I like these black ones.", ru: "Мне нравятся эти чёрные." },
             { en: "I will wrap up the green ones.", ru: "Я упакую те зелёные." },
@@ -454,7 +454,7 @@ export function BeginnerLesson21Part1() {
             { en: "I can move again!", ru: "Я снова могу двигаться!" },
             { en: "Can you move that table?", ru: "Ты можешь передвинуть тот стол?" },
             { en: "The cars alarmed the animals.", ru: "Машины встревожили животных." },
-            { en: "Which of these have you chosen?", ru: "Что из этого ты выбрал?" },
+            { en: "Which of these have you chosen?", ru: "Какой из них ты выбрал?" },
             { en: "The spy hid for a long time.", ru: "Шпион скрывался долгое время." },
             { en: "The news disappointed him.", ru: "(Эти) Новости его разочаровали." },
             { en: "It has excited us very much.", ru: "Это нас очень взволновало." },

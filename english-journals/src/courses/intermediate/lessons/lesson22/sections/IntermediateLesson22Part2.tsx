@@ -97,7 +97,7 @@ export function IntermediateLesson22Part2() {
               en: "{{Do you suppose they will try again?}}",
             },
             {
-              ru: "Мне нравится твоя новая секретарь.",
+              ru: "Мне нравится твой новый секретарь.",
               en: "{{I like your new secretary.}}",
             },
             {

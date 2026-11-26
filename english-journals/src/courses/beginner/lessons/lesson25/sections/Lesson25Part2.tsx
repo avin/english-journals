@@ -108,7 +108,7 @@ export function BeginnerLesson25Part2() {
               en: "There is a {{dairy}} in our village.",
             },
             {
-              ru: "В этом районе много смешанных хозяйств.",
+              ru: "Смешанное хозяйство распространено в этом районе.",
               en: "{{Mixed}} farming is common in this region.",
             },
             {
@@ -123,7 +123,7 @@ export function BeginnerLesson25Part2() {
               ru: "Ему не нравится заниматься земледелием.",
               en: "He doesn't like {{arable}} farming.",
             },
-            { ru: "Ограды не очень высокие.", en: "The {{hedges}} are not very high." },
+            { ru: "Живые изгороди не очень высокие.", en: "The {{hedges}} are not very high." },
             {
               ru: "Огородное пугало бесполезно.",
               en: "It's no use having a {{scarecrow}}.",
@@ -137,7 +137,7 @@ export function BeginnerLesson25Part2() {
               en: "We sold our {{cattle}} last year.",
             },
             {
-              ru: "Выращивание скота здесь невозможно.",
+              ru: "Животноводство здесь невозможно.",
               en: "{{Cattle}} farming is not possible here.",
             },
             { ru: "Я поймал крысу.", en: "I have caught a {{rat}}." },
@@ -277,7 +277,7 @@ export function BeginnerLesson25Part2() {
               en: "{{It's cold. Cover yourself with a blanket.}}",
             },
             {
-              ru: "*Видели бы вы себя* со стороны!",
+              ru: "*Если бы ты только мог увидеть себя!*",
               en: "{{If you could only see yourself!}}",
             },
             {
@@ -315,7 +315,7 @@ export function BeginnerLesson25Part2() {
             { en: "**Of course** it is true.", ru: "Конечно, это правда." },
             {
               en: "There are hedges **along** the road.",
-              ru: "Вдоль дороги находятся ограды.",
+              ru: "Вдоль дороги находятся живые изгороди.",
             },
             { en: "Is smoking **harmful**?", ru: "Курение вредно?" },
             {
@@ -452,7 +452,7 @@ export function BeginnerLesson25Part2() {
             },
             {
               en: "The corn **dried** for many weeks.",
-              ru: "Зерно сушилось много недель.",
+              ru: "Зерно сохло много недель.",
             },
             { en: "How much has the crop **yielded**?", ru: "Сколько принёс урожай?" },
             {
@@ -545,7 +545,7 @@ export function BeginnerLesson25Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Тому, кто усердно работает, не всегда хорошо платят.",
+              ru: "Людям, которые усердно работают, не всегда хорошо платят.",
               en: "{{People who work hard are not always paid well.}}",
             },
             {

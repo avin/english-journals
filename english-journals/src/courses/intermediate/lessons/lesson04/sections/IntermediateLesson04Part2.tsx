@@ -25,7 +25,7 @@ export function IntermediateLesson04Part2() {
               en: "{{The weasel has gone. Didn’t you see it running away?}}",
             },
             {
-              ru: "Ему не нравятся кролики, как и мне.",
+              ru: "Ему не нравятся кролики, и мне тоже.",
               en: "{{He doesn’t like rabbits, and neither do I.}}",
             },
             {
@@ -82,7 +82,7 @@ export function IntermediateLesson04Part2() {
               en: "You can {{avail yourself of}} it only in an {{emergency}}.",
             },
             {
-              ru: "Скажите им, что есть небольшая задержка. Они поймут.",
+              ru: "Скажите им, что есть короткая задержка. Они поймут.",
               en: "Tell them there is a {{brief}} delay. They will understand.",
             },
             {

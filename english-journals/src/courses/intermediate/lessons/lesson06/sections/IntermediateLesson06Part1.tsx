@@ -327,7 +327,7 @@ export function IntermediateLesson06Part1() {
               en: "An {{ostrich}} is a bird that runs very fast.",
             },
             {
-              ru: "Тело козы было еще теплым.",
+              ru: "Плоть козы была еще теплой.",
               en: "The {{flesh}} of the goat was still warm.",
             },
             {
@@ -702,7 +702,7 @@ export function IntermediateLesson06Part1() {
           items={[
             { en: "five gross of pens", ru: "720 ручек (5 гроссов ручек)" },
             { en: "two teams of horses", ru: "две упряжки лошадей" },
-            { en: "a few gross of pens", ru: "множество ручек" },
+            { en: "a few gross of pens", ru: "несколько гроссов ручек" },
             { en: "several teams of horses", ru: "несколько упряжек лошадей" },
             { en: "three score years", ru: "шестьдесят лет" },
             { en: "six dozen eggs", ru: "шесть дюжин яиц" },
@@ -863,7 +863,7 @@ export function IntermediateLesson06Part1() {
               en: "{{Where can I get the information about this zoo?}}",
             },
             {
-              ru: "Эти организации продают диких животных.",
+              ru: "Эти коммерческие предприятия продают диких животных.",
               en: "{{These businesses sell wild animals.}}",
             },
             {

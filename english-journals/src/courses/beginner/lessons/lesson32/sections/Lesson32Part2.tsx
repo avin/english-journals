@@ -68,7 +68,7 @@ export function BeginnerLesson32Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Поскольку инцидент происходил в темноте, люди не пришли к согласию по поводу того, что они увидели.",
+              ru: "Поскольку инцидент происходил в темноте, люди не соглашались по поводу того, что они увидели.",
               en: "{{The incident happening in the dark, people disagreed about what they had seen.}}",
             },
             {
@@ -104,11 +104,11 @@ export function BeginnerLesson32Part2() {
               en: "{{Don’t think that a tank can be used anywhere.}}",
             },
             {
-              ru: "Каждый может видеть, что противник проигрывает войну.",
+              ru: "Любой может видеть, что противник проигрывает войну.",
               en: "{{Anybody can see that the enemy is losing the war.}}",
             },
             {
-              ru: "Каждый может носить эти патроны.",
+              ru: "Любой может носить эти патроны.",
               en: "{{Anybody can carry these cartridges.}}",
             },
             {
@@ -136,7 +136,7 @@ export function BeginnerLesson32Part2() {
               en: "{{What defensive weapons have their bombers got?}}",
             },
             {
-              ru: "После воздушного боя не доставало двух самолетов военно-морского флота.",
+              ru: "После воздушного боя два самолета военно-морского флота пропали без вести.",
               en: "{{Two naval aircraft were missing after the air battle.}}",
             },
             {
@@ -148,7 +148,7 @@ export function BeginnerLesson32Part2() {
               en: "{{Civilian planes were also fired at.}}",
             },
             {
-              ru: "Ты заметил большое количество противовоздушных орудий?",
+              ru: "Ты заметил большое количество зенитных орудий?",
               en: "{{Have you noticed the large number of anti-aircraft guns?}}",
             },
             {

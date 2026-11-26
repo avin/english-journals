@@ -149,7 +149,7 @@ export function IntermediateLesson02Part1() {
               en: "We tried {{hardest}} to win.",
             },
             {
-              ru: "Вам понравился завтрак там?",
+              ru: "Вам понравился завтрак, который у нас там был?",
               en: "Did you like {{the breakfast}} we had there?",
             },
             {
@@ -535,7 +535,7 @@ export function IntermediateLesson02Part1() {
               en: "We are going to {{land}} in ten minutes.",
             },
             {
-              ru: "Спасибо. Вы были очень (полезны) предупредительны.",
+              ru: "Спасибо. Вы были очень полезны.",
               en: "Thank you. You have been very {{helpful}}.",
             },
           ]}
@@ -596,11 +596,11 @@ export function IntermediateLesson02Part1() {
             },
             {
               en: "We can make this change at the expense of some speed.",
-              ru: "{{Мы можем изменить это за счет скорости.}}",
+              ru: "{{Мы можем изменить это за счёт некоторой скорости.}}",
             },
             {
               en: "Those pens can be bought by the dozen.",
-              ru: "{{Можно купить дюжину таких ручек.}}",
+              ru: "{{Эти ручки можно купить дюжинами.}}",
             },
             {
               en: "They let everybody go with the exception of the crew.",

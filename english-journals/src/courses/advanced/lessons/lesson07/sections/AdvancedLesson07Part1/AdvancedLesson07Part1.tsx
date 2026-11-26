@@ -65,7 +65,7 @@ export function AdvancedLesson07Part1() {
             { ru: "Какое животное полосатое?", en: "Which animal is {{striped}}?" },
             { ru: "Эта бумага легко рвется.", en: "This paper {{tears}} easily." },
             {
-              ru: "Этого слова нет в английском языке.",
+              ru: "Это слово не существует в английском языке.",
               en: "That word doesn't {{exist}} in English.",
             },
             {
@@ -106,7 +106,7 @@ export function AdvancedLesson07Part1() {
               en: "That lorry in front of the shop is my younger {{brother's}}.",
             },
             {
-              ru: "Ради бога, ты мог бы быть более терпеливым!",
+              ru: "Ради бога, ты мог бы быть немного более терпеливым!",
               en: "{{For goodness' sake}}, you could be a little bit more patient!",
             },
             {
@@ -122,7 +122,7 @@ export function AdvancedLesson07Part1() {
               en: "You should {{keep him at arm's length}}.",
             },
             {
-              ru: "Я просто не знаю, что делать с моим сыном.",
+              ru: "Я в тупике, что мне делать с моим сыном.",
               en: "I'm {{at my wits' end}} what to do with my son.",
             },
             {
@@ -142,7 +142,7 @@ export function AdvancedLesson07Part1() {
               en: "{{John's house}} will soon be sold by auction.",
             },
             {
-              ru: "Сегодня утром я был в продовольственном магазине.",
+              ru: "Сегодня утром я был у бакалейщика.",
               en: "This morning I was {{at the grocer's}}.",
             },
             {
@@ -207,7 +207,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "The discussion **went ahead** immediately.",
-              ru: "Дискуссия была немедленно *продолжена*.",
+              ru: "Дискуссия немедленно *продолжилась*.",
             },
             {
               en: "Tell me about the party. I'm **all ears**.",
@@ -283,11 +283,11 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "I **was overcome with** surprise.",
-              ru: "Я *был весьма удивлен* (досл.: переполнен удивлением).",
+              ru: "Я был *охвачен* удивлением.",
             },
             {
               en: "Why do you still feel **a sense of guilt**?",
-              ru: "Почему ты до сих пор чувствуешь себя *виноватым*?",
+              ru: "Почему ты до сих пор испытываешь *чувство вины*?",
             },
             {
               en: "She opened the door and stood on the **threshold**.",
@@ -299,7 +299,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "Look at that kitten! It's so **tiny**.",
-              ru: "Посмотри на этого котенка. Он такой *крошечный*.",
+              ru: "Посмотри на того котенка! Он такой *крошечный*.",
             },
             {
               en: "He will **presumably** leave for England tomorrow.",
@@ -406,11 +406,11 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "To make things worse, I couldn't get my car started.",
-              ru: "Ко всем бедам, я еще не могла завести автомобиль.",
+              ru: "Ко всем бедам, я не могла завести свой автомобиль.",
             },
             {
               en: "Suddenly, I saw a little creature asleep in the driveway.",
-              ru: "И вдруг я увидела крошечное существо, спящее на подъездной дороге.",
+              ru: "Внезапно я увидела маленькое существо, спящее на подъездной дороге.",
             },
             {
               en: "I haven't got the slightest idea.",
@@ -448,7 +448,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "I searched my car and the petrol station, but my search was futile.",
-              ru: "Я обыскала свой автомобиль и автозаправочную станцию, но все напрасно.",
+              ru: "Я обыскала свой автомобиль и автозаправочную станцию, но мои поиски были бесполезны.",
             },
             {
               en: "You must have felt pangs of conscience.",
@@ -462,10 +462,10 @@ export function AdvancedLesson07Part1() {
               en: "I was overcome with a sense of guilt.",
               ru: "Меня переполняло чувство вины.",
             },
-            { en: "I'd have felt the same.", ru: "Я чувствовал бы то же самое." },
+            { en: "I'd have felt the same.", ru: "Я бы почувствовал то же самое." },
             {
               en: "When I was crossing the threshold, I heard a faint sound.",
-              ru: "Переступая порог, я услышала слабый звук.",
+              ru: "Когда я переступала порог, я услышала слабый звук.",
             },
             {
               en: "I got back to my car and saw my puppy wagging its tiny tail.",
@@ -478,7 +478,7 @@ export function AdvancedLesson07Part1() {
             },
             {
               en: "Incredible. Still, it makes a good story.",
-              ru: "Невероятно. Но, несмотря ни на что, это интересная история.",
+              ru: "Невероятно. Тем не менее, это хорошая история.",
             },
           ]}
         />
@@ -538,7 +538,7 @@ export function AdvancedLesson07Part1() {
               en: "{{To make things worse I couldn't get my car started.}}",
             },
             {
-              ru: "Внезапно я увидела крошечное существо, спящее на подъездной дороге.",
+              ru: "Внезапно я увидела маленькое существо, спящее на подъездной дороге.",
               en: "{{Suddenly, I saw a little creature asleep in the driveway.}}",
             },
             {
@@ -577,7 +577,7 @@ export function AdvancedLesson07Part1() {
               en: "{{I was overcome with a sense of guilt.}}",
             },
             {
-              ru: "Когда я пересекала порог, то услышала слабый звук.",
+              ru: "Когда я переступала порог, я услышала слабый звук.",
               en: "{{When I was crossing the threshold, I heard a faint sound.}}",
             },
             {
@@ -746,7 +746,7 @@ export function AdvancedLesson07Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "a) He can't have done it.", ru: "Наверняка он этого не делал." },
+            { en: "a) He can't have done it.", ru: "Он не мог этого сделать." },
             {
               en: "b) She's three hours late. What can have happened?",
               ru: "Она опаздывает на три часа. Что же могло случиться? (предположение)",
@@ -792,7 +792,7 @@ export function AdvancedLesson07Part1() {
               en: "{{I wonder how the fire started. Someone must have dropped a lighted cigarette.}}",
             },
             {
-              ru: "Вам не следовало переводить для него. Он знает английский очень хорошо.",
+              ru: "Вам не нужно было переводить для него. Он знает английский очень хорошо.",
               en: "{{You needn't have translated for him. He knows English very well.}}",
             },
             {
@@ -835,7 +835,7 @@ export function AdvancedLesson07Part1() {
               en: "{{I'm going to describe my African adventures in my new book.}}",
             },
             {
-              ru: "Мы не ждали его решения и продолжали работать по плану.",
+              ru: "Мы не ждали его решения и продолжили выполнять план.",
               en: "{{We didn't wait for his decision and went ahead with the plan.}}",
             },
             {
@@ -863,7 +863,7 @@ export function AdvancedLesson07Part1() {
               en: "{{We are only asking you to hold on a bit longer.}}",
             },
             {
-              ru: "Видите ли Вы разницу между этими двумя картинами?",
+              ru: "Можете ли Вы заметить какую-либо разницу между этими двумя картинами?",
               en: "{{Can you spot any difference between the two pictures?}}",
             },
             {

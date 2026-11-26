@@ -189,7 +189,7 @@ export function IntermediateLesson21Part2() {
               en: "{{Their divorce is not at all surprising to me.}}",
             },
             {
-              ru: "Я как раз занимался, когда зазвонил телефон.",
+              ru: "Я как раз учился, когда зазвонил телефон.",
               en: "{{I was just learning when the telephone rang.}}",
             },
             { ru: "Фильм был очень волнующим.", en: "{{The film was very exciting.}}" },
@@ -336,7 +336,7 @@ export function IntermediateLesson21Part2() {
               en: "If you prefer {{cremation}} you won’t need a grave.",
             },
             {
-              ru: "Останки по-прежнему находились в сгоревшем самолёте.",
+              ru: "Трупы по-прежнему находились в сгоревшем самолёте.",
               en: "The {{corpses}} were still in the burnt-out plane.",
             },
             {
@@ -453,7 +453,7 @@ export function IntermediateLesson21Part2() {
               en: "There is not much to be {{inherited}} from my poor father.",
             },
             {
-              ru: "Мы находимся в опасной ситуации.",
+              ru: "Мы находимся в серьёзной ситуации.",
               en: "We find ourselves in a {{grave}} situation.",
             },
             {
@@ -522,7 +522,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               en: "They **stopped** in front of our door.",
-              ru: "Они *задержались* у нашей двери.",
+              ru: "Они *остановились* у нашей двери.",
             },
             {
               en: "She **recognized** him.",

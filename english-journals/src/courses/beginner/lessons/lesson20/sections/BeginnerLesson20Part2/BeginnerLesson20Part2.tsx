@@ -101,7 +101,7 @@ export function BeginnerLesson20Part2() {
               en: "{{In this changeable weather I don’t forget my umbrella.}}",
             },
             {
-              ru: "Наш дом сгорел на прошлой неделе.",
+              ru: "Наш дом был сожжён на прошлой неделе.",
               en: "{{Our house was burnt down last week.}}",
             },
             { ru: "Мы проснулись от жары.", en: "{{We woke up because of the heat.}}" },
@@ -121,7 +121,7 @@ export function BeginnerLesson20Part2() {
             { ru: "Лёд уже растаял.", en: "{{The ice has melted already.}}" },
             { ru: "Дождь уже перестал?", en: "{{Has the rain stopped yet?}}" },
             {
-              ru: "Этот бинокль старый, мне нужен новый.",
+              ru: "Эти бинокли старые. Мне нужна новая пара.",
               en: "{{These binoculars are old. I need a new pair.}}",
             },
             {
@@ -166,7 +166,7 @@ export function BeginnerLesson20Part2() {
             },
             { ru: "Я обожгла себе руку.", en: "{{I have burnt my hand.}}" },
             {
-              ru: "Много людей погибает на той узкой дороге.",
+              ru: "Много людей убито на той узкой дороге.",
               en: "{{Many people are killed on that narrow road.}}",
             },
             {

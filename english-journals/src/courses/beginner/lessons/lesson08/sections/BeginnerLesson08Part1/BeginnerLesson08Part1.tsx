@@ -63,8 +63,8 @@ export function BeginnerLesson08Part1() {
             },
             { en: "Is **August** the third month?", ru: "Август - это третий месяц?" },
             { en: "These **shoes** are expensive.", ru: "Эти туфли дорогие." },
-            { en: "Do cats have four **legs**?", ru: "У котов четыре лапы?" },
-            { en: "He goes **west**.", ru: "Он едет на Запад." },
+            { en: "Do cats have four **legs**?", ru: "У котов четыре ноги?" },
+            { en: "He goes **west**.", ru: "Он идет на запад." },
             {
               en: "Is the weather nice in **December**?",
               ru: "В декабре хорошая погода?",
@@ -445,7 +445,7 @@ export function BeginnerLesson08Part1() {
           direction="ru-en"
           items={[
             { ru: "Многие *люди* могут петь.", en: "Many {{people}} can sing." },
-            { ru: "*Уже почти* одиннадцать.", en: "It is {{almost}} eleven o’clock." },
+            { ru: "*Почти* одиннадцать.", en: "It is {{almost}} eleven o’clock." },
             {
               ru: "У них *самая большая* рыба.",
               en: "They have the {{biggest}} fish.",
@@ -576,7 +576,7 @@ export function BeginnerLesson08Part1() {
             { en: "We **made** a chair.", ru: "Мы сделали стул." },
             {
               en: "It **rained a lot** in August.",
-              ru: "В августе было много дождей.",
+              ru: "В августе много шел дождь.",
             },
             { en: "I **cut** my hand yesterday.", ru: "Я вчера порезал (свою) руку." },
             { en: "We **must** go together.", ru: "Мы должны идти вместе." },
@@ -637,7 +637,7 @@ export function BeginnerLesson08Part1() {
             { en: "I will soon forget it.", ru: "{{Я скоро это забуду.}}" },
             { en: "She likes black cats.", ru: "{{Ей нравятся чёрные коты.}}" },
             { en: "The barber is tall.", ru: "{{(Этот) Парикмахер высокий.}}" },
-            { en: "It has not rained much.", ru: "{{Дождь был небольшой.}}" },
+            { en: "It has not rained much.", ru: "{{Дождь шёл немного.}}" },
             { en: "We must go to school.", ru: "{{Мы должны идти в школу.}}" },
             { en: "My legs are too short.", ru: "{{Мои ноги слишком короткие.}}" },
             {
@@ -712,7 +712,7 @@ export function BeginnerLesson08Part1() {
               ru: "Вы были в (этом) саду без туфель.",
               en: "{{You were in the garden without shoes.}}",
             },
-            { ru: "Заплати мне скорее.", en: "{{Pay me soon!}}" },
+            { ru: "Заплати мне скоро.", en: "{{Pay me soon!}}" },
             {
               ru: "Мы подождём хорошей погоды.",
               en: "{{We will wait for nice weather.}}",

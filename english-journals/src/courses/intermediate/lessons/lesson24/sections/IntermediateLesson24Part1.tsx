@@ -399,7 +399,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               en: "He did the job in a clumsy way.",
-              ru: "Он сделал эту работу небрежно.",
+              ru: "Он сделал эту работу неуклюже.",
             },
             { en: "Will you answer the call, please?", ru: "Вы ответите на звонок?" },
             {
@@ -735,11 +735,11 @@ export function IntermediateLesson24Part1() {
               en: "{{You needn’t have bothered to buy a ticket for me.}}",
             },
             {
-              ru: "Я считаю, что это не стоит смотреть.",
+              ru: "Что касается меня, это не стоит смотреть.",
               en: "{{As far as I am concerned it isn’t worth watching.}}",
             },
             {
-              ru: "Кстати, в восемь я должен быть на собрании.",
+              ru: "Это мне напоминает! Я должен быть на собрании в восемь.",
               en: "{{That reminds me! I have to be at a meeting at eight.}}",
             },
             {
@@ -842,11 +842,11 @@ export function IntermediateLesson24Part1() {
           items={[
             {
               en: "In 1939 the Second World War **starts**.",
-              ru: "В 1939 году началась Вторая Мировая война.",
+              ru: "В 1939 году начинается Вторая Мировая война.",
             },
             {
               en: "Then the man standing in front of me **turns** around and **threatens** me with the gun.",
-              ru: "Внезапно человек, стоявший передо мной, обернулся и стал угрожать мне пистолетом.",
+              ru: "Затем человек, стоящий передо мной, оборачивается и угрожает мне пистолетом.",
             },
           ]}
         />
@@ -879,11 +879,11 @@ export function IntermediateLesson24Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "В конце 1942 года война начала приобретать нежелательный оборот для немцев.",
+              ru: "В конце 1942 года война начинает идти не так для немцев.",
               en: "{{At the end of 1942 the war begins to go wrong for the Germans.}}",
             },
             {
-              ru: "Затем человек за стойкой сказал, что сейчас моя очередь.",
+              ru: "Затем человек за стойкой говорит, что сейчас моя очередь.",
               en: "{{Then the man behind the counter says it’s my turn.}}",
             },
             {

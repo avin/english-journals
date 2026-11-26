@@ -67,7 +67,7 @@ export function BeginnerLesson29Part2() {
             { en: "Can I have a **word** with you?", ru: "Я могу с Вами поговорить?" },
             {
               en: "The train had a two-hour **delay**.",
-              ru: "Поезд опоздал на два часа.",
+              ru: "У поезда была двухчасовая задержка.",
             },
             {
               en: "I met her on the **occasion** of your birthday.",
@@ -77,7 +77,7 @@ export function BeginnerLesson29Part2() {
               en: "Today is her twenty-second **birthday**.",
               ru: "Сегодня её двадцать второй день рождения.",
             },
-            { en: "He is waiting for an **opportunity**.", ru: "Он ждёт шанса." },
+            { en: "He is waiting for an **opportunity**.", ru: "Он ждёт возможности." },
             { en: "Have a little **patience**!", ru: "Имей немного терпения!" },
             {
               en: "I will do it during their **absence**.",
@@ -100,7 +100,7 @@ export function BeginnerLesson29Part2() {
               en: "She gave it on the {{occasion}} of our wedding.",
             },
             {
-              ru: "Позднее у меня был ещё один шанс.",
+              ru: "Позднее у меня была ещё одна возможность.",
               en: "I had another {{opportunity}} later.",
             },
             {
@@ -113,7 +113,7 @@ export function BeginnerLesson29Part2() {
             },
             { ru: "Он не сказал ни слова.", en: "He didn’t say a {{word}}." },
             {
-              ru: "Несколько человек было уволено с работы.",
+              ru: "Ряд людей был уволен с работы.",
               en: "A {{number}} of people were fired.",
             },
             {
@@ -124,9 +124,9 @@ export function BeginnerLesson29Part2() {
               ru: "Наше путешествие было недолгим.",
               en: "Our {{trip}} was only a short one.",
             },
-            { ru: "Экран показывает числа.", en: "The {{display}} shows the numbers." },
+            { ru: "Табло показывает числа.", en: "The {{display}} shows the numbers." },
             {
-              ru: "Не было никаких других опозданий.",
+              ru: "Не было никаких других задержек",
               en: "There were no other {{delays}}",
             },
             {
@@ -200,11 +200,11 @@ export function BeginnerLesson29Part2() {
               en: "{{Listening to the news}}, he tried to finish the letter.",
             },
             {
-              ru: "Во время поездки по сельским дорогам она увидела, что пришла весна.",
+              ru: "Проезжая по сельским дорогам, она увидела, что пришла весна.",
               en: "{{Driving along the country lanes}}, she saw that spring had come.",
             },
             {
-              ru: "Быстро соображая, я искал способ уйти.",
+              ru: "Быстро соображая, я искал возможность уйти.",
               en: "{{Thinking fast}}, I was looking for an opportunity to leave.",
             },
             {
@@ -329,27 +329,27 @@ export function BeginnerLesson29Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Она отложила ручку и сказала, что теперь имеет достаточно информации.",
+              ru: "Отложив ручку, она сказала, что теперь имеет достаточно информации.",
               en: "{{Putting down her pen}}, she said she had enough information now.",
             },
             {
-              ru: "Он поблагодарил нас и сказал, что очень доволен.",
+              ru: "Поблагодарив нас, он сказал, что очень доволен.",
               en: "{{Thanking us}}, he said he was very satisfied.",
             },
             {
-              ru: "Девушка закрыла книгу и встала, чтобы выйти из комнаты.",
+              ru: "Закрыв книгу, девушка встала, чтобы выйти из комнаты.",
               en: "{{Closing the book}}, the girl rose to leave the room.",
             },
             {
-              ru: "Он взял сигарету и спросил, не хочу ли я того же.",
+              ru: "Взяв сигарету, он спросил, не хочу ли я одну.",
               en: "{{Taking a cigarette}}, he asked if I wanted one.",
             },
             {
-              ru: "Она налила кофе и села, чтобы послушать мой рассказ.",
+              ru: "Налив кофе, она села, чтобы послушать мой рассказ.",
               en: "{{Pouring out the coffee}}, she sat down to listen to my story.",
             },
             {
-              ru: "Он включил радио и продолжал писать.",
+              ru: "Включив радио, он продолжал писать.",
               en: "{{Switching on the radio}}, he continued writing.",
             },
           ]}
@@ -431,7 +431,7 @@ export function BeginnerLesson29Part2() {
               en: "The clock {{was striking}} four when we came home.",
             },
             { ru: "Кто починил твои часы?", en: "Who {{has mended}} your watch?" },
-            { ru: "Это кажется трудным.", en: "It {{sounds}} difficult." },
+            { ru: "Это звучит трудно.", en: "It {{sounds}} difficult." },
             {
               ru: "Они назначили дату бракосочетания.",
               en: "They {{have fixed}} a date for the wedding.",
@@ -500,9 +500,9 @@ export function BeginnerLesson29Part2() {
               ru: "Дрожа от холода, мы уехали рано утром.",
               en: "{{Shivering with cold, we departed early in the morning.}}",
             },
-            { ru: "Он закрыл дверь и сел.", en: "{{Shutting the door, he sat down.}}" },
+            { ru: "Закрыв дверь, он сел.", en: "{{Shutting the door, he sat down.}}" },
             {
-              ru: "Она перешла через улицу и скрылась в универмаге.",
+              ru: "Перейдя через улицу, она скрылась в универмаге.",
               en: "{{Crossing the street, she disappeared into the department store.}}",
             },
             {
@@ -510,11 +510,11 @@ export function BeginnerLesson29Part2() {
               en: "{{The furniture was recently delivered.}}",
             },
             {
-              ru: "Однажды он дождался своего часа.",
+              ru: "Однажды он получил свою возможность.",
               en: "{{One day he got his opportunity.}}",
             },
             {
-              ru: "В будущем у меня не хватит на них терпения.",
+              ru: "В будущем у меня не будет много терпения к ним.",
               en: "{{In future I will not have much patience with them.}}",
             },
           ]}

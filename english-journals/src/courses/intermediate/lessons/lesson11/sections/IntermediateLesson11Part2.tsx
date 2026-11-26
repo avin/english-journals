@@ -575,7 +575,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "Of these two television sets, **either** is excellent, but one has a larger screen.",
-              ru: "Из этих двух телевизоров оба отличные, но у одного больший экран.",
+              ru: "Из этих двух телевизоров любой отличный, но у одного больший экран.",
             },
           ]}
         />
@@ -772,7 +772,7 @@ export function IntermediateLesson11Part2() {
               en: "{{They were both kind and patient.}}",
             },
             {
-              ru: "Его радио не переносное. И твое тоже нет.",
+              ru: "Его радио не переносное. И твое тоже.",
               en: "{{His radio is not portable. Neither is yours.}}",
             },
             {

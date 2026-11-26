@@ -70,7 +70,7 @@ export function AdvancedLesson15Part2() {
               en: "What are {{Christian virtues}}?",
             },
             {
-              ru: "Веришь ли ты, что Христос избавил нас от греха?",
+              ru: "Веришь ли ты, что Христос искупил нас от греха?",
               en: "Do you believe that Christ {{redeemed}} us from sin?",
             },
             {
@@ -86,7 +86,7 @@ export function AdvancedLesson15Part2() {
               en: "He has never been a {{virtuous}} man.",
             },
             {
-              ru: "Я не разбираюсь в компьютерах.",
+              ru: "Я несведущ в компьютерах.",
               en: "I'm {{ignorant}} about computers.",
             },
             {
@@ -114,7 +114,7 @@ export function AdvancedLesson15Part2() {
               en: "I wonder whether they {{are}} working now.",
             },
             { ru: "Почему он не был приглашен?", en: "Why {{was}} he not invited?" },
-            { ru: "Тебе следует с ним поговорить.", en: "You {{are}} to talk to him." },
+            { ru: "Ты должен поговорить с ним.", en: "You {{are}} to talk to him." },
             {
               ru: "Ты должен оставаться здесь до нашего возвращения.",
               en: "You {{are}} to stay here until we get back.",
@@ -140,11 +140,11 @@ export function AdvancedLesson15Part2() {
               en: "They claim he {{had}} died before the ambulance arrived.",
             },
             {
-              ru: "Я сказал ему, чтобы он заплатил за тот автомобиль.",
+              ru: "Я заставил его заплатить за тот автомобиль.",
               en: "I {{had}} him {{pay}} for that car.",
             },
             {
-              ru: "Она попросит парикмахера подстричь ей волосы.",
+              ru: "Она поручит парикмахеру подстричь ей волосы.",
               en: "She'll {{have}} the hairdresser {{cut}} her hair.",
             },
             {
@@ -372,19 +372,19 @@ export function AdvancedLesson15Part2() {
           items={[
             {
               en: "Her institute is about to embark on a huge new translation programme.",
-              ru: "{{Ее институт как раз должен приступить к новой огромной программе по выполнению переводов.}}",
+              ru: "{{Ее институт вот-вот приступит к огромной новой программе переводов.}}",
             },
             {
               en: "She's been off work for two days or so.",
-              ru: "{{Она не ходит на работу около двух дней.}}",
+              ru: "{{Ее нет на работе около двух дней.}}",
             },
             {
               en: "Has she been laid up with an illness?",
-              ru: "{{Она лежит больная?}}",
+              ru: "{{Ее свалила болезнь?}}",
             },
             {
               en: "Because she's been overworking recently, she's finally gone down with a cold.",
-              ru: "{{Так как в последнее время она перерабатывает, она, в конце концов, заболела простудой.}}",
+              ru: "{{Так как она перерабатывала в последнее время, она, в конце концов, заболела простудой.}}",
             },
             {
               en: "It's mainly her runny nose that is bothering her.",
@@ -712,7 +712,7 @@ export function AdvancedLesson15Part2() {
               en: "{{He is a very close friend of mine.}}",
             },
             {
-              ru: "Это - очень старательно охраняемый секрет.",
+              ru: "Это тщательно охраняемый секрет.",
               en: "{{It's a closely guarded secret.}}",
             },
             {
@@ -749,7 +749,7 @@ export function AdvancedLesson15Part2() {
             },
             { ru: "Автобус был почти полон.", en: "{{The bus was nearly full.}}" },
             {
-              ru: "Эта книга очень легкодоступная.",
+              ru: "Эта книга легкодоступна.",
               en: "{{The book is readily available.}}",
             },
             {

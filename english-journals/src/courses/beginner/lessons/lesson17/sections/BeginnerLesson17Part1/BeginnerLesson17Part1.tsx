@@ -64,7 +64,7 @@ export function BeginnerLesson17Part1() {
             { en: "Many members have already left.", ru: "Многие члены уже вышли." },
             {
               en: "Unemployment has become worse.",
-              ru: "Безработица возросла. (досл.: ухудшилась)",
+              ru: "Безработица ухудшилась.",
             },
             {
               en: "What will happen to the labourers?",
@@ -105,7 +105,7 @@ export function BeginnerLesson17Part1() {
               en: "They get a {{raise}} every year.",
             },
             { ru: "Мои коллеги помогают мне.", en: "My {{colleagues}} help me." },
-            { ru: "Большая безработица?", en: "Is there much {{unemployment}}?" },
+            { ru: "Много ли безработицы?", en: "Is there much {{unemployment}}?" },
             {
               ru: "У нас хорошие заработки. (досл.: Наши заработки хорошие.)",
               en: "Our {{wages}} are good.",
@@ -375,7 +375,7 @@ export function BeginnerLesson17Part1() {
               en: "They {{were fired}} last week.",
             },
             {
-              ru: "На эти рабочие места претендентов не было.",
+              ru: "На эти рабочие места не подавали заявлений.",
               en: "These jobs {{were not applied}} for.",
             },
             { ru: "Письмо было отправлено.", en: "The letter {{has been sent}}." },
@@ -391,9 +391,9 @@ export function BeginnerLesson17Part1() {
               ru: "(Эта) Гостиница была открыта в прошлом месяце.",
               en: "The hotel {{was opened}} last month.",
             },
-            { ru: "Он был замечен нами.", en: "He {{was seen}} by us." },
+            { ru: "Он был увиден нами.", en: "He {{was seen}} by us." },
             {
-              ru: "Нам были повышены заработки.",
+              ru: "Наши заработки были повышены.",
               en: "Our wages {{have been}} raised.",
             },
             { ru: "Продаётся мало костюмов.", en: "Few suits {{are sold}}." },
@@ -422,8 +422,8 @@ export function BeginnerLesson17Part1() {
             { ru: "Музыка была услышана ими.", en: "The music {{was heard}} by them." },
             { ru: "Тебя уволили с работы?", en: "{{Have}} you {{been fired}}?" },
             { ru: "Пальто было надето ею.", en: "The coat {{was put on}} by her." },
-            { ru: "Кофе разлит нами.", en: "The coffee {{is poured out}} by us." },
-            { ru: "Дверь была захлопнута мной.", en: "The door {{was shut}} by me." },
+            { ru: "Кофе налит нами.", en: "The coffee {{is poured out}} by us." },
+            { ru: "Дверь была закрыта мной.", en: "The door {{was shut}} by me." },
           ]}
         />
       </Group>

@@ -75,7 +75,7 @@ export function AdvancedLesson27Part1() {
                 en: "{{Present-day}} writers don't want to touch upon this subject.",
               },
               {
-                ru: "Последний срок будет отодвинут.",
+                ru: "Крайний срок будет продлён.",
                 en: "The deadline will be {{extended.}}",
               },
               {
@@ -120,7 +120,7 @@ export function AdvancedLesson27Part1() {
                 en: "{{Take some warm clothes in case it gets cold.}}",
               },
               {
-                ru: "Предположим, что-то вышло из строя, что бы ты сказал тогда?",
+                ru: "Предположим, что-нибудь пойдёт не так, что бы ты тогда сказал?",
                 en: "{{Suppose something should go wrong, what would you say then?}}",
               },
               {
@@ -213,7 +213,7 @@ export function AdvancedLesson27Part1() {
             },
             {
               en: "What questions did they come up with?",
-              ru: "С какими вопросами они обратились?",
+              ru: "Какие вопросы они предложили?",
             },
             {
               en: "We are fed up with your constant complaints.",
@@ -221,7 +221,7 @@ export function AdvancedLesson27Part1() {
             },
             {
               en: "His ideas are sort of bizarre.",
-              ru: "Его взгляды несколько странные.",
+              ru: "Его идеи какие-то странные.",
             },
             {
               en: "It's hard to talk to moody people.",
@@ -242,7 +242,7 @@ export function AdvancedLesson27Part1() {
             },
             {
               en: "Does he have a long criminal record?",
-              ru: "У него богатое криминальное прошлое?",
+              ru: "У него длинное криминальное прошлое?",
             },
             { en: "All his hopes were blighted.", ru: "Все его надежды были разбиты." },
             {
@@ -278,7 +278,7 @@ export function AdvancedLesson27Part1() {
               en: "His {{ex-wife}} took over his company.",
             },
             {
-              ru: "Это - один из наиболее удивительных обычаев, которые я видел.",
+              ru: "Это один из самых странных обычаев, которые я видел.",
               en: "It's one of the most {{bizarre}} customs that I have seen.",
             },
             { ru: "Какой же он угрюмый человек!", en: "What a {{moody}} man he is!" },
@@ -400,7 +400,7 @@ export function AdvancedLesson27Part1() {
             },
             {
               en: "My criminal record has blighted my life ever since.",
-              ru: "{{Мое криминальное прошлое обременяет меня с тех пор.}}",
+              ru: "{{Мое криминальное прошлое отравляет мне жизнь с тех пор.}}",
             },
             { en: "Pull yourself together.", ru: "{{Возьми себя в руки.}}" },
           ]}
@@ -577,7 +577,7 @@ export function AdvancedLesson27Part1() {
               en: "{{I am being silly! What am I doing?}}",
             },
             {
-              ru: "Он сегодня капризный мальчик. Не играй с ним.",
+              ru: "Сегодня он ведёт себя как непослушный мальчик. Не играй с ним.",
               en: "{{Today he is being a naughty boy. Don't play with him.}}",
             },
             {
@@ -826,7 +826,7 @@ export function AdvancedLesson27Part1() {
               en: "{{When are you appearing in this play?}}",
             },
             {
-              ru: "Я чувствую, что мы должны изменить нашу линию поведения.",
+              ru: "Я чувствую, что мы должны изменить нашу политику.",
               en: "{{I feel we must change our policy.}}",
             },
             {

@@ -138,11 +138,11 @@ export function AdvancedLesson20Part1() {
               en: "We {{supposed that}} they would soon arrive.",
             },
             {
-              ru: "Это заставило его изменить свою точку зрения.",
+              ru: "Это заставило его изменить свое мнение.",
               en: "It {{caused him to}} change his mind.",
             },
             {
-              ru: "Я убедил его изменить свою точку зрения.",
+              ru: "Я убедил его изменить свое мнение.",
               en: "I {{persuaded him to}} change his mind.",
             },
             {
@@ -182,7 +182,7 @@ export function AdvancedLesson20Part1() {
               en: "I {{got}} him {{to be helped}} by someone else.",
             },
             {
-              ru: "Я убедил их согласиться на операцию.",
+              ru: "Я убедил их, чтобы их прооперировали.",
               en: "I {{persuaded}} them {{to be operated on}}.",
             },
           ]}
@@ -220,7 +220,7 @@ export function AdvancedLesson20Part1() {
             },
             {
               en: "We **lugged** the couch upstairs.",
-              ru: "Мы *внесли топчан* вверх по лестнице.",
+              ru: "Мы *втащили* диван наверх по лестнице.",
             },
             {
               en: "Can you **go without** your car for three days?",
@@ -269,7 +269,7 @@ export function AdvancedLesson20Part1() {
               en: "I can't rely on him. He has {{let me down}} several times.",
             },
             {
-              ru: "Он часто носит большие грузы.",
+              ru: "Он часто таскает тяжелые грузы.",
               en: "He often {{lugs}} heavy loads.",
             },
             {

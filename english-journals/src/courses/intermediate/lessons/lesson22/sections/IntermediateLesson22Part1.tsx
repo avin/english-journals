@@ -38,7 +38,7 @@ export function IntermediateLesson22Part1() {
                 en: "What was the {{balance}} of your account on the first of January?",
               },
               {
-                ru: "Я должен был сделать очередное изъятие со счета, чтобы заплатить за мой новый плащ.",
+                ru: "Я должен был сделать очередное изъятие со счета, чтобы заплатить за мое новое пальто.",
                 en: "I had to make another {{withdrawal}} to pay for my new coat.",
               },
               {
@@ -439,7 +439,7 @@ export function IntermediateLesson22Part1() {
               en: "She is a very {{emotional}} woman.",
             },
             {
-              ru: "Нас засыпали вопросами.",
+              ru: "Они засыпали нас вопросами.",
               en: "They {{overwhelmed}} us with questions.",
             },
             {
@@ -447,7 +447,7 @@ export function IntermediateLesson22Part1() {
               en: "When atoms {{decay}} they emit radiation.",
             },
             {
-              ru: "Состоялась траурная похоронная служба.",
+              ru: "Состоялась торжественная похоронная служба.",
               en: "A {{solemn}} funeral service was held.",
             },
             {
@@ -459,7 +459,7 @@ export function IntermediateLesson22Part1() {
               en: "We have a {{generous}} supply of that article.",
             },
             {
-              ru: "Забастовка повлияла на многих людей.",
+              ru: "Многие люди затронуты забастовкой.",
               en: "Many people are {{affected}} by the strike.",
             },
             {
@@ -815,7 +815,7 @@ export function IntermediateLesson22Part1() {
               en: "{{Have you been hearing from them recently?}}",
             },
             {
-              ru: "Завтра я пойду к нашему семейному доктору.",
+              ru: "Завтра я встречаюсь со своим семейным доктором.",
               en: "{{I am seeing my family doctor tomorrow.}}",
             },
             {

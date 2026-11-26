@@ -361,7 +361,7 @@ export function BeginnerLesson09Part1() {
               ru: "Поставь лампу на книжный шкаф.",
               en: "{{Put the lamp on the bookcase.}}",
             },
-            { ru: "Ты ешь много булок (хлеба)?", en: "{{Do you eat many loaves?}}" },
+            { ru: "Ты ешь много буханок (хлеба)?", en: "{{Do you eat many loaves?}}" },
             {
               ru: "Летом мы не ездим на машине.",
               en: "{{In summer we don’t go by car.}}",
@@ -392,7 +392,7 @@ export function BeginnerLesson09Part1() {
             },
             { ru: "Твои родители высокие?", en: "{{Are your parents tall?}}" },
             {
-              ru: "Уже почти без четверти пять.",
+              ru: "Почти без четверти пять.",
               en: "{{It’s almost a quarter to five.}}",
             },
             {
@@ -401,7 +401,7 @@ export function BeginnerLesson09Part1() {
             },
             { ru: "Мы живем напротив церкви.", en: "{{We live opposite a church.}}" },
             { ru: "Мне не нравится этот хлеб.", en: "{{I don’t like this bread.}}" },
-            { ru: "Она уже встала?", en: "{{Has she got up?}}" },
+            { ru: "Она встала?", en: "{{Has she got up?}}" },
             {
               ru: "Я завтракаю (У меня завтрак) после них.",
               en: "{{I have breakfast after them.}}",

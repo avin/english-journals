@@ -468,7 +468,7 @@ export function BeginnerLesson19Part1() {
               en: "The ice in the street has {{melted}}.",
             },
             {
-              ru: "Ветер усиливал (досл.: ухудшал) холод.",
+              ru: "Ветер ухудшал холод.",
               en: "The wind {{made}} the cold worse.",
             },
             {
@@ -481,7 +481,7 @@ export function BeginnerLesson19Part1() {
               en: "Have you ever {{needed}} tools?",
             },
             {
-              ru: "В том году лето наступило раньше.",
+              ru: "В том году лето наступило рано.",
               en: "The summer {{set}} in early that year.",
             },
             {

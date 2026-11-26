@@ -131,7 +131,7 @@ export function IntermediateLesson15Part2() {
               en: "My sister {{finished}} reading the book.",
             },
             {
-              ru: "Гепард подкрался к своей добыче.",
+              ru: "Гепард выслеживал свою добычу.",
               en: "The cheetah {{stalked}} its prey.",
             },
             { ru: "Я поблагодарил его за помощь.", en: "I {{thanked}} him for help." },
@@ -160,7 +160,7 @@ export function IntermediateLesson15Part2() {
               en: "This {{happened}} last week.",
             },
             {
-              ru: "Лучше бы он показал это Вам.",
+              ru: "Хотел бы я, чтобы он показал это Вам.",
               en: "I wish he {{showed}} it to you.",
             },
             { ru: "Пора ему это проверить.", en: "It is time he {{checked}} it." },
@@ -248,7 +248,7 @@ export function IntermediateLesson15Part2() {
             },
             {
               en: "We don’t know what **heaven** is like.",
-              ru: "Мы не знаем, какие небеса.",
+              ru: "Мы не знаем, на что похож рай.",
             },
             {
               en: "Show a bit more **charity**.",
@@ -256,7 +256,7 @@ export function IntermediateLesson15Part2() {
             },
             {
               en: "We know the **Lord’s Prayer** by heart.",
-              ru: "Мы знаем молитву божью наизусть.",
+              ru: "Мы знаем Молитву Господню наизусть.",
             },
             {
               en: "Do you often go to **confession**?",

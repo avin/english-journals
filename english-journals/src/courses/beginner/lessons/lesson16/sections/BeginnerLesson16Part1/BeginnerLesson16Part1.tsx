@@ -237,7 +237,7 @@ export function BeginnerLesson16Part1() {
             { ru: "(Этот) Плащ непромокаемый?", en: "Is the coat {{waterproof}}?" },
             { ru: "Он в спешке переоделся.", en: "He {{changed}} in a hurry." },
             {
-              ru: "Самая модная одежда (досл.: последняя мода) дорогая.",
+              ru: "Последняя мода дорогая.",
               en: "The {{latest}} fashion is expensive.",
             },
             {
@@ -346,7 +346,7 @@ export function BeginnerLesson16Part1() {
             { ru: "Она прождала три часа.", en: "She {{has waited}} for three hours." },
             { ru: "Я съела (это) яблоко.", en: "I {{have}} eaten the apple." },
             {
-              ru: "Он вчера вечером много выпил.",
+              ru: "Он много пил вчера вечером.",
               en: "He {{drank}} a lot last night.",
             },
             { ru: "Ты слышал новости?", en: "{{Have}} you {{heard}} the news?" },
@@ -356,7 +356,7 @@ export function BeginnerLesson16Part1() {
               en: "We {{haven’t}} met since last year.",
             },
             { ru: "Он дал ей эту книгу.", en: "He {{has given}} her this book." },
-            { ru: "Они встают затемно.", en: "They {{get up}} when it is still dark." },
+            { ru: "Они встают, когда еще темно.", en: "They {{get up}} when it is still dark." },
             {
               ru: "Ты его видел на матче?",
               en: "{{Did}} you {{see}} him at the match?",
@@ -464,12 +464,12 @@ export function BeginnerLesson16Part1() {
             },
             { ru: "Я связала это для тебя.", en: "I {{have knitted}} this for you." },
             {
-              ru: "Он был одет в свитер в тот ветреный день.",
+              ru: "Он носил свитер в тот ветреный день.",
               en: "He {{wore}} a jersey on that windy day.",
             },
             { ru: "Она примерила голубую юбку.", en: "She {{tried}} on a blue skirt." },
             {
-              ru: "Дорогой костюм больше подходил тебе.",
+              ru: "Дорогой костюм лучше подходил тебе.",
               en: "The expensive suit {{fitted}} you better.",
             },
             {
@@ -629,7 +629,7 @@ export function BeginnerLesson16Part1() {
               en: "{{You have worn that jersey for years.}}",
             },
             {
-              ru: "Что на ней было надето на том собрании?",
+              ru: "Что она носила на том собрании?",
               en: "{{What did she wear at that meeting?}}",
             },
             {

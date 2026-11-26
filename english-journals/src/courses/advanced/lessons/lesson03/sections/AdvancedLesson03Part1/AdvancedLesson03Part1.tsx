@@ -18,7 +18,7 @@ export function AdvancedLesson03Part1() {
               en: "We have to pay the rent two months {{in advance}}.",
             },
             {
-              ru: "Нет сомнения, что наступит время, когда в каждом доме будет компьютер.",
+              ru: "Нет сомнения, что в каждом доме со временем будет компьютер.",
               en: "There is no doubt that every home will have a computer {{in due course}}.",
             },
             {
@@ -30,15 +30,15 @@ export function AdvancedLesson03Part1() {
               en: "We {{were about to}} leave when it started raining.",
             },
             {
-              ru: "После возвращения домой я застал свою жену спящей.",
+              ru: "По возвращении домой я застал свою жену спящей.",
               en: "{{On my return home}} I found my wife asleep.",
             },
             {
-              ru: "По дороге домой я сделаю покупки.",
+              ru: "Я сделаю покупки по дороге домой.",
               en: "I'll do the shopping {{on my way home}}.",
             },
             {
-              ru: "Этот поезд согласован с автобусной службой Нортхэмптона.",
+              ru: "Этот поезд соединяется с автобусным сообщением в Нортхэмптоне.",
               en: "This train {{connects with}} a bus service in Northampton.",
             },
             {
@@ -54,7 +54,7 @@ export function AdvancedLesson03Part1() {
               en: "The {{inquiry office}} is closed. What shall we do now?",
             },
             {
-              ru: "Я очень голоден. Пойдём в кафе.",
+              ru: "Я умираю с голоду. Пойдем в кафе.",
               en: "I'm starving. Let's go to the {{café}}.",
             },
             {
@@ -66,7 +66,7 @@ export function AdvancedLesson03Part1() {
               en: "Could you buy a newspaper at the {{bookstall}}?",
             },
             {
-              ru: "Если мы опоздаем на эту пересадку, то должны будем заночевать в Москве.",
+              ru: "Если мы пропустим пересадку, нам придется остаться на ночь в Москве.",
               en: "If we miss the {{connection}} we'll have to stay overnight in Moscow.",
             },
             {
@@ -90,7 +90,7 @@ export function AdvancedLesson03Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Забастовка продолжалась больше года, прежде чем была прекращена.",
+              ru: "Забастовка продолжалась больше года, прежде чем она была улажена.",
               en: "The strike went on for over a year before {{it was settled}}.",
             },
             {
@@ -122,7 +122,7 @@ export function AdvancedLesson03Part1() {
               en: "That child is looking for {{their}} parents.",
             },
             {
-              ru: "В моей комнате живет мышь. Как мне от нее избавиться?",
+              ru: "В моей комнате мышь. Как мне от нее избавиться?",
               en: "There's a mouse in my room. How can I get rid of {{it}}?",
             },
             {
@@ -223,7 +223,7 @@ export function AdvancedLesson03Part1() {
             },
             {
               en: "Why are you lying about being **short of money**?",
-              ru: "Почему ты врешь, что у тебя *нет денег*?",
+              ru: "Почему ты лжешь о том, что у тебя *не хватает денег*?",
             },
             {
               en: "Is his decision **final**?",
@@ -322,11 +322,11 @@ export function AdvancedLesson03Part1() {
               en: "You know well I hate climbing. {{Moreover}}, I'm {{afraid of heights}}.",
             },
             {
-              ru: "Я сегодня была в туристическом агентстве, где я получила несколько брошюрок.",
+              ru: "Я сегодня была в туристическом агентстве, где я получила несколько листовок.",
               en: "I was at a travel agency today, where I {{collected}} a few {{leaflets}}.",
             },
             {
-              ru: 'Я боюсь, что мы невнимательно прочли эту брошюру: "специальные сниженные цены в межсезонье."',
+              ru: "Я боюсь, что мы не очень внимательно просмотрели эту листовку: \"специальные сниженные цены в межсезонье.\"",
               en: "I'm afraid we didn't look at the leaflet very carefully: \"special reduced {{off-season prices}}.\"",
             },
             {
@@ -334,7 +334,7 @@ export function AdvancedLesson03Part1() {
               en: "I {{presume}} the hotel will cost much more at the {{height of the season}}.",
             },
             {
-              ru: "Мы не можем упустить такую возможность.",
+              ru: "Мы не можем упустить эту возможность.",
               en: "We can't {{miss}} the opportunity.",
             },
             {
@@ -342,7 +342,7 @@ export function AdvancedLesson03Part1() {
               en: "We've never been to France. If we don't go there this year, I'll {{walk out on you}}.",
             },
             {
-              ru: "Ты хорошо знаешь, что в последнее время нам трудно было свести концы с концами.",
+              ru: "Ты хорошо знаешь, что в последнее время нам было трудно сводить концы с концами.",
               en: "You know well that recently we've been finding it difficult to {{make ends meet}}.",
             },
             {
@@ -497,7 +497,7 @@ export function AdvancedLesson03Part1() {
               en: "{{I don't like travelling at the height of the season.}}",
             },
             {
-              ru: "Я не влезу на дерево, так как боюсь высоты.",
+              ru: "Я не полезу на то дерево, так как боюсь высоты.",
               en: "{{I won't climb up that tree because I'm afraid of heights.}}",
             },
             {

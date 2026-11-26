@@ -238,7 +238,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               en: "Does living in the country make you **healthy**?",
-              ru: "Жизнь на селе делает вас здоровее (досл.: делает Вас здоровым)?",
+              ru: "Жизнь на селе делает Вас здоровым?",
             },
             {
               en: "He grows all kinds of crops **except** barley.",
@@ -402,7 +402,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               en: "We have **harvested** all our corn.",
-              ru: "Мы собрали весь наш урожай.",
+              ru: "Мы собрали все наши зерновые.",
             },
             {
               en: "The cows **grazed** in the pastures every summer.",

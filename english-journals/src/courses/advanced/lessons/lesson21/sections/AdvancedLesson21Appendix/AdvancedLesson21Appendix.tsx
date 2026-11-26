@@ -237,7 +237,7 @@ export function AdvancedLesson21Appendix() {
           items={[
             {
               en: "“Do you want more?” the boy said **loudly**.",
-              ru: '"Ты хочешь еще?" - *громко* сказал мальчик.',
+              ru: "\"Хочешь ли ты еще?\" - *громко* сказал мальчик.",
             },
           ]}
         />

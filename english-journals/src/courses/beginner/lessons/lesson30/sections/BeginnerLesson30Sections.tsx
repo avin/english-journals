@@ -99,7 +99,7 @@ export function BeginnerLesson30Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Наше окружение очень важно.",
+              ru: "Наша среда очень важна.",
               en: "Our {{environment}} is very important.",
             },
             {
@@ -454,8 +454,8 @@ export function BeginnerLesson30Part1() {
               en: "{{That building looks modern.}}",
             },
             { ru: "Он *чувствует себя счастливым*.", en: "{{He feels happy.}}" },
-            { ru: "Мясо *пахло очень вкусно*.", en: "{{The meat smelled delicious.}}" },
-            { ru: "Картофель *был невкусным*.", en: "{{The potatoes tasted bad.}}" },
+            { ru: "Мясо *пахло вкусно*.", en: "{{The meat smelled delicious.}}" },
+            { ru: "Картофель *на вкус был плохим*.", en: "{{The potatoes tasted bad.}}" },
             { ru: "Новость *звучала тревожно*.", en: "{{The news sounded alarming.}}" },
           ]}
         />
@@ -500,7 +500,7 @@ export function BeginnerLesson30Part1() {
               en: "{{I’ve been told it’s the only shop there is.}}",
             },
             {
-              ru: "Это был единственный фильм, *который показывали?*",
+              ru: "Это был единственный фильм, *который был?*",
               en: "{{Was that the only film there was?}}",
             },
             {
@@ -602,7 +602,7 @@ export function BeginnerLesson30Part1() {
               en: "{{He is the worst baker there is in our town.}}",
             },
             {
-              ru: "Я просил её два раза, чтобы она тихо вышла.",
+              ru: "Я просил её дважды уйти тихо.",
               en: "{{I have asked her twice to leave quietly.}}",
             },
             {
@@ -618,7 +618,7 @@ export function BeginnerLesson30Part1() {
               en: "{{People who neglect their appearance think it is not very important to look good.}}",
             },
             {
-              ru: "Животным, которые живут в лесах, удается найти достаточно корма.",
+              ru: "Животные, которые живут в лесах, могут найти достаточно еды.",
               en: "{{Animals living in the woods can find enough food.}}",
             },
             {

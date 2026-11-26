@@ -29,7 +29,7 @@ export function AdvancedLesson14Part1() {
               en: "The {{recording-head}} has to be cleaned.",
             },
             {
-              ru: "Это очень интересная интерпретация этой пьесы.",
+              ru: "Это очень интересная адаптация этой пьесы.",
               en: "This is a very interesting {{adaptation}} of the play.",
             },
             {
@@ -53,7 +53,7 @@ export function AdvancedLesson14Part1() {
               en: "I'm familiar with all his {{achievements}}.",
             },
             {
-              ru: "Мы должны купить новые комплекты клавиатуры.",
+              ru: "Мы должны купить новые клавиатуры.",
               en: "We must buy new {{keyboards}}.",
             },
             {
@@ -93,7 +93,7 @@ export function AdvancedLesson14Part1() {
               en: "I can no longer listen to that {{deafening}} music.",
             },
             {
-              ru: "Я хочу быть удачливым бизнесменом.",
+              ru: "Я хочу быть успешным бизнесменом.",
               en: "I want to be a {{successful}} businessman.",
             },
           ]}
@@ -125,7 +125,7 @@ export function AdvancedLesson14Part1() {
               en: "{{We didn't need your aid.}}",
             },
             {
-              ru: "Должен ли ты найти ещё одного человека?",
+              ru: "Тебе нужно найти ещё одного человека?",
               en: "{{Do you need to find another person?}}",
             },
             {
@@ -137,11 +137,11 @@ export function AdvancedLesson14Part1() {
               en: "{{I was told I needn't write another application.}}",
             },
             {
-              ru: "Тебе не следовало покупать так много цветов.",
+              ru: "Тебе не нужно было покупать так много цветов.",
               en: "{{You needn't have bought so many flowers.}}",
             },
             {
-              ru: "Ей не следовало так долго ждать.",
+              ru: "Ей не нужно было так долго ждать.",
               en: "{{She needn't have waited so long.}}",
             },
             {
@@ -198,7 +198,7 @@ export function AdvancedLesson14Part1() {
               en: "{{He didn't use to speak much when he was our employee.}}",
             },
             {
-              ru: "Он не учился много, когда был студентом.",
+              ru: "Он не учился усердно, когда был студентом.",
               en: "{{He didn't use to study hard when he was a student.}}",
             },
             {
@@ -213,7 +213,7 @@ export function AdvancedLesson14Part1() {
               ru: "Она привыкла молиться по утрам.",
               en: "{{She was used to saying her prayers early in the morning.}}",
             },
-            { ru: "Он привык печатать на машинке.", en: "{{He got used to typing.}}" },
+            { ru: "Он привык печатать.", en: "{{He got used to typing.}}" },
           ]}
         />
       </Group>
@@ -445,15 +445,15 @@ export function AdvancedLesson14Part1() {
             },
             {
               en: "it is, above all, a spiritual attainment as people spiritually unite with nature.",
-              ru: "это, прежде всего, духовное достижение, когда человек духовно объединяется с природой.",
+              ru: "это, прежде всего, духовное достижение, поскольку люди духовно объединяются с природой.",
             },
             {
               en: 'In view of it, humans must learn that they should not "conquer" all things around them.',
-              ru: "В свете этого люди должны понять, что они не должны подчинять себе всё вокруг (досл.: завоевывать).",
+              ru: "В свете этого люди должны понять, что они не должны \"завоёвывать\" всё вокруг.",
             },
             {
               en: "They must learn to be with all things because they are a part of all things around them.",
-              ru: "Они должны научиться сосуществовать со всеми вещами, так как они являются частью всего, что находится вокруг них.",
+              ru: "Они должны научиться быть со всеми вещами, потому что они являются частью всего вокруг них.",
             },
           ]}
         />

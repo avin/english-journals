@@ -176,7 +176,7 @@ export function IntermediateLesson08Part2() {
               en: "{{The older}} he gets, {{the more restless}} he becomes.",
             },
             {
-              ru: "Я тем более разочарован, так как он мой родной брат.",
+              ru: "Я еще более разочарован, так как он мой родной брат.",
               en: "I am {{even more disappointed}} because he is my own brother.",
             },
             {

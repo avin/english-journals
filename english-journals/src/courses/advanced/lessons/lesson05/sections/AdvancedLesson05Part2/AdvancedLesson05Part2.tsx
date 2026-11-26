@@ -37,7 +37,7 @@ export function AdvancedLesson05Part2() {
               en: "Will you {{guide}} us through the narrow streets?",
             },
             {
-              ru: "Вы рассмотрели все возможности?",
+              ru: "Вы исследовали все возможности?",
               en: "Have you {{explored}} all the possibilities?",
             },
             {
@@ -69,7 +69,7 @@ export function AdvancedLesson05Part2() {
               en: "Astronauts in orbit are {{weightless}}.",
             },
             {
-              ru: "Кто изобрел электрическую лампочку?",
+              ru: "Кто изобрел лампочку?",
               en: "Who {{invented}} the bulb?",
             },
           ]}
@@ -169,7 +169,7 @@ export function AdvancedLesson05Part2() {
           items={[
             {
               en: "He's **committed** to helping people in need.",
-              ru: "Он участвует в оказании помощи нуждающимся.",
+              ru: "Он привержен оказанию помощи нуждающимся.",
             },
             {
               en: "He presented a wide **range** of options.",
@@ -197,7 +197,7 @@ export function AdvancedLesson05Part2() {
             },
             {
               en: "Their victory is **unthinkable**.",
-              ru: "Об их победе и подумать невозможно.",
+              ru: "Их победа немыслима.",
             },
             {
               en: "He is not a specialist. **Thus**, he cannot get this job.",
@@ -209,7 +209,7 @@ export function AdvancedLesson05Part2() {
             },
             {
               en: "There has been a **gradual** increase in the cost of living.",
-              ru: "С некоторого времени стоимость жизни постепенно увеличивается.",
+              ru: "Наблюдалось постепенное увеличение стоимости жизни.",
             },
             {
               en: "We have to **adjust ourselves** to new conditions.",
@@ -263,7 +263,7 @@ export function AdvancedLesson05Part2() {
           items={[
             {
               en: "We are told television is committed to providing a range of programmes to suit different tastes.",
-              ru: "Нам говорят, что телевидение должно выпускать программы на любой вкус.",
+              ru: "Нам говорят, что телевидение привержено предоставлению ряда программ, соответствующих разным вкусам.",
             },
             {
               en: "But television producers and programme makers are unwilling to recognize...",
@@ -271,23 +271,23 @@ export function AdvancedLesson05Part2() {
             },
             {
               en: "that by the kind of programmes they transmit they help to form the tastes for which they cater.",
-              ru: "...что те программы, которые они транслируют, помогают формировать те вкусы, которые они удовлетворяют.",
+              ru: "...что видом программ, которые они транслируют, они помогают формировать вкусы, которые они удовлетворяют.",
             },
             {
               en: "What happens as a consequence is the fact that our taste is slowly changed...",
-              ru: "В результате наши вкусы постепенно изменяются, ...",
+              ru: "То, что происходит в результате, — это тот факт, что наш вкус медленно изменяется, ...",
             },
             {
               en: "...until it becomes possible to transmit scenes which, not long before, would have been unthinkable.",
-              ru: "...пока не становится возможным показывать сцены, которые не так давно и представить себе было невозможно.",
+              ru: "...пока не станет возможным транслировать сцены, которые, незадолго до того, были бы немыслимы.",
             },
             {
               en: "Thus, society gradually adjusts itself to gruesome images shown on television.",
-              ru: "Таким образом, общество постепенно привыкает к тем ужасам, которые показывают по телевидению.",
+              ru: "Таким образом, общество постепенно приспосабливается к ужасным образам, показываемым по телевидению.",
             },
             {
               en: "As a result, people predisposed to violence are encouraged to assume that violence is just a normal part of everyday life.",
-              ru: "В результате людей, предрасположенных к насилию, подталкивают к мысли, что оно является нормой повседневной жизни.",
+              ru: "В результате людей, предрасположенных к насилию, поощряют предполагать, что насилие — это просто нормальная часть повседневной жизни.",
             },
           ]}
         />
@@ -303,11 +303,11 @@ export function AdvancedLesson05Part2() {
           excludeFromPractice
           items={[
             {
-              ru: "Телевидение вовлечено в производство ряда программ, ...",
+              ru: "Телевидение привержено предоставлению ряда программ, ...",
               en: "Television is {{committed to}} providing a {{range}} of programmes...",
             },
             {
-              ru: "...которые должны удовлетворять разным вкусам.",
+              ru: "...соответствующих разным вкусам.",
               en: "...to suit different {{tastes}}.",
             },
             {
@@ -315,23 +315,23 @@ export function AdvancedLesson05Part2() {
               en: "{{Programme makers}} are unwilling to recognize...",
             },
             {
-              ru: "...что те программы, которые они транслируют, помогают формировать вкусы.",
+              ru: "...что видом программ, которые они транслируют, они помогают формировать вкусы...",
               en: "...that by the kind of programmes they {{transmit}} they help to form the tastes...",
             },
             {
-              ru: "В результате ...",
+              ru: "То, что происходит в результате, — это тот факт ...",
               en: "What happens {{as a consequence}} is the fact...",
             },
             {
-              ru: "Таким образом, общество постепенно привыкает к...",
+              ru: "Таким образом, общество постепенно приспосабливается к...",
               en: "{{Thus, society gradually adjusts itself to}}...",
             },
             {
-              ru: "... тем ужасным сценам, которые показывают по телевидению.",
+              ru: "... ужасным образам, показываемым по телевидению.",
               en: "...{{gruesome images}} shown on television.",
             },
             {
-              ru: "В результате людей, предрасположенных к насилию, подталкивают к мысли, что насилие является нормой повседневной жизни.",
+              ru: "В результате людей, предрасположенных к насилию, поощряют предполагать, что насилие — это просто нормальная часть повседневной жизни.",
               en: "As a result people {{predisposed to}} violence are encouraged to {{assume}} that violence is just a normal part of everyday life.",
             },
           ]}
@@ -406,11 +406,11 @@ export function AdvancedLesson05Part2() {
               en: "{{He made a remark I couldn't understand.}}",
             },
             {
-              ru: "Почему ты поднимаешь шум из-за этого?",
+              ru: "Почему ты устраиваешь столько шума из-за этого?",
               en: "{{Why are you making so much fuss about this thing?}}",
             },
             {
-              ru: "Ты не приложила никаких усилий, чтобы улучшить свои знания английского.",
+              ru: "Ты не приложила никаких усилий, чтобы улучшить свое владение английским.",
               en: "{{You have made no effort to improve your command of English.}}",
             },
             {
@@ -443,7 +443,7 @@ export function AdvancedLesson05Part2() {
               en: "{{We're making you an offer you shouldn't reject.}}",
             },
             {
-              ru: "Я должен попросить о новых поставках.",
+              ru: "Я должен сделать запрос на новые поставки.",
               en: "{{I must make a request for new supplies.}}",
             },
             {

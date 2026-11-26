@@ -54,7 +54,7 @@ export function BeginnerLesson11Part1() {
           direction="en-ru"
           items={[
             { en: "I don’t like this **cold**.", ru: "Мне не нравится такой холод." },
-            { en: "Put on your **coat**.", ru: "Надень свой плащ." },
+            { en: "Put on your **coat**.", ru: "Надень свое пальто." },
             {
               en: "There is much **wind**.",
               ru: "Сильный ветер. (досл.: Много ветра.)",
@@ -90,7 +90,7 @@ export function BeginnerLesson11Part1() {
               en: "What is the {{temperature}} in May?",
             },
             { ru: "Сегодня небо голубое.", en: "The {{sky}} is blue today." },
-            { ru: "Это его плащ?", en: "Is this his {{coat}}?" },
+            { ru: "Это его пальто?", en: "Is this his {{coat}}?" },
             { ru: "Им нравится эта жара.", en: "They like this {{heat}}." },
             { ru: "Луна за тучами.", en: "The moon is behind the {{clouds}}." },
             {
@@ -351,7 +351,7 @@ export function BeginnerLesson11Part1() {
             { en: "He **heard** the traffic.", ru: "Он слышал уличное движение." },
             { en: "We have **paid** the money.", ru: "Мы заплатили (эти) деньги." },
             { en: "Have you **brought** the book?", ru: "Ты принес (эту) книгу?" },
-            { en: "They **ate** much that day.", ru: "Они много съели в тот день." },
+            { en: "They **ate** much that day.", ru: "Они много ели в тот день." },
             {
               en: "Have you **kept** your cigarettes?",
               ru: "Ты сохранил свои сигареты?",
@@ -441,7 +441,7 @@ export function BeginnerLesson11Part1() {
               en: "We go outside when it is sunny.",
               ru: "{{Мы выходим на улицу, когда солнечно.}}",
             },
-            { en: "Is this a cheap coat?", ru: "{{Это дешевый плащ?}}" },
+            { en: "Is this a cheap coat?", ru: "{{Это дешевое пальто?}}" },
             {
               en: "You cannot work in this heat.",
               ru: "{{Вы не можете работать в такую жару.}}",

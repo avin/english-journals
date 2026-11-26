@@ -24,7 +24,7 @@ export function AdvancedLesson04Part1() {
               en: "We're flying at an {{altitude}} of 25000 feet.",
             },
             {
-              ru: "У меня есть полчаса перед отлетом моего самолета в Нью-Йорк.",
+              ru: "У меня есть полчаса, чтобы дождаться моего рейса в Нью-Йорк.",
               en: "I have half an hour to wait for my {{flight}} to New York.",
             },
             {
@@ -36,7 +36,7 @@ export function AdvancedLesson04Part1() {
               en: "Fortunately, the {{hijacker}} had no gun.",
             },
             {
-              ru: "Я заставлю его признаться.",
+              ru: "Я вырву у него признание.",
               en: "I'll {{force}} a confession out of him.",
             },
             {
@@ -56,12 +56,12 @@ export function AdvancedLesson04Part1() {
               en: "I'll drive and you'll {{navigate}}.",
             },
             {
-              ru: "Двигатель снова испортился.",
+              ru: "Двигатель снова отказал.",
               en: "The engine has {{failed}} again.",
             },
             { ru: "Нарисуй горизонтальную линию.", en: "Draw a {{horizontal}} line." },
             {
-              ru: "Впиши это слово по вертикали.",
+              ru: "Напиши это слово вертикально.",
               en: "Write this word {{vertically}}.",
             },
             {
@@ -181,7 +181,7 @@ export function AdvancedLesson04Part1() {
             },
             {
               en: "John was **miraculously** healed.",
-              ru: "Джон *излечился чудесным образом*.",
+              ru: "Джон был *чудесным образом* исцелен.",
             },
             {
               en: "**Remember** me **to** your mother.",
@@ -237,7 +237,7 @@ export function AdvancedLesson04Part1() {
               en: "We went on a {{package tour}}.",
             },
             {
-              ru: "Невероятно, но я был только легко ранен, а мой автомобиль оказался совершенно разбит.",
+              ru: "Чудом я был только легко ранен, но мой автомобиль был совершенно разбит.",
               en: "{{Miraculously}}, I was only slightly injured, but my car was completely wrecked.",
             },
             {
@@ -398,7 +398,7 @@ export function AdvancedLesson04Part1() {
             },
             {
               en: "Let's invite him to the party, he needs **distraction**.",
-              ru: "Давай пригласим его на вечеринку, он нуждается в *отдыхе*.",
+              ru: "Давай пригласим его на вечеринку, ему нужно *развлечение*.",
             },
             {
               en: "I love my wife to **distraction**.",
@@ -422,7 +422,7 @@ export function AdvancedLesson04Part1() {
             },
             {
               en: "I'll **teach** you to tell lies!",
-              ru: "Я тебя *отучу* говорить неправду!",
+              ru: "Я тебя *отучу* лгать!",
             },
           ]}
         />
@@ -484,7 +484,7 @@ export function AdvancedLesson04Part1() {
           items={[
             {
               en: "How shall I **maintain** my family now when I have lost my job?",
-              ru: "Как я могу *содержать* свою семью сейчас, когда я потерял мою работу?",
+              ru: "Как мне *содержать* свою семью сейчас, когда я потерял работу?",
             },
             {
               en: "He **maintains** he's never seen that man.",
@@ -579,7 +579,7 @@ export function AdvancedLesson04Part1() {
               en: "{{I hope I'll miraculously pass this exam.}}",
             },
             {
-              ru: "Мне не нравится ходить на балы-маскарады, так как люди на них выглядят глупо.",
+              ru: "Мне не нравится ходить на балы-маскарады, так как люди на этих балах выглядят как дураки.",
               en: "{{I don't like going to fancy dress parties because people at those parties look like fools.}}",
             },
             {
@@ -587,7 +587,7 @@ export function AdvancedLesson04Part1() {
               en: "{{You're wrong. Fancy dress parties are terrific.}}",
             },
             {
-              ru: "Я должна уговорить мужа, чтобы он купил мне это прекрасное платье.",
+              ru: "Я должна уговорить мужа купить мне то прекрасное платье.",
               en: "{{I must talk my husband into buying me that lovely dress.}}",
             },
             {

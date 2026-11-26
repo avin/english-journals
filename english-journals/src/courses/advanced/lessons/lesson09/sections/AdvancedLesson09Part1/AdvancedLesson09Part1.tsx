@@ -24,7 +24,7 @@ export function AdvancedLesson09Part1() {
               en: "He claims he was {{at the shoemaker's}} then.",
             },
             {
-              ru: "Он — один из выдающихся художников современности.",
+              ru: "Он — один из самых выдающихся современных художников.",
               en: "He is one of the most remarkable contemporary {{painters}}.",
             },
             {
@@ -110,7 +110,7 @@ export function AdvancedLesson09Part1() {
               en: "I would like to invite {{a few old friends of mine}} to this party.",
             },
             {
-              ru: "Я никогда не привыкну к такой громкой музыке.",
+              ru: "Я никогда не привыкну к той громкой музыке.",
               en: "I'll never get used to {{that loud music}}.",
             },
             {
@@ -141,7 +141,7 @@ export function AdvancedLesson09Part1() {
             { ru: "Выходи, кто бы ты ни был.", en: "Come out, {{whoever}} you are." },
             { ru: "Это не так уж плохо.", en: "It isn't {{that bad}}." },
             {
-              ru: "Голосуй за кого угодно, только не за него.",
+              ru: "За кого бы ты ни голосовал, не голосуй за того человека.",
               en: "{{Whoever}} you vote for, don't vote for that man.",
             },
             {
@@ -197,7 +197,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               en: "He stayed there for the **duration** of the war.",
-              ru: "Он оставался там всю войну.",
+              ru: "Он оставался там на протяжении войны.",
             },
             {
               en: "Read the **passage** and answer the questions below.",
@@ -217,7 +217,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               en: "**All in all**, I think you're right.",
-              ru: "В конце концов, я думаю, что ты прав.",
+              ru: "В целом, я думаю, ты прав.",
             },
           ]}
         />
@@ -346,7 +346,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               en: "Do you mind if we take a taxi?",
-              ru: "Как насчет того, чтобы взять такси?",
+              ru: "Ты не возражаешь, если мы возьмем такси?",
             },
             { en: "Did you enjoy the play?", ru: "Тебе понравился спектакль?" },
             {
@@ -355,7 +355,7 @@ export function AdvancedLesson09Part1() {
             },
             {
               en: "All in all, I didn't get the gist of the play.",
-              ru: "В конце концов, я не понял сути пьесы.",
+              ru: "В целом, я не уловил сути пьесы.",
             },
             {
               en: "Now, what do you say to a nice cup of coffee?",
@@ -395,7 +395,7 @@ export function AdvancedLesson09Part1() {
               en: "The play was long but we paid no attention to its {{duration}}.",
             },
             {
-              ru: "Я должен прочесть тот эпизод снова.",
+              ru: "Я должен прочесть тот отрывок снова.",
               en: "I must read that {{passage}} again.",
             },
             {
@@ -417,7 +417,7 @@ export function AdvancedLesson09Part1() {
           items={[
             { ru: "Давай поспешим.", en: "{{Let's rush then.}}" },
             {
-              ru: "Как насчет того, чтобы взять такси?",
+              ru: "Ты не возражаешь, если мы возьмем такси?",
               en: "{{Do you mind if we take a taxi?}}",
             },
             { ru: "через пятнадцать минут", en: "{{in fifteen minutes}}" },
@@ -462,7 +462,7 @@ export function AdvancedLesson09Part1() {
           items={[
             {
               en: "How did you manage to get this idea across?",
-              ru: "Как тебе удалось протолкнуть эту мысль?",
+              ru: "Как тебе удалось донести эту мысль?",
             },
             {
               en: "He is very easy to get along with.",
@@ -514,7 +514,7 @@ export function AdvancedLesson09Part1() {
               en: "I had to spit it out because I couldn't {{get it down}}.",
             },
             {
-              ru: "Не работа меня огорчает.",
+              ru: "Это не моя работа угнетает меня.",
               en: "It is not my work that {{gets me down}}.",
             },
             {
@@ -554,7 +554,7 @@ export function AdvancedLesson09Part1() {
               en: "{{Read that funny passage again.}}",
             },
             {
-              ru: "Объясни мне смысл того, что он сказал.",
+              ru: "Расскажи мне суть того, что он сказал.",
               en: "{{Tell me the gist of what he said.}}",
             },
             {

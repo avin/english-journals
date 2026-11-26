@@ -79,7 +79,7 @@ export function AdvancedLesson17Part1() {
               en: "The paintings have no {{artistic}} value.",
             },
             {
-              ru: "Он произнесет речь на тему современного американского романа.",
+              ru: "Он выступит с докладом на тему современного американского романа.",
               en: "He will give a talk on the {{contemporary American novel}}.",
             },
             { ru: "Он выдающийся дирижер.", en: "He is a {{prominent}} conductor." },
@@ -131,7 +131,7 @@ export function AdvancedLesson17Part1() {
               en: "He {{would}} walk there after her death.",
             },
             {
-              ru: "Она привыкла начинать новую книгу каждую неделю.",
+              ru: "Она, бывало, начинала новую книгу каждую неделю.",
               en: "She {{would}} start a new book every week.",
             },
             {
@@ -280,7 +280,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               en: "He was **detained** when the investigation was conducted.",
-              ru: "Он был *задержан* в ходе следствия.",
+              ru: "Он был *задержан*, когда проводилось расследование.",
             },
             {
               en: "All the **troublemakers** are at the police station now.",
@@ -304,7 +304,7 @@ export function AdvancedLesson17Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Они проходили мимо меня толпой.", en: "They {{surged}} past me." },
+            { ru: "Они хлынули мимо меня.", en: "They {{surged}} past me." },
             {
               ru: "Туристы затоптали траву перед нашим домом.",
               en: "The tourists {{trampled the grass in front of our house}}.",
@@ -515,7 +515,7 @@ export function AdvancedLesson17Part1() {
             { en: "How did the spectators react?", ru: "{{Как реагировали зрители?}}" },
             {
               en: "Many of them surged forward, the barriers collapsed, many people were trampled.",
-              ru: "{{Многие из них ринулись вперед, барьеры сломались, многие люди были затоптаны.}}",
+              ru: "{{Многие из них ринулись вперед, барьеры рухнули, многие люди были затоптаны.}}",
             },
             {
               en: "Several ambulances and police vehicles arrived. Some troublemakers were detained.",
@@ -576,7 +576,7 @@ export function AdvancedLesson17Part1() {
           items={[
             {
               en: "Long may the Queen rule over us.",
-              ru: "Да будет королева править нами долгое время.",
+              ru: "Пусть королева правит нами долго.",
             },
             {
               en: "Long may you live to enjoy your retirement.",
@@ -615,7 +615,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               en: "I demand (that) he resign./I demand (that) he should resign.",
-              ru: "Я добиваюсь его отставки.",
+              ru: "Я требую, чтобы он ушёл в отставку.",
             },
             {
               en: "I propose (that) we join them./I propose (that) we should join them.",
@@ -697,7 +697,7 @@ export function AdvancedLesson17Part1() {
             },
             {
               en: "I would (= I'd) rather he went home.",
-              ru: "Я хотел бы, чтобы он пошел домой.",
+              ru: "Я предпочёл бы, чтобы он пошёл домой.",
             },
             {
               en: "Suppose you went there.",
@@ -750,7 +750,7 @@ export function AdvancedLesson17Part1() {
         </p>
         <TransExercise
           direction="en-ru"
-          items={[{ en: "You had (= you'd) better go home.", ru: "Лучше иди домой." }]}
+          items={[{ en: "You had (= you'd) better go home.", ru: "Тебе лучше пойти домой." }]}
         />
       </Group>
       <Group>

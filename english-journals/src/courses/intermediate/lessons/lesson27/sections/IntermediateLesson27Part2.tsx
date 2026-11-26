@@ -86,7 +86,7 @@ export function IntermediateLesson27Part2() {
                 en: "There is enough evidence to {{convict}} him.",
               },
               {
-                ru: "Это единственная подходящая вещь, которую можно сделать.",
+                ru: "Это единственная достойная вещь, которую можно сделать.",
                 en: "That is the only {{decent}} thing to do.",
               },
               {
@@ -305,7 +305,7 @@ export function IntermediateLesson27Part2() {
               en: "{{Access}} to that part of the house was forbidden.",
             },
             {
-              ru: "Договор был принят всеми.",
+              ru: "Договор был приветствован всеми.",
               en: "The {{treaty}} was welcomed by everybody.",
             },
             {
@@ -385,7 +385,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "**The planes receded into the distance.**",
-              ru: "Самолеты удалялись.",
+              ru: "Самолёты удалялись вдаль.",
             },
             {
               en: "**At first** he didn’t know what to think of it.",
@@ -456,7 +456,7 @@ export function IntermediateLesson27Part2() {
               en: "{{At first}} he didn’t recognize her.",
             },
             {
-              ru: "Те воспоминания сейчас утратили свое значение.",
+              ru: "Те воспоминания сейчас отступают на задний план.",
               en: "Those memories are {{receding}} into the background now.",
             },
             {

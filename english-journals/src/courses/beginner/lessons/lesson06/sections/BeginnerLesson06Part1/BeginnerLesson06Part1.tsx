@@ -294,7 +294,7 @@ export function BeginnerLesson06Part1() {
           items={[
             {
               en: "He tries to keep money in his hands.",
-              ru: "Он пытается удержать деньги в (своих) руках.",
+              ru: "Он пытается держать деньги в (своих) руках.",
             },
             { en: "Her sister teaches them to read.", ru: "Её сестра учит их читать." },
             {
@@ -303,7 +303,7 @@ export function BeginnerLesson06Part1() {
             },
             {
               en: "Do you hear the animals in the garden?",
-              ru: "Ты слышишь зверей в саду?",
+              ru: "Ты слышишь животных в саду?",
             },
             {
               en: "They try to ask you a question.",
@@ -617,7 +617,7 @@ export function BeginnerLesson06Part1() {
             },
             {
               en: "I’ve been here for more than a day.",
-              ru: "{{Я здесь уже больше одного дня.}}",
+              ru: "{{Я здесь больше одного дня.}}",
             },
             { en: "We’ll try to go together.", ru: "{{Мы попробуем пойти вместе.}}" },
             {
@@ -646,7 +646,7 @@ export function BeginnerLesson06Part1() {
           direction="en-ru"
           items={[
             { en: "I **will be** there in time.", ru: "Я *буду* там вовремя." },
-            { en: "You **will try** to come.", ru: "Ты *постараешься* прийти." },
+            { en: "You **will try** to come.", ru: "Ты *попытаешься* прийти." },
           ]}
         />
         <p>

@@ -74,7 +74,7 @@ export function AdvancedLesson12Part1() {
               en: "He's an {{old-fashioned}} romantic.",
             },
             {
-              ru: "Никто не просил тебя делать шаг вперед.",
+              ru: "Никто не говорил тебе делать шаг вперед.",
               en: "Nobody told you to step {{forward}}.",
             },
           ]}
@@ -196,11 +196,11 @@ export function AdvancedLesson12Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Его осмотривал известный кардиолог.",
+              ru: "Он был осмотрен известным кардиологом.",
               en: "He was examined by a famous {{cardiologist}}.",
             },
             {
-              ru: "Это профилактическое лекарство.",
+              ru: "Это профилактическая медицина.",
               en: "This is {{preventive}} medicine.",
             },
             {
@@ -224,7 +224,7 @@ export function AdvancedLesson12Part1() {
               en: "Take this {{drug}} twice a day after meals.",
             },
             {
-              ru: "Он постоянно отвергает наши идеи.",
+              ru: "Он последовательно отвергает наши идеи.",
               en: "He {{consistently}} rejects our ideas.",
             },
             {
@@ -244,7 +244,7 @@ export function AdvancedLesson12Part1() {
               en: "He {{concluded}} that we should stay here.",
             },
             {
-              ru: "Это статистически недостоверное изменение.",
+              ru: "Это не статистически значимое изменение.",
               en: "This isn't a {{statistically}} significant change.",
             },
             {
@@ -256,11 +256,11 @@ export function AdvancedLesson12Part1() {
               en: "Are these {{pharmaceutical}} products familiar to you?",
             },
             {
-              ru: "Эта фирма предлагает на продажу разнообразные изделия.",
+              ru: "Эта фирма продает на рынке разнообразные продукты.",
               en: "This company {{markets}} a variety of products.",
             },
             {
-              ru: "Я надеюсь, что его исследования приведут к перелому в этой области.",
+              ru: "Я надеюсь, что его исследования приведут к прорыву в этой области.",
               en: "I hope that his research will lead to {{a breakthrough}} in this field.",
             },
             {
@@ -303,19 +303,19 @@ export function AdvancedLesson12Part1() {
             },
             {
               en: "In addition to questions about their lifestyle and medical history, people were also queried about pet ownership.",
-              ru: "Кроме вопросов, касающихся их образа жизни и историй болезни, людей также спрашивали, имеют ли они домашних животных.",
+              ru: "Кроме вопросов об их образе жизни и истории болезни, людей также опрашивали о владении домашними животными.",
             },
             {
               en: "Out of 8,000 people studied, pet owners had consistently lower blood pressure, blood fat and cholesterol levels.",
-              ru: "Из 8.000 обследованных людей у владельцев домашних животных было более низкое кровяное давление, пониженное содержание жиров в крови и более низкий уровень холестерина.",
+              ru: "Из 8.000 изученных людей у владельцев домашних животных неизменно были более низкие кровяное давление, уровень жира в крови и уровень холестерина.",
             },
             {
               en: "In analyzing the blood chemistry and the physiological results of both groups the cardiologists concluded that statistically pet owners were less prone to heart disease.",
-              ru: "Анализируя химический состав крови и физиологические результаты обеих групп, кардиологи пришли к выводу, что, согласно статистике, владельцы животных в меньшей степени подвержены болезням сердца.",
+              ru: "Анализируя химический состав крови и физиологические результаты обеих групп, кардиологи пришли к выводу, что статистически владельцы домашних животных были менее подвержены болезням сердца.",
             },
             {
               en: "If a pharmaceutical company were able to market a drug that could produce these results, there would be a breakthrough in medicine.",
-              ru: "Если бы какая-нибудь фармацевтическая фирма смогла выпустить на рынок лекарство, которое имело бы такой эффект, в медицине был бы совершен переворот.",
+              ru: "Если бы фармацевтическая компания смогла вывести на рынок лекарство, способное давать такие результаты, в медицине произошел бы прорыв.",
             },
           ]}
         />
@@ -393,7 +393,7 @@ export function AdvancedLesson12Part1() {
               en: "{{He is said to know five languages.}}",
             },
             {
-              ru: "Ей сказали, чтобы она перевела эту статью.",
+              ru: "Ей сказали перевести эту статью.",
               en: "{{She was told to translate this article.}}",
             },
             {

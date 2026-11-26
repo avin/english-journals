@@ -68,7 +68,7 @@ export function AdvancedLesson01Part2() {
             direction="ru-en"
             items={[
               {
-                ru: "Кто Вы по профессии? (Что Вы делаете, чтобы заработать на жизнь?)",
+                ru: "Что Вы делаете, чтобы заработать на жизнь?",
                 en: "What do you do {{for a living}}?",
               },
               {
@@ -85,7 +85,7 @@ export function AdvancedLesson01Part2() {
                 en: "Please, come in one {{at a time}}, not all together.",
               },
               {
-                ru: "Скажи им об этом громко.",
+                ru: "Расскажи им об этом громким голосом.",
                 en: "Tell them about it {{in a loud voice}}.",
               },
               {
@@ -179,7 +179,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               en: "Is there anybody in this company who **deals with** complaints?",
-              ru: "Есть ли кто-либо в этой фирме, кто занимается рекламациями?",
+              ru: "Есть ли кто-либо в этой фирме, кто занимается жалобами?",
             },
             {
               en: "A friend of mine has a **disabled** son.",
@@ -227,11 +227,11 @@ export function AdvancedLesson01Part2() {
           items={[
             {
               en: "In this country no attempt is made **to cater for** the needs of the elderly.",
-              ru: "В этой стране не делается ничего, чтобы *удовлетворить потребности* престарелых.",
+              ru: "В этой стране не предпринимается попыток *удовлетворить потребности* пожилых.",
             },
             {
               en: "Please let us know if you have any **access needs**.",
-              ru: "Пожалуйста, сообщите нам, если у вас есть *особые требования к доступности*.",
+              ru: "Пожалуйста, сообщите нам, если у вас есть какие-либо *потребности, связанные с доступностью*.",
             },
             {
               en: "You'll **gain** nothing by joining them.",
@@ -255,7 +255,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               en: "We need you to do **voluntary** work. Come and help us.",
-              ru: "Мы нуждаемся в вашей *добровольной* работе. Приходите и помогите нам.",
+              ru: "Нам нужно, чтобы вы выполняли *добровольную* работу. Приходите и помогите нам.",
             },
             {
               en: "Travel **broadens our** horizons.",
@@ -413,7 +413,7 @@ export function AdvancedLesson01Part2() {
             },
             { ru: "Когда ты закончил учебу?", en: "When did you {{graduate}}?" },
             {
-              ru: "Он говорит, что у него есть большой опыт, но я ему не верю.",
+              ru: "Он говорит, что у него есть значительный опыт, но я ему не верю.",
               en: "He says he has {{considerable}} experience but I don't believe him.",
             },
             {
@@ -425,7 +425,7 @@ export function AdvancedLesson01Part2() {
               en: "Do you know anyone who’s {{disabled}}?",
             },
             {
-              ru: "Эта фирма основана давно.",
+              ru: "Это давно основанная фирма.",
               en: "This is a long-{{established}} company.",
             },
           ]}
@@ -438,16 +438,16 @@ export function AdvancedLesson01Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Этот центр служит для помощи бедным.",
+              ru: "Этот центр удовлетворяет потребности бедных.",
               en: "The centre {{caters for}} the needs of the poor.",
             },
             {
-              ru: "Мы спросили участников об их требованиях к доступности.",
+              ru: "Мы спросили участников об их потребностях, связанных с доступностью.",
               en: "We asked the participants about their {{access needs}}.",
             },
             { ru: "Ты не получишь здесь много.", en: "You won't {{gain}} much here." },
             {
-              ru: "Ты обеспечишь меня всеми этими вещами?",
+              ru: "Обеспечишь ли ты меня всеми вещами?",
               en: "Will you {{furnish}} me with all the things?",
             },
             {
@@ -471,7 +471,7 @@ export function AdvancedLesson01Part2() {
               en: "I'd like to work in an {{establishment}} like this.",
             },
             {
-              ru: "Ты хочешь продолжать свою карьеру в государственной организации?",
+              ru: "Ты хочешь продолжать свою карьеру в государственном учреждении?",
               en: "Do you want to {{pursue}} your career in a government-run establishment?",
             },
             {
@@ -560,7 +560,7 @@ export function AdvancedLesson01Part2() {
             },
             {
               en: "She **encouraged** __me__ __to__ apply for this position.",
-              ru: "Она *побуждала* меня к тому, чтобы я обратился за этой должностью.",
+              ru: "Она *поощряла* меня подать заявление на эту должность.",
             },
             {
               en: "I won't **let** __you__ __go__ out if you don't do your homework.",
@@ -665,7 +665,7 @@ export function AdvancedLesson01Part2() {
               en: "The terrorists {{threaten to kill}} everybody if we reject their demands.",
             },
             {
-              ru: "Не колеблясь, задавай мне вопрос, если тебе что-то непонятно.",
+              ru: "Тебе не следует колебаться задать мне вопрос, если тебе что-то непонятно.",
               en: "You shouldn't {{hesitate to ask}} me a question if there's something you don't understand.",
             },
             {
@@ -689,7 +689,7 @@ export function AdvancedLesson01Part2() {
               en: "{{To put it briefly}}, I'm against it.",
             },
             {
-              ru: "Я приглашаю тебя принять участие в нашей встрече.",
+              ru: "Я приглашаю тебя посетить нашу встречу.",
               en: "I {{invite you to attend}} our meeting.",
             },
             {
@@ -722,7 +722,7 @@ export function AdvancedLesson01Part2() {
               en: "{{I can't believe he is reading political science.}}",
             },
             {
-              ru: "Ты должен прекратить пить так много кофе.",
+              ru: "Тебе следует бросить пить так много кофе.",
               en: "{{You should give up drinking so much coffee.}}",
             },
             {

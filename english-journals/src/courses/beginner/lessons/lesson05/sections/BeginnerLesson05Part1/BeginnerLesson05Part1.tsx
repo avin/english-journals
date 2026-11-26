@@ -403,7 +403,7 @@ export function BeginnerLesson05Part1() {
             },
             { ru: "Он приходит на кухню.", en: "{{He comes to the kitchen.}}" },
             {
-              ru: "Посещение почты занимает много времени.",
+              ru: "Посещение почтамта занимает много времени.",
               en: "{{A visit to the post office takes a long time.}}",
             },
             {
@@ -415,7 +415,7 @@ export function BeginnerLesson05Part1() {
               en: "{{Yes, he is often in Russia on Mondays.}}",
             },
             {
-              ru: "Я разговариваю с их сыном ежедневно, в шесть часов вечера.",
+              ru: "Я разговариваю с их сыном в шесть часов каждый вечер.",
               en: "{{I talk with their son at six o’clock every evening.}}",
             },
           ]}

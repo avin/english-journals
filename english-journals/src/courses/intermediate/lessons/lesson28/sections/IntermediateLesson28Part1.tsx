@@ -154,7 +154,7 @@ export function IntermediateLesson28Part1() {
               en: "{{The cats will be taken excellent care of.}}",
             },
             {
-              ru: "Остальные новости остались почти не замеченными.",
+              ru: "На остальные новости почти не обратили внимания.",
               en: "{{Hardly any attention was paid to the rest of the news.}}",
             },
             {
@@ -296,7 +296,7 @@ export function IntermediateLesson28Part1() {
               en: "This {{modification}} is necessary for the plane to be used in the desert.",
             },
             {
-              ru: "Это оставляет мне мало шансов (досл.: очень узкое поле) для прибыли.",
+              ru: "Это оставляет мне очень небольшую маржу прибыли.",
               en: "That leaves me a very narrow {{margin}} for profit.",
             },
             {
@@ -396,7 +396,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               en: "**At the moment** it is sold out.",
-              ru: "К настоящему моменту это распродано.",
+              ru: "В данный момент это распродано.",
             },
             {
               en: "Our losses can no longer be **denied**.",
@@ -447,7 +447,7 @@ export function IntermediateLesson28Part1() {
               en: "Why are you trying to {{justify}} what you have done?",
             },
             {
-              ru: "В этот момент его здесь нет.",
+              ru: "В данный момент его здесь нет.",
               en: "He isn’t here {{at the moment}}.",
             },
             {
@@ -571,7 +571,7 @@ export function IntermediateLesson28Part1() {
               en: "{{Do you know when the shops close?}}",
             },
             {
-              ru: "Не говори никому о том, что ты только что видел. (страдательный залог)",
+              ru: "То, что ты только что видел, не должно быть раскрыто никому.",
               en: "{{What you have just seen should not be revealed to anybody.}}",
             },
             {
@@ -583,7 +583,7 @@ export function IntermediateLesson28Part1() {
               en: "{{It is clear that they can’t tell us.}}",
             },
             {
-              ru: "Ты думаешь, это важно, чтобы ему сделать предоплату?",
+              ru: "Ты думаешь, важно, чтобы ему заплатили заранее?",
               en: "{{Do you think it is important that he should be paid in advance?}}",
             },
             {
@@ -618,7 +618,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               en: "She isn’t **__what__**__ she seems__.",
-              ru: "Она не выглядит такой, какой она есть на самом деле.",
+              ru: "Она не такая, какой кажется.",
             },
           ]}
         />
@@ -633,7 +633,7 @@ export function IntermediateLesson28Part1() {
               en: "{{Such an accident was what she had always feared.}}",
             },
             {
-              ru: "Мой отец — то же, кем был его отец.",
+              ru: "Мой отец такой, каким был его отец.",
               en: "{{My father is what his father was.}}",
             },
             {
@@ -641,7 +641,7 @@ export function IntermediateLesson28Part1() {
               en: "{{The result of the strike was what had been predicted.}}",
             },
             {
-              ru: "Она выглядит такой, какой она есть?",
+              ru: "Она такая, какой кажется?",
               en: "{{Is she what she seems?}}",
             },
             {
@@ -779,7 +779,7 @@ export function IntermediateLesson28Part1() {
               en: "{{What you have made is worth a lot of money.}}",
             },
             {
-              ru: "Это ясно, что цены будут и дальше расти.",
+              ru: "Ясно, что цены будут расти и дальше.",
               en: "{{It is clear that prices will rise further.}}",
             },
             {

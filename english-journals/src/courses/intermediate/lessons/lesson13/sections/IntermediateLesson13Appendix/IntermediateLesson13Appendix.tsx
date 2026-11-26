@@ -82,7 +82,7 @@ export function IntermediateLesson13Appendix() {
           direction="en-ru"
           items={[
             { en: "You must leave now!", ru: "Ты должен уйти сейчас!" },
-            { en: "All people must die.", ru: "Все люди умрут." },
+            { en: "All people must die.", ru: "Все люди должны умереть." },
           ]}
         />
       </Group>

@@ -62,7 +62,7 @@ export function BeginnerLesson05Appendix() {
           items={[
             {
               en: "**At five (o’clock)** on Friday afternoon I was here.",
-              ru: "В пять часов вечера в пятницу я был здесь.",
+              ru: "В пять часов дня в пятницу я был здесь.",
             },
             {
               en: "I went home **at eight o’clock** in the evening.",

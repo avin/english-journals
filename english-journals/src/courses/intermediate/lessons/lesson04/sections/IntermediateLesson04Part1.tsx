@@ -264,7 +264,7 @@ export function IntermediateLesson04Part1() {
           items={[
             {
               en: "It takes six hours to cross the **Atlantic Ocean**.",
-              ru: "Необходимо шесть часов, чтобы пересечь Атлантический океан.",
+              ru: "Требуется шесть часов, чтобы пересечь Атлантический океан.",
             },
             {
               en: "She has no **fear** of flying.",
@@ -304,7 +304,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               en: "The **hijacker** was killed.",
-              ru: "Воздушный террорист был убит.",
+              ru: "Угонщик был убит.",
             },
             {
               en: "You can’t fly in this fog without **instruments**.",
@@ -334,17 +334,17 @@ export function IntermediateLesson04Part1() {
               ru: "Если видимость не улучшится, мы не взлетим.",
               en: "If {{visibility}} doesn’t get better, we will not take off.",
             },
-            { ru: "Когда следующий вылет?", en: "When is the next {{flight}}?" },
+            { ru: "Когда следующий рейс?", en: "When is the next {{flight}}?" },
             {
               ru: "Он никогда не пересекал Атлантический океан.",
               en: "He has never crossed the {{Atlantic Ocean}}.",
             },
             {
-              ru: "Террорист сказал, что убьет стюардессу.",
+              ru: "Угонщик сказал, что убьет бортпроводника.",
               en: "The {{hijacker}} said he would kill the flight attendant.",
             },
             {
-              ru: "Это случилось прямо перед вылетом.",
+              ru: "Это случилось незадолго до взлета.",
               en: "It happened shortly before {{take-off}}.",
             },
             {
@@ -493,7 +493,7 @@ export function IntermediateLesson04Part1() {
               en: "We have to {{change}} course to avoid bad weather.",
             },
             {
-              ru: "Террорист заставил капитана возвращаться.",
+              ru: "Угонщик заставил капитана вернуться.",
               en: "The hijacker {{forced}} the captain to return.",
             },
             {
@@ -938,7 +938,7 @@ export function IntermediateLesson04Part1() {
               en: "{{He could not avail himself of the opportunity.}}",
             },
             {
-              ru: "Мой брат собирается навестить меня завтра.",
+              ru: "Мой брат навещает меня завтра.",
               en: "{{My brother is visiting me tomorrow.}}",
             },
             {

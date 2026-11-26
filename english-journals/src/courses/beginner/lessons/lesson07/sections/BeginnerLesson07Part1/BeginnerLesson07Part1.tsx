@@ -137,7 +137,7 @@ export function BeginnerLesson07Part1() {
               en: "The {{fourth}} man is my {{brother}}.",
             },
             {
-              ru: "Я улыбаюсь, когда слушаю музыку.",
+              ru: "Я улыбаюсь, когда слышу музыку.",
               en: "I smile when I hear {{music}}.",
             },
           ]}
@@ -202,7 +202,7 @@ export function BeginnerLesson07Part1() {
               en: "The chairs are **around** the table.",
             },
             {
-              ru: "По-английски говорить легко.",
+              ru: "Легко говорить по-английски.",
               en: "It’s **easy** to speak English.",
             },
             {
@@ -210,7 +210,7 @@ export function BeginnerLesson07Part1() {
               en: "I have **less** time **than** you.",
             },
             { ru: "Мы слышим песню о России.", en: "We hear a song **about** Russia." },
-            { ru: "Что с моими деньгами?", en: "**What about** my money?" },
+            { ru: "Как насчет моих денег?", en: "**What about** my money?" },
           ]}
         />
       </Group>

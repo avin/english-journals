@@ -63,7 +63,7 @@ export function AdvancedLesson29Part2() {
                 en: "How many {{advertisers}} per week have you got?",
               },
               {
-                ru: "Ты должен это утвердить у шефа.",
+                ru: "Ты должен это подтвердить у шефа.",
                 en: "You must {{confirm}} it with the boss.",
               },
               {
@@ -881,7 +881,7 @@ export function AdvancedLesson29Part2() {
               ru: "Ему не удалось установить две маленькие полки.",
               en: "{{He failed to fix two small shelves.}}",
             },
-            { ru: "Эти соски бесполезные.", en: "{{These teats are no good.}}" },
+            { ru: "Эти соски никуда не годятся.", en: "{{These teats are no good.}}" },
             {
               ru: "Он всегда хорошо выполнял мелкий ремонт.",
               en: "{{He has always been good at odd jobs.}}",

@@ -102,7 +102,7 @@ export function IntermediateLesson20Part1() {
                 en: "The child was {{run}} over by a bus.",
               },
               {
-                ru: "Она была без сознания много часов.",
+                ru: "Она без сознания уже много часов.",
                 en: "She has been {{unconscious}} for hours.",
               },
               {
@@ -509,7 +509,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "I **imagined** __you to be__ glad about it.",
-              ru: "Я представил, что ты будешь этому рад.",
+              ru: "Я представлял, что ты этому рад.",
             },
             {
               en: "We **suppose** her to be happy about the raise.",
@@ -636,7 +636,7 @@ export function IntermediateLesson20Part1() {
               en: "{{She imagined her boy-friend to be rich.}}",
             },
             {
-              ru: "Я предполагаю, что эта книга волнующа.",
+              ru: "Я считаю, что эта книга волнующая.",
               en: "{{I believe this book to be exciting.}}",
             },
             {
@@ -759,7 +759,7 @@ export function IntermediateLesson20Part1() {
               en: "{{I would hate you to be treated in such a way.}}",
             },
             {
-              ru: "Он ожидает, что это закончится раньше.",
+              ru: "Он ожидает, что это будет закончено раньше.",
               en: "{{He expects it to be finished sooner.}}",
             },
             {
@@ -844,7 +844,7 @@ export function IntermediateLesson20Part1() {
               en: "{{She ordered her husband to be treated by the best doctors.}}",
             },
             {
-              ru: "Я хотел бы, чтобы его боль успокоилась.",
+              ru: "Я хотел бы, чтобы его боль была облегчена.",
               en: "{{I would like his pain to be relieved.}}",
             },
             {
@@ -868,7 +868,7 @@ export function IntermediateLesson20Part1() {
               en: "{{Can I really trust the pills to be taken daily by you?}}",
             },
             {
-              ru: "Он хочет, чтобы его лечение прекратилось.",
+              ru: "Он хочет, чтобы его лечение было прекращено.",
               en: "{{He wants his treatment to be stopped.}}",
             },
             {

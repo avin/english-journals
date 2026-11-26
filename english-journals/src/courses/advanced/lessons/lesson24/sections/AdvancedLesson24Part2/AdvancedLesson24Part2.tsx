@@ -25,7 +25,7 @@ export function AdvancedLesson24Part2() {
               en: "{{For many years Sweden was a welfare state.}}",
             },
             {
-              ru: "Предыдущий руководитель партии был убит.",
+              ru: "Бывший руководитель партии был убит.",
               en: "{{The former party leader has been assassinated.}}",
             },
             {
@@ -74,7 +74,7 @@ export function AdvancedLesson24Part2() {
               en: "{{Who's that man in a yellow shirt?}}",
             },
             {
-              ru: "Внутреннее спокойствие страны было нарушено гражданской войной.",
+              ru: "Внутренняя гармония страны была нарушена гражданской войной.",
               en: "{{The domestic harmony of the country was broken by the civil war.}}",
             },
             {

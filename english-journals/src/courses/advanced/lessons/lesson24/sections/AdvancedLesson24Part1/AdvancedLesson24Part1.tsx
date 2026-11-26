@@ -29,7 +29,7 @@ export function AdvancedLesson24Part1() {
                 en: "The {{secret}} will never be revealed.",
               },
               {
-                ru: "В какие часы действуют низкие расценки на переговоры?",
+                ru: "Когда применяется сниженный тариф?",
                 en: "When does the {{reduced rate}} apply?",
               },
               {
@@ -57,7 +57,7 @@ export function AdvancedLesson24Part1() {
                 en: "There has never been a {{phone box}} here.",
               },
               {
-                ru: "Их тактика заключается в том, что они обращаются к нам, когда у них проблемы.",
+                ru: "Их политика заключается в том, чтобы связываться с нами, когда у них проблемы.",
                 en: "Their {{policy}} is to contact us when they're in trouble.",
               },
               {
@@ -69,7 +69,7 @@ export function AdvancedLesson24Part1() {
                 en: "You shouldn't have {{hung up}} when you were talking to him.",
               },
               {
-                ru: "Какая(-ой) она (он) бестактная(-ый)!",
+                ru: "Какая(-ой) она (он) неуклюжая(-ый)!",
                 en: "What a {{clumsy}} person she (he) is!",
               },
               {
@@ -122,7 +122,7 @@ export function AdvancedLesson24Part1() {
                 en: "I {{regret to say}} that he is dead.",
               },
               {
-                ru: "Я помню, что к ней следует обратиться.",
+                ru: "Я помню, что нужно связаться с ней.",
                 en: "I {{remember to contact}} her.",
               },
               {
@@ -442,7 +442,7 @@ export function AdvancedLesson24Part1() {
             },
             {
               en: "Many international organizations for economic cooperation and development paint a stark picture of how serious the problem has become.",
-              ru: "{{Много международных организаций по экономическому сотрудничеству и развитию рисуют печальную картину того, насколько серьезной стала эта проблема.}}",
+              ru: "{{Много международных организаций по экономическому сотрудничеству и развитию рисуют суровую картину того, насколько серьезной стала эта проблема.}}",
             },
             {
               en: "Among some age groups, notably young people, unemployment averages twenty percent.",
@@ -483,7 +483,7 @@ export function AdvancedLesson24Part1() {
               en: "{{international organisations for economic cooperation and development}}",
             },
             {
-              ru: "рисовать печальную картину",
+              ru: "рисовать суровую картину",
               en: "{{to paint a stark picture (of)}}",
             },
             { ru: "особенно молодые люди (молодежь)", en: "{{notably young people}}" },
@@ -575,7 +575,7 @@ export function AdvancedLesson24Part1() {
             },
             {
               en: "Why are they talking **in such high voices**?",
-              ru: "Почему они говорят *такими громкими голосами*?",
+              ru: "Почему они говорят *такими высокими голосами*?",
             },
             {
               en: "Write this **in ink**.",

@@ -40,7 +40,7 @@ export function AdvancedLesson19Part2() {
               en: "The {{limbs}} of the cat were broken.",
             },
             {
-              ru: "Этот корм вызывает у него несварение.",
+              ru: "Эта еда вызывает у него несварение.",
               en: "This food gives him {{indigestion}}.",
             },
             { ru: "Когда начался жар?", en: "When did this {{fever}} start?" },
@@ -202,7 +202,7 @@ export function AdvancedLesson19Part2() {
               en: "This weekend we're going to have a barbecue in our garden.",
               ru: "В ближайший уикенд мы собираемся организовать в нашем саду пикник (с мясом, жаренным на вертеле).",
             },
-            { en: "This is a dreary place.", ru: "Это - печальное место." },
+            { en: "This is a dreary place.", ru: "Это унылое место." },
             {
               en: "I am having a semi-detached house built.",
               ru: "Я строю (досл.: приказываю строить) полуотдельный дом.",
@@ -345,7 +345,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               en: "Now we can't even afford to buy a cottage.",
-              ru: "{{Сейчас мы не можем позволить себе купить даже сельский домик.}}",
+              ru: "{{Сейчас мы не можем позволить себе даже купить коттедж.}}",
             },
             {
               en: "We don't need to pay up front.",
@@ -357,7 +357,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               en: "I loathe the very idea of that.",
-              ru: "{{От одной мысли об этом мне становится дурно.}}",
+              ru: "{{Я испытываю отвращение к самой мысли об этом.}}",
             },
             {
               en: "I wouldn't be able to stand it if we couldn't pay it off and the bank foreclosed on us.",
@@ -592,7 +592,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               en: "All the plans were **by and large** achieved.",
-              ru: "Все планы *в большой степени* были реализованы.",
+              ru: "Все планы *по большей части* были реализованы.",
             },
             {
               en: "He belongs **by birth** to the middle class.",
@@ -672,7 +672,7 @@ export function AdvancedLesson19Part2() {
             },
             {
               en: "My salary is greater **by half** now.",
-              ru: "Моя зарплата возросла теперь *наполовину*.",
+              ru: "Моя зарплата теперь больше *наполовину*.",
             },
             {
               en: "Catch him **by the leg**.",
@@ -762,7 +762,7 @@ export function AdvancedLesson19Part2() {
               en: "{{I hope the bank won't foreclose on me if I pay this instalment later.}}",
             },
             {
-              ru: "Я должен как можно быстрее выехать из этого печального дома.",
+              ru: "Я должен как можно быстрее выехать из этого унылого дома.",
               en: "{{I must move out of this dreary house as quickly as possible.}}",
             },
             {

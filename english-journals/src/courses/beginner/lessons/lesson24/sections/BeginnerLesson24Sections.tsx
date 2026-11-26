@@ -108,7 +108,7 @@ export function BeginnerLesson24Part1() {
               en: "They live in the {{village}} of Korkino.",
             },
             {
-              ru: "Поля над рекой хорошие.",
+              ru: "Поля возле реки хорошие.",
               en: "The {{fields}} near the {{river}} are good.",
             },
             { ru: "Рожь растёт быстро?", en: "Does {{rye}} grow fast?" },
@@ -476,7 +476,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "We have **grown** wheat for many years.",
-              ru: "Много лет мы выращивали пшеницу.",
+              ru: "Мы выращиваем пшеницу много лет.",
             },
             {
               en: "The fields were **fertilized** before it started raining.",
@@ -492,7 +492,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "Have you **ploughed** all your fields already?",
-              ru: "Ты уже перепахал все свои поля?",
+              ru: "Ты уже вспахал все свои поля?",
             },
           ]}
         />
@@ -717,7 +717,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "Many people don't like summers which are very hot.",
-              ru: "Многим людям не нравится очень жаркое лето.",
+              ru: "Многим людям не нравятся лета, которые очень жаркие.",
             },
             {
               en: "It was the kind of accident which happens very often.",
@@ -747,7 +747,7 @@ export function BeginnerLesson24Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Как мило с Вашей стороны, что Вы копаете наш картофель.",
+              ru: "Как мило с Вашей стороны копать наш картофель!",
               en: "{{How nice of you to dig our potatoes!}}",
             },
             {
@@ -755,7 +755,7 @@ export function BeginnerLesson24Part1() {
               en: "{{They are people who like living in the country.}}",
             },
             {
-              ru: "Какая была благоприятная погода!",
+              ru: "Как благоприятна была погода!",
               en: "{{How favourable the weather has been!}}",
             },
             {
@@ -767,7 +767,7 @@ export function BeginnerLesson24Part1() {
               en: "{{These are the farmers who have made hay already.}}",
             },
             {
-              ru: "Это настоящий сельский район!",
+              ru: "Какой сельский этот район!",
               en: "{{How rural this region is!}}",
             },
             {
@@ -787,7 +787,7 @@ export function BeginnerLesson24Part1() {
               en: "{{How beautiful a girl she is!}}",
             },
             {
-              ru: "Это поля, которые не стоит распахивать.",
+              ru: "Это поля, которые не стоит пахать.",
               en: "{{These are the fields which are not worth ploughing.}}",
             },
             {

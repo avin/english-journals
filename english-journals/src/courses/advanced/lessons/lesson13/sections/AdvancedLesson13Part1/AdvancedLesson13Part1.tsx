@@ -99,7 +99,7 @@ export function AdvancedLesson13Part1() {
               en: "Have you ever tried playing the {{guitar}}?",
             },
             {
-              ru: "Этот музыкальный ансамбль прекратил свое существование два года тому назад.",
+              ru: "Эта группа прекратила свое существование два года тому назад.",
               en: "This {{group}} ceased to exist two years ago.",
             },
             {
@@ -159,7 +159,7 @@ export function AdvancedLesson13Part1() {
               en: "Her new record is expected to be {{released}} in two months.",
             },
             {
-              ru: "Публика начала аплодировать, когда музыканты вышли на сцену.",
+              ru: "Публика начала ликовать, когда музыканты вышли на сцену.",
               en: "The audience started to {{cheer}} when the musicians came onto the stage.",
             },
             {
@@ -190,7 +190,7 @@ export function AdvancedLesson13Part1() {
               ru: "Ты можешь начинать прямо сейчас.",
               en: "{{You may start right now.}}",
             },
-            { ru: "Я могу выйти?", en: "{{May I go out?}}" },
+            { ru: "Можно мне выйти?", en: "{{May I go out?}}" },
             {
               ru: "Сегодня они могут открыть магазин поздно.",
               en: "{{They may open the shop late today.}}",
@@ -306,7 +306,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               en: "Heedless of our advice he went for a swim and was nearly drowned.",
-              ru: "Несмотря на наш совет, он пошёл поплавать и едва не утонул.",
+              ru: "Не обращая внимания на наш совет, он пошёл поплавать и едва не утонул.",
             },
             {
               en: "These problems are interlinked.",
@@ -333,11 +333,11 @@ export function AdvancedLesson13Part1() {
               en: "Blood was {{flowing}} from his wound.",
             },
             {
-              ru: "Я боюсь, что это окончательный приговор.",
+              ru: "Я боюсь, что это необратимое суждение.",
               en: "I'm afraid this is an {{irreversible}} judgement.",
             },
             {
-              ru: "Бесконтрольная торговля оружием увеличивает опасность для всего мира.",
+              ru: "Бесконтрольная торговля оружием способствует опасности для всего мира.",
               en: "The {{unchecked}} trade in weapons contributes to the danger for the whole world.",
             },
             {
@@ -556,7 +556,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               en: "This kind of music **speaks to me** more deeply than anything else.",
-              ru: "Эта музыка говорит мне гораздо больше, чем что-либо другое.",
+              ru: "Этот вид музыки обращается ко мне глубже, чем что-либо другое.",
             },
             {
               en: "That one gesture **spoke volumes**.",
@@ -580,7 +580,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               en: "You can't get that bicycle. It's already **spoken for**.",
-              ru: "Ты не можешь получить этот велосипед. Он уже занят.",
+              ru: "Ты не можешь получить этот велосипед. Он уже зарезервирован.",
             },
             {
               en: "He has **spoken out** against racial discrimination.",
@@ -588,7 +588,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               en: "It's high time someone **spoke up** and told the truth.",
-              ru: "Самое время, чтобы кто-то, наконец, сказал правду (эти правдивые факты).",
+              ru: "Самое время, чтобы кто-то высказался и сказал правду.",
             },
             {
               en: "Could you **speak up**, please?",
@@ -623,7 +623,7 @@ export function AdvancedLesson13Part1() {
               en: "{{Why do you speak so badly of your parents?}}",
             },
             {
-              ru: "Я представляю только себя.",
+              ru: "Я говорю только за себя.",
               en: "{{I'm only speaking for myself.}}",
             },
             {
@@ -687,7 +687,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               en: "I must warn you that your policy will lead you nowhere.",
-              ru: "Я должен тебя предупредить, что твоя тактика ведёт тебя в никуда.",
+              ru: "Я должен предупредить тебя, что твоя политика приведёт тебя в никуда.",
             },
             {
               en: "Our new policy is to employ young people.",
@@ -699,7 +699,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               en: "We must work out a new policy.",
-              ru: "Мы должны выработать новую тактику действий.",
+              ru: "Мы должны выработать новую политику.",
             },
             {
               en: "National politics is exciting.",
@@ -707,7 +707,7 @@ export function AdvancedLesson13Part1() {
             },
             {
               en: "I'm not familiar with the politics either of the left or of the right.",
-              ru: "Я не знаком с политической программой ни левых, ни правых.",
+              ru: "Я не знаком с политикой ни левых, ни правых.",
             },
           ]}
         />
@@ -718,11 +718,11 @@ export function AdvancedLesson13Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Это опасная тактика, но она срабатывает.",
+              ru: "Это опасная политика, но она работает.",
               en: "{{It's a dangerous policy, but it works.}}",
             },
             {
-              ru: "Знаешь ли ты политическую программу нашей партии?",
+              ru: "Знаком ли ты с политикой нашей партии?",
               en: "{{Are you familiar with our party politics?}}",
             },
             {

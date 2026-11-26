@@ -20,7 +20,7 @@ export function IntermediateLesson18Part2() {
               en: "{{He would write poetry for six hours a day.}}",
             },
             {
-              ru: "Я просил его сделать рецензию моих стихов, но он не захотел.",
+              ru: "Я просил его прорецензировать мои стихи, но он не захотел.",
               en: "{{I asked him to review my poems, but he wouldn’t.}}",
             },
             {
@@ -32,7 +32,7 @@ export function IntermediateLesson18Part2() {
               en: "{{She is looking forward to their visit.}}",
             },
             {
-              ru: "Не все факты были представлены нам.",
+              ru: "Не все факты были раскрыты нам.",
               en: "{{Not all the facts have been revealed to us.}}",
             },
             {

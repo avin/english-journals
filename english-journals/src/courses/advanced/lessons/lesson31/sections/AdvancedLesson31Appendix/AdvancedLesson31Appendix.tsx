@@ -60,7 +60,7 @@ export function AdvancedLesson31Appendix() {
             },
             {
               en: "When I’ve graduated from university, I’ll get a well-paid job at this law firm.",
-              ru: "После окончания университета я получу хорошо оплачиваемую работу в этом юридическом офисе.",
+              ru: "После окончания университета я получу хорошо оплачиваемую работу в этой юридической фирме.",
             },
             { en: "He won’t come until tomorrow.", ru: "Он приедет только завтра." },
             {

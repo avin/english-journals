@@ -81,7 +81,7 @@ export function BeginnerLesson26Part2() {
               en: "{{This is something that I have never seen before.}}",
             },
             {
-              ru: "Тот, кто читает книги, научится многому.",
+              ru: "Люди, которые читают книги, многому научатся.",
               en: "{{People who read books will learn a lot.}}",
             },
             {
@@ -114,7 +114,7 @@ export function BeginnerLesson26Part2() {
               en: "{{Whatever seed you use, the weather will have to be favourable.}}",
             },
             {
-              ru: "Это самая мягкая погода за долгое время.",
+              ru: "Это самая мягкая погода, которая у нас была за долгое время.",
               en: "{{This is the mildest weather that we have had in a long time.}}",
             },
             {
@@ -130,7 +130,7 @@ export function BeginnerLesson26Part2() {
               en: "{{The most harmful animals that we know are rats.}}",
             },
             {
-              ru: "Выращивание скота всё еще прибыльно?",
+              ru: "Животноводство всё ещё прибыльно?",
               en: "{{Is cattle farming still profitable?}}",
             },
             {
@@ -146,7 +146,7 @@ export function BeginnerLesson26Part2() {
               en: "{{Is there anything that has been damaged by the hailstones?}}",
             },
             {
-              ru: "Почему вдоль сельской дороги (стоят) изгороди?",
+              ru: "Почему вдоль сельской дороги (стоят) живые изгороди?",
               en: "{{Why are there hedges along the country lane?}}",
             },
             {

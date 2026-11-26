@@ -155,7 +155,7 @@ export function IntermediateLesson32Part1() {
               en: "{{Will you remember to close all the windows?}}",
             },
             {
-              ru: "Я никогда не забуду вид этих умирающих людей.",
+              ru: "Я никогда не забуду, как видел этих умирающих людей.",
               en: "{{I will never forget seeing those dying people.}}",
             },
             {
@@ -442,7 +442,7 @@ export function IntermediateLesson32Part1() {
               en: "{{Despite}} the difficulties their assignment was a success.",
             },
             {
-              ru: "Иногда у Вас может быть обман зрения.",
+              ru: "Иногда Вас обманывают Ваши собственные глаза.",
               en: "You are sometimes {{deceived}} by your own eyes.",
             },
             {
@@ -806,11 +806,11 @@ export function IntermediateLesson32Part1() {
               en: "{{I’m glad that there is somebody for me to confide in.}}",
             },
             {
-              ru: "Акулы съедят все, что смогут найти.",
+              ru: "Акулы питаются всем, что могут найти.",
               en: "{{Sharks will feed on anything they can find.}}",
             },
             {
-              ru: "Этих заработков ей едва хватает, чтобы выжить.",
+              ru: "Этих заработков ей едва хватает, чтобы на них жить.",
               en: "{{Those wages are hardly sufficient for her to live on.}}",
             },
             {

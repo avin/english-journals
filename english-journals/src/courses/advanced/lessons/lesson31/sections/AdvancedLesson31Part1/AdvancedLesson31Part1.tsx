@@ -61,7 +61,7 @@ export function AdvancedLesson31Part1() {
                 en: "I {{lack}} special equipment to finish the work.",
               },
               {
-                ru: "Трудно разговаривать с надменными людьми.",
+                ru: "Трудно разговаривать с гордыми людьми.",
                 en: "It’s hard to talk to {{proud}} people.",
               },
               { ru: "По природе я веселый.", en: "I am {{cheerful}} by nature." },
@@ -86,7 +86,7 @@ export function AdvancedLesson31Part1() {
                 en: "The tree withered for {{lack}} of water.",
               },
               {
-                ru: "Предприятие было на краю банкротства.",
+                ru: "Компания была на грани банкротства.",
                 en: "The {{company}} was on the edge of bankruptcy.",
               },
               {
@@ -143,7 +143,7 @@ export function AdvancedLesson31Part1() {
                 en: "We must {{make up for}} this loss.",
               },
               {
-                ru: "Я много раз обращался по поводу этой работы.",
+                ru: "Я много раз подавал заявление на эту работу.",
                 en: "I’ve {{applied for}} this job many times.",
               },
               {
@@ -304,7 +304,7 @@ export function AdvancedLesson31Part1() {
             },
             { ru: "Твои шансы минимальны.", en: "Your chances are {{slim.}}" },
             {
-              ru: "Им снова была судьба встретиться.",
+              ru: "Им было суждено снова встретиться.",
               en: "They were {{destined}} to meet again.",
             },
             {
@@ -446,11 +446,11 @@ export function AdvancedLesson31Part1() {
             },
             {
               en: "And what sort of advice would you give to budding capitalists or entrepreneurs?",
-              ru: "{{И какой совет Вы бы дали будущим капиталистам или бизнесменам?}}",
+              ru: "{{И какой совет Вы бы дали начинающим капиталистам или предпринимателям?}}",
             },
             {
               en: "What I remember is that I used to daydream a lot.",
-              ru: "{{Насколько я помню, я много мечтал.}}",
+              ru: "{{Что я помню, так это то, что я много мечтал.}}",
             },
             {
               en: "I couldn’t resist the overwhelming impression that I deserved a better life. Some people would call it destiny.",
@@ -587,7 +587,7 @@ export function AdvancedLesson31Part1() {
             { ru: "угроза банкротства", en: "{{threat of bankruptcy}}" },
             { ru: "сеть ресторанов", en: "{{chain of restaurants}}" },
             { ru: "на окраине", en: "{{on the outskirts}}" },
-            { ru: "в качестве последней надежды", en: "{{as a last resort}}" },
+            { ru: "в крайнем случае", en: "{{as a last resort}}" },
             { ru: "рекламная кампания", en: "{{advertising campaign}}" },
             { ru: "Как сказать.", en: "{{It depends.}}" },
           ]}

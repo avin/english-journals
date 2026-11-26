@@ -82,7 +82,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "How many **casualties** were there in that battle?",
-              ru: "Каковы были потери в живой силе в том бою?",
+              ru: "Сколько было потерь в том бою?",
             },
             {
               en: "We have to take serious **measures**.",
@@ -120,7 +120,7 @@ export function BeginnerLesson32Part1() {
             },
             { ru: "Это иностранные винтовки.", en: "These are foreign {{rifles}}." },
             {
-              ru: "Потерь в живой силе почти не было.",
+              ru: "Потерь почти не было.",
               en: "There were hardly any {{casualties}}.",
             },
             {
@@ -128,7 +128,7 @@ export function BeginnerLesson32Part1() {
               en: "Many industrial {{targets}} were chosen.",
             },
             {
-              ru: "Два истребителя были объявлены подбитыми.",
+              ru: "Сообщалось, что два истребителя повреждены.",
               en: "Two {{fighters}} were reported damaged.",
             },
             {
@@ -262,7 +262,7 @@ export function BeginnerLesson32Part1() {
               ru: "Их реактивные истребители очень быстры.",
               en: "Their {{jet}} fighters are very fast.",
             },
-            { ru: "Не хватает пяти самолетов.", en: "Five planes are {{missing}}." },
+            { ru: "Пять самолетов пропали без вести.", en: "Five planes are {{missing}}." },
             {
               ru: "Много военных зданий повреждено.",
               en: "Many {{military}} buildings are damaged.",
@@ -425,7 +425,7 @@ export function BeginnerLesson32Part1() {
               en: "Half of the tanks were {{destroyed}} in the first few minutes.",
             },
             {
-              ru: "Зенитные орудия подбили много самолетов.",
+              ru: "Зенитные орудия сбили много самолетов.",
               en: "The anti-aircraft guns {{have brought down}} many aircraft.",
             },
             {
@@ -521,7 +521,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "He was asked many questions. He answered the **easiest**.",
-              ru: "Ему задали много вопросов. Он ответил на простейшие.",
+              ru: "Ему задали много вопросов. Он ответил на самые лёгкие.",
             },
             {
               en: "I have been at many meetings, but this is the **most important**.",
@@ -547,7 +547,7 @@ export function BeginnerLesson32Part1() {
           items={[
             {
               en: "**Any** child knows the answer to that question.",
-              ru: "*Каждый* ребёнок знает ответ на тот вопрос.",
+              ru: "*Любой* ребёнок знает ответ на тот вопрос.",
             },
             {
               en: "He will take **any** room you can offer to him.",
@@ -580,7 +580,7 @@ export function BeginnerLesson32Part1() {
           items={[
             {
               en: "**Anybody** can tell you that.",
-              ru: "*Каждый* может сказать тебе это.",
+              ru: "*Любой* может сказать тебе это.",
             },
             {
               en: "You can give it to **anyone** you meet there.",
@@ -613,15 +613,15 @@ export function BeginnerLesson32Part1() {
               en: "{{It can be used in any country.}}",
             },
             {
-              ru: "Каждая книга, которую покупают, будет красиво упакована.",
+              ru: "Любая книга, которая покупается, будет красиво упакована.",
               en: "{{Any book that is bought will be nicely wrapped up.}}",
             },
             {
-              ru: "Каждый может увидеть, что те цветы не свежие.",
+              ru: "Любой может увидеть, что те цветы не свежие.",
               en: "{{Anybody can see that those flowers are not fresh.}}",
             },
             {
-              ru: "Каждый, кто там был, знает какое там большое движение.",
+              ru: "Любой, кто там был, знает, как там много движения.",
               en: "{{Anyone who has been there knows how much traffic there is.}}",
             },
             {
@@ -692,7 +692,7 @@ export function BeginnerLesson32Part1() {
               en: "{{Any bomber can be brought down.}}",
             },
             {
-              ru: "Каждый может попасть в такую цель.",
+              ru: "Любой может попасть в такую цель.",
               en: "{{Anybody can hit such a target.}}",
             },
             {
@@ -709,7 +709,7 @@ export function BeginnerLesson32Part1() {
             },
             { ru: "Эти шины самые лучшие.", en: "{{These tyres are the best.}}" },
             {
-              ru: "Поможет любое оборонительное средство.",
+              ru: "Любая оборонительная мера поможет.",
               en: "{{Any defensive measure will help.}}",
             },
           ]}

@@ -35,11 +35,11 @@ export function AdvancedLesson10Part1() {
               en: "You're not allowed to smoke in here. {{Who says so?}}",
             },
             {
-              ru: "Есть ли еще что-нибудь, о чем ты хочешь со мной поговорить? / Я не думаю.",
+              ru: "Есть ли еще что-нибудь, о чем ты хочешь со мной поговорить? / Я так не думаю.",
               en: "Is there anything else you want to discuss with me? {{I don't think so.}}",
             },
             {
-              ru: "Я напишу тебе. / Я надеюсь.",
+              ru: "Я напишу тебе. / Я надеюсь на это.",
               en: "I'll write to you. {{I hope so.}}",
             },
             {
@@ -160,7 +160,7 @@ export function AdvancedLesson10Part1() {
           items={[
             {
               en: "The buzzer didn't **go off** although I pushed it several times.",
-              ru: "Звонок не зазвонил, хотя я нажал на кнопку несколько раз.",
+              ru: "Звонок не сработал, хотя я нажимал на него несколько раз.",
             },
             {
               en: "He **reproached** me for mispronouncing the word.",
@@ -304,7 +304,7 @@ export function AdvancedLesson10Part1() {
           items={[
             {
               en: "Last Friday I had exceptional bad luck. First, I overslept because my alarm clock hadn't gone off and my boss reproached me for coming late.",
-              ru: "В прошлую пятницу мне чертовски не повезло. Начнем с того, что я проспал, так как мой будильник не зазвонил, и шеф выругал меня за опоздание.",
+              ru: "В прошлую пятницу мне исключительно не повезло. Во-первых, я проспал, так как мой будильник не зазвонил, и мой начальник упрекнул меня за опоздание.",
             },
             { en: "That's nothing unusual.", ru: "В этом нет ничего необычного." },
             {
@@ -321,7 +321,7 @@ export function AdvancedLesson10Part1() {
             },
             {
               en: "Perhaps you're right. But the climax happened in the afternoon. On my way back home I rammed into the back of a car waiting at the junction of Church Road and Park Street.",
-              ru: "Возможно, ты прав. Но самое неприятное случилось во второй половине дня. По пути домой я врезался сзади в автомобиль, который остановился на перекрестке Черч-роуд и Парк-стрит.",
+              ru: "Возможно, ты прав. Но кульминация произошла во второй половине дня. По пути домой я врезался в заднюю часть автомобиля, который ждал на перекрестке Черч-роуд и Парк-стрит.",
             },
             { en: "Were you hurt?", ru: "Ты был ранен?" },
             {
@@ -334,7 +334,7 @@ export function AdvancedLesson10Part1() {
             },
             {
               en: "At the next crossroads I nearly crashed head-on into a van. To avoid that I swerved and came to rest on the petrol station forecourt.",
-              ru: "На следующем перекрестке я едва не столкнулся с фургоном лоб в лоб. Чтобы избежать этого, я свернул с дороги и остановился перед автозаправочной станцией.",
+              ru: "На следующем перекрестке я едва не столкнулся с фургоном лоб в лоб. Чтобы избежать этого, я свернул и остановился на площадке перед автозаправочной станцией.",
             },
             { en: "What happened then?", ru: "Что же случилось потом?" },
             {
@@ -359,11 +359,11 @@ export function AdvancedLesson10Part1() {
             },
             {
               en: "Yes, they did. Many detailed questions.",
-              ru: "Да. Много конкретных вопросов.",
+              ru: "Да. Много подробных вопросов.",
             },
             {
               en: "It's a miracle that you didn't go to jail. You seem to be a careless driver.",
-              ru: "Это чудо, что ты не попал в тюрьму. Похоже, что ты — легкомысленный водитель.",
+              ru: "Это чудо, что ты не попал в тюрьму. Ты, кажется, неосторожный водитель.",
             },
             {
               en: "Luckily, I didn't cause any damage or hurt anyone. I was only fined 200 pounds for reckless driving.",
@@ -425,7 +425,7 @@ export function AdvancedLesson10Part1() {
               en: "I overslept because my alarm clock hadn't {{gone off.}}",
             },
             {
-              ru: "Мой шеф выругал меня за опоздание.",
+              ru: "Мой начальник упрекнул меня за опоздание.",
               en: "My boss {{reproached}} me for coming late.",
             },
             {
@@ -437,7 +437,7 @@ export function AdvancedLesson10Part1() {
               en: "She's a {{quarrelsome}} type of person.",
             },
             {
-              ru: "Но самое неприятное случилось во второй половине дня.",
+              ru: "Но кульминация произошла во второй половине дня.",
               en: "But the {{climax}} happened in the afternoon.",
             },
             {
@@ -469,7 +469,7 @@ export function AdvancedLesson10Part1() {
               en: "It's a miracle you didn't go to {{jail}}.",
             },
             {
-              ru: "Я только был оштрафован за неосторожное вождение.",
+              ru: "Я только был оштрафован за безрассудное вождение.",
               en: "I was only fined for {{reckless}} driving.",
             },
           ]}
@@ -630,7 +630,7 @@ export function AdvancedLesson10Part1() {
               en: "{{The alarm clock went off, but I tried to ignore it.}}",
             },
             {
-              ru: "Отец отругал сына за курение.",
+              ru: "Отец упрекнул сына за курение.",
               en: "{{The father reproached his son for smoking.}}",
             },
             {

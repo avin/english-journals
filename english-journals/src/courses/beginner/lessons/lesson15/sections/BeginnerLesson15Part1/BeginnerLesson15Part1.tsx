@@ -258,7 +258,7 @@ export function BeginnerLesson15Part1() {
           items={[
             { ru: "Мне нравятся свежие фрукты.", en: "I like {{fresh}} fruit." },
             {
-              ru: "Что ты делал (этим) вечером?",
+              ru: "Что ты делал в течение вечера?",
               en: "What did you do {{during}} the evening?",
             },
             {
@@ -409,7 +409,7 @@ export function BeginnerLesson15Part1() {
             },
             { ru: "Она вернулась.", en: "She has {{returned}}." },
             {
-              ru: "Они радовались осеннему солнцу.",
+              ru: "Они наслаждались осенним солнцем.",
               en: "They {{enjoyed}} the autumn sun.",
             },
             { ru: "Ты помнишь тот день?", en: "Do you {{remember}} that day?" },
@@ -516,7 +516,7 @@ export function BeginnerLesson15Part1() {
           items={[
             { en: "hairdresser’s", ru: "парикмахерская" },
             { en: "greengrocer’s", ru: "овощной магазин" },
-            { en: "at the baker’s", ru: "у кондитера, в кондитерской, в булочной" },
+            { en: "at the baker’s", ru: "у пекаря, в пекарне, в булочной" },
             { en: "at my brother’s", ru: "у моего брата" },
           ]}
         />

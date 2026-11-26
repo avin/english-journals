@@ -45,7 +45,7 @@ export function IntermediateLesson01Part2() {
               en: "Your {{car}} is more reliable than mine.",
             },
             {
-              ru: "Я езжу автобусом к офису каждый день.",
+              ru: "Я езжу на автобусе в офис каждый день.",
               en: "I take the {{bus}} to the office every day.",
             },
           ]}
@@ -56,7 +56,7 @@ export function IntermediateLesson01Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Затем пришло время уходить.", en: "It was time to go {{then}}" },
+            { ru: "Тогда было время идти.", en: "It was time to go {{then}}" },
             { ru: "На столе были часы.", en: "There was a watch {{on}} the table." },
             { ru: "Посмотри на ту птицу!", en: "{{Look at}} that bird!" },
             { ru: "Мы поедем машиной?", en: "Shall we go {{by car}}?" },
@@ -223,7 +223,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               en: "A **travelling salesperson** tries to sell things.",
-              ru: "Коммивояжёр пытается продать изделия.",
+              ru: "Коммивояжёр пытается продавать вещи.",
             },
             {
               en: "The **engine driver** was killed.",
@@ -387,7 +387,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               en: "Have you ever been to an **Asian** country?",
-              ru: "Ты когда-нибудь был в восточной стране?",
+              ru: "Ты когда-нибудь был в азиатской стране?",
             },
             {
               en: "They spent a week in a **tropical** country.",
@@ -407,7 +407,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               en: "When is the train **due**?",
-              ru: "Когда этот поезд по расписанию?",
+              ru: "Когда должен прибыть поезд?",
             },
             {
               en: "These people lived in a **distant** region.",
@@ -666,7 +666,7 @@ export function IntermediateLesson01Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Можно, я посижу на этой парте?",
+              ru: "Могу ли я использовать эту парту как сиденье?",
               en: "{{Can I use this desk as a seat?}}",
             },
             {
@@ -703,7 +703,7 @@ export function IntermediateLesson01Part2() {
               ru: "Ты еще мало знаешь о жизни.",
               en: "{{You don’t know much about life yet.}}",
             },
-            { ru: "Шерсть делается в Англии?", en: "{{Is wool produced in England?}}" },
+            { ru: "Шерсть производится в Англии?", en: "{{Is wool produced in England?}}" },
             {
               ru: "Шерсть моего джемпера бельгийская.",
               en: "{{The wool in my jersey is from Belgium.}}",

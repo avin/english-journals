@@ -344,7 +344,7 @@ export function IntermediateLesson05Part1() {
               en: "{{Butterflies}} go from flower to flower.",
             },
             {
-              ru: "Атмосфера засоряется человеком.",
+              ru: "Люди загрязняют атмосферу.",
               en: "People pollute the {{atmosphere}}.",
             },
             {
@@ -609,7 +609,7 @@ export function IntermediateLesson05Part1() {
             },
             {
               en: "He is a **male nurse**.",
-              ru: "Он работает медбратом.",
+              ru: "Он медбрат.",
             },
             {
               en: "This book is by a **woman writer**.",

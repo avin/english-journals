@@ -27,7 +27,7 @@ export function AdvancedLesson27Part2() {
                 en: "The {{treaty}} is expected to be signed soon.",
               },
               {
-                ru: "Никто не выжил в катастрофе, а остатки корабля не были найдены.",
+                ru: "Никто не выжил в катастрофе, а обломки не были найдены.",
                 en: "No one survived the catastrophe and the {{wreckage}} wasn't found.",
               },
               {
@@ -138,7 +138,7 @@ export function AdvancedLesson27Part2() {
                 en: "{{You can have better grades than you think.}}",
               },
               {
-                ru: "Если имеется в виду этот случай, то мы должны надеяться на лучшее.",
+                ru: "Что касается этого случая, мы должны надеяться на лучшее.",
                 en: "{{As far as this case is concerned, we should hope for the best.}}",
               },
               {
@@ -180,7 +180,7 @@ export function AdvancedLesson27Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "When did he vanish into thin air?", ru: "Когда он исчез?" },
+            { en: "When did he vanish into thin air?", ru: "Когда он растворился в воздухе?" },
             {
               en: "I am broke. I need money.",
               ru: "Я поиздержался. Я нуждаюсь в деньгах.",
@@ -199,7 +199,7 @@ export function AdvancedLesson27Part2() {
             },
             {
               en: "How many Indigenous peoples lived in what is now Canada?",
-              ru: "Сколько индейских племен жило когда-то в Канаде?",
+              ru: "Сколько коренных народов жило на территории нынешней Канады?",
             },
             { en: "Why did he drop out of school?", ru: "Почему он бросил школу?" },
             {
@@ -225,7 +225,7 @@ export function AdvancedLesson27Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Он снова исчез с горизонта.",
+              ru: "Он снова растворился в воздухе.",
               en: "He's {{vanished into thin air}} again.",
             },
             { ru: "Почему ты снова поиздержался?", en: "Why are you {{broke}} again?" },
@@ -251,7 +251,7 @@ export function AdvancedLesson27Part2() {
               en: "What an {{industrious}} and brilliant student he is!",
             },
             {
-              ru: "Они интересуются обычаями индейских племен.",
+              ru: "Они интересуются обычаями коренных народов.",
               en: "They are interested in the customs of {{Indigenous peoples}}.",
             },
             { ru: "Мне не нравятся книжные черви.", en: "I don't like {{bookworms.}}" },
@@ -303,7 +303,7 @@ export function AdvancedLesson27Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "He's vanished into thin air.", ru: "{{Он исчез.}}" },
+            { en: "He's vanished into thin air.", ru: "{{Он растворился в воздухе.}}" },
             {
               en: "I'm broke and he owes me some money.",
               ru: "{{Я поиздержался, а он мне должен деньги.}}",
@@ -323,7 +323,7 @@ export function AdvancedLesson27Part2() {
             },
             {
               en: "When he was fifteen, he dropped out of school and became a labourer.",
-              ru: "{{Когда ему было пятнадцать, он отказался от учебы в школе и стал рабочим.}}",
+              ru: "{{Когда ему было пятнадцать, он бросил школу и стал рабочим.}}",
             },
             {
               en: "He claimed he had a practical mind and didn't need to spend long hours in libraries.",
@@ -402,7 +402,7 @@ export function AdvancedLesson27Part2() {
               ru: "Жаль, что я вообще встретил этого человека.",
               en: "{{I wish I'd never met that man.}}",
             },
-            { ru: "Он исчез.", en: "{{He's vanished into thin air.}}" },
+            { ru: "Он растворился в воздухе.", en: "{{He's vanished into thin air.}}" },
             { ru: "Я поиздержался.", en: "{{I am broke.}}" },
             { ru: "Без шуток.", en: "{{No kidding.}}" },
             {
@@ -563,7 +563,7 @@ export function AdvancedLesson27Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Пожалуйста, принесите мне эту книгу.",
+              ru: "Ты принесёшь мне эту книгу, пожалуйста?",
               en: "{{Will you bring me this book, please?}}",
             },
             {

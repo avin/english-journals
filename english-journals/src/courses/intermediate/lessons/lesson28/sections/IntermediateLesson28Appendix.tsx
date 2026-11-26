@@ -45,7 +45,7 @@ export function IntermediateLesson28Appendix() {
             },
             {
               en: "She isn’t what she seems.",
-              ru: "Она не выглядит такой, какой есть на самом деле.",
+              ru: "Она не такая, какой кажется.",
             },
           ]}
         />

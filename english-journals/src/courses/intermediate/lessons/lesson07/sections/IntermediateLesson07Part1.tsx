@@ -198,7 +198,7 @@ export function IntermediateLesson07Part1() {
               en: "The shops are in the {{widest}} streets.",
             },
             {
-              ru: "Они рассказывали нам *самые невероятные* вещи.",
+              ru: "Они рассказывали нам *самые странные* вещи.",
               en: "They told us the {{strangest}} things.",
             },
             {
@@ -297,7 +297,7 @@ export function IntermediateLesson07Part1() {
             },
             {
               en: "The lion was silently following its **prey**.",
-              ru: "(Этот) Лев тихо шел за своей добычей.",
+              ru: "(Этот) Лев бесшумно следовал за своей добычей.",
             },
             {
               en: "Africa is one of the continents where **crocodiles** live.",
@@ -336,7 +336,7 @@ export function IntermediateLesson07Part1() {
               en: "The {{cheetah}} cannot run for a long time.",
             },
             {
-              ru: "Стервятник - одна из самых безобразных птиц.",
+              ru: "Стервятник - одна из самых уродливых птиц.",
               en: "The {{vulture}} is one of the ugliest birds.",
             },
             {
@@ -473,7 +473,7 @@ export function IntermediateLesson07Part1() {
               en: "A wasp has {{stung}} the child.",
             },
             {
-              ru: "Люди могут быть такими же грубыми, как и животные.",
+              ru: "Люди могут быть такими же зверскими, как и животные.",
               en: "People can be as {{beastly}} as animals.",
             },
             {
@@ -493,7 +493,7 @@ export function IntermediateLesson07Part1() {
               en: "Their {{striped}} skins could easily be seen in the distance.",
             },
             {
-              ru: "Львы часто преследуют свою добычу по двое.",
+              ru: "Львы часто выслеживают свою добычу по двое.",
               en: "Lions often {{stalk}} their prey in pairs.",
             },
             {

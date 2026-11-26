@@ -177,7 +177,7 @@ export function BeginnerLesson22Part2() {
               en: "{{They can do it without making all these gestures.}}",
             },
             {
-              ru: "Ты можешь посмотреть, какова разница?",
+              ru: "Ты можешь увидеть, какова разница?",
               en: "{{Can you see what the difference is?}}",
             },
             { ru: "Нет смысла прятаться.", en: "{{It's no use hiding.}}" },
@@ -190,7 +190,7 @@ export function BeginnerLesson22Part2() {
               en: "{{It was getting riskier and riskier.}}",
             },
             {
-              ru: "Я просила её изъять это, и она забрала.",
+              ru: "Я просила её изъять это, и она так и сделала.",
               en: "{{I asked her to withdraw it and she did so.}}",
             },
             {

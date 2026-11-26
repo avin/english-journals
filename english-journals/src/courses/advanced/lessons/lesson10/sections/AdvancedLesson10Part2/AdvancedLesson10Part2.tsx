@@ -49,11 +49,11 @@ export function AdvancedLesson10Part2() {
               en: "{{They get along well.}}",
             },
             {
-              ru: "Я сойду с ума, если на минутку не вырвусь из офиса.",
+              ru: "Я сойду с ума, если на какое-то время не вырвусь из офиса.",
               en: "{{I'll go mad if I don't get away from the office for a while.}}",
             },
             {
-              ru: "Если ты наделаешь задолженностей, то не сдашь выпускные экзамены.",
+              ru: "Если ты сейчас отстанешь, ты провалишь выпускные экзамены.",
               en: "{{If you get behind now, you'll fail your final exams.}}",
             },
             {
@@ -93,11 +93,11 @@ export function AdvancedLesson10Part2() {
               en: "{{If you keep eating that much you won't get into your clothes.}}",
             },
             {
-              ru: "Мой отец — замечательный оратор.",
+              ru: "Мой отец — блестящий оратор.",
               en: "{{My father is a brilliant speaker.}}",
             },
             {
-              ru: "В январе не будет никаких собраний.",
+              ru: "В январе не будет собрания.",
               en: "{{There won't be a meeting in January.}}",
             },
             {
@@ -117,7 +117,7 @@ export function AdvancedLesson10Part2() {
               en: "{{There may be difficulties in finding him.}}",
             },
             {
-              ru: "Сегодня в кино будет всего несколько человек.",
+              ru: "Сегодня в кино будет мало людей.",
               en: "{{There will be few people at the cinema today.}}",
             },
             {
@@ -178,7 +178,7 @@ export function AdvancedLesson10Part2() {
             { ru: "Меня ограбили!", en: "{{I've been robbed!}}" },
             { ru: "Мой велосипед украли.", en: "{{My bicycle has been stolen.}}" },
             {
-              ru: "А нужно ли тебе везде брать свой зонт?",
+              ru: "Нужно ли тебе везде брать свой зонт?",
               en: "{{Is it necessary for you to take your umbrella everywhere?}}",
             },
             {
@@ -202,7 +202,7 @@ export function AdvancedLesson10Part2() {
               en: "{{She asked what she should do if she met him.}}",
             },
             {
-              ru: "Старый театр демонтируется.",
+              ru: "Старый театр сносят.",
               en: "{{The old theatre is being pulled down.}}",
             },
             {
@@ -231,7 +231,7 @@ export function AdvancedLesson10Part2() {
               en: "{{He escaped by climbing over the prison wall.}}",
             },
             {
-              ru: "Он посещает нас приблизительно раз в месяц.",
+              ru: "Он приходит навестить нас примерно раз в месяц.",
               en: "{{He comes to visit us about once a month.}}",
             },
             {

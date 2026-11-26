@@ -219,7 +219,7 @@ export function AdvancedLesson11Part1() {
             },
             {
               en: "Can you give me any **indication** about how to reply to his letter?",
-              ru: "Можешь ли ты дать мне какой-нибудь совет, как ответить на его письмо?",
+              ru: "Можешь ли ты дать мне какое-нибудь указание о том, как ответить на его письмо?",
             },
             {
               en: "I won't accept this job because it is boring and **aside from** that, it isn't well paid.",
@@ -227,7 +227,7 @@ export function AdvancedLesson11Part1() {
             },
             {
               en: "We didn't get much **benefit** from our holidays.",
-              ru: "Мы мало получили пользы от наших каникул.",
+              ru: "Мы не получили много пользы от нашего отпуска.",
             },
             {
               en: "She longed for **companionship**.",
@@ -285,7 +285,7 @@ export function AdvancedLesson11Part1() {
               en: "These countries are linked by {{bonds}} of friendship.",
             },
             {
-              ru: "Встреча между этими странами не стала решающей.",
+              ru: "Встреча между этими странами была безрезультатной.",
               en: "The meeting between these countries was {{inconclusive}}.",
             },
             {
@@ -301,7 +301,7 @@ export function AdvancedLesson11Part1() {
               en: "{{Aside from}} John nobody failed the exam.",
             },
             {
-              ru: "Мне не хватает дружбы моей мамы.",
+              ru: "Мне не хватает общества моей мамы.",
               en: "I miss my mother's {{companionship}}.",
             },
             {
@@ -379,7 +379,7 @@ export function AdvancedLesson11Part1() {
           items={[
             {
               en: "A growing body of research suggests that pets may be more than good companions;",
-              ru: "Все возрастающее количество исследований позволяет предположить, что животные могут быть не только хорошими друзьями;",
+              ru: "Все возрастающий объем исследований позволяет предположить, что домашние животные могут быть больше, чем хорошими компаньонами;",
             },
             {
               en: "they may be good for our health too.",
@@ -399,15 +399,15 @@ export function AdvancedLesson11Part1() {
             },
             {
               en: "there are indications that aside from the benefit of companionship for people who feel isolated or vulnerable, therapeutic involvement with pets can be effective in treating heart disease,",
-              ru: "существуют признаки того, что, кроме пользы от товарищеских отношений для людей, которые чувствуют себя одинокими или уязвимыми, терапия с участием животных может быть эффективной при лечении болезней сердца,",
+              ru: "существуют признаки того, что, кроме пользы от общения для людей, которые чувствуют себя изолированными или уязвимыми, терапевтическое вовлечение домашних животных может быть эффективным при лечении болезней сердца,",
             },
             {
               en: "neurological disorders, child abuse, family stress,",
-              ru: "неврологических расстройств, последствий жестокого обращения с детьми, семейного стресса,",
+              ru: "неврологических расстройств, жестокого обращения с детьми, семейного стресса,",
             },
             {
               en: "learning impairment and physical disabilities.",
-              ru: "нарушений умственного развития и физических недостатков.",
+              ru: "нарушений способности к обучению и физических недостатков.",
             },
           ]}
         />
@@ -504,7 +504,7 @@ export function AdvancedLesson11Part1() {
             },
             { ru: "Есть ли кто-нибудь снаружи?", en: "{{Is there anyone outside?}}" },
             {
-              ru: "Приятно было восходить на такие высокие горы.",
+              ru: "Было весело подниматься на такие высокие горы.",
               en: "{{It was fun climbing such high mountains.}}",
             },
             {
@@ -512,12 +512,12 @@ export function AdvancedLesson11Part1() {
               en: "{{How many villages are there in this region?}}",
             },
             {
-              ru: "В этом городе нет никаких театров.",
+              ru: "В этом городе нет театров.",
               en: "{{There are no theatres in this town.}}",
             },
             { ru: "Это вопрос пяти минут.", en: "{{It's a matter of five minutes.}}" },
             {
-              ru: "Случилась ужасная авария.",
+              ru: "Произошла неприятная авария.",
               en: "{{There has been a nasty accident.}}",
             },
             { ru: "Какой прекрасный день!", en: "{{What a nice day it is!}}" },
@@ -533,7 +533,7 @@ export function AdvancedLesson11Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я не уверен в том, является ли это нервным расстройством.",
+              ru: "Я не уверен в том, является ли это неврологическим расстройством.",
               en: "{{I'm not sure whether this is a neurological disorder.}}",
             },
             {
@@ -541,11 +541,11 @@ export function AdvancedLesson11Part1() {
               en: "{{There's a growing body of evidence that he was involved in the murder.}}",
             },
             {
-              ru: "У тебя нет причины чувствовать себя все более одиноким.",
+              ru: "У тебя нет причины чувствовать себя все более изолированным.",
               en: "{{You have no reason to feel more and more isolated.}}",
             },
             {
-              ru: "Нравится ли Вам его дружба (с Вами)?",
+              ru: "Нравится ли Вам его общество?",
               en: "{{Do you enjoy his companionship?}}",
             },
             { ru: "Какой сегодня день?", en: "{{What day is it today?}}" },

@@ -56,7 +56,7 @@ export function BeginnerLesson21Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "What is the trouble?", ru: "В чём неисправность?" },
+            { en: "What is the trouble?", ru: "В чём проблема?" },
             { en: "Is there enough petrol?", ru: "Бензина достаточно?" },
             { en: "How many litres do you want?", ru: "Сколько литров Вы хотите?" },
             { en: "This is a heavy lorry.", ru: "Это тяжёлый грузовик." },
@@ -95,7 +95,7 @@ export function BeginnerLesson21Part2() {
               en: "You have two worn {{tyres}}.",
             },
             {
-              ru: "Я не знаю, в чем неисправность.",
+              ru: "Я не знаю, в чем проблема.",
               en: "I don’t know what the {{trouble}} is.",
             },
             { ru: "Сколько стоит этот двигатель?", en: "How much is this {{engine}}?" },

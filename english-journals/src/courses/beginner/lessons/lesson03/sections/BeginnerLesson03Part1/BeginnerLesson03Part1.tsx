@@ -85,7 +85,7 @@ export function BeginnerLesson03Part1() {
               en: "I have no time to visit you.",
               ru: "У меня нет времени посетить Вас.",
             },
-            { en: "There’s a clock in the office.", ru: "В (этом) бюро есть часы." },
+            { en: "There’s a clock in the office.", ru: "В (этом) офисе есть часы." },
             {
               en: "He goes to school in the afternoon.",
               ru: "Он идет в школу после полудня.",
@@ -140,7 +140,7 @@ export function BeginnerLesson03Part1() {
               en: "I often wait in {{town}} for a {{day}}.",
             },
             {
-              ru: "После обеда мы получаем стол.",
+              ru: "Мы получаем стол после полудня.",
               en: "We get a {{table}} in the {{afternoon}}.",
             },
             {
@@ -220,7 +220,7 @@ export function BeginnerLesson03Part1() {
             },
             { en: "This is the **first** building.", ru: "Это (есть) первое здание." },
             { en: "He drives a **big** car.", ru: "Он ведет большую машину." },
-            { en: "Kyiv is **nice**.", ru: "Киев прекрасен." },
+            { en: "Kyiv is **nice**.", ru: "Киев приятен." },
           ]}
         />
       </Group>
@@ -266,7 +266,7 @@ export function BeginnerLesson03Part1() {
               en: "{{A nice boy opens the door.}}",
             },
             {
-              ru: "В (этом) бюро (офисе) есть большой стол.",
+              ru: "В (этом) офисе есть большой стол.",
               en: "{{There’s a big table in the office.}}",
             },
             {
@@ -283,7 +283,7 @@ export function BeginnerLesson03Part1() {
               en: "{{The town is near Kyiv.}}",
             },
             {
-              ru: "Они смотрят на красивые часы.",
+              ru: "Они смотрят на милые часы.",
               en: "{{They look at a nice clock.}}",
             },
             { ru: "Она ждет два дня.", en: "{{She waits for two days.}}" },
@@ -296,7 +296,7 @@ export function BeginnerLesson03Part1() {
               en: "{{Some boys go in the evening.}}",
             },
             {
-              ru: "Алекс ищет тебя в бюро.",
+              ru: "Алекс ищет тебя в офисе.",
               en: "{{Alex looks for you in the office.}}",
             },
           ]}

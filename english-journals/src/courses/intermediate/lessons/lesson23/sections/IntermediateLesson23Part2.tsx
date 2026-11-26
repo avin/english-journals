@@ -313,7 +313,7 @@ export function IntermediateLesson23Part2() {
               en: "Do you know what that parcel contains?",
             },
             {
-              ru: "Сегодняшняя справка о состоянии счета показывает о превышении кредита.",
+              ru: "Сегодняшняя справка о состоянии счета показывает овердрафт.",
               en: "Today’s statement shows an overdraft.",
             },
             {

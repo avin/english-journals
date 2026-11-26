@@ -100,7 +100,7 @@ export function BeginnerLesson24Part2() {
               ru: "У тебя есть несколько сигарет для меня?",
               en: "{{Have you got a few cigarettes for me?}}",
             },
-            { ru: "Какая это ужасная картина!", en: "{{How ugly a picture this is!}}" },
+            { ru: "Какая это уродливая картина!", en: "{{How ugly a picture this is!}}" },
             {
               ru: "Ты не можешь и дальше продолжать запрещать это.",
               en: "{{You can't go on forbidding it.}}",
@@ -167,7 +167,7 @@ export function BeginnerLesson24Part2() {
               en: "{{They threw the tea into the harbour.}}",
             },
             {
-              ru: "Пересечение этой трассы опасно.",
+              ru: "Пересечение этой магистрали опасно.",
               en: "{{Crossing this thoroughfare is dangerous.}}",
             },
             {

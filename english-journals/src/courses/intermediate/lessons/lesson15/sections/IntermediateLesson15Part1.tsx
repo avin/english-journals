@@ -668,7 +668,7 @@ export function IntermediateLesson15Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Она курит немного.", en: "{{She doesn’t smoke much.}}" },
+            { ru: "Она не курит много.", en: "{{She doesn’t smoke much.}}" },
             {
               ru: "Они не слушают эту программу.",
               en: "{{They don’t listen to this programme.}}",

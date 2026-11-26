@@ -86,9 +86,9 @@ export function BeginnerLesson17Part2() {
               en: "I have only one {{shopping bag}}.",
             },
             { ru: "Там четыре выхода.", en: "There are four {{exits}} there." },
-            { ru: "Это милая продавщица.", en: "This is a nice {{shop assistant}}." },
+            { ru: "Это милый продавец.", en: "This is a nice {{shop assistant}}." },
             {
-              ru: "Многие клиенты уже выходят.",
+              ru: "Многие покупатели уже выходят.",
               en: "Many {{customers}} are already leaving.",
             },
             { ru: "Он потерял свою квитанцию.", en: "He has lost his {{receipt}}." },
@@ -349,7 +349,7 @@ export function BeginnerLesson17Part2() {
             { en: "She sang beautifully.", ru: "Она прекрасно пела." },
             { en: "The sky was strangely dark.", ru: "Небо было удивительно тёмным." },
             { en: "This woman is widely known.", ru: "Эта женщина широко известна." },
-            { en: "They are truly great.", ru: "Они действительно большие." },
+            { en: "They are truly great.", ru: "Они действительно великие." },
           ]}
         />
       </Group>
@@ -554,7 +554,7 @@ export function BeginnerLesson17Part2() {
             },
             { ru: "Ты что-то видел?", en: "{{Have you seen anything?}}" },
             {
-              ru: "Дешёвые покупки упаковывают.",
+              ru: "Дешёвые покупки упакованы.",
               en: "{{The cheap bargains are wrapped.}}",
             },
             {
@@ -577,7 +577,7 @@ export function BeginnerLesson17Part2() {
             },
             { ru: "Работа была выполнена плохо.", en: "{{The work was done badly.}}" },
             { ru: "На эту работу подали заявление?", en: "{{Was the job applied for?}}" },
-            { ru: "Клиенты обслуживаются.", en: "{{The customers are served.}}" },
+            { ru: "Покупатели обслуживаются.", en: "{{The customers are served.}}" },
             {
               ru: "Я почти никогда не плачу наличными.",
               en: "{{I hardly ever pay cash.}}",

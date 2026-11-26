@@ -76,15 +76,15 @@ export function AdvancedLesson29Part1() {
                 en: "How can we {{define}} that phenomenon?",
               },
               {
-                ru: "Подчеркнутые предложения должны быть напечатаны.",
+                ru: "Подчеркнутые предложения должны быть распечатаны.",
                 en: "The {{underlined}} sentences must be printed out.",
               },
               {
-                ru: "Твое указание было ошибочным.",
+                ru: "Твоя подсказка была вводящей в заблуждение.",
                 en: "Your clue was {{misleading.}}",
               },
               {
-                ru: "Предложение в скобках также важно.",
+                ru: "Часть предложения в скобках также важна.",
                 en: "The clause {{in brackets}} is also important.",
               },
               {
@@ -183,7 +183,7 @@ export function AdvancedLesson29Part1() {
           items={[
             {
               en: "Their baby was born by **caesarean section**.",
-              ru: "Для рождения ребенка потребовалась операция *кесарево сечение*. (досл.: Их ребенок родился в результате кесарева сечения.)",
+              ru: "Их ребенок родился путем *кесарева сечения*.",
             },
             {
               en: "This **cot** will soon be too small for our baby.",
@@ -242,7 +242,7 @@ export function AdvancedLesson29Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Эти вещества должны укрепить иммунитет вашего организма.",
+              ru: "Эти вещества должны укрепить ваш иммунитет.",
               en: "These substances should strengthen your {{immunity}}.",
             },
             {
@@ -838,7 +838,7 @@ export function AdvancedLesson29Part1() {
               en: "{{He is talking as if he was the president.}} {{He is talking like he was the president.}}",
             },
             {
-              ru: "Он как раз бросил свою работу.",
+              ru: "Он только что бросил работу.",
               en: "{{He has just quit his job.}} {{He just quit his job.}}",
             },
             {

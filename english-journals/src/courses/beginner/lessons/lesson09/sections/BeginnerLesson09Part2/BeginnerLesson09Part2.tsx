@@ -86,7 +86,7 @@ export function BeginnerLesson09Part2() {
           items={[
             { ru: "У птиц две ноги.", en: "{{Birds}} have two legs." },
             { ru: "Этот сарай слишком мал.", en: "This {{shed}} is too small." },
-            { ru: "Тогда светил месяц?", en: "Did the {{moon}} shine then?" },
+            { ru: "Тогда светила луна?", en: "Did the {{moon}} shine then?" },
             { ru: "Она вошла в гостиную.", en: "She entered the {{living-room}}." },
             { ru: "Имеется пять мест для сидения.", en: "There are five {{seats}}." },
             { ru: "Их носки белые.", en: "Their {{socks}} are white." },
@@ -407,7 +407,7 @@ export function BeginnerLesson09Part2() {
             { en: "I know (**that**) he is there.", ru: "Я знаю, *что* он там." },
             {
               en: "Does she know (**that**) it is time?",
-              ru: "Она знает, *что* уже пора?",
+              ru: "Она знает, *что* пора?",
             },
           ]}
         />
@@ -436,7 +436,7 @@ export function BeginnerLesson09Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Они спускались по лестнице.", en: "{{They went downstairs.}}" },
+            { ru: "Они пошли вниз.", en: "{{They went downstairs.}}" },
             { ru: "Мы видели подвал.", en: "{{We saw the cellar.}}" },
             {
               ru: "Он ходит в церковь каждое воскресенье.",
@@ -556,7 +556,7 @@ export function BeginnerLesson09Part2() {
               ru: "Это последние места (для сидения)?",
               en: "{{Are these the last seats?}}",
             },
-            { ru: "Их жёны тоже приедут?", en: "{{Will their wives come too?}}" },
+            { ru: "Их жёны тоже придут?", en: "{{Will their wives come too?}}" },
             { ru: "Обед всегда в семь.", en: "{{Dinner is always at seven.}}" },
           ]}
         />

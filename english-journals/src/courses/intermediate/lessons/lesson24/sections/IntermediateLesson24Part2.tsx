@@ -70,7 +70,7 @@ export function IntermediateLesson24Part2() {
             },
             {
               en: "I fail to see why it can’t bear comparing with other paintings.",
-              ru: "{{Я не вижу причины, по которой это нельзя сравнить с другими картинами.}}",
+              ru: "{{Я не понимаю, почему это не выдерживает сравнения с другими картинами.}}",
             },
             {
               en: "You needn’t have bothered; it isn’t worth spending time on.",
@@ -90,7 +90,7 @@ export function IntermediateLesson24Part2() {
             },
             {
               en: "In 1918 the war comes to an end.",
-              ru: "{{В 1918 году война подошла к концу.}}",
+              ru: "{{В 1918 году война подходит к концу.}}",
             },
           ]}
         />
@@ -166,11 +166,11 @@ export function IntermediateLesson24Part2() {
               en: "{{Call the police as soon as you see anything strange.}}",
             },
             {
-              ru: "В 1066 году состоялась битва под Хастингсом.",
+              ru: "В 1066 году происходит битва при Гастингсе.",
               en: "{{In 1066 the Battle of Hastings takes place.}}",
             },
             {
-              ru: "В следующее мгновение он лежал мертвый на земле.",
+              ru: "Мгновение спустя он лежит мертвый на земле.",
               en: "{{A moment later he lies dead on the ground.}}",
             },
             {

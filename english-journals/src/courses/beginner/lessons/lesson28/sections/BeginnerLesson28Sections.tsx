@@ -95,7 +95,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               en: "**The service** was impressive.",
-              ru: "Служба произвела глубокое впечатление.",
+              ru: "Служба была впечатляющей.",
             },
           ]}
         />
@@ -443,7 +443,7 @@ export function BeginnerLesson28Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я бы знала теперь, если бы ты мне сказал (тогда).",
+              ru: "Я бы знал это, если бы ты мне сказал.",
               en: "{{I would know that if you had told me.}}",
             },
             {
@@ -785,7 +785,7 @@ export function BeginnerLesson28Part1() {
               en: "{{They would have convicted the prisoner if there had been more evidence.}}",
             },
             {
-              ru: "Я пришёл спросить, как ты себя чувствуешь?",
+              ru: "Я пришёл спросить, как у тебя дела.",
               en: "{{I came to ask how you are.}}",
             },
             {
@@ -813,7 +813,7 @@ export function BeginnerLesson28Part1() {
               en: "{{Why has he sworn to stay single?}}",
             },
             {
-              ru: "Обручальные кольца, которые нам показали, были невероятно дорогими.",
+              ru: "Обручальные кольца, которые нам показали, были возмутительно дорогими.",
               en: "{{The wedding rings we were shown were outrageously expensive.}}",
             },
           ]}

@@ -210,7 +210,7 @@ export function BeginnerLesson19Part2() {
               ru: "Он разбил машину своего отца.",
             },
             { en: "The wind blew very hard.", ru: "Ветер дул очень сильно." },
-            { en: "Wood burns easily.", ru: "Дерево хорошо горит." },
+            { en: "Wood burns easily.", ru: "Дерево легко горит." },
             { en: "He burns a piece of paper.", ru: "Он сжигает клочок бумаги." },
           ]}
         />
@@ -224,7 +224,7 @@ export function BeginnerLesson19Part2() {
         </p>
         <VocabList
           items={[
-            { en: "to be killed", ru: "умереть, погибнуть" },
+            { en: "to be killed", ru: "быть убитым (погибнуть)" },
             { en: "to be drowned", ru: "утонуть" },
             { en: "to be wrecked", ru: "потерпеть катастрофу" },
             { en: "to be blown down", ru: "быть поваленным" },
@@ -239,7 +239,7 @@ export function BeginnerLesson19Part2() {
           direction="en-ru"
           items={[
             { en: "Fifty-two people were killed.", ru: "52 человека были убиты." },
-            { en: "The soldier was killed.", ru: "Солдат погиб." },
+            { en: "The soldier was killed.", ru: "Солдат был убит." },
             { en: "Her sister has drowned.", ru: "Её сестра утонула." },
             {
               en: "The ship was wrecked in a hurricane.",
@@ -267,7 +267,7 @@ export function BeginnerLesson19Part2() {
               en: "It is bad to {{drown}} animals.",
             },
             {
-              ru: "Ребёнок погиб в аварии.",
+              ru: "Ребёнок был убит в аварии.",
               en: "A child {{was killed}} in the accident.",
             },
             {
@@ -351,7 +351,7 @@ export function BeginnerLesson19Part2() {
               en: "Look at your {{dirty}} hands!",
             },
             {
-              ru: "Дети были очень спокойные.",
+              ru: "Дети были очень тихие.",
               en: "The children were very {{quiet}}.",
             },
             {
@@ -564,7 +564,7 @@ export function BeginnerLesson19Part2() {
               en: "{{Thunderstorms are always dangerous.}}",
             },
             {
-              ru: "В третьем шторме погибло шесть человек.",
+              ru: "В третьем шторме были убиты шесть человек.",
               en: "{{In the third gale six people were killed.}}",
             },
             {
@@ -597,7 +597,7 @@ export function BeginnerLesson19Part2() {
               en: "{{He sleeps well only when it is quiet.}}",
             },
             {
-              ru: "Она не хочет этот громкий будильник.",
+              ru: "Она не хочет этот шумный будильник.",
               en: "{{She doesn’t want this noisy alarm clock.}}",
             },
             {
@@ -605,7 +605,7 @@ export function BeginnerLesson19Part2() {
               en: "{{You need a new pair of glasses.}}",
             },
             {
-              ru: "Они погибли на скользкой дороге.",
+              ru: "Они были убиты на скользкой дороге.",
               en: "{{They were killed on a slippery road.}}",
             },
             {

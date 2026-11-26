@@ -430,7 +430,7 @@ export function AdvancedLesson23Part1() {
             },
             {
               en: "Over the last few years Broland's policy of non-alignment has served the cause of domestic harmony.",
-              ru: "{{В течение последних нескольких лет броландская политика неприсоединения служила делу внутреннего спокойствия в стране.}}",
+              ru: "{{В течение последних нескольких лет броландская политика неприсоединения служила делу внутренней гармонии.}}",
             },
             {
               en: "Now that all the old alliances have broken down throughout the region, Broland feels obliged to take a more active role in nurturing the regional stability that it needs.",
@@ -465,7 +465,7 @@ export function AdvancedLesson23Part1() {
             },
             { ru: "политика неприсоединения", en: "{{policy of non-alignment}}" },
             {
-              ru: "служить делу внутреннего мира в стране",
+              ru: "служить делу внутренней гармонии",
               en: "{{to serve the cause of domestic harmony}}",
             },
             {

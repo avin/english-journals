@@ -36,7 +36,7 @@ export function AdvancedLesson05Part1() {
               ru: "Когда этот спутник будет выведен на орбиту?",
               en: "When will this satellite be {{put into orbit}}?",
             },
-            { ru: "В мой чай попала муха.", en: "There's a {{fly}} in my tea." },
+            { ru: "В моем чае муха.", en: "There's a {{fly}} in my tea." },
             {
               ru: "Я вешу больше, чем раньше.",
               en: "I {{weigh}} more than I used to.",
@@ -57,7 +57,7 @@ export function AdvancedLesson05Part1() {
               ru: "Сколько пассажиров может вместить этот самолет?",
               en: "How many passengers can this plane {{accommodate}}?",
             },
-            { ru: "Это могучая держава.", en: "This is a {{powerful}} country." },
+            { ru: "Это мощная страна.", en: "This is a {{powerful}} country." },
             {
               ru: "Мне нравится пить натуральные соки.",
               en: "I like drinking {{natural juices}}.",
@@ -67,7 +67,7 @@ export function AdvancedLesson05Part1() {
               en: "Many artificial satellites move around this {{planet}}.",
             },
             {
-              ru: "Полет на воздушном шаре над Скалистыми горами был незабываем.",
+              ru: "Полет на воздушном шаре над Скалистыми горами был незабываемым опытом.",
               en: "The {{balloon}} flight over the Rocky Mountains was an unforgettable experience.",
             },
           ]}
@@ -196,23 +196,23 @@ export function AdvancedLesson05Part1() {
           items={[
             {
               en: "It is generally accepted that violence on television can harm children psychologically.",
-              ru: "Считается, что телевизионное насилие может психически травмировать детей.",
+              ru: "Общепринято считать, что насилие на телевидении может психологически вредить детям.",
             },
             {
               en: "It is also conceded that violence is offensive to most adults to some degree and therefore must be duly controlled.",
-              ru: "Также признается, что насилие в некоторой степени отвратительно для большинства взрослых и поэтому должно контролироваться соответствующим образом.",
+              ru: "Также признается, что насилие в той или иной степени оскорбительно для большинства взрослых и поэтому должно надлежащим образом контролироваться.",
             },
             {
               en: "But until recently there has been little willingness to acknowledge the most powerful reason for concern: the fact that violence on the screen may encourage real violence.",
-              ru: "Но до недавнего времени не замечалось особого стремления признать самый большой повод для беспокойства: тот факт, что насилие на экране может побуждать к реальному насилию.",
+              ru: "Но до недавнего времени было мало желания признать самую вескую причину для беспокойства: тот факт, что насилие на экране может поощрять реальное насилие.",
             },
             {
               en: "Some television producers claim that in certain particular cases where crimes of violence were said to have been a reaction to fictional violence, no such direct relationship existed or was provable.",
-              ru: "Некоторые телевизионные продюсеры утверждают, что в некоторых случаях, когда насильственные преступления якобы были реакцией на насилие выдуманное, такая непосредственная связь не существовала или была недоказуема.",
+              ru: "Некоторые телевизионные продюсеры утверждают, что в некоторых конкретных случаях, когда, как говорили, преступления с применением насилия были реакцией на вымышленное насилие, такой прямой связи не существовало или она не поддавалась доказательству.",
             },
             {
               en: "However, concern about social effects of television violence rests on the fact that realistic simulations of ferocious violence made possible by the use of film turn the viewer into a witness of, and an accomplice to, acts which in real life are never likely to be seen.",
-              ru: "Однако беспокойство о социальных последствиях телевизионного насилия связано с тем, что реалистичное моделирование жестокого насилия, возможное благодаря фильму, превращает зрителя в свидетеля и соучастника действий, которые в реальной жизни ему, вероятно, никогда не доведется увидеть.",
+              ru: "Однако беспокойство о социальных последствиях телевизионного насилия основывается на том факте, что реалистичное моделирование жестокого насилия, ставшее возможным благодаря использованию фильма, превращает зрителя в свидетеля и соучастника действий, которые в реальной жизни вряд ли когда-нибудь можно увидеть.",
             },
           ]}
         />
@@ -228,28 +228,28 @@ export function AdvancedLesson05Part1() {
           excludeFromPractice
           items={[
             {
-              ru: "Считается, что телевизионное насилие...",
+              ru: "Общепринято считать, что насилие на телевидении...",
               en: "It is generally accepted that {{violence}} on television...",
             },
             {
-              ru: "...может психически травмировать детей.",
+              ru: "...может психологически вредить детям.",
               en: "...can harm children {{psychologically}}.",
             },
             { ru: "Также признается,...", en: "It is also {{conceded}}..." },
             {
-              ru: "...что насилие отвратительно для большинства взрослых...",
+              ru: "...что насилие оскорбительно для большинства взрослых...",
               en: "...that violence is {{offensive}} to most adults...",
             },
             {
-              ru: "...и поэтому должно контролироваться соответствующим образом.",
+              ru: "...и поэтому должно надлежащим образом контролироваться.",
               en: "...and {{therefore}} must be {{duly}} controlled.",
             },
             {
-              ru: "Но до недавнего времени не замечалось особого стремления признать...",
+              ru: "Но до недавнего времени было мало желания признать...",
               en: "But until recently there has been little willingness to {{acknowledge}}...",
             },
             {
-              ru: "...самый большой повод для беспокойства.",
+              ru: "...самую вескую причину для беспокойства.",
               en: "...the most powerful reason for {{concern}}.",
             },
             {
@@ -257,11 +257,11 @@ export function AdvancedLesson05Part1() {
               en: "Some television producers {{claim}}...",
             },
             {
-              ru: "...что в некоторых случаях, когда насильственные преступления якобы были реакцией на насилие выдуманное...,",
+              ru: "...что в некоторых конкретных случаях, когда, как говорили, преступления с применением насилия были реакцией на вымышленное насилие...",
               en: "...that in certain particular cases where crimes of violence were said to have been a reaction to {{fictional violence}}...",
             },
             {
-              ru: "...такая непосредственная связь не существовала или была недоказуема.",
+              ru: "...такой прямой связи не существовало или она не поддавалась доказательству.",
               en: "...no such direct relationship existed or was {{provable}}.",
             },
             {
@@ -269,7 +269,7 @@ export function AdvancedLesson05Part1() {
               en: "However, concern about social {{effects of television violence}}...",
             },
             {
-              ru: "...связано с тем фактом, что реалистическое моделирование жестокого насилия...",
+              ru: "...основывается на том факте, что реалистичное моделирование жестокого насилия...",
               en: "...rests on the fact that realistic {{simulations}} of ferocious {{violence}}...",
             },
             {
@@ -358,10 +358,10 @@ export function AdvancedLesson05Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я нанимаю женщину, которая делает работу по дому.",
+              ru: "Я нанимаю женщину, чтобы она делала работу по дому.",
               en: "{{I employ a woman to do the housework.}}",
             },
-            { ru: "Я уберу.", en: "{{I'll do the cleaning.}}" },
+            { ru: "Я сделаю уборку.", en: "{{I'll do the cleaning.}}" },
             {
               ru: "Когда ты собираешься делать ремонт?",
               en: "{{When are you going to do repairs?}}",
@@ -370,7 +370,7 @@ export function AdvancedLesson05Part1() {
               ru: "Перестань! Ты нанес достаточно вреда!",
               en: "{{Stop it! You've done enough damage!}}",
             },
-            { ru: "Ты хорошо поработал!", en: "{{You did a good job.}}" },
+            { ru: "Ты хорошо выполнил работу.", en: "{{You did a good job.}}" },
             {
               ru: "Это лекарство тебе поможет. Проглоти его!",
               en: "{{This medicine will do you good. Swallow it!}}",
@@ -385,7 +385,7 @@ export function AdvancedLesson05Part1() {
             },
             { ru: "Это тебе не повредит.", en: "{{That won't do you any harm.}}" },
             {
-              ru: "Ты мог бы оказать мне услугу?",
+              ru: "Ты мог бы оказать мне услугу, пожалуйста?",
               en: "{{Could you do me a favour, please?}}",
             },
             {
@@ -482,7 +482,7 @@ export function AdvancedLesson05Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты мне не одолжишь несколько своих книг?",
+              ru: "Ты одолжишь мне несколько своих книг, пожалуйста?",
               en: "{{Will you lend me a few books of yours, please?}}",
             },
             {
@@ -498,7 +498,7 @@ export function AdvancedLesson05Part1() {
               en: "{{Besides being a teacher of English, he is also a translator.}}",
             },
             {
-              ru: "Не поможешь ли ты мне поднять мой чемодан?",
+              ru: "Ты поможешь мне поднять мой чемодан, пожалуйста?",
               en: "{{Will you help me raise my suitcase, please?}}",
             },
             {

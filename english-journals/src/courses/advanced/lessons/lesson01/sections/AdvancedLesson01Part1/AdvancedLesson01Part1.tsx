@@ -45,7 +45,7 @@ export function AdvancedLesson01Part1() {
                 en: "The guard has already {{clipped}} our tickets.",
               },
               {
-                ru: "Мы очень здесь скучаем.",
+                ru: "Мы здесь скучаем.",
                 en: "We're having a {{boring}} time here.",
               },
               {
@@ -74,7 +74,7 @@ export function AdvancedLesson01Part1() {
                 en: "They won't let you in {{without a}} valid ticket.",
               },
               {
-                ru: "Для разнообразия ты можешь остаться здесь.",
+                ru: "Ты можешь остаться здесь для разнообразия.",
                 en: "You can stay here {{for a}} change.",
               },
               {
@@ -82,12 +82,12 @@ export function AdvancedLesson01Part1() {
                 en: "We could do {{with a}} double bed.",
               },
               {
-                ru: "Он невысокий для взрослого человека.",
+                ru: "Он невысокий для взрослого.",
                 en: "He is small {{for an}} adult.",
               },
               { ru: "Пожалуйста, ешьте вилкой.", en: "Eat {{with a}} fork, please." },
               {
-                ru: "Эта фотография была выполнена хорошим фотоаппаратом.",
+                ru: "Эта фотография была сделана хорошей камерой.",
                 en: "This picture was taken {{with a}} good camera.",
               },
               { ru: "Какой же он глупец!", en: "{{What a}} fool he is!" },
@@ -100,11 +100,11 @@ export function AdvancedLesson01Part1() {
                 en: "It's {{a pity}} they couldn't join us.",
               },
               {
-                ru: "Он как раз ждал такой возможности.",
+                ru: "Он как раз ждал такого случая.",
                 en: "He has been waiting for just {{such an}} occasion.",
               },
               {
-                ru: "Можно ли сейчас найти работу (в качестве) учителя?",
+                ru: "Можно ли в наши дни получить работу (в качестве) учителя?",
                 en: "Is it possible to get {{a}} job {{as a}} teacher these days?",
               },
             ]}
@@ -146,7 +146,7 @@ export function AdvancedLesson01Part1() {
           items={[
             {
               en: "**City Council** meetings are held every second week.",
-              ru: "Заседания *Городского Совета* происходят каждые две недели.",
+              ru: "Заседания *Городского Совета* проводятся каждую вторую неделю.",
             },
             {
               en: "The company is **seeking** travelling salespeople.",
@@ -182,7 +182,7 @@ export function AdvancedLesson01Part1() {
             },
             {
               en: "This is a **challenging** problem.",
-              ru: "Это очень *трудная, но интересная* проблема.",
+              ru: "Это *сложная* проблема.",
             },
             {
               en: "They're **launching** a new attack.",
@@ -230,7 +230,7 @@ export function AdvancedLesson01Part1() {
           items={[
             {
               en: "The travel agency will arrange **accommodation** for us.",
-              ru: "Бюро путешествий обеспечит нас *жильем*.",
+              ru: "Бюро путешествий организует для нас *жилье*.",
             },
             {
               en: "We're all **required** to show our passports.",
@@ -238,7 +238,7 @@ export function AdvancedLesson01Part1() {
             },
             {
               en: "You will have to read **extensively** this academic year.",
-              ru: "В этом академическом году Вы *должны будете много* читать.",
+              ru: "Вам придется *много* читать в этом академическом году.",
             },
             {
               en: "It was a difficult situation but he **handled** it very well.",
@@ -250,7 +250,7 @@ export function AdvancedLesson01Part1() {
             },
             {
               en: "This salary isn't **commensurate** with your experience.",
-              ru: "Эта оплата не *соразмерна* с твоим опытом.",
+              ru: "Эта зарплата не *соразмерна* с твоим опытом.",
             },
             {
               en: "Your experience is **essential** for our work.",
@@ -339,7 +339,7 @@ export function AdvancedLesson01Part1() {
               en: "I'll take care of this problem this week, {{preferably}} on Friday.",
             },
             {
-              ru: "Я не понимаю, почему у тебя нет желания учить английский.",
+              ru: "Я не понимаю, почему ты не готов учить английский.",
               en: "I don't understand why you're not {{willing}} to learn English.",
             },
             {
@@ -347,15 +347,15 @@ export function AdvancedLesson01Part1() {
               en: "I have to {{take on}} extra work to earn money for my holiday.",
             },
             {
-              ru: "Я надеюсь, что выполню это трудное задание без ошибок.",
+              ru: "Я надеюсь выполнить это трудное задание без ошибки.",
               en: "I hope to perform this {{challenging}} task without a mistake.",
             },
             {
-              ru: "Твое задание заключается в том, чтобы как можно быстрее решить эту проблему.",
+              ru: "Твоя задача — как можно быстрее найти решение этой проблемы.",
               en: "Your {{task}} is to find a solution to the problem as quickly as possible.",
             },
             {
-              ru: "Вы хотите атаковать еще раз?",
+              ru: "Вы готовы начать еще одну атаку?",
               en: "Are you willing to {{launch}} another attack?",
             },
             {
@@ -372,11 +372,11 @@ export function AdvancedLesson01Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Какое агентство обеспечивает студентов жильем?",
+              ru: "Какое агентство организует студенческое жилье?",
               en: "Which agency arranges student {{accommodation}}?",
             },
             {
-              ru: "Никому не нужно к ним присоединяться. (следует использовать слово required)",
+              ru: "Никто не обязан присоединяться к ним. (следует использовать слово required)",
               en: "No one is {{required}} to join them.",
             },
             {
@@ -388,11 +388,11 @@ export function AdvancedLesson01Part1() {
               en: "I'd like to travel {{all over}} the world as much as he does.",
             },
             {
-              ru: "Не возьмешься ли ты за это дело?",
+              ru: "Ты займешься этим делом?",
               en: "Will you {{handle}} this matter?",
             },
             {
-              ru: "Есть много разных вопросов, которые я ему хочу задать.",
+              ru: "Есть разные вопросы, которые я хочу ему задать.",
               en: "There are {{various}} questions I want to ask him.",
             },
             {
@@ -400,7 +400,7 @@ export function AdvancedLesson01Part1() {
               en: "I no longer want to work here because the salary is not {{commensurate with}} my ability.",
             },
             {
-              ru: "В этом случае его квалификация обязательна.",
+              ru: "В этом случае его квалификация необходима.",
               en: "In this case his qualifications are {{essential}}.",
             },
             {
@@ -510,7 +510,7 @@ export function AdvancedLesson01Part1() {
             },
             {
               en: "**Tom discouraged me from** __taking__ this course.",
-              ru: "Том отсоветовал мне *записываться* на этот курс.",
+              ru: "Том отговорил меня *проходить* этот курс.",
             },
             {
               en: "**You should be ashamed of** __telling__ lies.",
@@ -565,7 +565,7 @@ export function AdvancedLesson01Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты решился стать актером?",
+              ru: "Ты твердо намерен стать актером?",
               en: "Are you {{bent on becoming}} an actor?",
             },
             {
@@ -619,7 +619,7 @@ export function AdvancedLesson01Part1() {
               en: "{{I don't think I'll be able to find a solution to this challenging problem.}}",
             },
             {
-              ru: "Я слишком устал, чтобы начинать браться за какую-нибудь дополнительную работу.",
+              ru: "Я слишком устал, чтобы браться за какую-нибудь дополнительную работу.",
               en: "{{I'm too tired to take on any extra work.}}",
             },
             {
@@ -627,7 +627,7 @@ export function AdvancedLesson01Part1() {
               en: "{{We won't launch any new project because we're short of money.}}",
             },
             {
-              ru: "Я хотел бы очень много путешествовать по миру.",
+              ru: "Я хотел бы много путешествовать по всему миру.",
               en: "{{I'd like to travel extensively all over the world.}}",
             },
             {

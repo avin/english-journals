@@ -97,7 +97,7 @@ export function BeginnerLesson13Part1() {
               en: "These {{spoons}} are too short.",
             },
             { ru: "Соль дорогая.", en: "{{Salt}} is expensive." },
-            { ru: "Я съедаю яйцо каждый день.", en: "I eat an {{egg}} every day." },
+            { ru: "Я ем яйцо каждый день.", en: "I eat an {{egg}} every day." },
             { ru: "Ему не нравится сыр.", en: "He doesn’t like {{cheese}}." },
             {
               ru: "(Эти) Подставки для яиц из Англии.",
@@ -192,7 +192,7 @@ export function BeginnerLesson13Part1() {
           items={[
             {
               en: "The boys **start** school on Monday.",
-              ru: "Мальчики *пойдут* в школу в понедельник.",
+              ru: "Мальчики *начинают* школу в понедельник.",
             },
             {
               en: "The train **goes** to Berlin tonight.",

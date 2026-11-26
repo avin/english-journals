@@ -54,7 +54,7 @@ export function IntermediateLesson23Part1() {
                 en: "The {{Earth}} is not wholly solid.",
               },
               {
-                ru: "Порт - обычное место для кораблей.",
+                ru: "Порт - естественное место для кораблей.",
                 en: "A {{harbour}} is a natural place for ships.",
               },
               { ru: "Когда вырыли этот канал?", en: "When was this {{canal}} dug?" },
@@ -711,7 +711,7 @@ export function IntermediateLesson23Part1() {
               en: "{{We put off having dinner until we had finished.}}",
             },
             {
-              ru: "Ты пренебрежительно отнёсся к ежедневному приёму таблеток.",
+              ru: "Ты пренебрег ежедневным приёмом своих таблеток.",
               en: "{{You have neglected to take/taking your pills every day.}}",
             },
             {

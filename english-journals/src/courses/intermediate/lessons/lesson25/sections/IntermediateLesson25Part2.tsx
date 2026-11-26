@@ -311,11 +311,11 @@ export function IntermediateLesson25Part2() {
               en: "Use your {{common sense}}!",
             },
             {
-              ru: "Ему не понравилась та ссылка на его ошибку.",
+              ru: "Ему не понравился тот намёк на его ошибку.",
               en: "He didn’t like that {{allusion}} to his mistake.",
             },
             {
-              ru: "Большое спасибо за то, что дали мне тот совет.",
+              ru: "Большое спасибо за то, что дали мне ту подсказку.",
               en: "Thank you very much for giving me that {{hint}}.",
             },
             {
@@ -371,7 +371,7 @@ export function IntermediateLesson25Part2() {
             },
             {
               en: "He **alluded to** his father’s riches.",
-              ru: "Он ссылался на богатства своего отца.",
+              ru: "Он намекал на богатства своего отца.",
             },
             {
               en: "He was so **absent-minded** that he forgot to shave.",
@@ -437,7 +437,7 @@ export function IntermediateLesson25Part2() {
               en: "Our minds are very active on the {{subconscious}} level.",
             },
             {
-              ru: "Оратор сослался на забастовку, которая по-прежнему продолжалась.",
+              ru: "Оратор намекнул на забастовку, которая по-прежнему продолжалась.",
               en: "The speaker {{alluded}} to the strike that was still going on.",
             },
             {
@@ -449,7 +449,7 @@ export function IntermediateLesson25Part2() {
               en: "{{Mind}} you pay the money on time.",
             },
             {
-              ru: "Если ты хорошо помнишь разные вещи, то твоя память долгая.",
+              ru: "Если ты хорошо помнишь разные вещи, то у тебя цепкая память.",
               en: "If you are good at remembering things, your memory is {{retentive}}.",
             },
             {
@@ -469,7 +469,7 @@ export function IntermediateLesson25Part2() {
           items={[
             {
               en: "You can’t reason **with** him.",
-              ru: "Его невозможно убедить.",
+              ru: "С ним невозможно рассуждать.",
             },
           ]}
         />
@@ -551,7 +551,7 @@ export function IntermediateLesson25Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "По дороге домой мы всегда выпивали несколько напитков.",
+              ru: "По дороге домой мы всегда немного выпивали.",
               en: "{{On the way home we always had a few drinks.}}",
             },
             {
@@ -607,7 +607,7 @@ export function IntermediateLesson25Part2() {
               en: "{{The golden sunshine made everything look even more beautiful.}}",
             },
             {
-              ru: "Он прячет свои эмоции за каменным лицом.",
+              ru: "Он прячет свои эмоции за деревянным выражением лица.",
               en: "{{He hides his emotions behind a wooden expression.}}",
             },
             {

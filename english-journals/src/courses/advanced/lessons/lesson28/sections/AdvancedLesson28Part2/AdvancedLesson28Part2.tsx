@@ -240,7 +240,7 @@ export function AdvancedLesson28Part2() {
               en: "{{He insists on being discharged from hospital within the next two days.}}",
             },
             {
-              ru: "Я должен проверить значение (этого) слова.",
+              ru: "Я должен посмотреть значение этого слова.",
               en: "{{I must look up the meaning of the word.}}",
             },
             {

@@ -193,7 +193,7 @@ export function BeginnerLesson02Part2() {
               en: "{{In the restaurant she speaks to the boy.}}",
             },
             {
-              ru: "(Тот) Мальчик входит в (тот) поезд.",
+              ru: "(Тот) Мальчик садится в (тот) поезд.",
               en: "{{The boy gets on the train.}}",
             },
             { ru: "Это (есть) красный поезд.", en: "{{It’s a red train.}}" },
@@ -204,11 +204,11 @@ export function BeginnerLesson02Part2() {
             { ru: "Там также есть фабрика.", en: "{{There is also a factory there.}}" },
             { ru: "Игорь работает там.", en: "{{Igor works there.}}" },
             {
-              ru: "(Эта) Фабрика также имеет контору.",
+              ru: "(Эта) Фабрика также имеет офис.",
               en: "{{The factory also has an office.}}",
             },
             {
-              ru: "Он открывает (это) бюро и разговаривает с Петром.",
+              ru: "Он открывает (этот) офис и разговаривает с Петром.",
               en: "{{He opens the office and speaks to Peter.}}",
             },
             { ru: "Игорь должен ждать Петра.", en: "{{Igor has to wait for Peter.}}" },

@@ -17,7 +17,7 @@ export function BeginnerLesson06Appendix() {
             { en: "I **have been** to Paris.", ru: "Я бывал в Париже." },
             {
               en: "**Have** you **been** to this hotel?",
-              ru: "Ты останавливался в этой гостинице?",
+              ru: "Ты был в этой гостинице?",
             },
           ]}
         />

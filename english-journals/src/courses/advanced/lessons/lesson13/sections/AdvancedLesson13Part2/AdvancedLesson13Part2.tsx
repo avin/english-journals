@@ -139,7 +139,7 @@ export function AdvancedLesson13Part2() {
               en: "{{Must you say such things again?}}",
             },
             {
-              ru: "Он сказал, что я должен уступить.",
+              ru: "Он сказал, что я должен сдаться.",
               en: "{{He said I must give up.}}",
             },
             {
@@ -159,14 +159,14 @@ export function AdvancedLesson13Part2() {
               en: "{{Why did you have to sell your house?}}",
             },
             {
-              ru: "Он должен был пойти на пенсию в прошлом году.",
+              ru: "Ему пришлось выйти на пенсию в прошлом году.",
               en: "{{He had to retire last year.}}",
             },
             {
               ru: "Он сказал, что должен поговорить об этой проблеме со своей мамой.",
               en: "{{He said he had to discuss this problem with his mother.}}",
             },
-            { ru: "Здесь нельзя курить.", en: "{{You mustn't smoke in here.}}" },
+            { ru: "Тебе нельзя здесь курить.", en: "{{You mustn't smoke in here.}}" },
             {
               ru: "Ты не должен говорить с ним подобным образом.",
               en: "{{You mustn't talk to him like that.}}",
@@ -266,7 +266,7 @@ export function AdvancedLesson13Part2() {
               en: "There is no way of reaching even the {{foothills}} of the mountain.",
             },
             {
-              ru: "Мы не знаем, как удержать развитие эрозии почвы в этом районе.",
+              ru: "Мы не знаем, как остановить наступление эрозии почвы в этом районе.",
               en: "We don't know how to stop the {{advance}} of soil erosion in this area.",
             },
             {
@@ -275,7 +275,7 @@ export function AdvancedLesson13Part2() {
             },
             { ru: "Это была изнурительная гонка.", en: "It was a {{gruelling}} race." },
             {
-              ru: "Мы не знаем, как справиться с разрушительным влиянием пустынь.",
+              ru: "Мы не знаем, как справиться со злокачественным влиянием пустынь.",
               en: "We don't know how to cope with the {{cancerous}} influence of deserts.",
             },
             {
@@ -383,7 +383,7 @@ export function AdvancedLesson13Part2() {
               en: "In the 19th century most {{peasants}} owned very small pieces of land.",
             },
             {
-              ru: "Эти леса ни под каким предлогом нельзя вырубать.",
+              ru: "Эти леса ни в коем случае нельзя вырубать.",
               en: "These forests can by no means be {{cut down}}.",
             },
             {
@@ -415,7 +415,7 @@ export function AdvancedLesson13Part2() {
               en: "This {{greenbelt}} is spread between two mountain chains.",
             },
             {
-              ru: "Последние события в экономике привели к смене политики правительства.",
+              ru: "Последние экономические результаты привели к изменению политики правительства.",
               en: "The latest economic results have {{brought about}} a change in the government's policy.",
             },
           ]}
@@ -490,7 +490,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "despite the creation of thousands of kilometers of greenbelts to check the cancerous growth of deserts,",
-              ru: "несмотря на создание тысяч километров зелёных поясов с целью остановить разрушительное распространение пустынь,",
+              ru: "несмотря на создание тысяч километров зелёных поясов с целью остановить злокачественный рост пустынь,",
             },
             {
               en: "destruction in many countries goes on.",
@@ -498,7 +498,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "It has been discovered that the world's deserts are growing by thousands of square kilometers every year.",
-              ru: "Установлено, что общая площадь пустынь каждый год увеличивается на тысячи квадратных километров.",
+              ru: "Было обнаружено, что пустыни мира растут на тысячи квадратных километров каждый год.",
             },
             {
               en: "To check the advance of desert sands, special plants that hold the soil together are planted on many slopes of foothills.",
@@ -506,11 +506,11 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "In some countries airplanes repeatedly seed slopes to reforest them.",
-              ru: "В некоторых странах самолёты по несколько раз засевают склоны, чтобы восстановить леса на них.",
+              ru: "В некоторых странах самолёты неоднократно засевают склоны, чтобы восстановить на них леса.",
             },
             {
               en: "But in some areas peasants send their children at night to cut down young trees for timber or fuel.",
-              ru: "Но в некоторых районах крестьяне по ночам посылают своих детей рубить молодые деревья на строительный материал или топливо.",
+              ru: "Но в некоторых районах крестьяне по ночам посылают своих детей рубить молодые деревья на древесину или топливо.",
             },
             {
               en: "How can it be stopped if millions of people do this?",
@@ -518,7 +518,7 @@ export function AdvancedLesson13Part2() {
             },
             {
               en: "Moreover, in the last decade due to industrialization and the demand for wood for construction, several kinds of trees have totally disappeared, which has brought about deforestation and soil erosion.",
-              ru: "Более того, в последнем десятилетии в связи с индустриализацией и спросом на древесину для строительства несколько видов деревьев полностью исчезли, что привело к сокращению площади лесов и эрозии почвы.",
+              ru: "Более того, в последнее десятилетие, в связи с индустриализацией и спросом на древесину для строительства, несколько видов деревьев полностью исчезли, что привело к обезлесению и эрозии почвы.",
             },
           ]}
         />
@@ -534,7 +534,7 @@ export function AdvancedLesson13Part2() {
               en: "{{gruelling efforts made by governments}}",
             },
             {
-              ru: "контролировать разрушительный рост пустынь",
+              ru: "остановить злокачественный рост пустынь",
               en: "{{to check the cancerous growth of deserts}}",
             },
             {
@@ -542,7 +542,7 @@ export function AdvancedLesson13Part2() {
               en: "{{to check the advance of desert sands}}",
             },
             {
-              ru: "рубить молодые деревья на строительную древесину или топливо",
+              ru: "рубить молодые деревья на древесину или топливо",
               en: "{{to cut down young trees for timber or fuel}}",
             },
             { ru: "в последнем десятилетии", en: "{{in the last decade}}" },
@@ -553,7 +553,7 @@ export function AdvancedLesson13Part2() {
             },
             { ru: "полностью исчезнуть", en: "{{to disappear totally}}" },
             {
-              ru: "приводить к исчезновению лесов и эрозии почвы",
+              ru: "приводить к обезлесению и эрозии почвы",
               en: "{{to bring about deforestation and soil erosion}}",
             },
           ]}
@@ -697,7 +697,7 @@ export function AdvancedLesson13Part2() {
               en: "{{We must talk these things out.}}",
             },
             {
-              ru: "Он отговорил меня записываться на этот курс.",
+              ru: "Он отговорил меня проходить этот курс.",
               en: "{{He talked me out of taking this course.}}",
             },
             {
@@ -737,7 +737,7 @@ export function AdvancedLesson13Part2() {
           items={[
             {
               en: "I'm not familiar with the British **political** scene.",
-              ru: "Я не знаком с политической жизнью Британии.",
+              ru: "Я не знаком с британской политической сценой.",
             },
             {
               en: "In that situation it was the only **politic** thing to do.",
@@ -808,7 +808,7 @@ export function AdvancedLesson13Part2() {
               en: "{{In this city three new hospitals are under construction.}}",
             },
             {
-              ru: "Действительно ли мы должны срубить эти деревья?",
+              ru: "Действительно ли нам нужно срубить эти деревья?",
               en: "{{Do we really need to cut down these trees?}}",
             },
             {
@@ -824,7 +824,7 @@ export function AdvancedLesson13Part2() {
               en: "{{The fire brought about widespread destruction.}}",
             },
             {
-              ru: "Правительство начинает новую кампанию в целях контроля за влиянием профсоюзов.",
+              ru: "Правительство начинает новую кампанию, чтобы сдержать влияние профсоюзов.",
               en: "{{The government is launching a new campaign to check the influence of the trade unions.}}",
             },
             {

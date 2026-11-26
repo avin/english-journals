@@ -146,7 +146,7 @@ export function IntermediateLesson16Part1() {
               en: "I wish they {{had}} time for me.",
             },
             {
-              ru: "Подожди, пока мы не получим дальнейшей информации!",
+              ru: "Подожди, пока мы не наведём дальнейшие справки!",
               en: "Wait till we {{have made}} further enquiries!",
             },
             {
@@ -453,7 +453,7 @@ export function IntermediateLesson16Part1() {
               en: "An {{edifying}} word can help people to do the right things.",
             },
             {
-              ru: "Я дразнил собаку куском мяса.",
+              ru: "Я соблазнил собаку куском мяса.",
               en: "I {{tempted}} the dog with a piece of meat.",
             },
             {
@@ -731,7 +731,7 @@ export function IntermediateLesson16Part1() {
           items={[
             {
               en: "**Will** you go and ask her, please?",
-              ru: "Не пойдете ли Вы и не спросите ли ее?",
+              ru: "Не пойдете ли Вы и не спросите ли ее, пожалуйста?",
             },
             {
               en: "**Won’t** you join us?",
@@ -797,7 +797,7 @@ export function IntermediateLesson16Part1() {
             },
             { ru: "Это окно не открывается.", en: "{{This window will not open.}}" },
             {
-              ru: "Вы разве не останетесь на ужин?",
+              ru: "Не останетесь ли Вы на ужин?",
               en: "{{Won’t you stay for dinner?}}",
             },
             {

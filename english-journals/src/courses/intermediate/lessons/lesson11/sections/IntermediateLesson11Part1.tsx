@@ -55,7 +55,7 @@ export function IntermediateLesson11Part1() {
                 en: "You can’t wear a jersey in this {{heat}}!",
               },
               {
-                ru: "Надень плащ перед тем, как выходить на улицу.",
+                ru: "Надень пальто перед тем, как выходить на улицу.",
                 en: "Put your {{coat}} on before you go out.",
               },
               {

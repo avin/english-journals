@@ -78,7 +78,7 @@ export function IntermediateLesson02Part2() {
               en: "{{You have not shaken hands with those Englishmen yet.}}",
             },
             {
-              ru: "Она громко сказала, что у нее появился аппетит.",
+              ru: "Она громко сказала, что у нее есть аппетит.",
               en: "{{She said in a loud voice that she had an appetite.}}",
             },
           ]}
@@ -120,7 +120,7 @@ export function IntermediateLesson02Part2() {
               en: "The history of this {{Greek}} village is interesting.",
             },
             {
-              ru: "Проездные билеты можно купить в другой кассе.",
+              ru: "Сезонные билеты можно купить в другой кассе.",
               en: "{{Season tickets}} can be bought at the other ticket-window.",
             },
             {

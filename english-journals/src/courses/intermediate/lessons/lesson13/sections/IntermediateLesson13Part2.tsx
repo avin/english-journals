@@ -418,7 +418,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               en: "It has been adapted for a large orchestra.",
-              ru: "Это было аранжировано для большого оркестра.",
+              ru: "Это было адаптировано для большого оркестра.",
             },
             {
               en: "She likes wearing colourful clothes.",
@@ -511,7 +511,7 @@ export function IntermediateLesson13Part2() {
               en: "They must leave now if they want to catch that train.",
               ru: "Если они хотят успеть на тот поезд, они должны уйти сейчас.",
             },
-            { en: "All people must die.", ru: "Все люди умрут." },
+            { en: "All people must die.", ru: "Все люди должны умереть." },
           ]}
         />
         <p>
@@ -690,7 +690,7 @@ export function IntermediateLesson13Part2() {
               en: "{{They may leave the country if they want to.}}",
             },
             {
-              ru: "Можно, я положу это на стол.",
+              ru: "Можно мне положить это на стол?",
               en: "{{May I put it on the table?}}",
             },
             { ru: "Он может это забыть.", en: "{{He may forget about it.}}" },

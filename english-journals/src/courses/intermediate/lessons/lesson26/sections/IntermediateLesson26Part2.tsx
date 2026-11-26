@@ -87,7 +87,7 @@ export function IntermediateLesson26Part2() {
               en: "{{You didn’t have any trouble with the children, did you?}}",
             },
             {
-              ru: "Мы выпили очередной напиток, пока ждали.",
+              ru: "Мы выпили еще по одной, пока ждали.",
               en: "{{We had another drink while we waited.}}",
             },
             { ru: "У него было что сказать?", en: "{{Did he have anything to say?}}" },
@@ -116,7 +116,7 @@ export function IntermediateLesson26Part2() {
               en: "{{As this is a delicate matter, you have to be very careful.}}",
             },
             {
-              ru: "Если ты сам это увидел, то это должно быть правдой.",
+              ru: "Раз ты сам это увидел, то это должно быть правдой.",
               en: "{{Since you saw it yourself it must be true.}}",
             },
             {

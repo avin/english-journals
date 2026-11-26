@@ -412,7 +412,7 @@ export function BeginnerLesson23Part1() {
               en: "They **meant** that there was no money for us.",
               ru: "Они имели в виду, что для нас не было денег.",
             },
-            { en: "She has **swum** fastest.", ru: "Она приплыла быстрее всех." },
+            { en: "She has **swum** fastest.", ru: "Она плавала быстрее всех." },
             {
               en: "He threw the hammer out of the window.",
               ru: "Он выбросил молоток из окна.",
@@ -514,7 +514,7 @@ export function BeginnerLesson23Part1() {
           items={[
             {
               en: "**Do you mind** __driving__?",
-              ru: "Не возражаешь, если ты поведешь машину?",
+              ru: "Ты не против вести машину?",
             },
             {
               en: "**I don't mind** __writing__ this letter.",

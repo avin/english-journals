@@ -190,7 +190,7 @@ export function BeginnerLesson08Part2() {
               en: "{{Please don’t smoke in the bedroom.}}",
             },
             {
-              ru: "Вы слушали (,как идёт) дождь?",
+              ru: "Вы слушали дождь?",
               en: "{{Did you listen to the rain?}}",
             },
             {
@@ -202,7 +202,7 @@ export function BeginnerLesson08Part2() {
               en: "{{Many people like to keep animals.}}",
             },
             {
-              ru: "Я не хочу ждать бесконечно.",
+              ru: "Я не хочу ждать вечно.",
               en: "{{I do not want to wait forever.}}",
             },
             { ru: "Она пьёт меньше кофе.", en: "{{She drinks less coffee.}}" },
@@ -220,7 +220,7 @@ export function BeginnerLesson08Part2() {
               ru: "Какой (цвет) приятнее, черный или коричневый?",
               en: "{{Which is nicer, black or brown?}}",
             },
-            { ru: "Моя сестра не умеет петь.", en: "{{My sister cannot sing.}}" },
+            { ru: "Моя сестра не может петь.", en: "{{My sister cannot sing.}}" },
           ]}
         />
       </Group>

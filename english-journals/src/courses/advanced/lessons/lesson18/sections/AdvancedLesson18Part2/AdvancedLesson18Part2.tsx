@@ -105,7 +105,7 @@ export function AdvancedLesson18Part2() {
               en: "{{Everybody will come including me.}}",
             },
             {
-              ru: "Эти квартиросъемщики - прямо беда.",
+              ru: "Эти квартиросъемщики — настоящая досада.",
               en: "{{These tenants are a real nuisance.}}",
             },
             {
@@ -163,7 +163,7 @@ export function AdvancedLesson18Part2() {
               en: "{{By the end of the year I'll have been working here for two years.}}",
             },
             {
-              ru: "Я надеюсь, что перемена будет для меня хорошей.",
+              ru: "Я надеюсь, что перемена пойдёт мне на пользу.",
               en: "{{I hope a change will do me good.}}",
             },
             {

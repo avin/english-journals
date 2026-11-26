@@ -46,7 +46,7 @@ export function IntermediateLesson25Part1() {
                 en: "A {{grain}} of sand is very small.",
               },
               {
-                ru: "Мы применяем только самое лучшее зерно.",
+                ru: "Мы используем только самые лучшие семена.",
                 en: "We use the best {{seed}} only.",
               },
               {
@@ -90,7 +90,7 @@ export function IntermediateLesson25Part1() {
                 en: "This job has to be done {{regularly}}.",
               },
               {
-                ru: "После пастбища коровы ложатся на траву.",
+                ru: "После выпаса коровы ложатся на траву.",
                 en: "After {{grazing}} the cows lie down on the grass.",
               },
               {
@@ -250,7 +250,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               en: "Her **ulcer** is causing her a lot of trouble.",
-              ru: "(Ее) нарыв доставляет ей много беспокойства.",
+              ru: "(Ее) язва доставляет ей много беспокойства.",
             },
             {
               en: "Poor eyesight is an **infirmity** of old age.",
@@ -278,7 +278,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               en: "You may have a **heart attack** without knowing it.",
-              ru: "Можно иметь инфаркт, не подозревая об этом.",
+              ru: "Ты можешь получить сердечный приступ, не зная об этом.",
             },
             {
               en: "The man was given **first aid**.",
@@ -433,7 +433,7 @@ export function IntermediateLesson25Part1() {
             },
             { ru: "Котам нравится, когда их гладят.", en: "Cats like to be {{stroked}}." },
             {
-              ru: "Она растянула связки лодыжки во время прогулки.",
+              ru: "Она растянула лодыжку во время прогулки.",
               en: "She {{sprained}} her ankle during the walk.",
             },
             {

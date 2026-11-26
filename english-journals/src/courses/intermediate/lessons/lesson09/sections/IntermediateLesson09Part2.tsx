@@ -142,7 +142,7 @@ export function IntermediateLesson09Part2() {
               en: "{{What}} nice people they are!",
             },
             {
-              ru: "*Какая* то красивая птичка!",
+              ru: "*Какая* это красивая птица!",
               en: "{{What}} a beautiful bird that is!",
             },
             { ru: "*Какой* шум!", en: "{{What}} a noise!" },
@@ -387,11 +387,11 @@ export function IntermediateLesson09Part2() {
             },
             {
               en: "This plant has been **obsolete** for years.",
-              ru: "Этот завод устарел много лет назад.",
+              ru: "Этот завод устарел уже много лет.",
             },
             {
               en: "Your **gross** income is not what you can spend.",
-              ru: "Твой общий доход-это не то, что ты можешь потратить.",
+              ru: "Твой валовой доход — это не то, что ты можешь потратить.",
             },
             {
               en: "The unions **demand** more.",
@@ -437,7 +437,7 @@ export function IntermediateLesson09Part2() {
               ru: "Они обычно берут меньше денег.",
               en: "They usually {{charge}} less.",
             },
-            { ru: "Какой твой общий заработок?", en: "What are your {{gross}} wages?" },
+            { ru: "Какова твоя валовая зарплата?", en: "What are your {{gross}} wages?" },
             {
               ru: "Эта идея была отклонена всеми нашими коллегами.",
               en: "This idea was {{turned}} down by all our colleagues.",
@@ -668,7 +668,7 @@ export function IntermediateLesson09Part2() {
             },
             { ru: "Я взял её за запястье.", en: "I took her by {{the}} wrist." },
             {
-              ru: "Те торговцы - мои коллеги.",
+              ru: "Те ремесленники - мои коллеги.",
               en: "Those tradesmen are colleagues {{of}} mine.",
             },
             {
@@ -681,7 +681,7 @@ export function IntermediateLesson09Part2() {
               en: "Are you {{that}} tired? Can’t you help me?",
             },
             {
-              ru: "Вы когда-нибудь видели такую устаревшую фабрику?",
+              ru: "Вы когда-нибудь видели такой устаревший завод?",
               en: "Have you ever seen a plant {{this}} obsolete?",
             },
             {

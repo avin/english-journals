@@ -19,7 +19,7 @@ export function AdvancedLesson02Part1() {
               en: "These {{seat-belts}} are reliable.",
             },
             {
-              ru: "Сколько пассажиров может перевезти этот рейсовый самолет?",
+              ru: "Сколько пассажиров может перевезти этот авиалайнер?",
               en: "How many passengers can this {{airliner}} carry?",
             },
             {
@@ -31,7 +31,7 @@ export function AdvancedLesson02Part1() {
               en: "The plane cannot take off because its right {{wing}} is damaged.",
             },
             {
-              ru: "Самолет заходит на посадку.",
+              ru: "Самолет совершает посадку.",
               en: "The plane is making a {{landing}}.",
             },
             {
@@ -39,7 +39,7 @@ export function AdvancedLesson02Part1() {
               en: "Last week another plane was {{hijacked}}.",
             },
             {
-              ru: "Самолет разбился через несколько секунд после старта.",
+              ru: "Самолет разбился через несколько секунд после взлета.",
               en: "The plane {{crashed}} within a few seconds of taking off.",
             },
             {
@@ -71,19 +71,19 @@ export function AdvancedLesson02Part1() {
               en: "The sooner I make the decision {{the better}}.",
             },
             {
-              ru: "Я совсем потерял терпение из-за тебя и твоих оправданий.",
+              ru: "Я потерял все терпение с тобой и твоими оправданиями.",
               en: "I've {{lost all patience}} with you and your excuses.",
             },
             {
-              ru: "Наша армия обратила врага в бегство.",
+              ru: "Враг был обращен в бегство нашей армией.",
               en: "The enemy was {{put to flight}} by our army.",
             },
             {
-              ru: "Поступить в армию — плохая идея.",
+              ru: "Вступление в армию не является хорошей идеей.",
               en: "Joining the army isn't a good idea.",
             },
             {
-              ru: "Вы много работаете за счет своего здоровья.",
+              ru: "Вы усердно работаете за счет своего здоровья.",
               en: "You work hard {{at the expense of}} your health.",
             },
             {
@@ -221,7 +221,7 @@ export function AdvancedLesson02Part1() {
             },
             {
               en: "**Hang-gliding** is exciting.",
-              ru: "*Дельтапланеризм* — захватывающий спорт.",
+              ru: "*Дельтапланеризм* — это захватывающе.",
             },
             {
               en: "**Currently** we don't want to make any changes.",
@@ -237,11 +237,11 @@ export function AdvancedLesson02Part1() {
             },
             {
               en: "It took me five years to write my **dissertation**.",
-              ru: "*Написание диссертации* заняло у меня пять лет.",
+              ru: "Мне потребовалось пять лет, чтобы написать мою *диссертацию*.",
             },
             {
               en: "Do you have questions **related to** this matter?",
-              ru: "У Вас есть вопросы *по этому делу*?",
+              ru: "У Вас есть вопросы, *связанные с* этим делом?",
             },
           ]}
         />
@@ -367,7 +367,7 @@ export function AdvancedLesson02Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Обращаясь за этой работой, ты должен представить как можно больше своих личных данных.",
+              ru: "Подавая заявление на эту работу, ты должен указать как можно больше личных данных.",
               en: "When applying for this job you must give as many {{personal details}} as possible.",
             },
             {
@@ -387,11 +387,11 @@ export function AdvancedLesson02Part1() {
               en: "What {{contribution}} would you like to make?",
             },
             {
-              ru: "Мой прогресс в языке сейчас очень медленный.",
+              ru: "Мое языковое развитие сейчас очень медленное.",
               en: "My language {{development}} is very slow now.",
             },
             {
-              ru: "Мы не должны позволить ей руководить этой работой.",
+              ru: "Нам не следует позволять ей руководить этой работой.",
               en: "We shouldn't let her {{supervise}} this work.",
             },
             {
@@ -414,7 +414,7 @@ export function AdvancedLesson02Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Кто здесь руководитель?", en: "Who is {{in charge}} here?" },
+            { ru: "Кто здесь руководит?", en: "Who is {{in charge}} here?" },
             {
               ru: "Нам не нужны дополнительные доказательства, чтобы обвинить его в совершении преступления.",
               en: "We don't need any {{additional}} evidence to accuse him of committing the crime.",
@@ -424,7 +424,7 @@ export function AdvancedLesson02Part1() {
               en: "I speak {{fluent}} English, but I still make errors.",
             },
             {
-              ru: "Знание основ испанского языка позволяет мне общаться в повседневных ситуациях.",
+              ru: "Мои основные знания испанского позволяют мне общаться в повседневных ситуациях.",
               en: "My {{working knowledge}} of Spanish allows me to communicate in everyday situations.",
             },
             {
@@ -777,11 +777,11 @@ export function AdvancedLesson02Part1() {
               en: "{{Please, go on reading; the story is so exciting.}}",
             },
             {
-              ru: "Мои туфли следует почистить.",
+              ru: "Мои туфли нуждаются в чистке.",
               en: "{{My shoes need polishing.}}",
             },
             {
-              ru: "Я посещал уроки французского, когда учился в начальной школе.",
+              ru: "Я брал уроки французского, когда учился в начальной школе.",
               en: "{{I used to take French lessons when I was at primary school.}}",
             },
             {
@@ -789,7 +789,7 @@ export function AdvancedLesson02Part1() {
               en: "{{I'll never stop thinking about her.}}",
             },
             {
-              ru: "Я не могу помочь Вам в сборе денег для нуждающихся.",
+              ru: "Я не могу помочь Вам собрать деньги для нуждающихся.",
               en: "{{I can't help you (to) raise money for people in need.}}",
             },
             {

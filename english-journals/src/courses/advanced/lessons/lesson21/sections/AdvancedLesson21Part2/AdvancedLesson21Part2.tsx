@@ -38,7 +38,7 @@ export function AdvancedLesson21Part2() {
                 en: "When will his {{cremation}} take place?",
               },
               {
-                ru: "Как велико было наследство, которое она оставила своим детям?",
+                ru: "Как велико было состояние, которое она оставила своим детям?",
                 en: "How large was the {{fortune}} she left for her children?",
               },
               {
@@ -46,7 +46,7 @@ export function AdvancedLesson21Part2() {
                 en: "His {{heirs}} are still unknown.",
               },
               {
-                ru: "Его наследство было разделено между его тремя сестрами.",
+                ru: "Его имущество было разделено между его тремя сестрами.",
                 en: "His {{estate}} was divided among his three sisters.",
               },
               {
@@ -122,7 +122,7 @@ export function AdvancedLesson21Part2() {
               },
               { ru: "Мы сидели, глядя на море.", en: "We {{sat watching}} the sea." },
               {
-                ru: "Он остановился, пытаясь вспомнить, где он ее видел.",
+                ru: "Он стоял, пытаясь вспомнить, где он ее видел.",
                 en: "He {{stood trying}} to remember where he had seen her.",
               },
               {
@@ -257,7 +257,7 @@ export function AdvancedLesson21Part2() {
             },
             {
               en: "What a **magnificent** day!",
-              ru: "Какой *прекрасный* день!",
+              ru: "Какой *великолепный* день!",
             },
             {
               en: "Who can put out that **blaze**?",
@@ -304,7 +304,7 @@ export function AdvancedLesson21Part2() {
               en: "How long did it take the firefighters to {{extinguish}} the fire?",
             },
             {
-              ru: "Это была замечательная встреча ветеранов.",
+              ru: "Это была великолепная встреча ветеранов.",
               en: "It was a {{magnificent}} meeting of veterans.",
             },
             {
@@ -312,7 +312,7 @@ export function AdvancedLesson21Part2() {
               en: "He showed me his {{canvases.}}",
             },
             {
-              ru: "Почему он пошел так быстро?",
+              ru: "Почему он двигался так быстро?",
               en: "Why did he move so {{rapidly?}}",
             },
             {
@@ -393,7 +393,7 @@ export function AdvancedLesson21Part2() {
           items={[
             {
               en: "It would've been great but for one event which happened unexpectedly.",
-              ru: "{{Это было бы прекрасно, если бы не один инцидент, который произошел неожиданно.}}",
+              ru: "{{Это было бы прекрасно, если бы не одно событие, которое произошло неожиданно.}}",
             },
             {
               en: "As you know, yesterday I decided to see some paintings on canvas.",
@@ -648,7 +648,7 @@ export function AdvancedLesson21Part2() {
               en: "{{It seems obvious that we shouldn't do that.}}",
             },
             {
-              ru: "Я думаю, это важно, чтобы ты сам поговорил с шефом.",
+              ru: "Я думаю, это важно, чтобы ты сам поговорил с начальником.",
               en: "{{I think it important that you should talk to the boss yourself.}}",
             },
           ]}

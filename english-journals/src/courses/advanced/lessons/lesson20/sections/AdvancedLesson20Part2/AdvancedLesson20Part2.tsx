@@ -89,7 +89,7 @@ export function AdvancedLesson20Part2() {
               ru: "Это - искусство ради искусства.",
               en: "{{It is art for the sake of art.}}",
             },
-            { ru: "Зачем ты обрезал ей волосы?", en: "{{Why did you trim her hair?}}" },
+            { ru: "Зачем ты подстриг ей волосы?", en: "{{Why did you trim her hair?}}" },
             {
               ru: "Не позволяй ему создавать хаос здесь.",
               en: "{{Don't let him cause havoc here.}}",
@@ -108,7 +108,7 @@ export function AdvancedLesson20Part2() {
               en: "{{In this street there are a lot of dreary houses.}}",
             },
             {
-              ru: "Он живет один в однокомнатной квартире с маленькой кухней.",
+              ru: "Он живет один в квартире-студии.",
               en: "{{He lives in a studio flat by himself.}}",
             },
             {

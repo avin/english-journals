@@ -31,7 +31,7 @@ export function AdvancedLesson30Part1() {
                 en: "Do you know the {{multiplication}} table?",
               },
               {
-                ru: "Этот карманный калькулятор не подходит.",
+                ru: "Этот карманный калькулятор никуда не годится.",
                 en: "This {{pocket calculator}} is no good.",
               },
               {
@@ -40,7 +40,7 @@ export function AdvancedLesson30Part1() {
               },
               { ru: "Я увидел его случайно.", en: "I saw him by {{chance.}}" },
               {
-                ru: "В этой сумме есть ошибка.",
+                ru: "В этом сложении есть ошибка.",
                 en: "There is a mistake in this {{addition.}}",
               },
               {
@@ -76,7 +76,7 @@ export function AdvancedLesson30Part1() {
               },
               { ru: "Это четные числа?", en: "Are these {{even}} numbers?" },
               {
-                ru: "Можно привести много таких примеров.",
+                ru: "Мы могли бы умножить число этих примеров.",
                 en: "We could {{multiply}} these examples.",
               },
               {

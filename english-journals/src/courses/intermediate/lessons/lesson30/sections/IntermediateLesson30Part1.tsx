@@ -57,7 +57,7 @@ export function IntermediateLesson30Part1() {
                 en: "What does a {{subscription}} to that newspaper cost?",
               },
               {
-                ru: "Человек вызывает много разрушений в своей среде обитания.",
+                ru: "Люди наносят много вреда окружающей среде.",
                 en: "People cause a lot of damage to the {{environment}}.",
               },
               {
@@ -171,7 +171,7 @@ export function IntermediateLesson30Part1() {
               en: "{{Does she hate him that much?}}",
             },
             {
-              ru: "Доктор исследовал мой пульс, когда его позвали к телефону.",
+              ru: "Доктор щупал мой пульс, когда его позвали к телефону.",
               en: "{{The doctor was feeling my pulse when someone called him to the phone.}}",
             },
             {
@@ -267,7 +267,7 @@ export function IntermediateLesson30Part1() {
           items={[
             {
               en: "He did all kinds of **odd jobs** that year.",
-              ru: "Чем он только не занимался в тот год.",
+              ru: "В тот год он брался за всякие разовые работы.",
             },
             {
               en: "The **remainder** is eight.",
@@ -422,7 +422,7 @@ export function IntermediateLesson30Part1() {
             { en: "Nine is an odd number.", ru: "Девять - нечетное число." },
             {
               en: "How much do I have to add to arrive at your gross income?",
-              ru: "Сколько я должен добавить, чтобы получить твой общий доход (брутто) без уплаты налогов?",
+              ru: "Сколько я должен добавить, чтобы получить твой валовой доход?",
             },
             { en: "3/4 is a common fraction.", ru: "3/4 - это простая дробь." },
             {
@@ -450,7 +450,7 @@ export function IntermediateLesson30Part1() {
               en: "We are trying to avoid any {{additional}} difficulties.",
             },
             {
-              ru: "Сможешь ли ты посчитать свой чистый годовой доход (после уплаты налогов)?",
+              ru: "Сможешь ли ты посчитать свой годовой чистый доход?",
               en: "Can you {{calculate}} your yearly net income?",
             },
             {
@@ -482,7 +482,7 @@ export function IntermediateLesson30Part1() {
               en: "Do you {{count}} him among your friends?",
             },
             {
-              ru: "Налоги вычитаются из вашего общего дохода (брутто).",
+              ru: "Налоги вычитаются из вашего валового дохода.",
               en: "Taxes are {{subtracted from}} your gross income.",
             },
           ]}
@@ -596,7 +596,7 @@ export function IntermediateLesson30Part1() {
               en: "{{Don’t go into that room.}}",
             },
             {
-              ru: "Я ждал, *пока* он вернулся.",
+              ru: "Я ждал его, *пока* он не вернулся.",
               en: "{{I waited for him till he returned.}}",
             },
             {
@@ -792,7 +792,7 @@ export function IntermediateLesson30Part1() {
               en: "{{I tried to put them on, but they were not my size.}}",
             },
             {
-              ru: "Мы прощаемся с ними в аэропорту.",
+              ru: "Мы провожаем их в аэропорту.",
               en: "{{We are seeing them off at the airport.}}",
             },
             {
@@ -867,7 +867,7 @@ export function IntermediateLesson30Part1() {
             },
             { ru: "Эти грибы съедобные?", en: "Are these mushrooms {{edible}}?" },
             {
-              ru: "Есть ли какая-то существенная причина, по которой он мог бы это сделать?",
+              ru: "Есть ли какая-то правдоподобная причина, по которой он мог бы это сделать?",
               en: "Is there a {{plausible}} reason for which he might do it?",
             },
             {
@@ -936,7 +936,7 @@ export function IntermediateLesson30Part1() {
             },
             { ru: "Цены снова упадут.", en: "{{Prices will go down again.}}" },
             {
-              ru: "Все деревья вдоль дороги были срезаны.",
+              ru: "Все деревья вдоль дороги были срублены.",
               en: "{{All the trees along the road had been cut down.}}",
             },
             {

@@ -69,7 +69,7 @@ export function AdvancedLesson09Part2() {
               en: "They {{charged}} one pound admission.",
             },
             {
-              ru: "В общем она зарабатывает тридцать тысяч фунтов.",
+              ru: "Она зарабатывает тридцать тысяч фунтов брутто.",
               en: "She earns thirty thousand pounds {{gross}}.",
             },
             {
@@ -137,7 +137,7 @@ export function AdvancedLesson09Part2() {
               en: "He wanted to be a doctor, {{which}} he became very quickly.",
             },
             {
-              ru: "Тот ли это мужчина, с которым ты познакомилась несколько дней назад?",
+              ru: "Тот ли это мужчина, которого ты встретил на днях?",
               en: "Is this the man {{that}} you met the other day?",
             },
             {
@@ -242,7 +242,7 @@ export function AdvancedLesson09Part2() {
             },
             {
               en: "Last month our house was **burgled**.",
-              ru: "В прошлом месяце в наш дом проникли воры.",
+              ru: "В прошлом месяце наш дом ограбили.",
             },
             {
               en: "They have just moved to a new **flat**.",
@@ -351,7 +351,7 @@ export function AdvancedLesson09Part2() {
             },
             {
               en: "The assailant returned and started knocking on the door. But he was very calm.",
-              ru: "Взломщик (досл.: нападавший) вернулся и начал стучать в дверь. Но он был очень спокоен.",
+              ru: "Нападавший вернулся и начал стучать в дверь. Но он был очень спокоен.",
             },
             {
               en: "And you will never guess what he asked me to tell him.",
@@ -449,7 +449,7 @@ export function AdvancedLesson09Part2() {
             },
             { ru: "Нападавший вернулся.", en: "The {{assailant}} returned." },
             {
-              ru: "Я думаю, что он хотел узнать, где лежали твои драгоценности.",
+              ru: "Я думаю, что он хотел узнать, где находились твои драгоценности.",
               en: "I think he wanted to find out where your {{jewels}} were.",
             },
             {
@@ -563,7 +563,7 @@ export function AdvancedLesson09Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Я сказал ему, чтобы он, наконец, закончил телефонный разговор.",
+              ru: "Я сказал ему закончить разговор по телефону.",
               en: "I told him to {{get off}} the phone.",
             },
             {

@@ -17,7 +17,7 @@ export function AdvancedLesson04Part2() {
               en: "{{Does your room overlook the park?}}",
             },
             {
-              ru: "Эти собаки специально выдрессированы, чтобы распознавать контрабандные наркотики.",
+              ru: "Эти собаки специально обучены распознавать контрабандные наркотики.",
               en: "{{These dogs are specially trained to recognize smuggled drugs.}}",
             },
             {
@@ -37,7 +37,7 @@ export function AdvancedLesson04Part2() {
               en: "{{It'll be hard for you to talk her into doing that.}}",
             },
             {
-              ru: "Я думаю о том, не разрешишь ли ты мне остаться здесь немного дольше.",
+              ru: "Мне интересно, мог бы ты, возможно, позволить мне остаться здесь немного дольше.",
               en: "{{I'm wondering whether you could possibly let me stay here a bit longer.}}",
             },
             {
@@ -65,7 +65,7 @@ export function AdvancedLesson04Part2() {
               en: "{{I think this is an economical machine.}}",
             },
             {
-              ru: "Действительно, я не уверен, прибудет ли он вовремя.",
+              ru: "Вообще-то, я не уверен, прибудет ли он вовремя.",
               en: "{{Actually, I'm not sure whether he'll arrive on time.}}",
             },
             {
@@ -77,7 +77,7 @@ export function AdvancedLesson04Part2() {
               en: "{{Talking to such a person requires a lot of patience.}}",
             },
             {
-              ru: "Это типичный пример того, что может случиться с неосторожными водителями.",
+              ru: "Это классический пример того, что может случиться с неосторожными водителями.",
               en: "{{This is a classic example of what may happen to careless drivers.}}",
             },
             {
@@ -110,7 +110,7 @@ export function AdvancedLesson04Part2() {
             },
             { ru: "Угощайся клубникой.", en: "{{Help yourself to strawberries.}}" },
             {
-              ru: "Вы были очень полезны для меня.",
+              ru: "Вы были для меня большой помощью.",
               en: "{{You've been of great help to me.}}",
             },
             { ru: "Кто заставил Вас сделать это?", en: "{{Who made you do that?}}" },
@@ -151,7 +151,7 @@ export function AdvancedLesson04Part2() {
               en: "{{I realize they're out of town.}}",
             },
             {
-              ru: "А нужно ли тебе тратить так много денег на одежду?",
+              ru: "Нужно ли тебе тратить так много денег на одежду?",
               en: "{{Do you need to spend so much money on clothes?}}",
             },
             { ru: "Здесь говорят по-английски.", en: "{{English is spoken here.}}" },
@@ -164,12 +164,12 @@ export function AdvancedLesson04Part2() {
               ru: "Я не могу помешать ему это сделать.",
               en: "{{I can't stop him from doing that.}}",
             },
-            { ru: "На тебя нельзя надеяться.", en: "{{You can't be relied on.}}" },
+            { ru: "На тебя нельзя положиться.", en: "{{You can't be relied on.}}" },
             {
-              ru: "Как долго ты владеешь этим домом?",
+              ru: "Как давно у тебя есть этот дом?",
               en: "{{How long have you had this house?}}",
             },
-            { ru: "Он ушел совсем недавно.", en: "{{He left a while ago.}}" },
+            { ru: "Он ушел некоторое время назад.", en: "{{He left a while ago.}}" },
             { ru: "Надо послать за врачом.", en: "{{A doctor must be sent for.}}" },
           ]}
         />

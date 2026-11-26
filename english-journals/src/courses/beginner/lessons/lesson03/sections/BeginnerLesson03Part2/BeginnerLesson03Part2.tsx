@@ -252,14 +252,14 @@ export function BeginnerLesson03Part2() {
               en: "I want {{to be}} in Kyiv {{for}} two {{days}}.",
             },
             {
-              ru: "*Ты видишь* Алекса *в* окно?",
+              ru: "*Ты видишь* Алекса *через* окно?",
               en: "{{Do you see}} Alex {{through}} the window?",
             },
             {
               ru: "Я *думаю*, ты должен посмотреть *за часами*.",
               en: "I {{think}} you have to look {{behind}} the {{clock}}.",
             },
-            { ru: "*Они* (есть) *милые* ребята?", en: "{{Are they nice}} boys?" },
+            { ru: "*Они* (есть) *милые* мальчики?", en: "{{Are they nice}} boys?" },
           ]}
         />
       </Group>
@@ -452,7 +452,7 @@ export function BeginnerLesson03Part2() {
             },
             {
               en: "Doesn’t he often ask for seven nice bicycles?",
-              ru: "{{Разве он не часто просит 7 красивых велосипедов?}}",
+              ru: "{{Разве он не часто просит семь красивых велосипедов?}}",
             },
           ]}
         />
@@ -529,7 +529,7 @@ export function BeginnerLesson03Part2() {
             },
             {
               en: "I have to wait for a **short** time.",
-              ru: "Я должен *минутку* подождать.",
+              ru: "Я должен ждать *короткое* время.",
             },
             {
               en: "We have to wait for a **long** time.",
@@ -563,7 +563,7 @@ export function BeginnerLesson03Part2() {
               en: "You __are__ **often** in the hotel.",
               ru: "Ты *часто* бываешь в гостинице.",
             },
-            { en: "He __is__ **also** a nice boy.", ru: "Он *также* милый парень." },
+            { en: "He __is__ **also** a nice boy.", ru: "Он *также* милый мальчик." },
           ]}
         />
       </Group>

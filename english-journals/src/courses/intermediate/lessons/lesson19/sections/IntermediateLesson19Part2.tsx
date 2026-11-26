@@ -614,12 +614,12 @@ export function IntermediateLesson19Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Он почувствовал, что они внесли его в дом.",
+              ru: "Он почувствовал, как они внесли его в дом.",
               en: "{{He felt them carry him into the house.}}",
             },
-            { ru: "Я слышал, что он рано вышел.", en: "{{I heard him leave early.}}" },
+            { ru: "Я слышал, как он рано вышел.", en: "{{I heard him leave early.}}" },
             {
-              ru: "Видели ли Вы, что она делала что-то странное?",
+              ru: "Видели ли Вы, как она делала что-либо странное?",
               en: "{{Did you see her doing anything strange?}}",
             },
             {
@@ -627,7 +627,7 @@ export function IntermediateLesson19Part2() {
               en: "{{I see that it is far too late for it.}}",
             },
             {
-              ru: "Он почувствовал, что собака лижет его руку.",
+              ru: "Он почувствовал, как собака лижет его руку.",
               en: "{{He felt the dog licking his hand.}}",
             },
             {
@@ -635,7 +635,7 @@ export function IntermediateLesson19Part2() {
               en: "{{We heard our friends calling to us.}}",
             },
             {
-              ru: "Когда я заглянул внутрь, то увидел, что он пишет какое-то письмо.",
+              ru: "Когда я заглянул внутрь, то увидел, как он пишет какое-то письмо.",
               en: "{{When I looked in I saw him writing a letter.}}",
             },
             {

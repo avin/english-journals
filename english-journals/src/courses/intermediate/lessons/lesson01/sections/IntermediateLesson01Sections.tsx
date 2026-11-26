@@ -89,7 +89,7 @@ export function IntermediateLesson01Part1() {
               { ru: "Мы можем видеть (этот) офис.", en: "We can {{see}} the office." },
               { ru: "Они навестят нас.", en: "They will {{visit}} us." },
               { ru: "Вы можете взять это.", en: "{{You}} can take this." },
-              { ru: "Я хочу съесть апельсин.", en: "I want to have {{an}} orange." },
+              { ru: "Я хочу апельсин.", en: "I want to have {{an}} orange." },
               {
                 ru: "(Эта) Башня и (эта) церковь старые.",
                 en: "The tower {{and}} the church are old.",
@@ -171,11 +171,11 @@ export function IntermediateLesson01Part1() {
               en: "Do you like working in {{a}} factory?",
             },
             {
-              ru: "Все, что мы нашли, это пустую бутылку.",
+              ru: "Все, что мы нашли, — это пустая бутылка.",
               en: "{{An}} empty bottle was all we found.",
             },
             {
-              ru: "Ты хочешь сесть в мягкое кресло?",
+              ru: "Ты хочешь сесть в кресло?",
               en: "Do you want to sit in {{an}} armchair?",
             },
             { ru: "Ну и тяжелый же это стол!", en: "What {{a}} heavy table this is!" },
@@ -465,7 +465,7 @@ export function IntermediateLesson01Part1() {
               en: "On our way we had to {{change}} twice.",
             },
             {
-              ru: "Путешествие самолетом самое быстрое.",
+              ru: "Путешествие самолетом — самый быстрый способ.",
               en: "Travelling {{by air}} is the fastest way.",
             },
             {

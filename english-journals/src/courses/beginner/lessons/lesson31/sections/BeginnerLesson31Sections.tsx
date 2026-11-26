@@ -374,7 +374,7 @@ export function BeginnerLesson31Part1() {
               en: "{{The last customer having left, the shop was closed.}}",
             },
             {
-              ru: "Когда позвонил будильник, он был голоден.",
+              ru: "Когда звонил будильник, он был голоден.",
               en: "{{The alarm clock ringing, he was hungry.}}",
             },
             {
@@ -416,7 +416,7 @@ export function BeginnerLesson31Part1() {
               en: "I know they don’t {{agree}}.",
             },
             {
-              ru: "В этом вопросе мы не пришли к согласию.",
+              ru: "В этом вопросе мы не соглашались.",
               en: "We {{disagreed}} on that matter.",
             },
             {
@@ -445,7 +445,7 @@ export function BeginnerLesson31Part1() {
               en: "Have you {{decided}} where to go yet?",
             },
             {
-              ru: "Ты согласен со мной, что это оскорбительно?",
+              ru: "Ты согласен со мной, что это возмутительно?",
               en: "Do you {{agree}} with me that this is outrageous?",
             },
             {

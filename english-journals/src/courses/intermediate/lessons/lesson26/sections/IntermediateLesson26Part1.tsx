@@ -561,7 +561,7 @@ export function IntermediateLesson26Part1() {
               ru: "У тебя были от них какие-нибудь новости?",
               en: "{{Did you have any news from them?}}",
             },
-            { ru: "Она не солит яйцо.", en: "{{She doesn’t have salt with her egg.}}" },
+            { ru: "Она не ест соль с яйцом.", en: "{{She doesn’t have salt with her egg.}}" },
             {
               ru: "Были ли у тебя какие-нибудь проблемы с приездом сюда?",
               en: "{{Did you have any trouble getting here?}}",
@@ -583,7 +583,7 @@ export function IntermediateLesson26Part1() {
               en: "{{I know she was there, but I didn’t have the pleasure of meeting her.}}",
             },
             {
-              ru: "Ты, как обычно, пошел на прогулку в тот вечер?",
+              ru: "Была ли у тебя твоя обычная вечерняя прогулка?",
               en: "{{Did you have your usual evening walk?}}",
             },
             {
@@ -713,7 +713,7 @@ export function IntermediateLesson26Part1() {
               en: "{{I can’t tell you when they left, nor can I tell you where they went.}}",
             },
             {
-              ru: "Это неважно, что он сказал или что он сделал.",
+              ru: "Не важно, что он сделал или что он сказал.",
               en: "{{It doesn’t matter what he did or what he said.}}",
             },
           ]}

@@ -122,7 +122,7 @@ export function AdvancedLesson11Part2() {
               en: "All of them speak {{either German or English or both}}.",
             },
             {
-              ru: "Эти планы и вдохновляют нас, и беспокоят.",
+              ru: "Эти планы и волнуют нас, и беспокоят.",
               en: "These plans {{both}} excite {{and}} worry us.",
             },
             {
@@ -142,11 +142,11 @@ export function AdvancedLesson11Part2() {
               en: "I have two English dictionaries but I can find {{neither of them}}.",
             },
             {
-              ru: "Он что, сломал обе ноги в аварии?",
+              ru: "Сломал ли он обе ноги в аварии?",
               en: "Did he break {{both}} legs in the accident?",
             },
             {
-              ru: "Оба этих чемодана недостаточно велики.",
+              ru: "Ни один из чемоданов не является достаточно большим.",
               en: "{{Neither of the suitcases}} is big enough.",
             },
           ]}
@@ -231,7 +231,7 @@ export function AdvancedLesson11Part2() {
             },
             {
               en: "He has been **using a wheelchair** for many years.",
-              ru: "Он прикован к инвалидному креслу много лет.",
+              ru: "Он пользуется инвалидной коляской много лет.",
             },
             {
               en: "The country has to **undergo** radical changes.",
@@ -247,7 +247,7 @@ export function AdvancedLesson11Part2() {
             },
             {
               en: "There are no **physicians** in this room.",
-              ru: "В этой комнате нет врача.",
+              ru: "В этой комнате нет врачей.",
             },
             {
               en: "He has a good sense of **coordination**.",
@@ -283,23 +283,23 @@ export function AdvancedLesson11Part2() {
           items={[
             {
               en: "Ancient civilizations first discovered that some animals could be suitable for companionship as well as for food and clothing,",
-              ru: "Древние первыми открыли, что некоторые животные могут выступать в роли друзей человека и служить источником пищи и одежды,",
+              ru: "Древние цивилизации первыми обнаружили, что некоторые животные могут подходить для общения, а также для пищи и одежды,",
             },
             {
               en: "but animal-assisted therapy is a relatively new development.",
-              ru: "но терапия с использованием животных – сравнительно новое достижение.",
+              ru: "но терапия с помощью животных — относительно новое достижение.",
             },
             {
               en: "Guide dogs for blind people are the most familiar images of helpful pets,",
-              ru: "Собаки-поводыри для слепых – наиболее известный пример животных-помощников,",
+              ru: "Собаки-поводыри для слепых — наиболее известные образы животных-помощников,",
             },
             {
               en: "yet companion animals aid those with impaired hearing, those who use wheelchairs and those undergoing physical rehabilitation as well.",
-              ru: "однако четвероногие друзья помогают людям с ослабленным слухом, прикованным к инвалидному креслу, а также тем, которые проходят физическую реабилитацию.",
+              ru: "однако животные-компаньоны помогают также людям с ослабленным слухом, тем, кто пользуется инвалидными колясками, и тем, кто проходит физическую реабилитацию.",
             },
             {
               en: "The use of horseback riding for disabled people has been documented for centuries in Europe and is prescribed by physicians today to improve coordination, balance and strength.",
-              ru: "Использование верховой езды для инвалидов описано в Европе столетия назад и назначается врачами сегодня для улучшения координации движений, равновесия и развития силы.",
+              ru: "Использование верховой езды для инвалидов документировано в Европе на протяжении столетий и предписывается врачами сегодня для улучшения координации, равновесия и силы.",
             },
           ]}
         />
@@ -408,7 +408,7 @@ export function AdvancedLesson11Part2() {
             },
             { ru: "Что он сказал?", en: "{{What did he say?}}" },
             {
-              ru: "Он сказал, что хотел бы съесть еще один апельсин.",
+              ru: "Он сказал, что хотел бы еще один апельсин.",
               en: "{{He said he would like to have one more orange.}}",
             },
             {
@@ -549,7 +549,7 @@ export function AdvancedLesson11Part2() {
               en: "{{To tell the truth, I'm fed up with it.}}",
             },
             {
-              ru: "Я ненавижу, когда меня отчитывает шеф.",
+              ru: "Я ненавижу, когда меня отчитывает начальник.",
               en: "{{I hate being told off by my boss.}}",
             },
             {

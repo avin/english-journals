@@ -70,7 +70,7 @@ export function BeginnerLesson02Part1() {
             },
             { ru: "Ты посещаешь ресторан.", en: "You visit a restaurant." },
             { ru: "Он видит гостиницу.", en: "He sees a hotel." },
-            { ru: "Школа и учреждение.", en: "A school and an office." },
+            { ru: "Школа и офис.", en: "A school and an office." },
           ]}
         />
       </Group>
@@ -132,7 +132,7 @@ export function BeginnerLesson02Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "**It is** an office.", ru: "*Это (есть)* учреждение." },
+            { en: "**It is** an office.", ru: "*Это (есть)* офис." },
             { en: "**It is** a hotel.", ru: "*Это (есть)* гостиница." },
             { en: "It is a station.", ru: "Это (есть) станция." },
             { en: "**It is not** a hotel.", ru: "*Это (не есть)* гостиница." },
@@ -222,7 +222,7 @@ export function BeginnerLesson02Part1() {
             { en: "It’s a restaurant.", ru: "Это (есть) ресторан." },
             { en: "There’s a school there.", ru: "Там есть школа." },
             { en: "There’s a window there.", ru: "Там есть окно." },
-            { en: "It’s an office.", ru: "Это (есть) контора." },
+            { en: "It’s an office.", ru: "Это (есть) офис." },
           ]}
         />
       </Group>
@@ -269,7 +269,7 @@ export function BeginnerLesson02Part1() {
               ru: "*В* (этом) доме есть велосипед.",
               en: "There’s a bicycle in the building.",
             },
-            { ru: "Я *часто* вижу (тех) ребят.", en: "I often see the boys." },
+            { ru: "Я *часто* вижу (тех) мальчиков.", en: "I often see the boys." },
             { ru: "Мы идем *возле* (этой) школы.", en: "We walk near the school." },
             {
               ru: "Она *тоже* посещает (эту) церковь.",
@@ -362,7 +362,7 @@ export function BeginnerLesson02Part1() {
           items={[
             { ru: "Ей *нравится* ходить.", en: "She likes to go." },
             { ru: "Мы *ждём* (этот) автобус.", en: "We wait for the bus." },
-            { ru: "Он *работает* в (этом) бюро.", en: "He works at the office." },
+            { ru: "Он *работает* в (этом) офисе.", en: "He works at the office." },
           ]}
         />
       </Group>
@@ -528,7 +528,7 @@ export function BeginnerLesson02Part1() {
               en: "They also have {{five}} cars.",
             },
             {
-              ru: "Я вижу возле офиса *двух парней*.",
+              ru: "Я вижу возле офиса *двух мальчиков*.",
               en: "I see {{two}} boys near the office.",
             },
             { ru: "Это *плохой велосипед*.", en: "It’s a {{bad}} bicycle." },
@@ -553,7 +553,7 @@ export function BeginnerLesson02Part1() {
             { ru: "не утром", en: "not in the morning" },
             { ru: "хороший и плохой", en: "good and bad" },
             { ru: "не вечером", en: "not in the evening" },
-            { ru: "работать в бюро", en: "to work in an office" },
+            { ru: "работать в офисе", en: "to work in an office" },
           ]}
         />
         <TransExercise

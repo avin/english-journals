@@ -46,7 +46,7 @@ export function IntermediateLesson05Part2() {
                 en: "{{Friday}} is the sixth day of the week.",
               },
               {
-                ru: "У нашей дочери уже есть приятель.",
+                ru: "У нашей дочери уже есть парень.",
                 en: "Our {{daughter}} has a boyfriend already.",
               },
               {
@@ -62,7 +62,7 @@ export function IntermediateLesson05Part2() {
                 en: "Let us put the {{bed}} in that corner.",
               },
               {
-                ru: "Она пишет все письма за той партой.",
+                ru: "Она пишет все письма за тем письменным столом.",
                 en: "She writes all the letters at that {{desk}}.",
               },
               {
@@ -344,7 +344,7 @@ export function IntermediateLesson05Part2() {
               en: "There are eight planets in the {{solar system}}.",
             },
             {
-              ru: "Доктор говорит, что я могу принимать только жидкость.",
+              ru: "Доктор говорит, что я могу принимать только жидкости.",
               en: "The doctor says I can only take {{liquids}}.",
             },
             {
@@ -452,7 +452,7 @@ export function IntermediateLesson05Part2() {
             },
             {
               en: "Stars **emit** all kinds of radiation.",
-              ru: "Звезды излучают различную радиацию.",
+              ru: "Звезды излучают все виды излучения.",
             },
             {
               en: "The Moon is a **silent** world.",

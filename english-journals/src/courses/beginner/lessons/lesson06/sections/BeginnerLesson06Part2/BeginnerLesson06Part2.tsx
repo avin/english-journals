@@ -223,7 +223,7 @@ export function BeginnerLesson06Part2() {
             { ru: "У тебя много времени?", en: "{{Do you have much time?}}" },
             { ru: "Ты говоришь по-английски?", en: "{{Do you speak English?}}" },
             {
-              ru: "Вот как надо (досл.: это способ) есть рыбу.",
+              ru: "Это способ есть рыбу.",
               en: "{{This is the way to eat fish.}}",
             },
             {
@@ -256,13 +256,13 @@ export function BeginnerLesson06Part2() {
               en: "{{In half an hour I’ll go to the bedroom.}}",
             },
             {
-              ru: "(Этот) Сад направо от тебя.",
+              ru: "(Этот) Сад справа от тебя.",
               en: "{{The garden is on your right.}}",
             },
             { ru: "Он входит на (эту) станцию.", en: "{{He walks into the station.}}" },
             { ru: "Я думаю, ты прав.", en: "{{I think you’re right.}}" },
             {
-              ru: "Ты бы пришёл (следовало бы) в девять.",
+              ru: "Тебе следует прийти в девять.",
               en: "{{You should come at nine.}}",
             },
             {
@@ -278,7 +278,7 @@ export function BeginnerLesson06Part2() {
               en: "{{I have to come to the factory at ten o’clock on Friday.}}",
             },
             {
-              ru: "Кто подходит (досл.: подходящий человек) для этой работы?",
+              ru: "Кто подходящий человек для этой работы?",
               en: "{{Who is the right man for this work?}}",
             },
             { ru: "Посмотри мне в глаза!", en: "{{Look into my eyes!}}" },

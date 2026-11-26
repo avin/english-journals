@@ -283,11 +283,11 @@ export function BeginnerLesson31Part2() {
               en: "The {{tactical}} planes are usually not very big.",
             },
             {
-              ru: "Бронированный самолет нелегко подбить.",
+              ru: "Бронированный самолет нелегко повредить.",
               en: "An {{armoured}} plane is not easy to damage.",
             },
             {
-              ru: "Заряженные патроны были найдены этими детьми.",
+              ru: "Боевые патроны были найдены этими детьми.",
               en: "{{Live}} cartridges have been found by these children.",
             },
             {
@@ -379,7 +379,7 @@ export function BeginnerLesson31Part2() {
           items={[
             {
               en: "This country **has fought** many wars.",
-              ru: "Эта страна принимала участие во многих войнах.",
+              ru: "Эта страна вела много войн.",
             },
             { en: "We **fought** in vain.", ru: "Мы напрасно боролись." },
             { en: "The enemy soon **surrendered**.", ru: "Враг вскоре сдался." },

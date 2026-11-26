@@ -50,7 +50,7 @@ export function AdvancedLesson21Part1() {
                 en: "We must buy a {{cradle}} before our baby is born.",
               },
               {
-                ru: "Смертность среди новорожденных растет очень быстро.",
+                ru: "Младенческая смертность резко возрастает.",
                 en: "{{Infant mortality}} is dramatically increasing.",
               },
               {
@@ -58,20 +58,20 @@ export function AdvancedLesson21Part1() {
                 en: "What is the cause of their {{enmity?}}",
               },
               {
-                ru: "Он очень постарел с тех пор, когда я его видела в последний раз.",
+                ru: "Он очень постарел с тех пор, как я видел его в последний раз.",
                 en: "He has {{aged}} a lot since I last saw him.",
               },
               {
                 ru: "Ни один из моих детей еще не является совершеннолетним.",
                 en: "None of my children is {{of age}} yet.",
               },
-              { ru: "Это менее важная подробность.", en: "It's a {{minor}} detail." },
+              { ru: "Это незначительная деталь.", en: "It's a {{minor}} detail." },
               {
                 ru: "Я не могу уже больше терпеть его невежливые замечания.",
                 en: "I can no longer {{bear}} his rude remarks.",
               },
               {
-                ru: "Она очень подвижная девочка.",
+                ru: "Она очень живая девочка.",
                 en: "She's a very {{lively}} girl.",
               },
               {
@@ -208,7 +208,7 @@ export function AdvancedLesson21Part1() {
             },
             {
               en: "When did you have your car **serviced**?",
-              ru: "Когда ты *проводил техническое обслуживание* своего автомобиля?",
+              ru: "Когда тебе провели *техническое обслуживание* автомобиля?",
             },
             {
               en: "He **bumped** into a lorry at the next crossroads.",
@@ -252,7 +252,7 @@ export function AdvancedLesson21Part1() {
             },
             {
               en: "I can't believe it! It's a brand-new car and there is a scratch on the **bumper**.",
-              ru: "Я не могу поверить! Это новейший автомобиль, а на *бампере* есть царапина.",
+              ru: "Я не могу поверить! Это совершенно новый автомобиль, а на *бампере* есть царапина.",
             },
           ]}
         />
@@ -406,7 +406,7 @@ export function AdvancedLesson21Part1() {
             { en: "It's an old banger.", ru: "{{Это - старый драндулет.}}" },
             {
               en: "I had to have it serviced yesterday because two days ago I bumped into the back of a brand-new Mercedes.",
-              ru: '{{Вчера мне пришлось отдать его на техническое обслуживание, так как два дня тому назад я врезался в заднюю часть нового "мерседеса".}}',
+              ru: "{{Вчера мне пришлось отдать его на техническое обслуживание, так как два дня тому назад я врезался в заднюю часть совершенно нового \"мерседеса\".}}",
             },
             {
               en: "It was stationary near the school.",
@@ -431,7 +431,7 @@ export function AdvancedLesson21Part1() {
             },
             {
               en: "They didn't sound very reassuring and advised me to sell it for scrap.",
-              ru: "{{Их слова звучали не очень утешительно, и они посоветовали мне продать его на лом.}}",
+              ru: "{{Их слова звучали не очень успокаивающе, и они посоветовали мне продать его на лом.}}",
             },
             {
               en: "I only damaged the bumper and indicators.",
@@ -878,7 +878,7 @@ export function AdvancedLesson21Part1() {
           items={[
             {
               en: "“Do you want more?” the boy said **loudly**.",
-              ru: '"Ты хочешь еще?" - *громко* сказал мальчик.',
+              ru: "\"Хочешь ли ты еще?\" - *громко* сказал мальчик.",
             },
           ]}
         />
@@ -908,7 +908,7 @@ export function AdvancedLesson21Part1() {
               en: "{{Not often do you meet such people in our country.}}",
             },
             {
-              ru: "Никоим образом Вы не ответственны за аварию.",
+              ru: "Никоим образом Вы не ответственны за катастрофу.",
               en: "{{In no way are you responsible for the catastrophe.}}",
             },
             {
@@ -929,7 +929,7 @@ export function AdvancedLesson21Part1() {
               en: "{{Only after a year did we start to talk to them.}}",
             },
             {
-              ru: "У нас не только была автоавария, но нас также оштрафовали за неосторожную езду.",
+              ru: "У нас не только была автоавария, но нас также оштрафовали за безрассудное вождение.",
               en: "{{Not only did we have an accident, but we were also fined for reckless driving.}}",
             },
             {
@@ -937,7 +937,7 @@ export function AdvancedLesson21Part1() {
               en: "{{Hardly had we arrived in London when all our luggage was stolen.}}",
             },
             {
-              ru: "Только потом я понял, что он хотел сказать.",
+              ru: "Только тогда я понял, что он хотел сказать.",
               en: "{{Only then did I understand what he wanted to say.}}",
             },
             {

@@ -25,20 +25,20 @@ export function AdvancedLesson18Part1() {
               en: "I like reading {{fairy-tales}} to my children.",
             },
             {
-              ru: "Из скольких разделов состоит этот рапорт?",
+              ru: "Из скольких глав состоит этот отчёт?",
               en: "How many {{chapters}} does this report consist of?",
             },
             {
-              ru: "Я прочел много стихов Шекспира.",
+              ru: "Я прочёл много стихотворений Шекспира.",
               en: "I've read many {{poems}} by Shakespeare.",
             },
             {
-              ru: "Я не знаю ни одного русского перевода этой поэмы.",
+              ru: "Я не знаю ни одного русского перевода этого стихотворения.",
               en: "I don't know any Russian {{translation}} of this poem.",
             },
             { ru: "Какой его родной язык?", en: "What is his native {{language}}?" },
             {
-              ru: "Я не очень часто читаю стихи.",
+              ru: "Я не очень часто читаю поэзию.",
               en: "I don't read {{poetry}} very often.",
             },
             {
@@ -119,7 +119,7 @@ export function AdvancedLesson18Part1() {
             { ru: "Кто подбежал к автомобилю?", en: "Who {{ran to}} the car?" },
             { ru: "Это упало со стола?", en: "Did it {{fall from}} the table?" },
             { ru: "Он поджег наш дом.", en: "He {{set fire to}} our house." },
-            { ru: "Они нас раскритиковали.", en: "They {{found fault with}} us." },
+            { ru: "Они придирались к нам.", en: "They {{found fault with}} us." },
             {
               ru: "Кто предъявляет претензии по поводу денег?",
               en: "Who {{lays claim to}} the money?",
@@ -134,7 +134,7 @@ export function AdvancedLesson18Part1() {
               en: "We will soon {{lose sight of}} the plane.",
             },
             {
-              ru: "Они смеялись над его игрой на пианино.",
+              ru: "Над ним смеялись из-за того, как он играл на пианино.",
               en: "{{He was made fun of for the way he played the piano.}}",
             },
             {
@@ -146,7 +146,7 @@ export function AdvancedLesson18Part1() {
               en: "This bag {{contains}} nothing.",
             },
             {
-              ru: "Эта книга состоит из десяти разделов.",
+              ru: "Эта книга состоит из десяти глав.",
               en: "This book {{consists of}} ten chapters.",
             },
           ]}
@@ -181,7 +181,7 @@ export function AdvancedLesson18Part1() {
           items={[
             {
               en: "**I'm coming about the car.**",
-              ru: "Я иду по поводу автомобиля.",
+              ru: "Я пришёл по поводу автомобиля.",
             },
             {
               en: "**I'll ring her up** and tell her about it.",
@@ -201,7 +201,7 @@ export function AdvancedLesson18Part1() {
             },
             {
               en: "What kind of **roller blinds** would you recommend?",
-              ru: "Какого типа жалюзи Вы порекомендуете?",
+              ru: "Какие рулонные шторы Вы порекомендуете?",
             },
             {
               en: "This room has no **built-in** wardrobes.",
@@ -266,7 +266,7 @@ export function AdvancedLesson18Part1() {
               en: "I have {{installed}} our new TV set myself.",
             },
             {
-              ru: "Я не вижу причины, по которой новая стиральная машина не должна работать.",
+              ru: "Я не вижу причины, по которой совершенно новая стиральная машина не должна работать.",
               en: "I see no reason why the {{brand-new}} washing-machine shouldn't work.",
             },
             {
@@ -291,7 +291,7 @@ export function AdvancedLesson18Part1() {
             },
             { ru: "Насколько высок залог?", en: "How high is the {{deposit}}?" },
             {
-              ru: "Я не могу решить, какой цвет жалюзи выбрать.",
+              ru: "Я не могу решить, какой цвет рулонных штор выбрать.",
               en: "I can't decide what colour of {{roller blinds}} to choose.",
             },
             { ru: "Мы пришли по поводу щенка.", en: "We've {{come about}} the puppy." },
@@ -416,7 +416,7 @@ export function AdvancedLesson18Part1() {
               en: "I like the cupboards and the tiles.",
               ru: "{{Мне нравятся шкафы и кафель.}}",
             },
-            { en: "There's a brand-new fridge.", ru: "{{Есть новый холодильник.}}" },
+            { en: "There's a brand-new fridge.", ru: "{{Есть совершенно новый холодильник.}}" },
             {
               en: "The flat is well furnished.",
               ru: "{{Квартира хорошо обставлена.}}",

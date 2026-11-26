@@ -53,7 +53,7 @@ export function AdvancedLesson28Part1() {
                 en: "I could obtain no {{particulars}} from him.",
               },
               {
-                ru: "Через минуту я ему позвоню.",
+                ru: "Я позвоню ему в одно мгновение.",
                 en: "I'll phone him in an {{instant.}}",
               },
               {
@@ -73,7 +73,7 @@ export function AdvancedLesson28Part1() {
                 en: "One cannot {{justify}} this murder.",
               },
               {
-                ru: "Его автомастерская нуждается в перестройке (досл.: модификации).",
+                ru: "Его гараж нуждается в модификации.",
                 en: "His garage needs to be {{modified.}}",
               },
               {
@@ -229,7 +229,7 @@ export function AdvancedLesson28Part1() {
             },
             {
               en: "They have many problems to contend with.",
-              ru: "Они должны решить много проблем.",
+              ru: "У них много проблем, с которыми приходится бороться.",
             },
             {
               en: "The police have no tangible proof against him.",
@@ -242,7 +242,7 @@ export function AdvancedLesson28Part1() {
             { en: "Who has bailed him out?", ru: "Кто заплатил за него залог?" },
             {
               en: "How long have you been on parole?",
-              ru: "Давно тебя условно освободили?",
+              ru: "Как долго ты на условном освобождении?",
             },
             {
               en: "How can I dispel your doubts?",

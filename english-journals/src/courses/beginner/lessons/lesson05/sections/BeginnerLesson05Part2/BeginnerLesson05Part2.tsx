@@ -59,7 +59,7 @@ export function BeginnerLesson05Part2() {
               en: "He talks to his {{daughter}}.",
             },
             {
-              ru: "Он спрашивает: «Все ли в порядке с ребенком?»",
+              ru: "Он спрашивает: «Ребенок в порядке?»",
               en: "He asks, «Is the {{baby}} all right?»",
             },
             {
@@ -67,7 +67,7 @@ export function BeginnerLesson05Part2() {
               en: "Yes, the {{baby}} is in its {{bed}}.",
             },
             {
-              ru: "Я приду завтра тебя проведать.",
+              ru: "Завтра я приду навестить тебя.",
               en: "{{Tomorrow}} I’ll come to visit you.",
             },
             { ru: "Потом воскресенье.", en: "Then it’s {{Sunday}}." },
@@ -158,7 +158,7 @@ export function BeginnerLesson05Part2() {
               en: "{{I never work on Sunday.}}",
             },
             {
-              ru: "Завтра поеду автобусом в офис.",
+              ru: "Завтра я поеду автобусом в офис.",
               en: "{{Tomorrow I’ll take a bus to the office.}}",
             },
             { ru: "У его дочери есть ребенок.", en: "{{His daughter has a baby.}}" },

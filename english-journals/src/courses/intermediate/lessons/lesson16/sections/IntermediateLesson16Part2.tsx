@@ -79,7 +79,7 @@ export function IntermediateLesson16Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Вы попрощаетесь с ним в аэропорту.",
+              ru: "Вы проводите его в аэропорту.",
               en: "{{You will see him off at the airport.}}",
             },
             { ru: "Не зайдете на минутку?", en: "{{Won’t you come in for a minute?}}" },

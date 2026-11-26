@@ -161,7 +161,7 @@ export function BeginnerLesson18Part1() {
             { en: "The door was wide open.", ru: "Дверь была широко открыта." },
             { en: "the early afternoon", ru: "раннее послеполуденное время" },
             { en: "She left early.", ru: "Она вышла рано." },
-            { en: "a hard job", ru: "тяжелый труд" },
+            { en: "a hard job", ru: "тяжелая работа" },
             { en: "We work hard.", ru: "Мы тяжело работаем." },
           ]}
         />
@@ -336,14 +336,14 @@ export function BeginnerLesson18Part1() {
           direction="en-ru"
           items={[
             { en: "They mopped the kitchen floor.", ru: "Они вытерли пол в кухне." },
-            { en: "Have you ironed the shirts?", ru: "Ты погладил сорочки?" },
+            { en: "Have you ironed the shirts?", ru: "Ты погладил рубашки?" },
             { en: "We dusted the chairs.", ru: "Мы вытерли стулья от пыли." },
             { en: "He has peeled potatoes.", ru: "Он почистил картофель." },
-            { en: "She emptied the ashtrays.", ru: "Она вытряхнула пепельницы." },
+            { en: "She emptied the ashtrays.", ru: "Она опорожнила пепельницы." },
             { en: "I have turned off the radio.", ru: "Я выключил радио." },
             { en: "He has turned on the television.", ru: "Он включил телевизор." },
             { en: "Have you mopped it?", ru: "Ты это протёрла?" },
-            { en: "We ironed fewer shirts.", ru: "Мы погладили меньше сорочек." },
+            { en: "We ironed fewer shirts.", ru: "Мы погладили меньше рубашек." },
             { en: "Have you dusted everything?", ru: "Ты все протер от пыли?" },
             {
               en: "He has emptied the rubbish bin.",
@@ -367,7 +367,7 @@ export function BeginnerLesson18Part1() {
               ru: "Она вытерла пыль с книжного шкафа.",
               en: "She {{has dusted}} the bookcase.",
             },
-            { ru: "Сорочки поглажены?", en: "{{Have}} the shirts {{been}} ironed?" },
+            { ru: "Рубашки поглажены?", en: "{{Have}} the shirts {{been}} ironed?" },
             {
               ru: "Мусорную корзину опорожняют каждый день.",
               en: "The rubbish bin {{is emptied}} daily.",
@@ -511,7 +511,7 @@ export function BeginnerLesson18Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Сорочки были хорошо выглажены.",
+              ru: "Рубашки были хорошо выглажены.",
               en: "The shirts were ironed {{well}}.",
             },
             { ru: "Он может это сделать лучше?", en: "Can he do it {{better}}?" },
@@ -656,7 +656,7 @@ export function BeginnerLesson18Part1() {
             { en: "He has been permitted to go.", ru: "Ему разрешили идти." },
             {
               en: "The management has promised them good wages.",
-              ru: "Руководство пообещало им хорошую заработную плату.",
+              ru: "Дирекция пообещала им хорошую заработную плату.",
             },
             {
               en: "They have been promised good wages.",
@@ -672,11 +672,11 @@ export function BeginnerLesson18Part1() {
             },
             {
               en: "They have allowed us a long break.",
-              ru: "Они позволили нам сделать долгий перерыв.",
+              ru: "Они позволили нам долгий перерыв.",
             },
             {
               en: "We have been allowed a long break.",
-              ru: "Нам позволили сделать долгий перерыв.",
+              ru: "Нам позволили долгий перерыв.",
             },
           ]}
         />

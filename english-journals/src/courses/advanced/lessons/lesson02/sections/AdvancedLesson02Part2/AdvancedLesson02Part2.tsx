@@ -33,7 +33,7 @@ export function AdvancedLesson02Part2() {
               en: "{{I doubt whether I'll get used to working at night.}}",
             },
             {
-              ru: "Не сомневайся в том, стоит ли говорить с ним. Он такой милый человек.",
+              ru: "Не колеблись поговорить с ним. Он такой милый человек.",
               en: "{{Don't hesitate to talk to him. He's such a nice man.}}",
             },
             {
@@ -65,16 +65,16 @@ export function AdvancedLesson02Part2() {
               en: "{{To be honest, I don't fully understand him.}}",
             },
             {
-              ru: "Я размышляю, стоит ли добиваться этой должности.",
+              ru: "Я размышляю, подавать ли заявление на эту должность.",
               en: "{{I am wondering whether to apply for this position.}}",
             },
-            { ru: "Потанцуем?", en: "{{Would you like to dance?}}" },
+            { ru: "Ты хотел бы потанцевать?", en: "{{Would you like to dance?}}" },
             {
               ru: "Нет смысла отправляться в такое короткое путешествие.",
               en: "{{It's no use going on such a short trip.}}",
             },
             {
-              ru: "Мягко говоря, я думаю, что его идеи несколько странноваты.",
+              ru: "Мягко говоря, я нахожу его идеи слегка странными.",
               en: "{{To put it mildly, I find his ideas slightly strange.}}",
             },
             {
@@ -86,7 +86,7 @@ export function AdvancedLesson02Part2() {
               en: "{{Why do you deny attending this course? There's nothing to be ashamed of.}}",
             },
             {
-              ru: "Я не собираюсь проводить какие-либо исследования в этом месяце.",
+              ru: "Я не предусматриваю проведение каких-либо исследований в этом месяце.",
               en: "{{I don't envisage conducting any research this month.}}",
             },
             {
@@ -103,7 +103,7 @@ export function AdvancedLesson02Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Мне жаль, что я буду не в состоянии помочь Вам копать огород.",
+              ru: "Мне жаль, что я не смогу помочь Вам копать в саду.",
               en: "I'm sorry I'll be unable {{to help you (to) dig}} in the garden.",
             },
             {
@@ -115,15 +115,15 @@ export function AdvancedLesson02Part2() {
               en: "I can't believe he is {{exempt from taking}} this exam.",
             },
             {
-              ru: "Мой покойный муж имел замечательный дар завязывать дружбу.",
+              ru: "Мой покойный муж имел большой дар завязывать дружбу.",
               en: "My dead husband had a {{great flair for making}} friends.",
             },
             {
-              ru: "Пожалуйста, не забудь подать свое заявление до конца недели.",
+              ru: "Пожалуйста, не забудь представить свое заявление до конца недели.",
               en: "Please, don't forget {{to submit your application}} by the end of the week.",
             },
             {
-              ru: "К сожалению, я не имел удовольствия встречать их раньше.",
+              ru: "Боюсь, что я раньше не имел удовольствия встречаться с ними.",
               en: "I'm afraid I haven't had {{the pleasure of meeting}} them before.",
             },
             {
@@ -167,7 +167,7 @@ export function AdvancedLesson02Part2() {
               en: "I'm {{in charge of}} this project and I won't let anybody change anything here.",
             },
             {
-              ru: "Марк Твен, выдающийся американский писатель.",
+              ru: "Марк Твен — крупный американский писатель.",
               en: "Mark Twain is a {{major}} American writer.",
             },
           ]}

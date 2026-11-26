@@ -18,11 +18,11 @@ export function AdvancedLesson06Part1() {
             { ru: "Тигр является хищником.", en: "The tiger is a {{predator}}." },
             { ru: "Люди - млекопитающие.", en: "Humans are {{mammals}}." },
             {
-              ru: "Душа желает, да тело слабо.",
+              ru: "Дух бодр, но плоть слаба.",
               en: "The spirit is willing, but the {{flesh}} is weak.",
             },
             {
-              ru: "Динозавры вымерли много миллионов лет назад (следует использовать Present Perfect).",
+              ru: "Динозавры вымерли миллионы лет назад (следует использовать Present Perfect).",
               en: "Dinosaurs have been {{extinct}} for millions of years.",
             },
             {
@@ -73,7 +73,7 @@ export function AdvancedLesson06Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Несколько объектов недвижимости в этом районе продается.",
+              ru: "Несколько объектов недвижимости продаются в этом районе.",
               en: "Several {{properties}} are for sale in this area.",
             },
             {
@@ -97,7 +97,7 @@ export function AdvancedLesson06Part1() {
               en: "The conference was held {{sixty}} years ago.",
             },
             {
-              ru: "На митинге было множество людей.",
+              ru: "На встрече были десятки людей.",
               en: "At the meeting there were {{scores}} of people.",
             },
             {
@@ -190,7 +190,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "They are totally **addicted to** these drugs.",
-              ru: "Они целиком зависят от этих наркотиков.",
+              ru: "Они полностью зависимы от этих наркотиков.",
             },
             {
               en: "He loves the **telly**.",
@@ -206,7 +206,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "I hate watching **commercials**.",
-              ru: "Я ненавижу смотреть рекламу по телевизору.",
+              ru: "Я ненавижу смотреть рекламу.",
             },
             {
               en: "Don't **jump to conclusions**.",
@@ -267,7 +267,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "Television appeals to literate and illiterate viewers.",
-              ru: "Оно привлекает как грамотных, так и неграмотных зрителей.",
+              ru: "Телевидение привлекает как грамотных, так и неграмотных зрителей.",
             },
             {
               en: 'Some people claim that it is, however, detrimental, calling it "a one-eyed monster".',
@@ -279,11 +279,11 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "Children, for instance, are addicted to the telly.",
-              ru: "Дети, например, превращаются в телеманов.",
+              ru: "Дети, например, зависимы от телевизора.",
             },
             {
               en: "They are unwilling to do their homework, read books, or go outside because they must watch their favourite programmes.",
-              ru: "Они неохотно выполняют свое домашнее задание, читают книги или выходят на улицу, так как предпочитают (должны) смотреть свои любимые программы.",
+              ru: "Они не желают делать домашнее задание, читать книги или выходить на улицу, потому что им нужно смотреть свои любимые программы.",
             },
             {
               en: "Adults neglect their duties because of television.",
@@ -299,7 +299,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "Viewers are often exposed to rubbishy cartoons, shows, films, commercials, or violence.",
-              ru: "Зрителям часто предлагаются низкопробные мультфильмы, шоу, фильмы, реклама или сцены насилия.",
+              ru: "Зрители часто подвергаются воздействию низкопробных мультфильмов, шоу, фильмов, рекламы или насилия.",
             },
             {
               en: "In conclusion, one can say that television is a method of conveying words and pictures, ...",
@@ -341,15 +341,15 @@ export function AdvancedLesson06Part1() {
               en: "It occupies a good deal of our {{spare time}}.",
             },
             {
-              ru: "Дети становятся телеманами.",
+              ru: "Дети зависимы от телевизора.",
               en: "Children are {{addicted to}} the telly.",
             },
             {
-              ru: "Зрителям часто предлагается низкопробная реклама.",
+              ru: "Зрители часто подвергаются воздействию низкопробной рекламы.",
               en: "Viewers are often {{exposed to rubbishy}} commercials.",
             },
             {
-              ru: "В заключение можно сказать, что телевидение является методом передачи слов и изображения.",
+              ru: "В заключение можно сказать, что телевидение — это метод передачи слов и изображений.",
               en: "{{In conclusion,}} one can say that television is a method of {{conveying}} words and pictures.",
             },
           ]}
@@ -426,11 +426,11 @@ export function AdvancedLesson06Part1() {
               en: "{{What time do you have lunch?}}",
             },
             {
-              ru: "Его жена рожает в мае.",
+              ru: "У его жены будет ребенок в мае.",
               en: "{{His wife is having a baby in May.}}",
             },
             {
-              ru: "Я боюсь, что у меня на кухне были небольшие неприятности, и я разбил все стаканы.",
+              ru: "Боюсь, у меня произошел небольшой несчастный случай на кухне, и я разбил все стаканы.",
               en: "{{I'm afraid I had a little accident in the kitchen and broke all the glasses.}}",
             },
             {
@@ -446,12 +446,12 @@ export function AdvancedLesson06Part1() {
               en: "{{You haven't got the slightest idea how I feel.}}",
             },
             {
-              ru: "Сегодня у меня встреча по поводу работы.",
+              ru: "Сегодня у меня собеседование на работу.",
               en: "{{Today I'm having an interview for a job.}}",
             },
             { ru: "Взгляни на это!", en: "{{Have a look at it!}}" },
             {
-              ru: "Мы организуем вечеринку сегодня. Вы придете?",
+              ru: "Сегодня вечером у нас вечеринка. Вы придете?",
               en: "{{We're having a party tonight. Are you coming?}}",
             },
             {
@@ -491,7 +491,7 @@ export function AdvancedLesson06Part1() {
           items={[
             {
               en: "There have been many economic crises in this country since the end of World War II.",
-              ru: "В этой стране было много экономических кризисов после Второй мировой войны.",
+              ru: "В этой стране было много экономических кризисов с конца Второй мировой войны.",
             },
             {
               en: "I have never examined such strange phenomena.",
@@ -507,7 +507,7 @@ export function AdvancedLesson06Part1() {
             },
             {
               en: "The mass media are powerful these days.",
-              ru: "Средства массовой информации сегодня обладают большим влиянием.",
+              ru: "Средства массовой информации в наши дни могущественны.",
             },
           ]}
         />
@@ -545,7 +545,7 @@ export function AdvancedLesson06Part1() {
               en: "{{I can't believe that some people in our country are still illiterate.}}",
             },
             {
-              ru: "Их деятельность приносит вред нашей фирме.",
+              ru: "Их действия вредны для нашей компании.",
               en: "{{Their action is detrimental to our company.}}",
             },
             {
