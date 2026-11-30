@@ -378,7 +378,7 @@ export function BeginnerLesson17Part1() {
               ru: "За этими работами не обращались.",
               en: "These jobs {{were not applied}} for.",
             },
-            { ru: "Письмо было отправлено.", en: "The letter {{has been sent}}." },
+            { ru: "Письмо отправлено.", en: "The letter {{has been sent}}." },
             {
               ru: "(Эта) Комната используется нами.",
               en: "This room {{is used}} by us.",
@@ -393,17 +393,17 @@ export function BeginnerLesson17Part1() {
             },
             { ru: "Он был увиден нами.", en: "He {{was seen}} by us." },
             {
-              ru: "Наши заработки были повышены.",
+              ru: "Наши заработки повышены.",
               en: "Our wages {{have been}} raised.",
             },
             { ru: "Продаётся мало костюмов.", en: "Few suits {{are sold}}." },
             { ru: "Работа делается в спешке.", en: "The work {{is done}} in a hurry." },
             {
-              ru: "Вода была выпита животными.",
+              ru: "Вода выпита животными.",
               en: "The water {{has been drunk}} by the animals.",
             },
             {
-              ru: "Деньги были уплачены слишком поздно.",
+              ru: "Деньги уплачены слишком поздно.",
               en: "The money {{has been paid}} too late.",
             },
             {
@@ -418,7 +418,7 @@ export function BeginnerLesson17Part1() {
               ru: "Это было понятно всем (досл.: понято всеми).",
               en: "It {{was understood}} by everybody.",
             },
-            { ru: "Это было забыто.", en: "It {{has been forgotten}}." },
+            { ru: "Это забыто.", en: "It {{has been forgotten}}." },
             { ru: "Музыка была услышана ими.", en: "The music {{was heard}} by them." },
             { ru: "Тебя уволили с работы?", en: "{{Have}} you {{been fired}}?" },
             { ru: "Пальто было надето ею.", en: "The coat {{was put on}} by her." },
@@ -478,7 +478,7 @@ export function BeginnerLesson17Part1() {
             },
             { ru: "Это милые окрестности.", en: "{{These are nice surroundings.}}" },
             {
-              ru: "Его сбережения были использованы.",
+              ru: "Его сбережения использованы.",
               en: "{{His savings have been used.}}",
             },
           ]}

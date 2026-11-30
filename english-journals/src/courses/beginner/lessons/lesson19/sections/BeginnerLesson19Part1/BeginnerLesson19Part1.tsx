@@ -90,7 +90,7 @@ export function BeginnerLesson19Part1() {
             { ru: "Мы ждём оттепель.", en: "We are waiting for a {{thaw}}." },
             { ru: "Зимой дороги плохие.", en: "The {{roads}} are bad in winter." },
             { ru: "У Вас красивый зонт.", en: "You have a nice {{umbrella}}." },
-            { ru: "Весь день были ливни.", en: "There have been {{showers}} all day." },
+            { ru: "Весь день идут ливни.", en: "There have been {{showers}} all day." },
             { ru: "Солнечных периодов мало.", en: "There are few {{sunny spells}}." },
             {
               ru: "В тени жара не так тяжела (досл.: не так плоха).",

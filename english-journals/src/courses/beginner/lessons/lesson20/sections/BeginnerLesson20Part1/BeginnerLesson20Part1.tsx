@@ -56,7 +56,7 @@ export function BeginnerLesson20Part1() {
             },
             {
               en: "A boy was taken to hospital in an ambulance.",
-              ru: "(Какого-то) Мальчика забрали в больницу в машине скорой помощи.",
+              ru: "(Какого-то) Мальчика отвезли в больницу в машине скорой помощи.",
             },
             {
               en: "The onlookers wanted to see everything.",
@@ -437,7 +437,7 @@ export function BeginnerLesson20Part1() {
             },
             {
               en: "Nobody knows what caused the accident.",
-              ru: "Никто не знает, что послужило причиной несчастного случая.",
+              ru: "Никто не знает, что вызвало несчастный случай.",
             },
             {
               en: "A policeman directed the traffic.",

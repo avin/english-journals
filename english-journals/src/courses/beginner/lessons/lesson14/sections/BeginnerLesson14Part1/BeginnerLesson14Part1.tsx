@@ -318,7 +318,7 @@ export function BeginnerLesson14Part1() {
             { en: "Have you sold your car?", ru: "Ты продал свою машину?" },
             {
               en: "He cleaned his own shoes.",
-              ru: "Он чистил свои собственные туфли.",
+              ru: "Он почистил свои собственные туфли.",
             },
             { en: "They have found the tickets.", ru: "Они нашли (эти) билеты." },
             {
@@ -711,7 +711,7 @@ export function BeginnerLesson14Part1() {
             },
             { ru: "Они все почистили?", en: "{{Have they cleaned everything?}}" },
             {
-              ru: "Мы ничего не видим целый день.",
+              ru: "Мы ничего не видели целый день.",
               en: "{{We have seen nothing all day.}}",
             },
             { ru: "У нее уже новая машина.", en: "{{She has a new car already.}}" },
@@ -741,7 +741,7 @@ export function BeginnerLesson14Part1() {
             { ru: "Эти овощи чистые?", en: "{{Are these vegetables clean?}}" },
             { ru: "Это сделано из дерева.", en: "{{This is made of wood.}}" },
             {
-              ru: "Солнце светило, когда дети шли в школу.",
+              ru: "Солнце светило, когда дети пошли в школу.",
               en: "{{The sun was shining when the children went to school.}}",
             },
           ]}

@@ -618,7 +618,7 @@ export function BeginnerLesson10Part1() {
               ru: "Он читает разные газеты.",
               en: "He reads {{all kinds of}} newspapers.",
             },
-            { ru: "Пей молоко! Это хорошо.", en: "Drink {{milk}}. {{It}} is good." },
+            { ru: "Пей молоко. Это хорошо.", en: "Drink {{milk}}. {{It}} is good." },
             { ru: "Как у него дела?", en: "{{How}} is he?" },
             { ru: "Он писал в журнале.", en: "He wrote in a {{magazine}}." },
             { ru: "Она сделала (эту) работу.", en: "She has {{done}} the work." },
@@ -733,7 +733,7 @@ export function BeginnerLesson10Part1() {
               ru: "Я был в этом городе прошлой осенью.",
               en: "{{I was in this town last autumn.}}",
             },
-            { ru: "Посмотри на то животное!", en: "{{Look at that animal.}}" },
+            { ru: "Посмотри на то животное.", en: "{{Look at that animal.}}" },
             { ru: "Это - гусь.", en: "{{It is a goose.}}" },
             {
               ru: "(Эти) Инструменты - в (этом) сарае.",
@@ -763,7 +763,7 @@ export function BeginnerLesson10Part1() {
               en: "{{Put the lamp on the television set.}}",
             },
             { ru: "Пожалуйста, кофе с сахаром.", en: "{{Coffee with sugar, please.}}" },
-            { ru: "Вот, пожалуйста!", en: "{{Here you are.}}" },
+            { ru: "Вот, пожалуйста.", en: "{{Here you are.}}" },
             {
               ru: "Она дала мне другой галстук.",
               en: "{{She gave me the other tie.}}",

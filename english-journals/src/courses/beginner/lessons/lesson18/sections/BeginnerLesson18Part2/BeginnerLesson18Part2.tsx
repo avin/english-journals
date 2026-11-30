@@ -149,7 +149,7 @@ export function BeginnerLesson18Part2() {
               ru: "Он показал мне своё богатство.",
               en: "{{He showed his riches to me.}}",
             },
-            { ru: "Здесь нет на складе овса.", en: "{{Oats are not stocked here.}}" },
+            { ru: "Здесь не держат овёс на складе.", en: "{{Oats are not stocked here.}}" },
             { ru: "Мы начали поздно.", en: "{{We started late.}}" },
             {
               ru: "Их поддержали меньше всех.",

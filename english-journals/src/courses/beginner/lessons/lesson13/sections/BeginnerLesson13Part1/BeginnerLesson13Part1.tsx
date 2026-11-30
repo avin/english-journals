@@ -509,7 +509,7 @@ export function BeginnerLesson13Part1() {
               en: "{{She poured the tea while I boiled an egg.}}",
             },
             {
-              ru: "Эта жареная рыба невкусная?",
+              ru: "Разве эта жареная рыба не вкусная?",
               en: "{{Isn’t this fried fish delicious?}}",
             },
             {

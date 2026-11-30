@@ -101,7 +101,7 @@ export function BeginnerLesson20Part2() {
               en: "{{In this changeable weather I don’t forget my umbrella.}}",
             },
             {
-              ru: "Наш дом был сожжён на прошлой неделе.",
+              ru: "Наш дом был сожжён дотла на прошлой неделе.",
               en: "{{Our house was burnt down last week.}}",
             },
             { ru: "Мы проснулись от жары.", en: "{{We woke up because of the heat.}}" },

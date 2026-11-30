@@ -257,7 +257,7 @@ export function BeginnerLesson14Part2() {
               en: "{{Don’t drink beer when you have to drive.}}",
             },
             {
-              ru: "Ты вчера успел сесть (досл.: схватить) на автобус?",
+              ru: "Ты вчера успел на автобус (досл.: схватить)?",
               en: "{{Did you catch the bus yesterday?}}",
             },
             {

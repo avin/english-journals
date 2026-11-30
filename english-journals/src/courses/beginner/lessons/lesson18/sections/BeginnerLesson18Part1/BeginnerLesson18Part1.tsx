@@ -87,7 +87,7 @@ export function BeginnerLesson18Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Мы моем пол шваброй.", en: "We clean the floor with a {{mop}}." },
+            { ru: "Мы чистим пол шваброй.", en: "We clean the floor with a {{mop}}." },
             {
               ru: "Корзина для мусора была упакована.",
               en: "The {{rubbish bin}} was wrapped up.",

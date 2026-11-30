@@ -506,7 +506,7 @@ export function BeginnerLesson13Part2() {
               en: "{{He left the house in a hurry.}}",
             },
             {
-              ru: "Этот жареный картофель хороший на вкус.",
+              ru: "Эти жареные картофелины приятны на вкус.",
               en: "{{These fried potatoes taste good.}}",
             },
             { ru: "Он обрезает (свои) ногти.", en: "{{He is cutting his nails.}}" },

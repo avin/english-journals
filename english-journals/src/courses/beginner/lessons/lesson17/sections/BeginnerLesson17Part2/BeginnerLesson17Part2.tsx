@@ -552,7 +552,7 @@ export function BeginnerLesson17Part2() {
               ru: "Пятеро рабочих были уволены.",
               en: "{{Five labourers were fired.}}",
             },
-            { ru: "Ты что-то видел?", en: "{{Have you seen anything?}}" },
+            { ru: "Ты что-то увидел?", en: "{{Have you seen anything?}}" },
             {
               ru: "Дешёвые выгодные покупки упакованы.",
               en: "{{The cheap bargains are wrapped.}}",

@@ -89,7 +89,7 @@ export function BeginnerLesson15Part2() {
               en: "Their {{departure}} was in the afternoon.",
             },
             {
-              ru: "Мы живем возле мясного магазина.",
+              ru: "Мы живем рядом с мясным магазином.",
               en: "We live next to the {{butcher’s}}.",
             },
             { ru: "Это твой фургон?", en: "Is this your {{van}}?" },

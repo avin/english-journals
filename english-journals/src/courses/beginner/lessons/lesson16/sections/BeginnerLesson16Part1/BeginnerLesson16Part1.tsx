@@ -594,7 +594,7 @@ export function BeginnerLesson16Part1() {
               ru: "Облаков меньше, чем вчера.",
               en: "{{There are fewer clouds than yesterday.}}",
             },
-            { ru: "Твой воротник промок.", en: "{{Your collar is soaked.}}" },
+            { ru: "Твой воротник промокший.", en: "{{Your collar is soaked.}}" },
             {
               ru: "Это самая плохая шляпа, какую я когда-либо видел.",
               en: "{{This is the worst hat I have ever seen.}}",

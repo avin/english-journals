@@ -112,7 +112,7 @@ export function BeginnerLesson19Part2() {
               ru: "(Этот) Будильник неисправен.",
               en: "The {{alarm}} clock is out of order.",
             },
-            { ru: "(Эти) Коврики небольшие.", en: "{{The rugs}} are not large." },
+            { ru: "(Эти) Коврики не большие.", en: "{{The rugs}} are not large." },
             {
               ru: "Ей часто снятся кошмарные сны.",
               en: "She often has {{nightmares}}.",

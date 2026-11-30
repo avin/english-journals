@@ -474,11 +474,11 @@ export function BeginnerLesson15Part1() {
           items={[
             {
               en: "Don’t leave the door open if you go out.",
-              ru: "Не оставляй дверь открытой, если уходишь.",
+              ru: "Не оставляй дверь открытой, если выходишь.",
             },
             {
               en: "If you go out I will go with you.",
-              ru: "Если ты уходишь, я пойду с тобой.",
+              ru: "Если ты выйдешь, я пойду с тобой.",
             },
           ]}
         />
@@ -530,7 +530,7 @@ export function BeginnerLesson15Part1() {
             { en: "I saw him at my brother’s.", ru: "Я видел его у моего брата." },
             {
               en: "Have you ever been to St.John’s?",
-              ru: "Ты когда-нибудь бывал в соборе Св. Джона?",
+              ru: "Ты когда-нибудь бывал в Сент-Джонсе?",
             },
           ]}
         />
