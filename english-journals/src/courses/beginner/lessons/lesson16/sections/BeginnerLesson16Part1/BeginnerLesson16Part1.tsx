@@ -438,7 +438,7 @@ export function BeginnerLesson16Part1() {
             },
             {
               en: "Why haven’t you zipped it up?",
-              ru: "Почему ты не застегнул (куртку) на молнию?",
+              ru: "Почему ты не застегнул её (куртку) на молнию?",
             },
             {
               en: "He tried on the brown shoes.",
@@ -591,7 +591,7 @@ export function BeginnerLesson16Part1() {
               en: "{{They drink the least coffee.}}",
             },
             {
-              ru: "Туч меньше, чем вчера.",
+              ru: "Облаков меньше, чем вчера.",
               en: "{{There are fewer clouds than yesterday.}}",
             },
             { ru: "Твой воротник промок.", en: "{{Your collar is soaked.}}" },
@@ -640,7 +640,7 @@ export function BeginnerLesson16Part1() {
               ru: "Мы продали все наши блузки?",
               en: "{{Have we sold all our blouses?}}",
             },
-            { ru: "Мы были тут всё утро.", en: "{{We have been here all morning.}}" },
+            { ru: "Мы тут всё утро.", en: "{{We have been here all morning.}}" },
             { ru: "Мы переодеваемся.", en: "{{We are changing.}}" },
             {
               ru: "На прошлой неделе она потеряла свои серьги.",

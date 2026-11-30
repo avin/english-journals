@@ -21,7 +21,7 @@ export function Lesson21Continuation() {
             { ru: "тормоз", en: "{{brake}}" },
             { ru: "масло", en: "{{oil}}" },
             { ru: "бензин", en: "{{petrol}}" },
-            { ru: "грузовик", en: "{{lorry}}" },
+            { ru: "грузовая машина", en: "{{lorry}}" },
             { ru: "механик", en: "{{mechanic}}" },
           ]}
         />
@@ -488,7 +488,7 @@ export function Lesson21Continuation() {
               en: "{{I asked him to go to the play with me and he did so.}}",
             },
             {
-              ru: "Он движется спокойней, чем ты.",
+              ru: "Он движется тише, чем ты.",
               en: "{{He moves more quietly than you (do).}}",
             },
             {

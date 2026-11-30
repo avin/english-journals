@@ -204,7 +204,7 @@ export function BeginnerLesson09Part2() {
           direction="ru-en"
           items={[
             { ru: "Я снова слышу птиц.", en: "I hear the birds {{again}}." },
-            { ru: "Это наша последняя буханка.", en: "This is our {{last}} loaf." },
+            { ru: "Это наша последняя буханка хлеба.", en: "This is our {{last}} loaf." },
             { ru: "Он вошел передо мной.", en: "He entered {{before}} me." },
             { ru: "Она приходит каждый месяц.", en: "She comes {{every}} month." },
           ]}
@@ -264,7 +264,7 @@ export function BeginnerLesson09Part2() {
         </p>
         <VocabList
           items={[
-            { en: "potato — potatoes", ru: "картофель - картофелины" },
+            { en: "potato — potatoes", ru: "картофелина - картофелины" },
             { en: "tomato — tomatoes", ru: "помидор - помидоры" },
           ]}
         />
@@ -303,7 +303,7 @@ export function BeginnerLesson09Part2() {
             },
             { en: "My brother is a **policeman**.", ru: "Мой брат - полицейский." },
             { en: "Those **firemen** are tall.", ru: "Те пожарные высокие." },
-            { en: "Her sister is a **policewoman**.", ru: "Её сестра - полицейский." },
+            { en: "Her sister is a **policewoman**.", ru: "Её сестра - женщина-полицейский." },
             { en: "Do you like **potatoes**?", ru: "Тебе нравится картофель?" },
             { en: "**Tomatoes** are red.", ru: "Помидоры красные." },
             { en: "These are my **children**.", ru: "Это - мои дети." },
@@ -510,7 +510,7 @@ export function BeginnerLesson09Part2() {
             { en: "I have a nice tie.", ru: "{{У меня красивый галстук.}}" },
             {
               en: "Has she spoken to you again?",
-              ru: "{{Она говорила с тобой снова?}}",
+              ru: "{{Она снова поговорила с тобой?}}",
             },
             { en: "He gets up after eight.", ru: "{{Он встает после восьми.}}" },
             { en: "I want to buy a bookcase.", ru: "{{Я хочу купить книжный шкаф.}}" },

@@ -86,7 +86,7 @@ export function BeginnerLesson30Part1() {
             { en: "I read only the **headlines**.", ru: "Я читаю только заголовки." },
             {
               en: "He has had a **subscription** for many years.",
-              ru: "Он имеет подписку много лет.",
+              ru: "У него много лет подписка.",
             },
           ]}
         />
@@ -358,7 +358,7 @@ export function BeginnerLesson30Part1() {
               en: "We {{have}} not {{succeeded}} in returning in time.",
             },
             {
-              ru: "Они потратили полчаса на разговор.",
+              ru: "Они впустую потратили полчаса на разговор.",
               en: "They {{wasted}} half an hour talking.",
             },
             {
@@ -558,7 +558,7 @@ export function BeginnerLesson30Part1() {
               en: "{{The people visiting our village are from England.}}",
             },
             {
-              ru: "Кто эти люди, *которые там сидят?*",
+              ru: "Кто *сидящие там* люди?",
               en: "{{Who are the people sitting there?}}",
             },
             {
@@ -578,7 +578,7 @@ export function BeginnerLesson30Part1() {
               en: "{{There are always many people spending their holidays here.}}",
             },
             {
-              ru: "Там были люди, *которые продавали апельсины и виноград*.",
+              ru: "Были люди, *которые продавали апельсины и виноград*.",
               en: "{{There were people selling oranges and grapes.}}",
             },
             {
@@ -602,7 +602,7 @@ export function BeginnerLesson30Part1() {
               en: "{{He is the worst baker there is in our town.}}",
             },
             {
-              ru: "Я просил её дважды уйти тихо.",
+              ru: "Я попросил её дважды уйти тихо.",
               en: "{{I have asked her twice to leave quietly.}}",
             },
             {

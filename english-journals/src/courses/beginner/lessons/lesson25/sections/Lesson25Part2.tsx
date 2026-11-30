@@ -74,7 +74,7 @@ export function BeginnerLesson25Part2() {
             { en: "The **cattle** are grazing.", ru: "Крупный рогатый скот пасётся." },
             {
               en: "Is there much **cattle farming** in England?",
-              ru: "В Англии много животноводческих хозяйств?",
+              ru: "В Англии много занимаются выращиванием крупного рогатого скота?",
             },
             {
               en: "**Arable farming** is more important.",
@@ -137,7 +137,7 @@ export function BeginnerLesson25Part2() {
               en: "We sold our {{cattle}} last year.",
             },
             {
-              ru: "Животноводство здесь невозможно.",
+              ru: "Выращивание крупного рогатого скота здесь невозможно.",
               en: "{{Cattle}} farming is not possible here.",
             },
             { ru: "Я поймал крысу.", en: "I have caught a {{rat}}." },
@@ -156,7 +156,7 @@ export function BeginnerLesson25Part2() {
             { ru: "грызун", en: "{{rodent}}" },
             { ru: "сельская дорога", en: "{{country lane}}" },
             { ru: "смешанное хозяйство", en: "{{mixed farming}}" },
-            { ru: "скот", en: "{{cattle}}" },
+            { ru: "крупный рогатый скот", en: "{{cattle}}" },
             { ru: "огородное пугало", en: "{{scarecrow}}" },
             { ru: "земледельческое хозяйство", en: "{{arable farming}}" },
             { ru: "ворона", en: "{{crow}}" },
@@ -164,7 +164,7 @@ export function BeginnerLesson25Part2() {
             { ru: "крыса", en: "{{rat}}" },
             { ru: "молочные продукты", en: "{{dairy produce}}" },
             { ru: "(живая) изгородь", en: "{{hedge}}" },
-            { ru: "выращивание скота", en: "{{cattle farming}}" },
+            { ru: "выращивание крупного рогатого скота", en: "{{cattle farming}}" },
           ]}
         />
       </Group>
@@ -350,7 +350,7 @@ export function BeginnerLesson25Part2() {
               en: "What grows well {{along}} the roads?",
             },
             {
-              ru: "Что более выгодно, земледелие или животноводство?",
+              ru: "Что более выгодно, земледелие или выращивание крупного рогатого скота?",
               en: "Which is more {{profitable}}, arable farming or cattle farming?",
             },
             { ru: "Грызуны очень вредны.", en: "Rodents are very {{harmful}}." },
@@ -375,7 +375,7 @@ export function BeginnerLesson25Part2() {
             { ru: "вдоль", en: "{{along}}" },
             { ru: "вредный", en: "{{harmful}}" },
             { ru: "конечно, естественно", en: "{{of course}}" },
-            { ru: "прибыльный, доходный", en: "{{profitable}}" },
+            { ru: "выгодный, полезный", en: "{{profitable}}" },
             { ru: "мокрый, сырой, влажный", en: "{{wet}}" },
           ]}
         />
@@ -578,7 +578,7 @@ export function BeginnerLesson25Part2() {
               en: "{{Only the fertile fields will yield a good crop.}}",
             },
             {
-              ru: "Скот пасся на пастбищах.",
+              ru: "Крупный рогатый скот пасся на пастбищах.",
               en: "{{The cattle grazed in the pastures.}}",
             },
             { ru: "В нашем амбаре крысы.", en: "{{There are rats in our barn.}}" },

@@ -104,7 +104,7 @@ export function BeginnerLesson11Part1() {
               en: "The {{wind}} enters through the window.",
             },
             {
-              ru: "Я должен работать в холоде.",
+              ru: "Я должен работать на холоде.",
               en: "I have to work in the {{cold}}.",
             },
           ]}
@@ -354,9 +354,9 @@ export function BeginnerLesson11Part1() {
             { en: "They **ate** much that day.", ru: "Они много ели в тот день." },
             {
               en: "Have you **kept** your cigarettes?",
-              ru: "Ты держал свои сигареты?",
+              ru: "Ты сохранил свои сигареты?",
             },
-            { en: "She **taught** me that song.", ru: "Она учила меня той песне." },
+            { en: "She **taught** me that song.", ru: "Она научила меня той песне." },
             { en: "I have **heard** you.", ru: "Я услышал тебя." },
           ]}
         />
@@ -398,7 +398,7 @@ export function BeginnerLesson11Part1() {
               en: "We {{ate}} two loaves last night.",
             },
             {
-              ru: "Они принесли эти инструменты? (*наст. заверш. вр.*)",
+              ru: "Они принесли инструменты? (*наст. заверш. вр.*)",
               en: "{{Have}} they {{brought}} the tools?",
             },
             {
@@ -414,7 +414,7 @@ export function BeginnerLesson11Part1() {
               en: "They {{taught}} me to read at school.",
             },
             {
-              ru: "Я держал все свои книги. (*наст. заверш. вр.*)",
+              ru: "Я сохранил все свои книги. (*наст. заверш. вр.*)",
               en: "I {{have kept}} all my books.",
             },
           ]}

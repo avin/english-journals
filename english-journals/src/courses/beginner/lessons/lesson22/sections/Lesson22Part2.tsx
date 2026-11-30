@@ -86,7 +86,7 @@ export function BeginnerLesson22Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Прошлой ночью мы смотрели волнующую пьесу.",
+              ru: "Прошлой ночью мы видели волнующую пьесу.",
               en: "{{We saw a moving play last night.}}",
             },
             {
@@ -198,7 +198,7 @@ export function BeginnerLesson22Part2() {
               en: "{{We wanted to buy a car and we chose the economical one.}}",
             },
             {
-              ru: "Более дешевый из этих двух автомобилей - надёжный (автомобиль).",
+              ru: "Более дешевый из двух автомобилей - надёжный (автомобиль).",
               en: "{{The cheaper of the two cars is a reliable one.}}",
             },
             { ru: "Обязательно проверь масло!", en: "{{Do check the oil!}}" },

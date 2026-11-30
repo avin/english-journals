@@ -87,7 +87,7 @@ export function BeginnerLesson21Part1() {
             },
             { ru: "Эта пьеса очень короткая.", en: "This {{play}} is very short." },
             { ru: "Он знает их ситуацию?", en: "Does he know their {{situation}}?" },
-            { ru: "Делай своё задание спокойно!", en: "Do your {{task}} quietly!" },
+            { ru: "Делай своё задание тихо!", en: "Do your {{task}} quietly!" },
             {
               ru: "Это последняя сцена фильма.",
               en: "This is the last {{scene}} of the {{film}}.",
@@ -150,7 +150,7 @@ export function BeginnerLesson21Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "This job is exhausting.", ru: "Эта работа утомительна." },
+            { en: "This job is exhausting.", ru: "Эта работа изнурительна." },
             { en: "The difference is striking.", ru: "Разница поразительна." },
             { en: "The work is tiring.", ru: "Работа утомительна." },
             { en: "His gesture was inviting.", ru: "Его жест был приглашающим." },
@@ -302,7 +302,7 @@ export function BeginnerLesson21Part1() {
             },
             {
               en: "Which of these cats do you want? Give me the black one.",
-              ru: "Которого из этих котов ты хочешь? Дайте мне (того) чёрного.",
+              ru: "Которого из этих котов ты хочешь? Дай мне (того) чёрного.",
             },
             {
               en: "Which summer was that? The one we spent together.",
@@ -356,7 +356,7 @@ export function BeginnerLesson21Part1() {
               en: "I have many clocks, but no modern {{ones}}.",
             },
             {
-              ru: "Он потерял часы и заплатил много денег за новые.",
+              ru: "Он потерял свои часы и заплатил много денег за новые.",
               en: "He lost his watch and paid a lot of money for a new {{one}}.",
             },
             {
@@ -454,7 +454,7 @@ export function BeginnerLesson21Part1() {
             { en: "I can move again!", ru: "Я снова могу двигаться!" },
             { en: "Can you move that table?", ru: "Ты можешь передвинуть тот стол?" },
             { en: "The cars alarmed the animals.", ru: "Машины встревожили животных." },
-            { en: "Which of these have you chosen?", ru: "Какой из них ты выбрал?" },
+            { en: "Which of these have you chosen?", ru: "Какой из этих ты выбрал?" },
             { en: "The spy hid for a long time.", ru: "Шпион скрывался долгое время." },
             { en: "The news disappointed him.", ru: "(Эти) Новости его разочаровали." },
             { en: "It has excited us very much.", ru: "Это нас очень взволновало." },

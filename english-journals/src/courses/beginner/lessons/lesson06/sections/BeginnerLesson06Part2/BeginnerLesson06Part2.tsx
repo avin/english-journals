@@ -141,11 +141,11 @@ export function BeginnerLesson06Part2() {
             { ru: "Я бывала в Париже.", en: "{{I have been to Paris.}}" },
             { ru: "Мы были там два месяца.", en: "{{We were there for two months.}}" },
             {
-              ru: "Я была вместе с моим отцом.",
+              ru: "Я была с моим отцом.",
               en: "{{I was with my father.}}",
             },
             {
-              ru: "Твоя сестра платит какие-то (немного) деньги.",
+              ru: "Твоя сестра платит какие-то деньги (немного).",
               en: "{{Your sister pays some money.}}",
             },
             {
@@ -183,7 +183,7 @@ export function BeginnerLesson06Part2() {
               en: "{{I have many questions for you.}}",
             },
             {
-              ru: "Потребуется два часа, чтобы отвезти её домой.",
+              ru: "Потребуется два часа, чтобы отвести её домой.",
               en: "{{It will take two hours to take her home.}}",
             },
             {
@@ -231,7 +231,7 @@ export function BeginnerLesson06Part2() {
               en: "{{I have your book in my hands.}}",
             },
             {
-              ru: "На том столе много ручек.",
+              ru: "На том письменном столе много ручек.",
               en: "{{There are many pens on that desk.}}",
             },
             {
@@ -274,7 +274,7 @@ export function BeginnerLesson06Part2() {
               en: "{{I have been to that cheap restaurant a few times.}}",
             },
             {
-              ru: "Я должен прийти на фабрику в пятницу, в десять часов.",
+              ru: "Я должен прийти на фабрику в десять часов в пятницу.",
               en: "{{I have to come to the factory at ten o’clock on Friday.}}",
             },
             {

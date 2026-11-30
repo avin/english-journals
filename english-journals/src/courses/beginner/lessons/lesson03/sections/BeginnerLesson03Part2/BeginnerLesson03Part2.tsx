@@ -448,7 +448,7 @@ export function BeginnerLesson03Part2() {
             },
             {
               en: "She also gets one room in his office.",
-              ru: "{{Она также получает одну комнату в его бюро.}}",
+              ru: "{{Она также получает одну комнату в его офисе.}}",
             },
             {
               en: "Doesn’t he often ask for seven nice bicycles?",

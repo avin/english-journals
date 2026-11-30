@@ -173,7 +173,7 @@ export function BeginnerLesson18Part2() {
               en: "{{The potatoes haven’t been peeled yet.}}",
             },
             {
-              ru: "Сегодня нет никаких дешёвых товаров.",
+              ru: "Сегодня нет никаких выгодных покупок.",
               en: "{{There are no bargains today.}}",
             },
             {

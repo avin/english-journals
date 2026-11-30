@@ -174,7 +174,7 @@ export function BeginnerLesson04Part2() {
               en: "{{I often have a good time in that town.}}",
             },
             {
-              ru: "Она просит отдать это Тому в первый день.",
+              ru: "Она просит дать это Тому в первый день.",
               en: "{{She asks to give this to Tom on the first day.}}",
             },
             {
@@ -313,7 +313,7 @@ export function BeginnerLesson04Part2() {
               en: "{{Then she sees the big chair.}}",
             },
             {
-              ru: "Она достает часы и дает их Джону.",
+              ru: "Она получает часы и дает их Джону.",
               en: "{{She gets a clock and gives it to John.}}",
             },
             {

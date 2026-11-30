@@ -613,7 +613,7 @@ export function BeginnerLesson10Part1() {
           direction="ru-en"
           items={[
             { ru: "Март - весенний месяц.", en: "March is a {{spring}} month." },
-            { ru: "Идем со мной!", en: "Come {{with}} me." },
+            { ru: "Иди со мной.", en: "Come {{with}} me." },
             {
               ru: "Он читает разные газеты.",
               en: "He reads {{all kinds of}} newspapers.",
@@ -655,7 +655,7 @@ export function BeginnerLesson10Part1() {
             },
             {
               en: "There are all kinds of trees there.",
-              ru: "{{Там есть разные деревья.}}",
+              ru: "{{Там разные деревья.}}",
             },
             { en: "Do all cats like milk?", ru: "{{Всем кошкам нравится молоко?}}" },
             { en: "The match was in the evening.", ru: "{{(Этот) Матч был вечером.}}" },
@@ -783,7 +783,7 @@ export function BeginnerLesson10Part1() {
               ru: "Прошлой ночью он видел Луну.",
               en: "{{He saw the Moon last night.}}",
             },
-            { ru: "Это картофель?", en: "{{Is it a potato?}}" },
+            { ru: "Это картофелина?", en: "{{Is it a potato?}}" },
             {
               ru: "Она водила быструю машину.",
               en: "{{She drove a fast car.}}",

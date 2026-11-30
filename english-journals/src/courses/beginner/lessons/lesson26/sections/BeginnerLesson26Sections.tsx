@@ -57,7 +57,7 @@ export function BeginnerLesson26Part1() {
           items={[
             {
               en: "There hasn't been much **frost** yet.",
-              ru: "Много мороза ещё не было.",
+              ru: "Сильного мороза ещё не было.",
             },
             { en: "The **ditches** are frozen over.", ru: "Канавы замёрзли." },
             {
@@ -127,7 +127,7 @@ export function BeginnerLesson26Part1() {
               en: "The {{hailstones}} were as big as eggs.",
             },
             {
-              ru: "После дождя часто бывает радуга.",
+              ru: "После ливня часто бывает радуга.",
               en: "There is often a {{rainbow}} after a shower.",
             },
             {
@@ -462,7 +462,7 @@ export function BeginnerLesson26Part1() {
               en: "Who {{damaged}} our car last night?",
             },
             {
-              ru: "До сих пор это кажется бесполезным.",
+              ru: "До сих пор это казалось бесполезным.",
               en: "It has {{seemed}} useless till now.",
             },
             {
@@ -630,7 +630,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "Don't tell me anything that isn't true.",
-              ru: "Не говори мне ничего, что не правда.",
+              ru: "Не говори мне ничего, что неправда.",
             },
             {
               en: "The few guests that were still there were leaving.",
@@ -764,7 +764,7 @@ export function BeginnerLesson26Part1() {
               en: "{{I wish the weather were not so unsettled.}}",
             },
             {
-              ru: "Немногое было видно нам в сумерках.",
+              ru: "В сумерках мы могли увидеть немногое.",
               en: "{{There was not much that we could see at twilight.}}",
             },
           ]}

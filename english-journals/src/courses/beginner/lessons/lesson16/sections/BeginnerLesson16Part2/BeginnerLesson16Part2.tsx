@@ -122,7 +122,7 @@ export function BeginnerLesson16Part2() {
               en: "{{It is more difficult when it is dark.}}",
             },
             {
-              ru: "(Эта) Библиотека рядом с пекарней.",
+              ru: "(Эта) библиотека рядом с пекарней.",
               en: "{{The library is next to the baker’s.}}",
             },
             { ru: "Мы стали соседями.", en: "{{We have become neighbours.}}" },
@@ -164,7 +164,7 @@ export function BeginnerLesson16Part2() {
               ru: "Мой отец - владелец бакалейного магазина.",
               en: "{{My father is a grocer.}}",
             },
-            { ru: "Он такой старый, как ты.", en: "{{He is as old as you.}}" },
+            { ru: "Он такой же старый, как ты.", en: "{{He is as old as you.}}" },
             {
               ru: "Мы проводили наши перерывы на улице.",
               en: "{{We spent our breaks outside.}}",
@@ -199,7 +199,7 @@ export function BeginnerLesson16Part2() {
               en: "{{The food was worse there than at home.}}",
             },
             {
-              ru: "Он застегнул своё непромокаемое пальто на молнию.",
+              ru: "Он застегнул своё водонепроницаемое пальто на молнию.",
               en: "{{He zipped up his waterproof coat.}}",
             },
             {

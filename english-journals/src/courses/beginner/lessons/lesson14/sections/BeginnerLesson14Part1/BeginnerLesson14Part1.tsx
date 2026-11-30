@@ -230,7 +230,7 @@ export function BeginnerLesson14Part1() {
               en: "{{She has a radio of her own.}}",
             },
             {
-              ru: "Я не чувствую своих собственных пальцев на ногах.",
+              ru: "Я не могу почувствовать свои собственные пальцы на ногах.",
               en: "{{I can’t feel my own toes.}}",
             },
             {
@@ -711,7 +711,7 @@ export function BeginnerLesson14Part1() {
             },
             { ru: "Они все почистили?", en: "{{Have they cleaned everything?}}" },
             {
-              ru: "Мы ничего не видели целый день.",
+              ru: "Мы ничего не видим целый день.",
               en: "{{We have seen nothing all day.}}",
             },
             { ru: "У нее уже новая машина.", en: "{{She has a new car already.}}" },

@@ -332,7 +332,7 @@ export function BeginnerLesson05Part1() {
             { en: "She **loves our** son.", ru: "Она любит нашего сына." },
             { en: "They **read your** letter.", ru: "Они читают твое письмо." },
             { en: "He **comes** to **our** house.", ru: "Он приходит в наш дом." },
-            { en: "I **talk** with **their** father.", ru: "Я беседую с их отцом." },
+            { en: "I **talk** with **their** father.", ru: "Я разговариваю с их отцом." },
             { en: "I **love your** country.", ru: "Я люблю Вашу страну." },
             { en: "We **understand their** books.", ru: "Мы понимаем их книги." },
           ]}

@@ -138,7 +138,7 @@ export function BeginnerLesson26Part2() {
               en: "{{The cattle are suffering from the raw cold.}}",
             },
             {
-              ru: "Это пастбище слишком мокрое.",
+              ru: "Это пастбище намного мокрее, чем нужно.",
               en: "{{This pasture is much too wet.}}",
             },
             {

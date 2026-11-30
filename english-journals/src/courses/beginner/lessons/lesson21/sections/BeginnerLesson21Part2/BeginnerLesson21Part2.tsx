@@ -116,7 +116,7 @@ export function BeginnerLesson21Part2() {
               en: "{{Petrol}} is expensive in this country.",
             },
             {
-              ru: "Этот аккумулятор испорчен.",
+              ru: "Этот аккумулятор неисправен.",
               en: "This {{battery}} is out of order.",
             },
             {

@@ -56,7 +56,7 @@ export function BeginnerLesson08Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "There is snow in **winter**.", ru: "Зимой есть снег." },
+            { en: "There is snow in **winter**.", ru: "Зимой бывает снег." },
             {
               en: "You have to pay **the barber**.",
               ru: "Ты должен заплатить (этому) парикмахеру.",
@@ -220,7 +220,7 @@ export function BeginnerLesson08Part1() {
             { ru: "В августе тридцать дней?", en: "Does August have {{thirty}} days?" },
             { ru: "Этот парикмахер - мой брат.", en: "This {{barber}} is my brother." },
             {
-              ru: "Некоторые мужчины имеют мало волос.",
+              ru: "У некоторых мужчин мало волос.",
               en: "Some {{men}} have little hair.",
             },
             { ru: "Мы живем на Западе.", en: "We live in the {{West}}." },
@@ -435,7 +435,7 @@ export function BeginnerLesson08Part1() {
               en: "{{We talked for almost twenty minutes.}}",
             },
             { ru: "Ты хочешь все книги?", en: "{{Do you want all the books?}}" },
-            { ru: "Что еще есть выпить?", en: "{{What else is there to drink?}}" },
+            { ru: "Что еще можно выпить?", en: "{{What else is there to drink?}}" },
           ]}
         />
       </Group>
@@ -535,7 +535,7 @@ export function BeginnerLesson08Part1() {
             { en: "to put", ru: "помещать, ставить, класть" },
             { en: "to make", ru: "делать, творить" },
             { en: "to cut", ru: "резать, отделять" },
-            { en: "to rain", ru: "падать (только о дожде)" },
+            { en: "to rain", ru: "идти (только о дожде)" },
             { en: "to shine", ru: "светить" },
           ]}
         />
@@ -576,7 +576,7 @@ export function BeginnerLesson08Part1() {
             { en: "We **made** a chair.", ru: "Мы сделали стул." },
             {
               en: "It **rained a lot** in August.",
-              ru: "В августе много шел дождь.",
+              ru: "В августе шло много дождей.",
             },
             { en: "I **cut** my hand yesterday.", ru: "Я вчера порезал (свою) руку." },
             { en: "We **must** go together.", ru: "Мы должны идти вместе." },
@@ -626,18 +626,18 @@ export function BeginnerLesson08Part1() {
           items={[
             { en: "I know these men.", ru: "{{Я знаю этих мужчин.}}" },
             { en: "This plane is bigger.", ru: "{{Этот самолет больше.}}" },
-            { en: "What date is it?", ru: "{{Какая дата? Какое число?}}" },
+            { en: "What date is it?", ru: "{{Какое число?}}" },
             { en: "It is the first of August.", ru: "{{Первое августа.}}" },
             { en: "She has brown hair.", ru: "{{У неё каштановые волосы.}}" },
             {
               en: "There are more than forty cars.",
-              ru: "{{Есть больше, чем сорок машин.}}",
+              ru: "{{Машин больше сорока.}}",
             },
             { en: "We took the apples.", ru: "{{Мы взяли (эти) яблоки.}}" },
             { en: "I will soon forget it.", ru: "{{Я скоро это забуду.}}" },
             { en: "She likes black cats.", ru: "{{Ей нравятся чёрные коты.}}" },
             { en: "The barber is tall.", ru: "{{(Этот) Парикмахер высокий.}}" },
-            { en: "It has not rained much.", ru: "{{Дождь не шёл много.}}" },
+            { en: "It has not rained much.", ru: "{{Выпало немного дождя.}}" },
             { en: "We must go to school.", ru: "{{Мы должны идти в школу.}}" },
             { en: "My legs are too short.", ru: "{{Мои ноги слишком короткие.}}" },
             {

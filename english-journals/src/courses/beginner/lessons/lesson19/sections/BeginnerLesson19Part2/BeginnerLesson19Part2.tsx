@@ -502,7 +502,7 @@ export function BeginnerLesson19Part2() {
               en: "I always get sleepy late at night.",
               ru: "Поздно ночью я всегда становлюсь сонным.",
             },
-            { en: "They undressed in a hurry.", ru: "Они раздевались в спешке." },
+            { en: "They undressed in a hurry.", ru: "Они разделись в спешке." },
             { en: "We woke up at seven.", ru: "Мы проснулись в семь." },
             {
               en: "He has snored for hours now.",
@@ -520,10 +520,10 @@ export function BeginnerLesson19Part2() {
           items={[
             { ru: "Становится туманно.", en: "It is {{getting}} foggy." },
             { ru: "Дети разделись.", en: "The children have {{undressed}}." },
-            { ru: "Ей никогда не снилось.", en: "She has never {{dreamt}}." },
+            { ru: "Ей никогда не снились сны.", en: "She has never {{dreamt}}." },
             { ru: "Мы должны побриться раньше.", en: "We have to {{shave}} earlier." },
             { ru: "Ты обычно храпишь?", en: "Do you usually {{snore}}?" },
-            { ru: "Мы еще толком не проснулись.", en: "We have hardly {{woken up}}." },
+            { ru: "Мы едва проснулись.", en: "We have hardly {{woken up}}." },
             { ru: "Они проснулись до шести.", en: "They {{woke up}} before six." },
             {
               ru: "Алекс всегда брился в (этой) спальне.",

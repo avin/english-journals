@@ -45,7 +45,7 @@ export function BeginnerLesson05Part2() {
             },
             { en: "Today it is **Sunday**.", ru: "Сегодня воскресенье." },
             { en: "A pen is on **the bed**.", ru: "Ручка на кровати." },
-            { en: "**Friday** is not a nice day.", ru: "Пятница - неприятный день." },
+            { en: "**Friday** is not a nice day.", ru: "Пятница - нехороший день." },
           ]}
         />
       </Group>
@@ -63,7 +63,7 @@ export function BeginnerLesson05Part2() {
               en: "He asks, «Is the {{baby}} all right?»",
             },
             {
-              ru: "Да. Ребенок в своей кровати.",
+              ru: "Да, ребенок в своей кровати.",
               en: "Yes, the {{baby}} is in its {{bed}}.",
             },
             {
@@ -172,7 +172,7 @@ export function BeginnerLesson05Part2() {
             },
             { ru: "(Эта) Кровать в той комнате.", en: "{{The bed is in that room.}}" },
             { ru: "(Этот) Младенец - ее сын.", en: "{{The baby is her son.}}" },
-            { ru: "Здесь их белые столы.", en: "{{Here are their white desks.}}" },
+            { ru: "Здесь их белые письменные столы.", en: "{{Here are their white desks.}}" },
             {
               ru: "Кто в этом месяце в Англии?",
               en: "{{Who is in England this month?}}",
@@ -401,7 +401,7 @@ export function BeginnerLesson05Part2() {
             },
             {
               en: "**Please** take the baby home.",
-              ru: "Пожалуйста, возьми ребенка домой.",
+              ru: "Пожалуйста, отведи ребенка домой.",
             },
             { en: "**Please** come in.", ru: "Пожалуйста, войдите." },
             { en: "Yes, **please**.", ru: "Да, пожалуйста." },
@@ -589,7 +589,7 @@ export function BeginnerLesson05Part2() {
             { ru: "(Этот) Самолет летает.", en: "{{The aeroplane flies.}}" },
             { ru: "(Этот) Младенец Вам улыбается.", en: "{{The baby smiles at you.}}" },
             {
-              ru: "У них (досл.: Они имеют) двенадцать столов.",
+              ru: "У них (досл.: Они имеют) двенадцать письменных столов.",
               en: "{{They have twelve desks.}}",
             },
             {
@@ -599,7 +599,7 @@ export function BeginnerLesson05Part2() {
             { ru: "Пожалуйста, приходите завтра.", en: "{{Please come tomorrow.}}" },
             { ru: "Кто смотрит на него?", en: "{{Who looks at him?}}" },
             {
-              ru: "Что ты делаешь в этой часовне?",
+              ru: "Что ты делаешь в часовне?",
               en: "{{What do you do in the chapel?}}",
             },
             {
@@ -621,7 +621,7 @@ export function BeginnerLesson05Part2() {
             { ru: "Разве ты не ешь в пятницу?", en: "{{Don’t you eat on Friday?}}" },
             { ru: "Младенец с большим ртом.", en: "{{A baby with a big mouth.}}" },
             {
-              ru: "Они улетели в воскресенье самолетом.",
+              ru: "Они полетели на самолете в воскресенье.",
               en: "{{They went by aeroplane on Sunday.}}",
             },
             { ru: "У кого хорошие глаза?", en: "{{Who has good eyes?}}" },

@@ -619,7 +619,7 @@ export function BeginnerLesson27Part2() {
               en: "They’ll soon {{release}} the innocent man.",
             },
             {
-              ru: "Кто был обвинён во взломе?",
+              ru: "Кто обвинён во взломе?",
               en: "Who {{has been accused}} of the burglary?",
             },
             {
@@ -651,7 +651,7 @@ export function BeginnerLesson27Part2() {
             },
             {
               en: "They told him yesterday that they **had fired** two of his colleagues that morning.",
-              ru: "Вчера ему сказали, что в то утро уволили двух его коллег.",
+              ru: "Вчера они сказали ему, что в то утро уволили двух его коллег.",
             },
             {
               en: "In his letter he said that he **had sold** his old car a week before.",
@@ -693,7 +693,7 @@ export function BeginnerLesson27Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "В прошлом месяце тот преступник сидел в тюрьме пять лет.",
+              ru: "В прошлом месяце тот преступник сидел в тюрьме уже пять лет.",
               en: "{{Last month that criminal had been in prison for five years.}}",
             },
             {

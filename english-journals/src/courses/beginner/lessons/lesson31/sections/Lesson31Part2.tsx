@@ -23,7 +23,7 @@ export function BeginnerLesson31Part2() {
             { en: "ally", ru: "союзник" },
             { en: "cartridge", ru: "патрон" },
             { en: "atomic bomb", ru: "атомная бомба" },
-            { en: "battle", ru: "битва, борьба" },
+            { en: "battle", ru: "битва, бой" },
             { en: "submarine", ru: "подводная лодка" },
           ]}
         />
@@ -37,7 +37,7 @@ export function BeginnerLesson31Part2() {
           items={[
             { en: "enemy", ru: "враг, неприятель" },
             { en: "ally", ru: "союзник" },
-            { en: "battle", ru: "битва, борьба" },
+            { en: "battle", ru: "битва, бой" },
             { en: "navy", ru: "военно-морской флот" },
             { en: "cartridge", ru: "патрон" },
             { en: "submarine", ru: "подводная лодка" },
@@ -162,7 +162,7 @@ export function BeginnerLesson31Part2() {
             { ru: "оружие", en: "{{weapon}}" },
             { ru: "патрон", en: "{{cartridge}}" },
             { ru: "подводная лодка", en: "{{submarine}}" },
-            { ru: "битва, борьба", en: "{{battle}}" },
+            { ru: "битва, бой", en: "{{battle}}" },
             { ru: "союзник", en: "{{ally}}" },
             { ru: "гражданский", en: "{{civilian}}" },
             { ru: "военно-морской флот", en: "{{navy}}" },
@@ -184,7 +184,7 @@ export function BeginnerLesson31Part2() {
           <strong>While their children were still at school</strong>, the parents made everything
           ready for their departure.
           <br />
-          <em>Пока их дети были в школе</em>, родители подготовили все к их отъезду.
+          <em>Пока их дети все еще были в школе</em>, родители подготовили все к их отъезду.
         </p>
         <p>
           <em>
@@ -206,7 +206,7 @@ export function BeginnerLesson31Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "В то время, как вдали появились темные тучи, небо над нашими головами было все еще синим.",
+              ru: "В то время как вдали появлялись темные тучи, небо над нашими головами было все еще синим.",
               en: "{{Dark clouds appearing in the distance}}, the sky over our heads was still blue.",
             },
             {
@@ -264,7 +264,7 @@ export function BeginnerLesson31Part2() {
             },
             {
               en: "Their planes are only lightly **armoured**.",
-              ru: "Их самолеты только легко бронированы.",
+              ru: "Их самолеты лишь слегка бронированы.",
             },
           ]}
         />
@@ -275,7 +275,7 @@ export function BeginnerLesson31Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Враг имеет две атомные подводные лодки.",
+              ru: "Враг имеет две ядерные подводные лодки.",
               en: "The enemy has two {{nuclear}} submarines.",
             },
             {
@@ -440,11 +440,11 @@ export function BeginnerLesson31Part2() {
               en: "We {{sank}} the ship at midnight.",
             },
             {
-              ru: "Я еще никогда ни в кого не стрелял.",
+              ru: "Я никогда ни в кого не стрелял.",
               en: "I {{have}} never {{fired}} at anybody.",
             },
             {
-              ru: "Самолеты тяжело вооружены.",
+              ru: "Самолеты мощно вооружены.",
               en: "The planes {{are}} heavily {{armed}}.",
             },
             {

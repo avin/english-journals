@@ -326,7 +326,7 @@ export function BeginnerLesson06Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я плачу тебе какие-то (немного) деньги.",
+              ru: "Я плачу тебе деньги (немного).",
               en: "{{I pay you some money.}}",
             },
             { ru: "Вчера я пошел домой.", en: "{{Yesterday I went home.}}" },
@@ -340,7 +340,7 @@ export function BeginnerLesson06Part1() {
               ru: "Ему нравится держать это животное.",
               en: "{{He likes to keep this animal.}}",
             },
-            { ru: "Это неправильный способ.", en: "{{This is not the right way.}}" },
+            { ru: "Это не правильный способ.", en: "{{This is not the right way.}}" },
             {
               ru: "Иногда он посещает две почты.",
               en: "{{Sometimes he visits two post offices.}}",
@@ -418,7 +418,7 @@ export function BeginnerLesson06Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я не была на почте больше, чем двенадцать недель.",
+              ru: "Я больше двенадцати недель не хожу на почту.",
               en: "{{I haven’t been to the post office for more than twelve weeks.}}",
             },
             {
@@ -464,7 +464,7 @@ export function BeginnerLesson06Part1() {
               ru: "(Есть) Больше, чем пять рыбин.",
               en: "{{There are more than five fish.}}",
             },
-            { ru: "(Эта) Рыба недорогая.", en: "{{The fish is not expensive.}}" },
+            { ru: "(Эта) Рыба не дорогая.", en: "{{The fish is not expensive.}}" },
             {
               ru: "В среду мы пойдем вместе.",
               en: "{{On Wednesday we’ll go together.}}",
@@ -599,7 +599,7 @@ export function BeginnerLesson06Part1() {
             { ru: "наши книги", en: "{{our}} books" },
             { ru: "моя дочь", en: "{{my}} daughter" },
             { ru: "ваш сын", en: "{{your}} son" },
-            { ru: "их бюро", en: "{{their}} office" },
+            { ru: "их офис", en: "{{their}} office" },
           ]}
         />
       </Group>
@@ -710,7 +710,7 @@ export function BeginnerLesson06Part1() {
           direction="ru-en"
           items={[
             { ru: "Это моя сестра.", en: "{{This is my sister.}}" },
-            { ru: "У нас есть зеленый сад.", en: "{{We have a green garden.}}" },
+            { ru: "У нас зеленый сад.", en: "{{We have a green garden.}}" },
             {
               ru: "Имеется (существует) больше, чем три способа (пути).",
               en: "{{There are more than three ways.}}",
@@ -722,7 +722,7 @@ export function BeginnerLesson06Part1() {
               ru: "Я храню этот дорогой костюм.",
               en: "{{I keep this expensive suit.}}",
             },
-            { ru: "Он видит много рыбы (рыбин).", en: "{{He sees many fish.}}" },
+            { ru: "Он видит много рыб (рыбин).", en: "{{He sees many fish.}}" },
             {
               ru: "У меня нет денег, чтобы заплатить тебе.",
               en: "{{I have no money to pay you.}}",
@@ -745,7 +745,7 @@ export function BeginnerLesson06Part1() {
             },
             { ru: "Он приедет завтра.", en: "{{He will come tomorrow.}}" },
             {
-              ru: "Я буду пытаться выехать в пятницу.",
+              ru: "Я попробую пойти в пятницу.",
               en: "{{I will try to go on Friday.}}",
             },
             { ru: "Эти дома дешёвые.", en: "{{These houses are cheap.}}" },

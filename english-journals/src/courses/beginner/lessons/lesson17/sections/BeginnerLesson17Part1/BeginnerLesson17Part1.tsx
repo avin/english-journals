@@ -209,7 +209,7 @@ export function BeginnerLesson17Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "The door is opened.", ru: "Дверь открыта." },
+            { en: "The door is opened.", ru: "Дверь открывается." },
             { en: "We are visited.", ru: "Нас посещают." },
             { en: "The letter is written.", ru: "Письмо пишется." },
             { en: "The book is returned.", ru: "Книга возвращается." },

@@ -58,7 +58,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "How many **tanks** has the enemy got?",
-              ru: "Сколько танков у противника?",
+              ru: "Сколько танков у врага?",
             },
             {
               en: "**Aircraft carriers** are enormous ships.",
@@ -149,7 +149,7 @@ export function BeginnerLesson32Part1() {
               en: "These {{measures}} are not sufficient.",
             },
             {
-              ru: "У нас нет боеприпасов для этого оружия.",
+              ru: "У нас нет боеприпасов для этих видов оружия.",
               en: "We have no {{ammunition}} for these weapons.",
             },
           ]}
@@ -303,7 +303,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "He was looking for cheap curtains, but he didn’t see **any**.",
-              ru: "Он искал дешевые занавески, но не видел *никаких*.",
+              ru: "Он искал дешевые занавески, но не увидел *никаких*.",
             },
             {
               en: "I know those batteries are good, but I want **these**.",
@@ -353,7 +353,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "The enemy **bombed** our capital.",
-              ru: "Противник бомбил нашу столицу.",
+              ru: "Враг бомбил нашу столицу.",
             },
             {
               en: "They **brought down** three of our aircraft.",
@@ -379,7 +379,7 @@ export function BeginnerLesson32Part1() {
               en: "Jet fighters **destroyed** the target.",
               ru: "Реактивные истребители уничтожили цель.",
             },
-            { en: "The harbour has been **bombed**.", ru: "Гавань была разбомблена." },
+            { en: "The harbour has been **bombed**.", ru: "Гавань подверглась бомбардировке." },
             {
               en: "The anti-aircraft guns **brought down** a heavy bomber.",
               ru: "Зенитные орудия сбили тяжелый бомбардировщик.",
@@ -390,7 +390,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "The enemy **attacked** before dawn.",
-              ru: "Противник атаковал перед рассветом.",
+              ru: "Враг атаковал перед рассветом.",
             },
             {
               en: "The town was **defended** by a small number of men.",
@@ -417,7 +417,7 @@ export function BeginnerLesson32Part1() {
               en: "The planes {{took}} off into the wind.",
             },
             {
-              ru: "Они разбомбили наши истребители, прежде чем они могли взлететь.",
+              ru: "Они бомбили наши истребители, прежде чем те могли взлететь.",
               en: "They {{bombed}} our fighters before they could take off.",
             },
             {
@@ -437,7 +437,7 @@ export function BeginnerLesson32Part1() {
               en: "They can {{carry}} the heaviest bombs.",
             },
             {
-              ru: "Разве они не оборонялись?",
+              ru: "Разве они не защитили себя?",
               en: "Haven’t they {{defended}} themselves?",
             },
             {
@@ -605,7 +605,7 @@ export function BeginnerLesson32Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Любая комната меня устраивает.",
+              ru: "Любая комната достаточно хороша для меня.",
               en: "{{Any room is good enough for me.}}",
             },
             {

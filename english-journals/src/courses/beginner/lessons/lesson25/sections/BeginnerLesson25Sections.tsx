@@ -485,7 +485,7 @@ export function BeginnerLesson25Part1() {
               en: "The crop {{failed}} that hot summer.",
             },
             {
-              ru: "Вы *посеяли* такие же зерновые, как и в прошлом году?",
+              ru: "Вы *посеяли* тот же вид зерновых, что и в прошлом году?",
               en: "Have you {{sown}} the same kind of corn as last year?",
             },
             {

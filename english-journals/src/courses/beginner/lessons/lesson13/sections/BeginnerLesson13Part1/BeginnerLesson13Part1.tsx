@@ -357,7 +357,7 @@ export function BeginnerLesson13Part1() {
             { en: "Is that book **yours**?", ru: "Та книга *твоя*?" },
             { en: "Those pens are **his**.", ru: "Те ручки *его*." },
             { en: "That coat is **hers**.", ru: "То пальто *её*." },
-            { en: "(The) apples are **ours**.", ru: "Эти яблоки *наши*." },
+            { en: "(The) apples are **ours**.", ru: "Яблоки *наши*." },
             { en: "Are these cigarettes **yours**?", ru: "Эти сигареты *Ваши*?" },
             { en: "They are **theirs**.", ru: "Они *их*." },
           ]}
@@ -443,7 +443,7 @@ export function BeginnerLesson13Part1() {
             { en: "They have **left**.", ru: "Они *ушли*." },
             { en: "She **boiled** eggs.", ru: "Она *варила* (готовила) яйца." },
             { en: "Have you **sent** a letter?", ru: "Ты *отправила* письмо?" },
-            { en: "I **sent** it yesterday.", ru: "Я *послала* его вчера." },
+            { en: "I **sent** it yesterday.", ru: "Я *выслала* его вчера." },
             { en: "We have **used** it.", ru: "Мы это *использовали*." },
             { en: "He **poured** out the coffee.", ru: "Он *разлил* (этот) кофе." },
             { en: "**Pass** the sugar, please.", ru: "*Передай*, пожалуйста, сахар." },
@@ -500,7 +500,7 @@ export function BeginnerLesson13Part1() {
             { ru: "Она сказала это в спешке.", en: "{{She said it in a hurry.}}" },
             { ru: "Они уже вышли?", en: "{{Have they left already?}}" },
             {
-              ru: "Они послали нам несколько писем.",
+              ru: "Они выслали нам несколько писем.",
               en: "{{They have sent us a few letters.}}",
             },
             { ru: "(Эта) Солонка пуста.", en: "{{The salt-pot is empty.}}" },
@@ -509,11 +509,11 @@ export function BeginnerLesson13Part1() {
               en: "{{She poured the tea while I boiled an egg.}}",
             },
             {
-              ru: "Эта жареная рыба не вкусная?",
+              ru: "Эта жареная рыба невкусная?",
               en: "{{Isn’t this fried fish delicious?}}",
             },
             {
-              ru: "Говорила ли я тебе, что ты слишком толстый?",
+              ru: "Сказала ли я тебе, что ты слишком толстый?",
               en: "{{Have I told you you are too fat?}}",
             },
             {

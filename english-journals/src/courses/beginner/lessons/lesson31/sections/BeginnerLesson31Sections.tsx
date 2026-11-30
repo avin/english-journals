@@ -80,7 +80,7 @@ export function BeginnerLesson31Part1() {
             },
             {
               en: "Is there enough **space** for our furniture?",
-              ru: "Есть достаточно места для нашей мебели?",
+              ru: "Достаточно ли места для нашей мебели?",
             },
             {
               en: "**Space travel** started in 1957.",
@@ -108,7 +108,7 @@ export function BeginnerLesson31Part1() {
               en: "Those {{ideas}} are difficult to understand.",
             },
             {
-              ru: "Наша цель - как можно быстрее получить повышение (надбавку).",
+              ru: "Наша цель - как можно быстрее получить повышение зарплаты (надбавку).",
               en: "Our {{object}} is to get a pay rise as soon as possible.",
             },
             {
@@ -202,7 +202,7 @@ export function BeginnerLesson31Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Поскольку здание было очень высоким, мы могли видеть его издалека.",
+              ru: "Поскольку здание было очень высоким, мы могли видеть его вдали.",
               en: "{{The building being very high, we could see it in the distance.}}",
             },
             {
@@ -437,7 +437,7 @@ export function BeginnerLesson31Part1() {
             },
             { ru: "Она согласилась прийти?", en: "{{Has}} she {{agreed}} to come?" },
             {
-              ru: "Мы не соглашаемся почти ни с чем.",
+              ru: "Мы не согласны почти во всем.",
               en: "We {{disagree}} about almost everything.",
             },
             {

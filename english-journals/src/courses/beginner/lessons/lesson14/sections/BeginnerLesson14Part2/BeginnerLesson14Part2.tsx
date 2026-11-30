@@ -232,7 +232,7 @@ export function BeginnerLesson14Part2() {
               en: "{{Can you pass me the butter?}}",
             },
             {
-              ru: "(Этот) Ребёнок упал из (этого) окна.",
+              ru: "(Этот) Младенец упал из (этого) окна.",
               en: "{{The baby fell from the window.}}",
             },
             {
@@ -240,7 +240,7 @@ export function BeginnerLesson14Part2() {
               en: "{{I have read this story already.}}",
             },
             {
-              ru: "Он забыл мне сообщить (эти) новости.",
+              ru: "Он забыл мне рассказать (эти) новости.",
               en: "{{He forgot to tell me the news.}}",
             },
             { ru: "Надень чистую рубашку.", en: "{{Put on a clean shirt.}}" },

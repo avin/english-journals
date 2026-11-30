@@ -81,7 +81,7 @@ export function BeginnerLesson24Part2() {
               en: "{{What beautiful surroundings!}}",
             },
             {
-              ru: "Его отец, который живёт в селе, имеет работу в городе.",
+              ru: "У его отца, который живёт в селе, есть работа в городе.",
               en: "{{His father, who lives in the country, has a job in town.}}",
             },
             {
@@ -106,7 +106,7 @@ export function BeginnerLesson24Part2() {
               en: "{{You can't go on forbidding it.}}",
             },
             {
-              ru: "Людей, которые ломают ноги, забирают в больницу.",
+              ru: "Людей, которые ломают ноги, отвозят в больницу.",
               en: "{{People who break their legs are taken to hospital.}}",
             },
             {

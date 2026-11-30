@@ -67,9 +67,9 @@ export function BeginnerLesson17Part2() {
             { en: "We look at the shop windows.", ru: "Мы смотрим на витрины." },
             { en: "Have you taken a trolley yet?", ru: "Ты уже взял тележку?" },
             { en: "She’s looking for bargains.", ru: "Она ищет выгодные покупки." },
-            { en: "How many shop assistants are there?", ru: "Сколько там продавцов?" },
+            { en: "How many shop assistants are there?", ru: "Сколько продавцов?" },
             { en: "We cannot find the exit.", ru: "Мы не можем найти выход." },
-            { en: "Have you got a receipt?", ru: "Ты получил квитанцию?" },
+            { en: "Have you got a receipt?", ru: "У тебя есть квитанция?" },
           ]}
         />
       </Group>
@@ -152,11 +152,11 @@ export function BeginnerLesson17Part2() {
         <p>Выучим новые слова. Читайте вслух и запоминайте их русское значение:</p>
         <VocabList
           items={[
-            { en: "same", ru: "тот самый, такой же" },
+            { en: "same", ru: "тот же самый, такой же" },
             { en: "important", ru: "важный" },
             { en: "satisfied", ru: "довольный" },
             { en: "hardly", ru: "едва, лишь" },
-            { en: "true", ru: "настоящий" },
+            { en: "true", ru: "правдивый" },
             { en: "even", ru: "даже" },
             { en: "how much", ru: "сколько, как много" },
             { en: "How much is...?", ru: "Сколько стоит...?" },
@@ -172,10 +172,10 @@ export function BeginnerLesson17Part2() {
         <p>И ещё раз поупражняемся в произношении:</p>
         <VocabList
           items={[
-            { en: "true", ru: "настоящий" },
+            { en: "true", ru: "правдивый" },
             { en: "unskilled", ru: "неквалифицированный" },
             { en: "hardly ever", ru: "едва ли когда-нибудь, редко" },
-            { en: "same", ru: "тот самый, такой же" },
+            { en: "same", ru: "тот же самый, такой же" },
             { en: "cash", ru: "наличные" },
             { en: "useful", ru: "полезный, пригодный" },
             { en: "important", ru: "важный" },
@@ -274,11 +274,11 @@ export function BeginnerLesson17Part2() {
             { ru: "едва, лишь", en: "{{hardly}}" },
             { ru: "неквалифицированный", en: "{{unskilled}}" },
             { ru: "едва ли когда-нибудь, редко", en: "{{hardly ever}}" },
-            { ru: "тот самый, такой же", en: "{{same}}" },
+            { ru: "тот же самый, такой же", en: "{{same}}" },
             { ru: "довольный", en: "{{satisfied}}" },
             { ru: "Сколько стоит...?", en: "{{How much is...?}}" },
             { ru: "сколько", en: "{{how much}}" },
-            { ru: "настоящий", en: "{{true}}" },
+            { ru: "правдивый", en: "{{true}}" },
             { ru: "даже", en: "{{even}}" },
             { ru: "наличные", en: "{{cash}}" },
           ]}
@@ -545,7 +545,7 @@ export function BeginnerLesson17Part2() {
             },
             { ru: "Содержимое было съедено.", en: "{{The contents were eaten.}}" },
             {
-              ru: "Были там какие-нибудь коллеги?",
+              ru: "Были какие-нибудь коллеги?",
               en: "{{Were there any colleagues?}}",
             },
             {
@@ -554,7 +554,7 @@ export function BeginnerLesson17Part2() {
             },
             { ru: "Ты что-то видел?", en: "{{Have you seen anything?}}" },
             {
-              ru: "Дешёвые покупки упакованы.",
+              ru: "Дешёвые выгодные покупки упакованы.",
               en: "{{The cheap bargains are wrapped.}}",
             },
             {
@@ -583,7 +583,7 @@ export function BeginnerLesson17Part2() {
               en: "{{I hardly ever pay cash.}}",
             },
             {
-              ru: "Это было прекрасно упаковано.",
+              ru: "Это прекрасно упаковано.",
               en: "{{It has been beautifully wrapped up.}}",
             },
             {

@@ -62,7 +62,7 @@ export function BeginnerLesson04Part1() {
             { en: "It’s **six o’clock** in the morning.", ru: "Шесть часов утра." },
             {
               en: "There’s **a statue** in the square.",
-              ru: "На (этой) площади есть статуя.",
+              ru: "На (этой) площади статуя.",
             },
             {
               en: "Today **the father** sees a chair.",
@@ -74,7 +74,7 @@ export function BeginnerLesson04Part1() {
             },
             {
               en: "Some boys go for **the second** time.",
-              ru: "Некоторые парни идут второй раз.",
+              ru: "Некоторые мальчики идут второй раз.",
             },
           ]}
         />
@@ -123,7 +123,7 @@ export function BeginnerLesson04Part1() {
             },
             { ru: "Шесть часов вечера.", en: "{{It’s six o’clock in the evening.}}" },
             {
-              ru: "Есть (эта) статуя за (этим) зданием?",
+              ru: "(Эта) статуя за (этим) зданием?",
               en: "{{Is the statue behind the building?}}",
             },
           ]}
@@ -338,7 +338,7 @@ export function BeginnerLesson04Part1() {
           items={[
             {
               en: "That boy **goes into** the building.",
-              ru: "Тот парень *входит в* (это) здание.",
+              ru: "Тот мальчик *входит в* (это) здание.",
             },
             {
               en: "Those girls **wait for** half an hour.",
@@ -445,7 +445,7 @@ export function BeginnerLesson04Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "*Это* милый парень.", en: "{{This}} is a nice boy." },
+            { ru: "*Это* милый мальчик.", en: "{{This}} is a nice boy." },
             { ru: "*Это* один из тех дней.", en: "{{This}} is one of {{those}} days." },
             {
               ru: "Сегодня *это* первый час.",
@@ -491,7 +491,7 @@ export function BeginnerLesson04Part1() {
         </p>
         <VocabList
           items={[
-            { en: "at six o’clock", ru: "в шесть" },
+            { en: "at six o’clock", ru: "в шесть часов" },
             { en: "at home", ru: "дома" },
           ]}
         />
@@ -588,11 +588,11 @@ export function BeginnerLesson04Part1() {
           items={[
             {
               en: "It **takes** an hour to go home.",
-              ru: "Идти домой *занимает* час.",
+              ru: "Дорога домой *занимает* час.",
             },
             {
               en: "**I’ll take the bus** to her office.",
-              ru: "Я *поеду* (этим) автобусом к ее офису.",
+              ru: "Я *поеду* (этим) автобусом в ее офис.",
             },
             { en: "It **takes** some time.", ru: "Это *занимает* какое-то время." },
             {
@@ -624,7 +624,7 @@ export function BeginnerLesson04Part1() {
             { ru: "Мы ждем полчаса.", en: "{{We wait for half an hour.}}" },
             { ru: "Я сяду в тот автобус.", en: "{{I’ll take that bus.}}" },
             { ru: "Они на работе?", en: "{{Are they at work?}}" },
-            { ru: "Я отдам это Джону.", en: "{{I’ll give this to John.}}" },
+            { ru: "Я дам это Джону.", en: "{{I’ll give this to John.}}" },
             {
               ru: "Те 10 девушек (есть) ученицы.",
               en: "{{Those ten girls are pupils.}}",

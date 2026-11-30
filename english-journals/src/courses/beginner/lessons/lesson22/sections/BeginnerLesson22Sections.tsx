@@ -278,7 +278,7 @@ export function BeginnerLesson22Part1() {
             },
             {
               en: "We have **withdrawn** nothing.",
-              ru: "Мы ничего не сняли со счета.",
+              ru: "Мы ничего не сняли.",
             },
             { en: "Did he **deposit** anything?", ru: "Он что-нибудь внёс?" },
             {
@@ -306,7 +306,7 @@ export function BeginnerLesson22Part1() {
             { ru: "Ты научился летать?", en: "Have you {{learned}} to fly?" },
             { ru: "Что он тебе кричал?", en: "What did he {{call}} to you?" },
             {
-              ru: "Используй этот формуляр, чтобы снять деньги со счёта, пожалуйста.",
+              ru: "Используй этот формуляр, чтобы снять деньги, пожалуйста.",
               en: "Use this form to {{withdraw}} money, please.",
             },
             {
@@ -400,7 +400,7 @@ export function BeginnerLesson22Part1() {
             },
             {
               en: "You can learn something by **doing** it.",
-              ru: "Можно научиться чему-то, *делая (досл.: деланием)* это.",
+              ru: "Ты можешь научиться чему-то, *делая (досл.: деланием)* это.",
             },
           ]}
         />
@@ -514,7 +514,7 @@ export function BeginnerLesson22Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Вы уверены, что у Вас здесь есть счёт?",
+              ru: "Вы уверены, что у Вас здесь счёт?",
               en: "Are you {{sure}} you have an account here?",
             },
             {
@@ -725,7 +725,7 @@ export function BeginnerLesson22Part1() {
               en: "{{After filling in the forms we got the money.}}",
             },
             {
-              ru: "Эта информация достоверна.",
+              ru: "Эта информация надёжна.",
               en: "{{This information is reliable.}}",
             },
             {
@@ -768,7 +768,7 @@ export function BeginnerLesson22Part1() {
               en: "{{I have had an account here for ten years now.}}",
             },
             {
-              ru: "Он реализовал этот чек полтора месяца назад.",
+              ru: "Он реализовал чек полтора месяца назад.",
               en: "{{He cashed the cheque one and a half months ago.}}",
             },
           ]}

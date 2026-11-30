@@ -149,7 +149,7 @@ export function BeginnerLesson24Part1() {
             { ru: "деревня, село", en: "{{village}}" },
             { ru: "рожь", en: "{{rye}}" },
             { ru: "река", en: "{{river}}" },
-            { ru: "продукты", en: "{{produce}}" },
+            { ru: "продукция", en: "{{produce}}" },
             { ru: "пшеница", en: "{{wheat}}" },
             { ru: "приём пищи; мука грубого помола", en: "{{meal}}" },
             { ru: "удобрение", en: "{{fertilizer}}" },
@@ -460,11 +460,11 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "They **dug** their potatoes last week.",
-              ru: "На прошлой неделе они копали картофель.",
+              ru: "На прошлой неделе они копали свой картофель.",
             },
             {
               en: "All the wheat has been **ground**.",
-              ru: "Вся пшеница была перемолота.",
+              ru: "Вся пшеница перемолота.",
             },
             {
               en: "He **ploughed** his fields when the weather was good.",
@@ -701,7 +701,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "Animals which we keep around the house are called domestic animals.",
-              ru: "Животные, которых мы держим дома, называются домашними (животными).",
+              ru: "Животные, которых мы держим возле дома, называются домашними (животными).",
             },
             {
               en: "Shoes which are too small hurt.",
@@ -709,7 +709,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "Don't worry about the things that you have forgotten.",
-              ru: "Не беспокойся о вещах, о которых ты (по)забыл.",
+              ru: "Не беспокойся о вещах, которые ты (по)забыл.",
             },
             {
               en: "Where are the ties which I bought yesterday?",
@@ -751,7 +751,7 @@ export function BeginnerLesson24Part1() {
               en: "{{How nice of you to dig our potatoes!}}",
             },
             {
-              ru: "Это люди, которым нравится жить в деревне.",
+              ru: "Они - люди, которым нравится жить в деревне.",
               en: "{{They are people who like living in the country.}}",
             },
             {
@@ -779,7 +779,7 @@ export function BeginnerLesson24Part1() {
               en: "{{This hay is from the meadows which are near the river.}}",
             },
             {
-              ru: "Это тот человек, мука которого была украдена?",
+              ru: "Это человек, мука которого была украдена?",
               en: "{{Is this the man whose meal has been stolen?}}",
             },
             {
@@ -799,7 +799,7 @@ export function BeginnerLesson24Part1() {
               en: "{{They are the people to whom we have sold our crop.}}",
             },
             {
-              ru: "Вся рожь была перемолота на муку.",
+              ru: "Вся рожь перемолота на муку.",
               en: "{{All the rye has been ground into meal.}}",
             },
             { ru: "Как они копают!", en: "{{How they are digging!}}" },

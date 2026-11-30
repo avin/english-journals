@@ -216,11 +216,11 @@ export function BeginnerLesson29Part1() {
               en: "{{Standing on the mountain}}, we could see the sea.",
             },
             {
-              ru: "Ожидая автобус, она увидела, что было много движения.",
+              ru: "Ожидая автобус, она увидела, что движение было оживлённым.",
               en: "{{Waiting for the bus}}, she saw that there was a lot of traffic.",
             },
             {
-              ru: "Читая письмо, я не мог поверить собственным глазам.",
+              ru: "Читая письмо, я не мог поверить своим глазам.",
               en: "{{Reading the letter}}, I couldn’t believe my eyes.",
             },
             {
@@ -279,7 +279,7 @@ export function BeginnerLesson29Part1() {
             },
             {
               en: "**In future** you will have to clean your own room.",
-              ru: "В будущем ты должен будешь сам убирать свою комнату.",
+              ru: "В будущем ты должен будешь убирать свою собственную комнату.",
             },
           ]}
         />
@@ -353,7 +353,7 @@ export function BeginnerLesson29Part1() {
         </p>
         <p>
           [<strong>Being poor</strong>], the man could not buy a watch.
-          <br />[<strong>Будучи бедным</strong>], этот человек не мог купить часы.
+          <br />[<strong>Будучи бедным</strong>], человек не мог купить часы.
         </p>
       </Group>
       <Group>
@@ -374,7 +374,7 @@ export function BeginnerLesson29Part1() {
               en: "{{Having no money}}, she could not buy the shoes.",
             },
             {
-              ru: "Делая очень мало, он получал немного.",
+              ru: "Делая очень мало, он получал не очень много денег.",
               en: "{{Doing very little}}, he was not paid much.",
             },
             {

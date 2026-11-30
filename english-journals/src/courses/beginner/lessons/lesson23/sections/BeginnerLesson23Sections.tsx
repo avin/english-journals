@@ -188,7 +188,7 @@ export function BeginnerLesson23Part1() {
           items={[
             {
               en: "Many children __hate__ **going** to bed.",
-              ru: "Многие дети *ненавидят укладывание* в постель.",
+              ru: "Многие дети *ненавидят ложиться* в постель.",
             },
             { en: "They __went__ on **working**.", ru: "Они *продолжали работать.*" },
             { en: "Have you __finished__ **reading**?", ru: "Ты *окончила чтение?*" },
@@ -412,7 +412,7 @@ export function BeginnerLesson23Part1() {
               en: "They **meant** that there was no money for us.",
               ru: "Они имели в виду, что для нас не было денег.",
             },
-            { en: "She has **swum** fastest.", ru: "Она плавала быстрее всех." },
+            { en: "She has **swum** fastest.", ru: "Она проплыла быстрее всех." },
             {
               en: "He threw the hammer out of the window.",
               ru: "Он выбросил молоток из окна.",
@@ -431,7 +431,7 @@ export function BeginnerLesson23Part1() {
               en: "They {{stole}} all my tools.",
             },
             {
-              ru: "Почему это *пролежало* тут всё время?",
+              ru: "Почему это *лежит* тут всё время?",
               en: "Why has it {{lain}} here all the time?",
             },
             {

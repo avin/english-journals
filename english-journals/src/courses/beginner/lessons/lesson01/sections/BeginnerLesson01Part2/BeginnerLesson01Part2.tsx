@@ -172,7 +172,7 @@ export function BeginnerLesson01Part2() {
         <VocabList
           items={[
             { en: "to have to", ru: "быть должным" },
-            { en: "to walk to", ru: "идти пешком, ходить к ..., гулять" },
+            { en: "to walk to", ru: "идти пешком, ходить к ..." },
             { en: "to look at", ru: "смотреть на..." },
           ]}
         />
@@ -369,7 +369,7 @@ export function BeginnerLesson01Part2() {
             { en: "to go (by train)", ru: "ехать (поездом)" },
             { en: "to go (by bus)", ru: "ехать (автобусом)" },
             { en: "to go (by car)", ru: "ехать (машиной)" },
-            { en: "no", ru: "не один" },
+            { en: "no", ru: "ни один" },
             { en: "so", ru: "итак, поэтому" },
             { en: "then", ru: "позже, потом, затем" },
           ]}

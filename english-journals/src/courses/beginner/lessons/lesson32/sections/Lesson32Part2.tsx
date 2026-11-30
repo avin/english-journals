@@ -104,7 +104,7 @@ export function BeginnerLesson32Part2() {
               en: "{{Don’t think that a tank can be used anywhere.}}",
             },
             {
-              ru: "Любой может видеть, что противник проигрывает войну.",
+              ru: "Любой может видеть, что враг проигрывает войну.",
               en: "{{Anybody can see that the enemy is losing the war.}}",
             },
             {

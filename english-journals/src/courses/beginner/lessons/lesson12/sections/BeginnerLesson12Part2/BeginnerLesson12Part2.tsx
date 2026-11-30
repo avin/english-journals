@@ -146,7 +146,7 @@ export function BeginnerLesson12Part2() {
             },
             { ru: "Это их шали?", en: "{{Are these their shawls?}}" },
             {
-              ru: "В такую жару нужно много пить.",
+              ru: "В такую жару ты должен много пить.",
               en: "{{In such heat you have to drink a lot.}}",
             },
             { ru: "До пяти будет дождь?", en: "{{Will there be rain before five?}}" },
@@ -205,7 +205,7 @@ export function BeginnerLesson12Part2() {
             },
             { ru: "Они забыли купить билеты.", en: "{{They forgot to buy tickets.}}" },
             {
-              ru: "В такой холод я еду автобусом.",
+              ru: "В такую холодную погоду я еду автобусом.",
               en: "{{In such cold weather I go by bus.}}",
             },
             {
@@ -219,7 +219,7 @@ export function BeginnerLesson12Part2() {
               en: "{{This temperature is too high for me.}}",
             },
             {
-              ru: "Я давно не пил кофе.",
+              ru: "Я давно не пью кофе.",
               en: "{{I haven’t drunk coffee for a long time.}}",
             },
             { ru: "Разрежь для меня те обои.", en: "{{Cut that wallpaper for me.}}" },
@@ -247,7 +247,7 @@ export function BeginnerLesson12Part2() {
               ru: "В (этой) кухне есть розетка?",
               en: "{{Is there a socket in the kitchen?}}",
             },
-            { ru: "Она делала разные вещи.", en: "{{She made all kinds of things.}}" },
+            { ru: "Она делала всякие вещи.", en: "{{She made all kinds of things.}}" },
             {
               ru: "Солнца не было (досл.: еще не светило) на этой неделе.",
               en: "{{The sun hasn’t shone this week.}}",
@@ -341,7 +341,7 @@ export function BeginnerLesson12Part2() {
               en: "{{You have made a nice bookcase.}}",
             },
             {
-              ru: "Солнца не было (досл.: не светило) неделями.",
+              ru: "Солнца нет (досл.: не светило) несколько недель.",
               en: "{{The sun hasn’t shone for weeks.}}",
             },
             {
@@ -357,7 +357,7 @@ export function BeginnerLesson12Part2() {
               en: "{{She made a good lunch.}}",
             },
             {
-              ru: "Он положил сахар на кухню.",
+              ru: "Он положил сахар на кухне.",
               en: "{{He put the sugar in the kitchen.}}",
             },
           ]}

@@ -20,7 +20,7 @@ export function BeginnerLesson20Part1() {
             { en: "underground", ru: "метро" },
             { en: "witness", ru: "свидетель, очевидец" },
             { en: "ambulance", ru: "скорая помощь, машина скорой помощи" },
-            { en: "onlookers", ru: "наблюдатель, зритель" },
+            { en: "onlookers", ru: "наблюдатели, зрители" },
           ]}
         />
       </Group>
@@ -38,7 +38,7 @@ export function BeginnerLesson20Part1() {
             { en: "underground", ru: "метро" },
             { en: "timetable", ru: "расписание" },
             { en: "traffic lights", ru: "светофор" },
-            { en: "onlookers", ru: "наблюдатель, зритель" },
+            { en: "onlookers", ru: "наблюдатели, зрители" },
             { en: "ambulance", ru: "скорая помощь, машина скорой помощи" },
             { en: "cab", ru: "такси" },
             { en: "right of way", ru: "преимущество проезда (в дорожном движении)" },
@@ -52,7 +52,7 @@ export function BeginnerLesson20Part1() {
           items={[
             {
               en: "There were many witnesses of that accident.",
-              ru: "Было много свидетелей того случая.",
+              ru: "Было много свидетелей того несчастного случая.",
             },
             {
               en: "A boy was taken to hospital in an ambulance.",
@@ -94,7 +94,7 @@ export function BeginnerLesson20Part1() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Это старое расписание.", en: "This {{timetable}} is old." },
+            { ru: "Это расписание старое.", en: "This {{timetable}} is old." },
             { ru: "Было мало пешеходов.", en: "There were few {{pedestrians}}." },
             { ru: "Зрители вскоре ушли.", en: "The {{onlookers}} soon left." },
             {
@@ -127,7 +127,7 @@ export function BeginnerLesson20Part1() {
           items={[
             { ru: "такси", en: "{{cab}}" },
             { ru: "наблюдатель, зритель", en: "{{onlooker}}" },
-            { ru: "расписание движения", en: "{{timetable}}" },
+            { ru: "расписание", en: "{{timetable}}" },
             { ru: "метро", en: "{{underground}}" },
             { ru: "преимущество проезда", en: "{{right of way}}" },
             { ru: "цель путешествия", en: "{{destination}}" },
@@ -160,7 +160,7 @@ export function BeginnerLesson20Part1() {
         </p>
         <VocabList
           items={[
-            { en: "the windows of the office", ru: "окна учреждения" },
+            { en: "the windows of the office", ru: "окна офиса" },
             { en: "the months of the year", ru: "месяцы года" },
           ]}
         />
@@ -202,7 +202,7 @@ export function BeginnerLesson20Part1() {
               ru: "Брат Джона работает преимущественно ночью.",
             },
             { en: "We tried to help in vain.", ru: "Мы напрасно пытались помочь." },
-            { en: "It was a serious accident.", ru: "Это был серьёзный случай." },
+            { en: "It was a serious accident.", ru: "Это был серьёзный несчастный случай." },
             { en: "She is too serious for me.", ru: "Она слишком серьёзна для меня." },
             {
               en: "What is necessary to do that?",
@@ -586,7 +586,7 @@ export function BeginnerLesson20Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Какие фрукты тебе нравятся?",
+              ru: "Какой вид фруктов тебе нравится?",
               en: "{{What}} kind of fruit do you like?",
             },
             {
@@ -602,7 +602,7 @@ export function BeginnerLesson20Part1() {
               en: "{{Which}} is John’s, the coat or the hat?",
             },
             {
-              ru: "Кто был убит в том случае?",
+              ru: "Кто был убит в том несчастном случае?",
               en: "{{Who}} was killed in that accident?",
             },
             {
@@ -651,7 +651,7 @@ export function BeginnerLesson20Part1() {
             { ru: "Что ты пишешь?", en: "{{What are you writing?}}" },
             { ru: "Кто твои коллеги?", en: "{{Who are your colleagues?}}" },
             {
-              ru: "Кто из животных тяжелее: лошадь или кот?",
+              ru: "Какое животное тяжелее: лошадь или кот?",
               en: "{{Which animal is heavier, a horse or a cat?}}",
             },
             {
@@ -746,7 +746,7 @@ export function BeginnerLesson20Part1() {
               en: "{{These people tried to help in vain.}}",
             },
             {
-              ru: "Он ездит в основном в метро.",
+              ru: "Он ездит преимущественно на метро.",
               en: "{{He travels mainly by underground.}}",
             },
             {

@@ -72,7 +72,7 @@ export function BeginnerLesson20Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Это уже четвертый шторм в течение одиннадцати дней.",
+              ru: "Это уже четвертый шторм за одиннадцать дней.",
               en: "{{This is already the fourth gale in eleven days.}}",
             },
             {
@@ -157,7 +157,7 @@ export function BeginnerLesson20Part2() {
               en: "{{How much are these alarm clocks?}}",
             },
             {
-              ru: "После солнечных периодов была гроза.",
+              ru: "После периодов солнечной погоды была гроза.",
               en: "{{After the sunny spells there was a thunderstorm.}}",
             },
             {
@@ -166,7 +166,7 @@ export function BeginnerLesson20Part2() {
             },
             { ru: "Я обожгла руку.", en: "{{I have burnt my hand.}}" },
             {
-              ru: "Много людей убито на той узкой дороге.",
+              ru: "Много людей погибает на той узкой дороге.",
               en: "{{Many people are killed on that narrow road.}}",
             },
             {

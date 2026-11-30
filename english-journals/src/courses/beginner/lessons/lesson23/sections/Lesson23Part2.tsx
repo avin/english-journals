@@ -77,7 +77,7 @@ export function BeginnerLesson23Part2() {
             },
             {
               en: "In the **centre** there is much traffic.",
-              ru: "В центре большое уличное движение.",
+              ru: "В центре большое движение.",
             },
             {
               en: "The main **thoroughfares** are very wide.",
@@ -121,7 +121,7 @@ export function BeginnerLesson23Part2() {
               en: "Are there many {{one-way streets here}}?",
             },
             {
-              ru: "Мы живём в *переулке главной улицы.*",
+              ru: "Мы живём в *переулке, отходящем от магистрали.*",
               en: "We live in a {{side street}} off a {{thoroughfare}}.",
             },
             { ru: "Лондон - большой *город.*", en: "London is a big {{city}}." },
@@ -265,7 +265,7 @@ export function BeginnerLesson23Part2() {
               en: "You {{have done}} a little today.",
             },
             {
-              ru: "Странные вещи *происходили* в этом году.",
+              ru: "Странные вещи *произошли* в этом году.",
               en: "Strange things {{have happened}} this year.",
             },
             {
@@ -603,7 +603,7 @@ export function BeginnerLesson23Part2() {
             },
             { ru: "Ты бросил курить?", en: "{{Have you given up smoking?}}" },
             {
-              ru: "Велосипед ребёнка был украден.",
+              ru: "Велосипед ребёнка украли.",
               en: "{{The child's bicycle has been stolen.}}",
             },
             {
@@ -642,7 +642,7 @@ export function BeginnerLesson23Part2() {
               en: "{{In zoos it is forbidden to feed the animals.}}",
             },
             {
-              ru: "Я не могла сдержать улыбку, когда (я) увидела пустые стаканы.",
+              ru: "Я не могла не улыбнуться, когда (я) увидела пустые стаканы.",
               en: "{{I couldn't help smiling when I saw the empty glasses.}}",
             },
             {

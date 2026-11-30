@@ -211,23 +211,23 @@ export function BeginnerLesson27Part1() {
           items={[
             {
               en: "I **had known** him for six years when he died.",
-              ru: "Я *знал* его в течение уже шести лет, когда он умер.",
+              ru: "Я *знал* его в течение шести лет, когда он умер.",
             },
             {
               en: "He **had worked** for an hour when it got too dark.",
-              ru: "Он уже час *работал*, когда стало слишком темно.",
+              ru: "Он час *работал*, когда стало слишком темно.",
             },
             {
               en: "When I entered they **had waited** for me for hours.",
-              ru: "Когда я вошел, они *ждали* меня уже несколько часов.",
+              ru: "Когда я вошел, они *ждали* меня несколько часов.",
             },
             {
               en: "When she left it **had rained** for days.",
-              ru: "Когда она уезжала, дождь *шел* уже несколько дней.",
+              ru: "Когда она уехала, дождь *шел* несколько дней.",
             },
             {
               en: "Last month he **had lived** here for ten years.",
-              ru: "В прошлом месяце исполнилось 10 лет с тех пор, как он *живет* здесь.",
+              ru: "В прошлом месяце было десять лет, как он *жил* здесь.",
             },
             {
               en: "I told him that we **had always used** those tools.",
@@ -263,15 +263,15 @@ export function BeginnerLesson27Part1() {
               en: "Yesterday it {{had been}} a week since we planted potatoes.",
             },
             {
-              ru: "Когда она вошла, мы разговаривали уже час.",
+              ru: "Когда она вошла, мы разговаривали час.",
               en: "When she entered we {{had talked}} for an hour.",
             },
             {
-              ru: "Она курит уже очень долгое время.",
+              ru: "Она курит очень долгое время.",
               en: "She {{has smoked}} for a very long time.",
             },
             {
-              ru: "В прошлом месяце исполнилось 25 лет, как Джон работал в этом офисе.",
+              ru: "В прошлом месяце было 25 лет, как Джон работал в этом офисе.",
               en: "Last month John {{had worked}} at this office for 25 years.",
             },
             {
@@ -422,7 +422,7 @@ export function BeginnerLesson27Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Когда они проснулись, дождь перестал идти.",
+              ru: "Когда они проснулись, дождь уже перестал идти.",
               en: "When they woke up the rain {{had stopped}}.",
             },
             { ru: "Он потерял все свои деньги.", en: "He {{has lost}} all his money." },
@@ -439,7 +439,7 @@ export function BeginnerLesson27Part1() {
               en: "When they stopped working the sun {{had}} not {{set}} yet.",
             },
             {
-              ru: "В шесть часов они истратили свои деньги.",
+              ru: "В шесть часов они уже истратили свои деньги.",
               en: "At six o’clock they {{had spent}} their money.",
             },
             { ru: "Ты выключил радио?", en: "{{Have}} you {{turned}} off the radio?" },

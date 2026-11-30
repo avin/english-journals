@@ -276,7 +276,7 @@ export function BeginnerLesson02Part1() {
               en: "She also visits the church.",
             },
             {
-              ru: "Это здание (есть) *не* бюро (офис).",
+              ru: "Здание (есть) *не* бюро (офис).",
               en: "The building is not an office.",
             },
           ]}
@@ -516,7 +516,7 @@ export function BeginnerLesson02Part1() {
               en: "He often goes for a walk {{in the evening}}.",
             },
             {
-              ru: "Мы должны смотреть на (эту) *белую дверь*.",
+              ru: "Мы вынуждены смотреть на (эту) *белую дверь*.",
               en: "We have to look at the {{white}} door.",
             },
             {
@@ -560,7 +560,7 @@ export function BeginnerLesson02Part1() {
           direction="ru-en"
           items={[
             { ru: "Я жду плохую машину.", en: "I wait for a bad car." },
-            { ru: "Я должен иметь двух водителей.", en: "I have to have two drivers." },
+            { ru: "Я вынужден иметь двух водителей.", en: "I have to have two drivers." },
             { ru: "Она часто ходит на работу.", en: "She often goes to work." },
             {
               ru: "Он также в (этом) белом здании.",

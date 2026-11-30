@@ -106,7 +106,7 @@ export function BeginnerLesson11Part2() {
             { ru: "Этот телефон не работает.", en: "This {{telephone}} doesn’t work." },
             { ru: "Этот билет годится?", en: "Is this {{ticket}} all right?" },
             {
-              ru: "Положи эти марки на (это) письмо.",
+              ru: "Положи эти почтовые марки на (это) письмо.",
               en: "Put these {{stamps}} on the letter.",
             },
             {
@@ -114,7 +114,7 @@ export function BeginnerLesson11Part2() {
               en: "The {{bank}} is opposite the hotel.",
             },
             {
-              ru: "Поставь (эти) цветы на ее стол.",
+              ru: "Поставь (эти) цветы на ее письменный стол.",
               en: "Put the {{flowers}} on her desk.",
             },
           ]}
@@ -428,7 +428,7 @@ export function BeginnerLesson11Part2() {
             { en: "The bus was **late**.", ru: "Автобус *опоздал (был опоздавшим)*." },
             {
               en: "I got to the bank **too late**.",
-              ru: "Я попал в банк *слишком поздно*.",
+              ru: "Я добрался до банка *слишком поздно*.",
             },
             { en: "He was **late** for breakfast.", ru: "Он *опоздал* на завтрак." },
             {

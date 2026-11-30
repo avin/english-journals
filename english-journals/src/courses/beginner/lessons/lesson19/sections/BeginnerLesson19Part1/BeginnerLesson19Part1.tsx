@@ -75,7 +75,7 @@ export function BeginnerLesson19Part1() {
             { en: "Will there be a thaw?", ru: "Будет оттепель?" },
             {
               en: "The weather forecast says: sunny spells.",
-              ru: "Прогноз погоды обещает (досл.: говорит) солнечный период.",
+              ru: "Прогноз погоды обещает (досл.: говорит) солнечные периоды.",
             },
           ]}
         />
@@ -119,7 +119,7 @@ export function BeginnerLesson19Part1() {
           excludeFromPractice
           items={[
             { ru: "ураган", en: "{{hurricane}}" },
-            { ru: "солнечный период", en: "{{sunny spells}}" },
+            { ru: "солнечные периоды", en: "{{sunny spells}}" },
             { ru: "град", en: "{{hail}}" },
             { ru: "гроза", en: "{{thunderstorm}}" },
             { ru: "дорога", en: "{{road}}" },
@@ -457,7 +457,7 @@ export function BeginnerLesson19Part1() {
               en: "She often {{needed}} her umbrella.",
             },
             { ru: "Оттепель началась поздно.", en: "The thaw {{set in}} late." },
-            { ru: "Все ещё моросит.", en: "It is still {{drizzling}}." },
+            { ru: "Всё ещё моросит.", en: "It is still {{drizzling}}." },
             { ru: "Ты что-то уронила?", en: "Have you {{dropped}} anything?" },
             {
               ru: "Температура не сильно упала.",
@@ -468,7 +468,7 @@ export function BeginnerLesson19Part1() {
               en: "The ice in the street has {{melted}}.",
             },
             {
-              ru: "Ветер сделал холод хуже.",
+              ru: "Ветер усилил холод.",
               en: "The wind {{made}} the cold worse.",
             },
             {

@@ -189,7 +189,7 @@ export function BeginnerLesson02Part2() {
               en: "{{There’s a restaurant at the station.}}",
             },
             {
-              ru: "В (этом) ресторане она разговаривает с (этим) мальчиком.",
+              ru: "В (этом) ресторане она говорит с (этим) мальчиком.",
               en: "{{In the restaurant she speaks to the boy.}}",
             },
             {
@@ -208,7 +208,7 @@ export function BeginnerLesson02Part2() {
               en: "{{The factory also has an office.}}",
             },
             {
-              ru: "Он открывает (этот) офис и разговаривает с Петром.",
+              ru: "Он открывает (этот) офис и говорит с Петром.",
               en: "{{He opens the office and speaks to Peter.}}",
             },
             { ru: "Игорь должен ждать Петра.", en: "{{Igor has to wait for Peter.}}" },

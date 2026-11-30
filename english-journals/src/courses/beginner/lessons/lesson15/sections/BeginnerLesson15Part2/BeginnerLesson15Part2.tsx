@@ -512,7 +512,7 @@ export function BeginnerLesson15Part2() {
         </p>
         <VocabList
           items={[
-            { en: "as...as", ru: "такой ..., как...; так..., как..." },
+            { en: "as...as", ru: "такой же ..., как...; так же..., как..." },
             { en: "not so...as", ru: "не такой..., как...; не так ..., как..." },
           ]}
         />
@@ -563,7 +563,7 @@ export function BeginnerLesson15Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Мы встретились у мясника.", en: "{{We met at the butcher’s.}}" },
+            { ru: "Мы встретились в мясном магазине.", en: "{{We met at the butcher’s.}}" },
             {
               ru: "(Эта) Гостиница не такая некрасивая, как (этот) офис.",
               en: "{{The hotel is not so ugly as the office.}}",

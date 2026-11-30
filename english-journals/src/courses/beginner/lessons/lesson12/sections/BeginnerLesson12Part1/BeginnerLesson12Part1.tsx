@@ -188,7 +188,7 @@ export function BeginnerLesson12Part1() {
               ru: "Он будет готов (самое позднее) к следующей неделе.",
             },
             { en: "They sat **by** the window.", ru: "Они сидели у (этого) окна." },
-            { en: "Give them one **by** one.", ru: "Давай им по одной." },
+            { en: "Give them one **by** one.", ru: "Давай их по одной." },
             { en: "He is a Ukrainian.", ru: "Он - украинец." },
             { en: "We will go by train.", ru: "Мы поедем поездом." },
             { en: "He walks **across** the street.", ru: "Он идет через улицу." },
@@ -282,7 +282,7 @@ export function BeginnerLesson12Part1() {
           direction="en-ru"
           items={[
             { en: "**When** will they come?", ru: "*Когда* они придут?" },
-            { en: "**When** do you have breakfast?", ru: "*Когда* у Вас завтрак?" },
+            { en: "**When** do you have breakfast?", ru: "*Когда* Вы завтракаете?" },
           ]}
         />
       </Group>

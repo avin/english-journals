@@ -212,7 +212,7 @@ export function BeginnerLesson29Part2() {
               en: "{{Cleaning the room}}, I found the pen that I hadn’t seen for a long time.",
             },
             {
-              ru: "Вставая со стула, он сказал, что пора остановиться.",
+              ru: "Вставая со своего стула, он сказал, что пора остановиться.",
               en: "{{Rising from his chair}}, he said it was time to stop.",
             },
           ]}
@@ -320,7 +320,7 @@ export function BeginnerLesson29Part2() {
         <p>
           <strong>Putting on his coat</strong>, he left without saying a word.
           <br />
-          Он надел плащ и вышел, не сказав ни слова.
+          Он надел пальто и ушёл, не сказав ни слова.
         </p>
       </Group>
       <Group>
@@ -341,7 +341,7 @@ export function BeginnerLesson29Part2() {
               en: "{{Closing the book}}, the girl rose to leave the room.",
             },
             {
-              ru: "Взяв сигарету, он спросил, не хочу ли я одну.",
+              ru: "Взяв сигарету, он спросил, хочу ли я одну.",
               en: "{{Taking a cigarette}}, he asked if I wanted one.",
             },
             {
@@ -398,13 +398,13 @@ export function BeginnerLesson29Part2() {
             { en: "I **dialled** Ann’s number.", ru: "Я набрал номер Анны." },
             {
               en: "The telephone **has been ringing** all afternoon.",
-              ru: "Телефон звонил всю вторую половину дня.",
+              ru: "Телефон звонит всю вторую половину дня.",
             },
             {
               en: "His words **have** always **sounded** gloomy to me.",
               ru: "Его слова всегда звучали для меня уныло.",
             },
-            { en: "He **mended** his socks himself.", ru: "Он сам чинил свои носки." },
+            { en: "He **mended** his socks himself.", ru: "Он сам починил свои носки." },
             {
               en: "Wait till the clock **has struck** two.",
               ru: "Подожди, пока часы пробьют два.",
@@ -431,7 +431,7 @@ export function BeginnerLesson29Part2() {
               en: "The clock {{was striking}} four when we came home.",
             },
             { ru: "Кто починил твои часы?", en: "Who {{has mended}} your watch?" },
-            { ru: "Это звучит трудно.", en: "It {{sounds}} difficult." },
+            { ru: "Это звучит сложно.", en: "It {{sounds}} difficult." },
             {
               ru: "Они назначили дату свадьбы.",
               en: "They {{have fixed}} a date for the wedding.",
@@ -450,7 +450,7 @@ export function BeginnerLesson29Part2() {
               en: "Who {{dialled}} that number first?",
             },
             {
-              ru: "Мы назначили ставку процента.",
+              ru: "Мы назначили процентную ставку.",
               en: "We {{fixed}} a rate of interest.",
             },
             {
@@ -477,7 +477,7 @@ export function BeginnerLesson29Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Идя в свой офис, я видел серьёзную аварию.",
+              ru: "Идя в свой офис, я увидел серьёзную аварию.",
               en: "{{Walking to my office, I saw a serious accident.}}",
             },
             {
@@ -502,7 +502,7 @@ export function BeginnerLesson29Part2() {
             },
             { ru: "Закрыв дверь, он сел.", en: "{{Shutting the door, he sat down.}}" },
             {
-              ru: "Перейдя через улицу, она скрылась в универмаге.",
+              ru: "Перейдя через улицу, она исчезла в универмаге.",
               en: "{{Crossing the street, she disappeared into the department store.}}",
             },
             {

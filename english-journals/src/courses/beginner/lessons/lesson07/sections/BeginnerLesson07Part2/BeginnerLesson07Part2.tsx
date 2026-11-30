@@ -27,7 +27,7 @@ export function BeginnerLesson07Part2() {
             },
             {
               en: "What did you read **last night**?",
-              ru: "Что ты читал *прошлым вечером*?",
+              ru: "Что ты читал *прошлой ночью*?",
             },
             {
               en: "Can you **drink** out of that cup?",
@@ -45,7 +45,7 @@ export function BeginnerLesson07Part2() {
             { en: "long ago", ru: "давно" },
             { en: "cat", ru: "кот" },
             { en: "tonight", ru: "сегодня вечером" },
-            { en: "last night", ru: "прошлым вечером (вчера вечером)" },
+            { en: "last night", ru: "прошлой ночью (вчера вечером)" },
             { en: "to drink", ru: "пить" },
           ]}
         />
@@ -67,10 +67,10 @@ export function BeginnerLesson07Part2() {
               en: "Is your son {{poor}} and your daughter {{rich}}?",
             },
             {
-              ru: "Ты видел (этот) корабль *вчера вечером*?",
+              ru: "Ты видел (этот) корабль *прошлой ночью*?",
               en: "Did you see the ship {{last night}}?",
             },
-            { ru: "Ты *пьёшь* в бюро?", en: "Do you {{drink}} at the office?" },
+            { ru: "Ты *пьёшь* в офисе?", en: "Do you {{drink}} at the office?" },
             { ru: "У них большой *кот*.", en: "They have a big {{cat}}." },
           ]}
         />
@@ -204,7 +204,7 @@ export function BeginnerLesson07Part2() {
             },
             {
               en: "I **visited** your mother last night.",
-              ru: "{{Я вчера вечером навещала твою мать.}}",
+              ru: "{{Я навестила твою мать прошлой ночью.}}",
             },
             {
               en: "**Have** you **walked** through that street?",
@@ -238,7 +238,7 @@ export function BeginnerLesson07Part2() {
             { en: "We see the factory.", ru: "Мы *видим* (эту) фабрику." },
             { en: "They **saw** your sister.", ru: "Они *видели* твою сестру." },
             { en: "You **know** this book.", ru: "Вы *знаете* эту книгу." },
-            { en: "She **knew** it was time.", ru: "Она *знала*, что было пора." },
+            { en: "She **knew** it was time.", ru: "Она *знала*, что пора." },
           ]}
         />
       </Group>
@@ -252,7 +252,7 @@ export function BeginnerLesson07Part2() {
           items={[
             { ru: "*большой* сад", en: "a **large** garden" },
             { ru: "*большой* самолет", en: "a **big** plane" },
-            { ru: "*большая* башня", en: "a **tall** tower" },
+            { ru: "*высокая* башня", en: "a **tall** tower" },
           ]}
         />
 
@@ -478,7 +478,7 @@ export function BeginnerLesson07Part2() {
               ru: "Вы посещали когда-нибудь Харьков?",
             },
             { en: "I see **something** in the water.", ru: "Я вижу что-то в воде." },
-            { en: "I cannot wait **forever**!", ru: "Я не могу ждать вечно!" },
+            { en: "I cannot wait **forever**!", ru: "Я не могу ждать без конца!" },
             {
               en: "**Good night**, I have to go home.",
               ru: "Спокойной ночи, я должен идти домой.",
@@ -576,7 +576,7 @@ export function BeginnerLesson07Part2() {
             },
             { ru: "Ты слишком много куришь.", en: "{{You smoke too much.}}" },
             { ru: "Она когда-нибудь поёт?", en: "{{Does she ever sing?}}" },
-            { ru: "Мы видели его вчера вечером.", en: "{{We saw him last night.}}" },
+            { ru: "Мы видели его прошлой ночью.", en: "{{We saw him last night.}}" },
             { ru: "Они слушали музыку.", en: "{{They listened to the music.}}" },
             { ru: "Почему ты останавливаешься?", en: "{{Why do you stop?}}" },
             { ru: "Она беспокоится о нас.", en: "{{She worries about us.}}" },
@@ -606,7 +606,7 @@ export function BeginnerLesson07Part2() {
               en: "{{There is less water than yesterday.}}",
             },
             { ru: "Эта музыка лучше?", en: "{{Is this music better?}}" },
-            { ru: "Ты не можешь работать вечно.", en: "{{You cannot work forever.}}" },
+            { ru: "Ты не можешь работать без конца.", en: "{{You cannot work forever.}}" },
             { ru: "Ты должен меня слушать.", en: "{{You have to listen to me.}}" },
           ]}
         />

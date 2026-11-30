@@ -71,7 +71,7 @@ export function BeginnerLesson18Part1() {
               ru: "У них есть на складе газовые плиты?",
             },
             { en: "Put them in the oven.", ru: "Положи их в духовку." },
-            { en: "Bring me a bucket, please.", ru: "Пожалуйста, принеси мне ведро!" },
+            { en: "Bring me a bucket, please.", ru: "Пожалуйста, принеси мне ведро." },
             { en: "Water comes out of the tap.", ru: "Вода вытекает из крана." },
             { en: "Is the rubbish bin empty?", ru: "Корзина для мусора пустая?" },
             { en: "We want tiles on the walls.", ru: "Мы хотим кафель на стенах." },

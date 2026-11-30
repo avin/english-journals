@@ -123,7 +123,7 @@ export function BeginnerLesson30Part2() {
             },
             { ru: "Дважды была задержка.", en: "{{Twice there was a delay.}}" },
             {
-              ru: "В будущем время не будет растрачиваться.",
+              ru: "В будущем нисколько времени не будет потрачено впустую.",
               en: "{{In future no time will be wasted.}}",
             },
             {

@@ -99,7 +99,7 @@ export function BeginnerLesson13Part2() {
               ru: "Солнце светит на мой *живот*.",
               en: "The sun shines on my {{belly}}.",
             },
-            { ru: "Содержи *ногти* короткими.", en: "Keep your {{nails}} short." },
+            { ru: "Содержи свои *ногти* короткими.", en: "Keep your {{nails}} short." },
             {
               ru: "(Этот) Кот был на моих *коленях*.",
               en: "The cat was on my {{knees}}.",
@@ -204,7 +204,7 @@ export function BeginnerLesson13Part2() {
             },
             {
               en: "Do they have **electric** tools?",
-              ru: "У них есть *электро*инструменты?",
+              ru: "У них есть *электрические* инструменты?",
             },
             { en: "I am **tired**.", ru: "Я *устал(а)*." },
             { en: "Sugar is **sweet**.", ru: "Сахар *сладкий*." },

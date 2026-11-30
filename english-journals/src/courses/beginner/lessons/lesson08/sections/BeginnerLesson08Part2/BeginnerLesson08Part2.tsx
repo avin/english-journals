@@ -125,7 +125,7 @@ export function BeginnerLesson08Part2() {
               en: "{{She put her feet on the table.}}",
             },
             { ru: "Я скоро забуду это.", en: "{{I will soon forget it.}}" },
-            { ru: "Они пришли после полудня.", en: "{{They came in the afternoon.}}" },
+            { ru: "Они пришли днём.", en: "{{They came in the afternoon.}}" },
             { ru: "Он хочет большее яблоко.", en: "{{He wants a bigger apple.}}" },
             {
               ru: "Эта неделя слишком длинная для меня.",

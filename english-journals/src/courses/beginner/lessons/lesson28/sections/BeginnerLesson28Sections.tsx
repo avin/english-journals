@@ -61,7 +61,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               en: "What a beautiful **wedding** that was!",
-              ru: "Какая это была прекрасная свадьба!",
+              ru: "Какое это было прекрасное бракосочетание!",
             },
             {
               en: "He bought expensive **wedding rings**.",
@@ -510,7 +510,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               en: "I have **attended** a wedding this week.",
-              ru: "На этой неделе я был на свадьбе.",
+              ru: "На этой неделе я присутствовал на бракосочетании.",
             },
             {
               en: "He **believed** everything she said.",

@@ -88,7 +88,7 @@ export function BeginnerLesson28Part2() {
               en: "{{When we entered many guests had already left.}}",
             },
             {
-              ru: "Если бы у меня было время, я бы присутствовал на (этом) венчании в церкви.",
+              ru: "Если бы у меня тогда было время, я бы присутствовал на (этом) венчании в церкви.",
               en: "{{If I had had time I would have attended the wedding service.}}",
             },
             {
@@ -96,7 +96,7 @@ export function BeginnerLesson28Part2() {
               en: "{{The crime he was accused of was a violent one.}}",
             },
             {
-              ru: "Человек, которого освободили, явно почувствовал облегчение.",
+              ru: "Человек, которого они освободили, явно почувствовал облегчение.",
               en: "{{The man they had released was obviously relieved.}}",
             },
             {
@@ -104,7 +104,7 @@ export function BeginnerLesson28Part2() {
               en: "{{I wanted to ask you for information.}}",
             },
             {
-              ru: "Год, в который не удался наш урожай, был слишком засушливым.",
+              ru: "Год, в который не удался наш урожай, был слишком уж засушливым.",
               en: "{{The year our crop failed was much too dry.}}",
             },
             {
@@ -140,7 +140,7 @@ export function BeginnerLesson28Part2() {
               en: "{{The man who robbed him had been released the day before.}}",
             },
             {
-              ru: "Покупка краденого противоправна.",
+              ru: "Покупка краденых вещей противозаконна.",
               en: "{{Buying stolen things is against the law.}}",
             },
             {

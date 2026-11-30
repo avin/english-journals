@@ -425,7 +425,7 @@ export function BeginnerLesson15Part1() {
               en: "You {{returned}} this book late.",
             },
             {
-              ru: "У Вас был приятный вечер? (Вам понравился вечер?)",
+              ru: "Вы насладились вечером? (Вам понравился вечер?)",
               en: "Have you {{enjoyed}} the evening?",
             },
             { ru: "Мы всё запомнили.", en: "We have {{remembered}} everything." },
@@ -526,7 +526,7 @@ export function BeginnerLesson15Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "We buy bread at the baker’s.", ru: "Мы покупаем хлеб в булочной." },
+            { en: "We buy bread at the baker’s.", ru: "Мы покупаем хлеб в пекарне." },
             { en: "I saw him at my brother’s.", ru: "Я видел его у моего брата." },
             {
               en: "Have you ever been to St.John’s?",
