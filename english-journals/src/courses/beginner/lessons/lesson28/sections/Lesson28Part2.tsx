@@ -72,7 +72,7 @@ export function BeginnerLesson28Part2() {
               en: "{{When he was arrested he had already been robbing people for many years.}}",
             },
             {
-              ru: "Мы могли видеть, что прошёл дождь, когда шли в полицейский участок сообщать о взломе.",
+              ru: "Мы могли видеть, что прошёл дождь, когда пошли в полицейский участок сообщить о взломе.",
               en: "{{We could see that it had rained when we went to the police station to report the burglary.}}",
             },
             {
@@ -128,7 +128,7 @@ export function BeginnerLesson28Part2() {
               en: "{{The enormous plane looked impressive.}}",
             },
             {
-              ru: "Я его спрашивала, всегда ли верующие люди мягки.",
+              ru: "Я его спрашивала, всегда ли религиозные люди мягки.",
               en: "{{I asked him if religious people were always gentle.}}",
             },
             {
@@ -148,7 +148,7 @@ export function BeginnerLesson28Part2() {
               en: "{{We are attending a wedding next week.}}",
             },
             {
-              ru: "Я бы хотел снова быть холостяком.",
+              ru: "Хотел бы я снова быть холостяком.",
               en: "{{I wish I were a bachelor again.}}",
             },
             {
@@ -164,7 +164,7 @@ export function BeginnerLesson28Part2() {
               en: "{{I want to arrest the pickpocket myself.}}",
             },
             {
-              ru: "Каким невинным выглядел убийца!",
+              ru: "Каким невиновным выглядел убийца!",
               en: "{{How innocent the murderer looked!}}",
             },
             {

@@ -59,7 +59,7 @@ export function BeginnerLesson29Part2() {
               en: "There is a large **number** of hotels in that town.",
               ru: "В том городе большое число (много) гостиниц.",
             },
-            { en: "My watch has a **display**.", ru: "На моих часах есть табло." },
+            { en: "My watch has a **display**.", ru: "На моих часах есть экран." },
             {
               en: "This clock has a **second hand**.",
               ru: "У этих часов есть секундная стрелка.",
@@ -113,18 +113,18 @@ export function BeginnerLesson29Part2() {
             },
             { ru: "Он не сказал ни слова.", en: "He didn’t say a {{word}}." },
             {
-              ru: "Ряд людей был уволен с работы.",
+              ru: "Некоторое число людей было уволено.",
               en: "A {{number}} of people were fired.",
             },
             {
-              ru: "Во время его отпуска была жара.",
+              ru: "Во время его отпуска была волна жары.",
               en: "There was a heat-wave during his {{holidays}}.",
             },
             {
-              ru: "Наше путешествие было недолгим.",
+              ru: "Наше путешествие было лишь коротким.",
               en: "Our {{trip}} was only a short one.",
             },
-            { ru: "Табло показывает числа.", en: "The {{display}} shows the numbers." },
+            { ru: "Экран показывает числа.", en: "The {{display}} shows the numbers." },
             {
               ru: "Не было никаких других задержек",
               en: "There were no other {{delays}}",
@@ -249,11 +249,11 @@ export function BeginnerLesson29Part2() {
             },
             {
               en: "The meeting will start at ten o’clock **sharp**.",
-              ru: "Собрание начнётся ровно в 10.",
+              ru: "Собрание начнётся ровно в 10 часов.",
             },
             {
               en: "A **digital** watch has a small display.",
-              ru: "Цифровые часы имеют небольшое табло.",
+              ru: "Цифровые часы имеют небольшой экран.",
             },
             {
               en: "I see that our clock is **fast**.",
@@ -282,7 +282,7 @@ export function BeginnerLesson29Part2() {
             },
             { ru: "Часы опять отстают.", en: "The clock {{is slow}} again." },
             {
-              ru: "Цифровые часы уже недорогие.",
+              ru: "Цифровые часы больше не дорогие.",
               en: "{{Digital}} watches are no longer expensive.",
             },
             {
@@ -433,7 +433,7 @@ export function BeginnerLesson29Part2() {
             { ru: "Кто починил твои часы?", en: "Who {{has mended}} your watch?" },
             { ru: "Это звучит трудно.", en: "It {{sounds}} difficult." },
             {
-              ru: "Они назначили дату бракосочетания.",
+              ru: "Они назначили дату свадьбы.",
               en: "They {{have fixed}} a date for the wedding.",
             },
             {
@@ -450,7 +450,7 @@ export function BeginnerLesson29Part2() {
               en: "Who {{dialled}} that number first?",
             },
             {
-              ru: "Мы установили ставку процента.",
+              ru: "Мы назначили ставку процента.",
               en: "We {{fixed}} a rate of interest.",
             },
             {
@@ -477,7 +477,7 @@ export function BeginnerLesson29Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Идя в офис, я видел серьёзную аварию.",
+              ru: "Идя в свой офис, я видел серьёзную аварию.",
               en: "{{Walking to my office, I saw a serious accident.}}",
             },
             {
@@ -506,7 +506,7 @@ export function BeginnerLesson29Part2() {
               en: "{{Crossing the street, she disappeared into the department store.}}",
             },
             {
-              ru: "Мебель доставлена недавно.",
+              ru: "Мебель была доставлена недавно.",
               en: "{{The furniture was recently delivered.}}",
             },
             {

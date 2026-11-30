@@ -84,7 +84,7 @@ export function BeginnerLesson32Part2() {
               en: "{{He thought there would be no complaints, but there were four.}}",
             },
             {
-              ru: "Я знаю, что твои идеи лучше, чем мои.",
+              ru: "Я знаю, что твои идеи лучше, чем мои собственные.",
               en: "{{I know your ideas are better than my own.}}",
             },
             {
@@ -92,11 +92,11 @@ export function BeginnerLesson32Part2() {
               en: "{{We had to look for aircraft carriers, but we didn’t find any.}}",
             },
             {
-              ru: "Из всех возможных мер эта — самая дорогая.",
+              ru: "Из всех возможных мер она — самая дорогая.",
               en: "{{Of all possible measures, it is the most expensive.}}",
             },
             {
-              ru: "Я потерял свою винтовку и взял винтовку Джона.",
+              ru: "Я потерял свою собственную винтовку и взял винтовку Джона.",
               en: "{{I had lost my own rifle and took John’s.}}",
             },
             {
@@ -136,7 +136,7 @@ export function BeginnerLesson32Part2() {
               en: "{{What defensive weapons have their bombers got?}}",
             },
             {
-              ru: "После воздушного боя два самолета военно-морского флота пропали без вести.",
+              ru: "Два самолета военно-морского флота пропали без вести после воздушного боя.",
               en: "{{Two naval aircraft were missing after the air battle.}}",
             },
             {
@@ -152,7 +152,7 @@ export function BeginnerLesson32Part2() {
               en: "{{Have you noticed the large number of anti-aircraft guns?}}",
             },
             {
-              ru: "Они поступили на службу в военно-морской флот.",
+              ru: "Они присоединились к военно-морскому флоту.",
               en: "{{They have joined the navy.}}",
             },
             {
@@ -164,7 +164,7 @@ export function BeginnerLesson32Part2() {
               en: "{{A few tactical mistakes were made.}}",
             },
             {
-              ru: "Постарайся посмотреть объективно на это дело.",
+              ru: "Постарайся посмотреть на это дело объективно.",
               en: "{{Try to look at this matter objectively.}}",
             },
           ]}

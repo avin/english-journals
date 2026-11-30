@@ -77,7 +77,7 @@ export function BeginnerLesson14Part1() {
             },
             {
               en: "We use **wood** to make a chair.",
-              ru: "Для изготовления стула мы используем древесину.",
+              ru: "Мы используем древесину, чтобы сделать стул.",
             },
             { en: "Are all **vegetables** green?", ru: "Все овощи зеленые?" },
             { en: "There are many **woods** in England.", ru: "В Англии много лесов." },
@@ -323,10 +323,10 @@ export function BeginnerLesson14Part1() {
             { en: "They have found the tickets.", ru: "Они нашли (эти) билеты." },
             {
               en: "I hurt my knee last night.",
-              ru: "Вчера вечером я ударил (свое) колено.",
+              ru: "Прошлой ночью я поранил (свое) колено.",
             },
             { en: "His arm hurts.", ru: "У него болит рука." },
-            { en: "Switch on the toaster, please.", ru: "Пожалуйста, включи тостер!" },
+            { en: "Switch on the toaster, please.", ru: "Пожалуйста, включи тостер." },
             { en: "Has he switched it off?", ru: "Он это выключил?" },
             { en: "I have helped him today.", ru: "Я помогла ему сегодня." },
             {
@@ -338,7 +338,7 @@ export function BeginnerLesson14Part1() {
             { en: "She has hurt her back.", ru: "Она ушибла (свою) спину." },
             {
               en: "My elbow has hurt all week.",
-              ru: "Всю неделю у меня болел локоть.",
+              ru: "Всю неделю у меня болит локоть.",
             },
             { en: "He switched on the television set.", ru: "Он включил телевизор." },
             { en: "Switch off the table lamp.", ru: "Выключи (эту) настольную лампу." },
@@ -382,7 +382,7 @@ export function BeginnerLesson14Part1() {
               en: "Has she {{hurt}} her fingers?",
             },
             {
-              ru: "У меня целый день болели пальцы ног.",
+              ru: "У меня целый день болят пальцы ног.",
               en: "My toes have {{hurt}} all day.",
             },
             { ru: "Ты выключил инструменты?", en: "Have you {{switched off}} the tools?" },
@@ -576,7 +576,7 @@ export function BeginnerLesson14Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I was reading last night.", ru: "Вчера вечером я читал." },
+            { en: "I was reading last night.", ru: "Прошлой ночью я читал." },
             {
               en: "He was helping me when it began to rain.",
               ru: "Он мне помогал, когда начал идти дождь.",
@@ -613,7 +613,7 @@ export function BeginnerLesson14Part1() {
               en: "She {{was pouring}} tea when I came home.",
             },
             {
-              ru: "Что ты делал вчера вечером?",
+              ru: "Что ты делал прошлой ночью?",
               en: "What {{were}} you {{doing}} last night?",
             },
             {

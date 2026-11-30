@@ -54,7 +54,7 @@ export function BeginnerLesson19Part2() {
           items={[
             {
               en: "There is a double bed in every bedroom.",
-              ru: "В каждой спальне есть двуспальная кровать.",
+              ru: "В каждой спальне двуспальная кровать.",
             },
             { en: "There are large sheets on them.", ru: "На них большие простыни." },
             { en: "We have thirty woollen blankets.", ru: "У нас 30 шерстяных одеял." },
@@ -109,7 +109,7 @@ export function BeginnerLesson19Part2() {
               en: "{{Bedspreads}} are often beautiful.",
             },
             {
-              ru: "Этот будильник неисправен.",
+              ru: "(Этот) Будильник неисправен.",
               en: "The {{alarm}} clock is out of order.",
             },
             { ru: "(Эти) Коврики небольшие.", en: "{{The rugs}} are not large." },
@@ -263,7 +263,7 @@ export function BeginnerLesson19Part2() {
               en: "The hurricane {{wrecked}} the hotel.",
             },
             {
-              ru: "Топить животных - это плохо.",
+              ru: "Топить животных - плохо.",
               en: "It is bad to {{drown}} animals.",
             },
             {
@@ -287,7 +287,7 @@ export function BeginnerLesson19Part2() {
               en: "People {{kill}} other people every day.",
             },
             { ru: "Вы сжигаете зимой дрова?", en: "Do you {{burn}} wood in winter?" },
-            { ru: "Свеча была задута.", en: "The candle {{has been blown out}}." },
+            { ru: "Свеча задута.", en: "The candle {{has been blown out}}." },
           ]}
         />
       </Group>
@@ -416,7 +416,7 @@ export function BeginnerLesson19Part2() {
               ru: "Где мой бинокль? Я его не вижу.",
             },
             { en: "She cannot find her glasses.", ru: "Она не может найти свои очки." },
-            { en: "I need a pair of glasses.", ru: "Мне нужны очки." },
+            { en: "I need a pair of glasses.", ru: "Мне нужна пара очков." },
             {
               en: "We have sold three pairs of spectacles.",
               ru: "Мы продали три пары очков.",
@@ -520,7 +520,7 @@ export function BeginnerLesson19Part2() {
           items={[
             { ru: "Становится туманно.", en: "It is {{getting}} foggy." },
             { ru: "Дети разделись.", en: "The children have {{undressed}}." },
-            { ru: "Ей никогда ничего не снилось.", en: "She has never {{dreamt}}." },
+            { ru: "Ей никогда не снилось.", en: "She has never {{dreamt}}." },
             { ru: "Мы должны побриться раньше.", en: "We have to {{shave}} earlier." },
             { ru: "Ты обычно храпишь?", en: "Do you usually {{snore}}?" },
             { ru: "Мы еще толком не проснулись.", en: "We have hardly {{woken up}}." },
@@ -572,7 +572,7 @@ export function BeginnerLesson19Part2() {
               en: "{{Do you like this changeable weather?}}",
             },
             {
-              ru: "Твои брюки в шкафу для одежды.",
+              ru: "Твои брюки в платяном шкафу.",
               en: "{{Your trousers are in the wardrobe.}}",
             },
             {

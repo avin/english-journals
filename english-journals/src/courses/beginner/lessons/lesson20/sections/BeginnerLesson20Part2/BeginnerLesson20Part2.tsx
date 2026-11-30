@@ -106,7 +106,7 @@ export function BeginnerLesson20Part2() {
             },
             { ru: "Мы проснулись от жары.", en: "{{We woke up because of the heat.}}" },
             {
-              ru: "Эти дожди полезны (досл.: хороши) для нашего сада.",
+              ru: "Эти ливни полезны (досл.: хороши) для нашего сада.",
               en: "{{These showers are good for our garden.}}",
             },
             {
@@ -157,14 +157,14 @@ export function BeginnerLesson20Part2() {
               en: "{{How much are these alarm clocks?}}",
             },
             {
-              ru: "После солнечного периода была гроза.",
+              ru: "После солнечных периодов была гроза.",
               en: "{{After the sunny spells there was a thunderstorm.}}",
             },
             {
               ru: "Какой из этих ковриков ты купила дешевле всего?",
               en: "{{Which of these rugs did you buy most cheaply?}}",
             },
-            { ru: "Я обожгла себе руку.", en: "{{I have burnt my hand.}}" },
+            { ru: "Я обожгла руку.", en: "{{I have burnt my hand.}}" },
             {
               ru: "Много людей убито на той узкой дороге.",
               en: "{{Many people are killed on that narrow road.}}",

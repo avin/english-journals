@@ -82,7 +82,7 @@ export function BeginnerLesson30Part2() {
               en: "{{Zipping up my coat, I left the house in a hurry.}}",
             },
             {
-              ru: "Отложив книгу, он спросил, чего она хочет.",
+              ru: "Отложив свою книгу, он спросил, чего она хочет.",
               en: "{{Putting down his book, he asked what she wanted.}}",
             },
             {
@@ -98,7 +98,7 @@ export function BeginnerLesson30Part2() {
               en: "{{She has dialled their number twice.}}",
             },
             {
-              ru: "Она исполняла песню в глупой манере.",
+              ru: "Она пела песню в глупой манере.",
               en: "{{She sang the song in a silly manner.}}",
             },
             {
@@ -114,7 +114,7 @@ export function BeginnerLesson30Part2() {
               en: "{{The ship was wrecked a fortnight ago.}}",
             },
             {
-              ru: "Вот окно, через которое скрылся взломщик.",
+              ru: "Это окно, через которое исчез взломщик.",
               en: "{{This is the window through which the burglar disappeared.}}",
             },
             {
@@ -123,7 +123,7 @@ export function BeginnerLesson30Part2() {
             },
             { ru: "Дважды была задержка.", en: "{{Twice there was a delay.}}" },
             {
-              ru: "В будущем время не будет растрачиваться попусту.",
+              ru: "В будущем время не будет растрачиваться.",
               en: "{{In future no time will be wasted.}}",
             },
             {
@@ -135,7 +135,7 @@ export function BeginnerLesson30Part2() {
               en: "{{Their presence is not necessary.}}",
             },
             {
-              ru: "Некоторые люди считают, что есть много времени, чтобы остановить загрязнение Земли.",
+              ru: "Некоторые люди думают, что есть много времени, чтобы перестать загрязнять Землю.",
               en: "{{Some people think there is plenty of time to stop polluting the Earth.}}",
             },
             {
@@ -143,7 +143,7 @@ export function BeginnerLesson30Part2() {
               en: "{{What subjects did you like best at school?}}",
             },
             {
-              ru: "Прежде многие вещи были дешевле.",
+              ru: "В прошлом многие вещи были дешевле.",
               en: "{{In the past many things were cheaper.}}",
             },
             {
@@ -155,7 +155,7 @@ export function BeginnerLesson30Part2() {
               en: "{{There were many people who looked tired.}}",
             },
             {
-              ru: "Ты должен быть там ровно в восемь.",
+              ru: "Тебе придётся быть там ровно в восемь часов.",
               en: "{{You’ll have to be there at eight o’clock sharp.}}",
             },
             {

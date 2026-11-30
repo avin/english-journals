@@ -55,7 +55,7 @@ export function BeginnerLesson27Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "He got a light **sentence**.", ru: "Он получил мягкий приговор." },
+            { en: "He got a light **sentence**.", ru: "Он получил лёгкий приговор." },
             {
               en: "Does he feel any **remorse**?",
               ru: "Он чувствует какие-нибудь угрызения совести?",
@@ -74,7 +74,7 @@ export function BeginnerLesson27Part2() {
             },
             {
               en: "Is **murder** the most serious crime?",
-              ru: "Убийство - самое тяжёлое преступление?",
+              ru: "Убийство - самое серьёзное преступление?",
             },
             {
               en: "Is it known who the **murderer** was?",
@@ -110,7 +110,7 @@ export function BeginnerLesson27Part2() {
               en: "There have been three {{murders}} this week.",
             },
             {
-              ru: "Полицейский участок находится возле гостиницы.",
+              ru: "Полицейский участок рядом с гостиницей.",
               en: "The {{police station}} is next to the hotel.",
             },
             { ru: "Доказательств мало.", en: "There is little {{evidence}}." },
@@ -119,7 +119,7 @@ export function BeginnerLesson27Part2() {
               en: "Their {{behaviour}} is very strange.",
             },
             {
-              ru: "Убийцы были арестованы.",
+              ru: "Убийцы арестованы.",
               en: "The {{murderers}} have been arrested.",
             },
             { ru: "Шантаж часто прибылен.", en: "{{Blackmail}} is often profitable." },
@@ -144,7 +144,7 @@ export function BeginnerLesson27Part2() {
               en: "He felt no {{remorse}}.",
             },
             {
-              ru: "Превышение скорости опасно и для тебя, и для других.",
+              ru: "Превышение скорости опасно для тебя самого и для других.",
               en: "{{Speeding}} is dangerous to yourself and to others.",
             },
           ]}
@@ -194,7 +194,7 @@ export function BeginnerLesson27Part2() {
             },
             {
               en: "We were glad that we **had harvested** our barley that week.",
-              ru: "Мы обрадовались, что *собрали* ячмень на той неделе.",
+              ru: "Мы были рады, что *собрали* свой ячмень на той неделе.",
             },
           ]}
         />
@@ -259,7 +259,7 @@ export function BeginnerLesson27Part2() {
             { en: "violent", ru: "сильный, жестокий" },
             { en: "decent", ru: "приличный, порядочный" },
             { en: "envious (of)", ru: "завистливый" },
-            { en: "gentle", ru: "мягкий, добрый" },
+            { en: "gentle", ru: "милый, мягкий" },
           ]}
         />
       </Group>
@@ -272,7 +272,7 @@ export function BeginnerLesson27Part2() {
               en: "He **was relieved** when he was not prosecuted.",
               ru: "Он почувствовал облегчение, когда (что) его не преследовали в судебном порядке.",
             },
-            { en: "Is this **sufficient** for today?", ru: "Достаточно на сегодня?" },
+            { en: "Is this **sufficient** for today?", ru: "Этого достаточно на сегодня?" },
             {
               en: "He has always been a **violent** man.",
               ru: "Он всегда был жестоким человеком.",
@@ -299,7 +299,7 @@ export function BeginnerLesson27Part2() {
             { ru: "Будь мягок с ними!", en: "Be {{gentle}} to them." },
             { ru: "Масла достаточно?", en: "Is there {{sufficient}} oil?" },
             { ru: "Они всегда такие жестокие?", en: "Are they always so {{violent}}?" },
-            { ru: "Не стоит быть завистливым.", en: "It’s no use being {{envious}}." },
+            { ru: "Бесполезно быть завистливым.", en: "It’s no use being {{envious}}." },
           ]}
         />
       </Group>
@@ -448,7 +448,7 @@ export function BeginnerLesson27Part2() {
           items={[
             {
               en: "John **said it was** a nice evening.",
-              ru: "Джон сказал, что это прекрасный вечер.",
+              ru: "Джон сказал, что это приятный вечер.",
             },
             {
               en: "Ann **told** us she **couldn’t** come.",
@@ -647,7 +647,7 @@ export function BeginnerLesson27Part2() {
           items={[
             {
               en: "When we met her last week she told us that she **had met** an old friend two days before.",
-              ru: "Когда мы встретили ее на прошлой неделе, она рассказала нам, что за два дня до этого встретила старого друга.",
+              ru: "Когда мы встретили ее на прошлой неделе, она сказала нам, что за два дня до этого встретила старого друга.",
             },
             {
               en: "They told him yesterday that they **had fired** two of his colleagues that morning.",
@@ -655,7 +655,7 @@ export function BeginnerLesson27Part2() {
             },
             {
               en: "In his letter he said that he **had sold** his old car a week before.",
-              ru: "В своем письме он рассказал, что за неделю до этого продал свой старый автомобиль.",
+              ru: "В своем письме он сказал, что за неделю до этого продал свой старый автомобиль.",
             },
           ]}
         />
@@ -693,7 +693,7 @@ export function BeginnerLesson27Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "В прошлом месяце исполнилось 5 лет, как преступник сидел в тюрьме.",
+              ru: "В прошлом месяце тот преступник сидел в тюрьме пять лет.",
               en: "{{Last month that criminal had been in prison for five years.}}",
             },
             {

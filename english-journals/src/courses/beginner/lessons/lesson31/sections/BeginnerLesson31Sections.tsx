@@ -53,7 +53,7 @@ export function BeginnerLesson31Part1() {
           items={[
             {
               en: "We don’t know everything about the **matter** yet.",
-              ru: "Мы ещё не всё знаем об этом деле.",
+              ru: "Мы ещё не всё знаем о деле.",
             },
             { en: "The **facts** are alarming.", ru: "(Эти) Факты тревожны." },
             {
@@ -72,7 +72,7 @@ export function BeginnerLesson31Part1() {
             },
             {
               en: "You can return it if there are **complaints**.",
-              ru: "Вы можете вернуть это, если будут жалобы.",
+              ru: "Вы можете вернуть это, если есть жалобы.",
             },
             {
               en: "The **incident** was in all the papers.",
@@ -96,7 +96,7 @@ export function BeginnerLesson31Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я много читал о той войне.",
+              ru: "Я много прочитал о той войне.",
               en: "I have read much about that {{war}}.",
             },
             {
@@ -116,11 +116,11 @@ export function BeginnerLesson31Part1() {
               en: "Try to get all the {{facts}}.",
             },
             {
-              ru: "Он не может посвятить этому делу много времени.",
+              ru: "Он не может потратить много времени на это дело.",
               en: "He cannot spend much time on this {{matter}}",
             },
             {
-              ru: "Мне нравится путешествовать без багажа.",
+              ru: "Мне нравится путешествовать без какого-либо багажа.",
               en: "I like travelling without any {{luggage}}.",
             },
             { ru: "Космический полет опасен?", en: "Is {{space}} travel dangerous?" },
@@ -263,7 +263,7 @@ export function BeginnerLesson31Part1() {
           items={[
             {
               en: "Can you be **objective** about this?",
-              ru: "Ты можешь быть объективен в этом вопросе?",
+              ru: "Ты можешь быть объективен по этому поводу?",
             },
             {
               en: "Tomorrow will be the **decisive** day.",
@@ -299,7 +299,7 @@ export function BeginnerLesson31Part1() {
               en: "We {{urgently}} need more fertilizer.",
             },
             {
-              ru: "Это должно быть показано объективно.",
+              ru: "Это должно быть показано объективным образом.",
               en: "It has to be shown in an {{objective}} way.",
             },
             {
@@ -366,11 +366,11 @@ export function BeginnerLesson31Part1() {
               en: "{{The sun rising in the East, we had a light breakfast.}}",
             },
             {
-              ru: "Когда домашняя работа была окончена, я включил радио.",
+              ru: "Когда моя домашняя работа была окончена, я включил радио.",
               en: "{{My homework being finished, I switched on the radio.}}",
             },
             {
-              ru: "Когда последний клиент вышел, магазин был закрыт.",
+              ru: "Когда последний клиент ушёл, магазин был закрыт.",
               en: "{{The last customer having left, the shop was closed.}}",
             },
             {
@@ -416,7 +416,7 @@ export function BeginnerLesson31Part1() {
               en: "I know they don’t {{agree}}.",
             },
             {
-              ru: "В этом вопросе мы не соглашались.",
+              ru: "Мы не соглашались в том вопросе.",
               en: "We {{disagreed}} on that matter.",
             },
             {
@@ -449,7 +449,7 @@ export function BeginnerLesson31Part1() {
               en: "Do you {{agree}} with me that this is outrageous?",
             },
             {
-              ru: "Они сказали нам, что это не имеет значения.",
+              ru: "Они сказали нам, что это не имело значения.",
               en: "They told us it didn’t {{matter}}.",
             },
           ]}

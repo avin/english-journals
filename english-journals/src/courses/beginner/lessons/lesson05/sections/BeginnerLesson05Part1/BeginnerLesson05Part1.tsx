@@ -144,7 +144,7 @@ export function BeginnerLesson05Part1() {
               en: "{{Monday}} is the first day of the week.",
             },
             { ru: "Ты на почтамте?", en: "Are you at the {{post office}}?" },
-            { ru: "У меня есть 3 голубые ручки.", en: "I have three blue {{pens}}." },
+            { ru: "У меня 3 голубые ручки.", en: "I have three blue {{pens}}." },
             { ru: "Я работаю в Украине.", en: "I work in {{Ukraine}}." },
           ]}
         />
@@ -288,7 +288,7 @@ export function BeginnerLesson05Part1() {
             },
             {
               en: "He **talks** to his third son.",
-              ru: "Он разговаривает со своим третьим сыном.",
+              ru: "Он говорит со своим третьим сыном.",
             },
             { en: "Do you **understand** this?", ru: "Ты это понимаешь?" },
           ]}
@@ -302,7 +302,7 @@ export function BeginnerLesson05Part1() {
         <VocabList
           items={[
             { en: "her bicycle", ru: "ее велосипед" },
-            { en: "his statue", ru: "его памятник" },
+            { en: "his statue", ru: "его статуя" },
           ]}
         />
       </Group>
@@ -386,7 +386,7 @@ export function BeginnerLesson05Part1() {
               en: "{{They come to this square in the evening.}}",
             },
             {
-              ru: "Она беседует со своим сыном каждый день.",
+              ru: "Она говорит со своим сыном каждый день.",
               en: "{{She talks to her son every day.}}",
             },
             {
@@ -430,8 +430,8 @@ export function BeginnerLesson05Part1() {
           direction="en-ru"
           excludeFromPractice
           items={[
-            { en: "__at eight o’clock__ in the evening", ru: "вечером в восемь часов" },
-            { en: "__at six o’clock__ on Monday", ru: "в понедельник в шесть" },
+            { en: "__at eight o’clock__ in the evening", ru: "в восемь часов вечером" },
+            { en: "__at six o’clock__ on Monday", ru: "в шесть часов в понедельник" },
           ]}
         />
       </Group>
@@ -462,7 +462,7 @@ export function BeginnerLesson05Part1() {
               en: "You see some houses on your **right**.",
               ru: "Ты видишь несколько домов справа от тебя.",
             },
-            { en: "All **right**! Then we go!", ru: "Хорошо! Идем!" },
+            { en: "All **right**! Then we go!", ru: "Хорошо! Тогда идем!" },
             { en: "I think you’re **right**.", ru: "Я думаю, ты прав." },
           ]}
         />
@@ -489,7 +489,7 @@ export function BeginnerLesson05Part1() {
             { en: "Do you speak English?", ru: "{{Ты говоришь по-английски?}}" },
             { en: "Yes, I do.", ru: "{{Да.}}" },
             { en: "I also speak Russian.", ru: "{{Я также говорю по-русски.}}" },
-            { en: "All right!", ru: "{{Хорошо !}}" },
+            { en: "All right!", ru: "{{Хорошо!}}" },
             { en: "We speak Russian.", ru: "{{Мы говорим по-русски.}}" },
             { en: "I think that’s right.", ru: "{{Я думаю, что это правильно.}}" },
           ]}

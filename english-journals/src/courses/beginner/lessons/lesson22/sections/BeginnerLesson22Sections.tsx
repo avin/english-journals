@@ -77,7 +77,7 @@ export function BeginnerLesson22Part1() {
             { en: "He made a **withdrawal**.", ru: "Он снял деньги со счета." },
             {
               en: "She makes weekly **deposits**.",
-              ru: "Она делает вклады еженедельно.",
+              ru: "Она делает еженедельные вклады.",
             },
           ]}
         />
@@ -96,11 +96,11 @@ export function BeginnerLesson22Part1() {
             },
             { ru: "Для чего этот формуляр?", en: "What is this {{form}} for?" },
             {
-              ru: "Сегодня я сниму деньги.",
+              ru: "Сегодня я сниму деньги со счёта.",
               en: "I will make a {{withdrawal}} today.",
             },
             {
-              ru: "Как давно Вы имеете счёт в банке?",
+              ru: "Как давно Вы имеете счёт?",
               en: "How long have you had an {{account}}?",
             },
             { ru: "Я дала ему чек.", en: "I gave him a {{cheque}}." },
@@ -208,7 +208,7 @@ export function BeginnerLesson22Part1() {
               en: "We do much {{business}} with him.",
             },
             {
-              ru: "Был достигнут большой прогресс?",
+              ru: "Было ли много прогресса?",
               en: "Has there been much {{progress}}?",
             },
             {
@@ -249,7 +249,7 @@ export function BeginnerLesson22Part1() {
           direction="en-ru"
           items={[
             { en: "She **cashed** the cheque.", ru: "Она реализовала чек." },
-            { en: "He has **lent** us the money.", ru: "Он дал нам денег взаймы." },
+            { en: "He has **lent** us the money.", ru: "Он дал нам деньги взаймы." },
             {
               en: "We **borrowed** less last year.",
               ru: "В прошлом году мы взяли в долг меньше.",
@@ -299,14 +299,14 @@ export function BeginnerLesson22Part1() {
             { ru: "Вы много хотите внести?", en: "Do you want to {{deposit}} much?" },
             { ru: "Ты это ещё не заполнила.", en: "You haven't {{filled}} it in yet." },
             {
-              ru: "Мы получили от него в долг много денег.",
+              ru: "Мы взяли у него в долг много денег.",
               en: "We have {{borrowed}} a lot of money from him.",
             },
-            { ru: "Он охотно дал нам в долг.", en: "He gladly {{lent}} it to us." },
+            { ru: "Он охотно дал нам это в долг.", en: "He gladly {{lent}} it to us." },
             { ru: "Ты научился летать?", en: "Have you {{learned}} to fly?" },
             { ru: "Что он тебе кричал?", en: "What did he {{call}} to you?" },
             {
-              ru: "Используй этот формуляр для снятия денег со счёта.",
+              ru: "Используй этот формуляр, чтобы снять деньги со счёта, пожалуйста.",
               en: "Use this form to {{withdraw}} money, please.",
             },
             {
@@ -318,14 +318,14 @@ export function BeginnerLesson22Part1() {
               en: "We have {{deposited}} money with the bank.",
             },
             {
-              ru: "Он заполнил это вчера вечером.",
+              ru: "Он заполнил это прошлой ночью.",
               en: "He {{filled}} it in last night.",
             },
             {
-              ru: "Они взяли это в долг под высокий процент.",
+              ru: "Они взяли это в долг под высокую ставку процента.",
               en: "They {{borrowed}} it at a high rate of interest.",
             },
-            { ru: "Почему ты дал им в долг?", en: "Why have you {{lent}} it to them?" },
+            { ru: "Почему ты дал им это в долг?", en: "Why have you {{lent}} it to them?" },
             {
               ru: "Позови меня, когда я тебе нужен.",
               en: "{{Call}} me when you need me.",
@@ -488,7 +488,7 @@ export function BeginnerLesson22Part1() {
             },
             {
               en: "What is the **present** rate of interest?",
-              ru: "Какова нынешняя ставка процента?",
+              ru: "Какова теперешняя ставка процента?",
             },
             {
               en: "Are you **sure** that your balance is high enough?",
@@ -496,7 +496,7 @@ export function BeginnerLesson22Part1() {
             },
             {
               en: "When was your **previous** withdrawal?",
-              ru: "Когда Вы снимали деньги со счета в прошлый раз?",
+              ru: "Когда Вы в предыдущий раз снимали деньги со счета?",
             },
             {
               en: "Lending money to them is **risky**.",
@@ -518,7 +518,7 @@ export function BeginnerLesson22Part1() {
               en: "Are you {{sure}} you have an account here?",
             },
             {
-              ru: "Мой предыдущий взнос был совсем небольшим.",
+              ru: "Мой предыдущий вклад был довольно маленьким.",
               en: "My {{previous}} deposit was quite small.",
             },
             {
@@ -671,7 +671,7 @@ export function BeginnerLesson22Part1() {
           items={[
             {
               en: "__After__ **writing** a letter he left.",
-              ru: "После написания письма он вышел.",
+              ru: "После написания письма он ушёл.",
             },
             {
               en: "He spoke __without__ **looking** at me.",
@@ -751,7 +751,7 @@ export function BeginnerLesson22Part1() {
             },
             { ru: "Легко сделать вклад.", en: "{{Making a deposit is easy.}}" },
             {
-              ru: "Ты знаешь нынешнюю ставку процента?",
+              ru: "Ты знаешь теперешнюю ставку процента?",
               en: "{{Do you know the present rate of interest?}}",
             },
             {

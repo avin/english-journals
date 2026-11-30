@@ -70,8 +70,8 @@ export function BeginnerLesson07Part2() {
               ru: "Ты видел (этот) корабль *вчера вечером*?",
               en: "Did you see the ship {{last night}}?",
             },
-            { ru: "Ты *пьёшь* в этом бюро?", en: "Do you {{drink}} at the office?" },
-            { ru: "У них есть большой *кот*.", en: "They have a big {{cat}}." },
+            { ru: "Ты *пьёшь* в бюро?", en: "Do you {{drink}} at the office?" },
+            { ru: "У них большой *кот*.", en: "They have a big {{cat}}." },
           ]}
         />
       </Group>
@@ -359,7 +359,7 @@ export function BeginnerLesson07Part2() {
             { en: "I do not listen to the radio.", ru: "{{Я не слушаю радио.}}" },
             {
               en: "The tall building is in the square.",
-              ru: "{{(Этот) Высокий дом стоит на (этой) площади.}}",
+              ru: "{{(Это) Высокое здание на (этой) площади.}}",
             },
             { en: "He cannot stop here.", ru: "{{Он не может остановиться здесь.}}" },
             { en: "Can we open the door?", ru: "{{Мы можем открыть (эту) дверь?}}" },
@@ -602,7 +602,7 @@ export function BeginnerLesson07Part2() {
               en: "{{The fourth tree is too tall.}}",
             },
             {
-              ru: "Есть меньше воды, чем вчера.",
+              ru: "Воды меньше, чем вчера.",
               en: "{{There is less water than yesterday.}}",
             },
             { ru: "Эта музыка лучше?", en: "{{Is this music better?}}" },

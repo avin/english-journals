@@ -40,7 +40,7 @@ export function BeginnerLesson16Part1() {
             { en: "jersey", ru: "свитер" },
             { en: "button", ru: "пуговица" },
             { en: "sleeve", ru: "рукав" },
-            { en: "blouse", ru: "блуза" },
+            { en: "blouse", ru: "блузка" },
           ]}
         />
       </Group>
@@ -60,10 +60,10 @@ export function BeginnerLesson16Part1() {
             { en: "What is in your pockets?", ru: "Что в твоих карманах?" },
             {
               en: "What kind of clothes do you like?",
-              ru: "Какая одежда тебе нравится?",
+              ru: "Какой вид одежды тебе нравится?",
             },
             { en: "I have a red-and-white jersey.", ru: "У меня красно-белый свитер." },
-            { en: "Is this necklace hers?", ru: "Это её ожерелье?" },
+            { en: "Is this necklace hers?", ru: "Это ожерелье её?" },
             { en: "The collars are wider.", ru: "(Эти) Воротники шире." },
             { en: "She has a new blouse.", ru: "У неё новая блузка." },
             { en: "Put on this hat.", ru: "Надень эту шляпу." },
@@ -155,7 +155,7 @@ export function BeginnerLesson16Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "We have worked today.", ru: "Мы сегодня работали." },
+            { en: "We have worked today.", ru: "Мы работали сегодня." },
             {
               en: "She has read the book this week.",
               ru: "Она прочитала книгу на этой неделе.",
@@ -203,10 +203,10 @@ export function BeginnerLesson16Part1() {
           items={[
             { en: "It is out of fashion already.", ru: "Это уже немодно." },
             { en: "Have you changed yet?", ru: "Ты уже переоделась?" },
-            { en: "Your sleeves are soaked.", ru: "Твои рукава промокли." },
+            { en: "Your sleeves are soaked.", ru: "Твои рукава намокшие." },
             {
               en: "Do you want this worn coat?",
-              ru: "Ты хочешь этот поношенный плащ?",
+              ru: "Ты хочешь это поношенное пальто?",
             },
             { en: "I like woollen jerseys.", ru: "Мне нравятся шерстяные свитера." },
             { en: "These clothes are waterproof.", ru: "Эта одежда непромокаемая." },
@@ -226,22 +226,22 @@ export function BeginnerLesson16Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Эта шерстяная юбка для зимы?",
+              ru: "Эта шерстяная юбка для зимних дней?",
               en: "Is this {{woollen}} skirt for winter days?",
             },
             { ru: "Шляпы немодные.", en: "Hats are {{out}} of fashion." },
             {
-              ru: "Эта поношенная блуза некрасивая.",
+              ru: "Эта поношенная блузка некрасивая.",
               en: "This {{worn}} blouse is ugly.",
             },
-            { ru: "(Этот) Плащ непромокаемый?", en: "Is the coat {{waterproof}}?" },
+            { ru: "(Это) Пальто непромокаемое?", en: "Is the coat {{waterproof}}?" },
             { ru: "Он в спешке переоделся.", en: "He {{changed}} in a hurry." },
             {
               ru: "Последняя мода дорогая.",
               en: "The {{latest}} fashion is expensive.",
             },
             {
-              ru: "Они были промокшими, когда вошли.",
+              ru: "Они были намокшими, когда вошли.",
               en: "They were {{soaked}} when they entered.",
             },
           ]}
@@ -255,8 +255,8 @@ export function BeginnerLesson16Part1() {
           items={[
             { ru: "поношенный", en: "{{worn}}" },
             { ru: "немодный", en: "{{out of fashion}}" },
-            { ru: "промокший", en: "{{soaked}}" },
-            { ru: "новейший", en: "{{latest}}" },
+            { ru: "намокший", en: "{{soaked}}" },
+            { ru: "самый новый", en: "{{latest}}" },
             { ru: "переодеваться", en: "{{to change}}" },
             { ru: "шерстяной", en: "{{woollen}}" },
             { ru: "непромокаемый", en: "{{waterproof}}" },
@@ -294,7 +294,7 @@ export function BeginnerLesson16Part1() {
           items={[
             {
               en: "She has finished school this year.",
-              ru: "В этом году она закончила школу.",
+              ru: "Она закончила школу в этом году.",
             },
             { en: "It has rained today.", ru: "Сегодня прошел дождь." },
           ]}
@@ -334,7 +334,7 @@ export function BeginnerLesson16Part1() {
           direction="ru-en"
           items={[
             { ru: "Мы живем в дешевом доме.", en: "We {{live}} in a cheap house." },
-            { ru: "Я вчера помог ему.", en: "I {{helped}} him yesterday." },
+            { ru: "Я помог ему вчера.", en: "I {{helped}} him yesterday." },
             {
               ru: "Он надел свой новый костюм.",
               en: "He {{has put}} on his new suit.",
@@ -343,14 +343,14 @@ export function BeginnerLesson16Part1() {
               ru: "Мы наслаждаемся своим перерывом.",
               en: "We {{are enjoying}} our break.",
             },
-            { ru: "Она прождала три часа.", en: "She {{has waited}} for three hours." },
+            { ru: "Она ждёт три часа.", en: "She {{has waited}} for three hours." },
             { ru: "Я съела (это) яблоко.", en: "I {{have}} eaten the apple." },
             {
-              ru: "Он много пил вчера вечером.",
+              ru: "Он много пил прошлой ночью.",
               en: "He {{drank}} a lot last night.",
             },
             { ru: "Ты слышал новости?", en: "{{Have}} you {{heard}} the news?" },
-            { ru: "Она уже неделю не курит.", en: "She {{hasn’t}} smoked for a week." },
+            { ru: "Она неделю не курит.", en: "She {{hasn’t}} smoked for a week." },
             {
               ru: "Мы не встречались с прошлого года.",
               en: "We {{haven’t}} met since last year.",
@@ -444,7 +444,7 @@ export function BeginnerLesson16Part1() {
               en: "He tried on the brown shoes.",
               ru: "Он примерил (эти) коричневые туфли.",
             },
-            { en: "Have you knitted this?", ru: "Это ты связала?" },
+            { en: "Have you knitted this?", ru: "Ты это связала?" },
           ]}
         />
       </Group>
@@ -455,7 +455,7 @@ export function BeginnerLesson16Part1() {
           items={[
             { ru: "Он ещё не примерил их.", en: "He {{hasn’t tried}} them on yet." },
             {
-              ru: "Я не куплю этот костюм, если он мне не подойдет.",
+              ru: "Я не куплю (этот) костюм, если он не подойдет.",
               en: "I will not buy the suit if it doesn’t {{fit}}.",
             },
             {
@@ -497,7 +497,7 @@ export function BeginnerLesson16Part1() {
               en: "Who did you meet there?",
               ru: "Кого ты там встретила?",
             },
-            { en: "To whom have you given it?", ru: "Кому ты это отдал?" },
+            { en: "To whom have you given it?", ru: "Кому ты это дал?" },
           ]}
         />
         <p>
@@ -509,7 +509,7 @@ export function BeginnerLesson16Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "Who have you given it to?", ru: "Кому ты это отдал?" },
+            { en: "Who have you given it to?", ru: "Кому ты это дал?" },
             {
               en: "Who are you talking to?",
               ru: "С кем ты разговариваешь?",
@@ -583,7 +583,7 @@ export function BeginnerLesson16Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Кому ты рассказал эти новости?",
+              ru: "Кому ты рассказал новости?",
               en: "{{Who have you told the news?}}",
             },
             {
@@ -617,11 +617,11 @@ export function BeginnerLesson16Part1() {
               en: "{{She has written four letters.}}",
             },
             {
-              ru: "Она работает в этом офисе пять лет.",
+              ru: "Она работает в офисе пять лет.",
               en: "{{She has worked at the office for five years.}}",
             },
             {
-              ru: "Этот поношенный плащ непромокаем?",
+              ru: "Это поношенное пальто непромокаемо?",
               en: "{{Is this worn coat waterproof?}}",
             },
             {

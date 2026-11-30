@@ -338,12 +338,12 @@ export function BeginnerLesson01Part1() {
           items={[
             { en: "**to see** the train", ru: "видеть (этот) поезд" },
             { en: "**to visit** the station", ru: "посещать (эту) станцию" },
-            { en: "**to enter** the house", ru: "войти в (этот) дом" },
-            { en: "**to open** the door", ru: "открыть (эту) дверь" },
-            { en: "**to enter** a shop", ru: "войти в магазин" },
+            { en: "**to enter** the house", ru: "входить в (этот) дом" },
+            { en: "**to open** the door", ru: "открывать (эту) дверь" },
+            { en: "**to enter** a shop", ru: "входить в магазин" },
             { en: "**to see** the street", ru: "видеть (эту) улицу" },
-            { en: "**to open** the door", ru: "открыть (эту) дверь" },
-            { en: "**to visit** a tower", ru: "посетить башню" },
+            { en: "**to open** the door", ru: "открывать (эту) дверь" },
+            { en: "**to visit** a tower", ru: "посещать башню" },
           ]}
         />
       </Group>
@@ -356,12 +356,12 @@ export function BeginnerLesson01Part1() {
           direction="en-ru"
           excludeFromPractice
           items={[
-            { en: "to enter a church", ru: "войти в церковь" },
-            { en: "to open a door", ru: "открыть дверь" },
-            { en: "to see the tower", ru: "увидеть (эту) башню" },
+            { en: "to enter a church", ru: "входить в церковь" },
+            { en: "to open a door", ru: "открывать дверь" },
+            { en: "to see the tower", ru: "видеть (эту) башню" },
             { en: "to visit the shop", ru: "посещать (этот) магазин" },
-            { en: "to enter the station", ru: "войти в (эту) станцию" },
-            { en: "to see a house", ru: "увидеть дом" },
+            { en: "to enter the station", ru: "входить на (эту) станцию" },
+            { en: "to see a house", ru: "видеть дом" },
             { en: "to see the street", ru: "видеть (эту) улицу" },
           ]}
         />

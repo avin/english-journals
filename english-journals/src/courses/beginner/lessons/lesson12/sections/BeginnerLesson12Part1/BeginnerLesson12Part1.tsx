@@ -96,7 +96,7 @@ export function BeginnerLesson12Part1() {
             { ru: "(Эта) Девушка купила шторы.", en: "The girl bought {{curtains}}." },
             { ru: "Мы сидели на их диване.", en: "We sat on their {{sofa}}." },
             {
-              ru: "Пожалуйста, дай мне ту пепельницу.",
+              ru: "Дай мне ту пепельницу, пожалуйста.",
               en: "Give me that {{ashtray}}, please.",
             },
             { ru: "Это на полу.", en: "It is on the {{floor}}." },
@@ -191,7 +191,7 @@ export function BeginnerLesson12Part1() {
             { en: "Give them one **by** one.", ru: "Давай им по одной." },
             { en: "He is a Ukrainian.", ru: "Он - украинец." },
             { en: "We will go by train.", ru: "Мы поедем поездом." },
-            { en: "He walks **across** the street.", ru: "Он переходит через улицу." },
+            { en: "He walks **across** the street.", ru: "Он идет через улицу." },
             {
               en: "The office is **across** the square.",
               ru: "(Этот) Офис на другой стороне площади.",
@@ -202,7 +202,7 @@ export function BeginnerLesson12Part1() {
             },
             {
               en: "I can’t see you **from** my chair.",
-              ru: "С моего стула я не могу тебя увидеть.",
+              ru: "Я не могу тебя видеть с моего стула.",
             },
             { en: "I walk **from** you to him.", ru: "Я иду от тебя к нему." },
             {
@@ -363,7 +363,7 @@ export function BeginnerLesson12Part1() {
             { ru: "Он англичанин.", en: "{{He is an Englishman.}}" },
             { ru: "Эти шторы дорогие?", en: "{{Are these curtains expensive?}}" },
             {
-              ru: "(Этот) Камин находится в (этом) углу.",
+              ru: "(Этот) Камин в (этом) углу.",
               en: "{{The fireplace is in the corner.}}",
             },
             { ru: "Это картина Ренуара?", en: "{{Is this picture by Renoir?}}" },

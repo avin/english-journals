@@ -115,7 +115,7 @@ export function BeginnerLesson09Part2() {
             { ru: "сарай", en: "{{shed}}" },
             { ru: "птица", en: "{{bird}}" },
             { ru: "сиденье", en: "{{seat}}" },
-            { ru: "Луна, спутник", en: "{{moon}}" },
+            { ru: "Луна, месяц", en: "{{moon}}" },
             { ru: "ребёнок", en: "{{child}}" },
             { ru: "вещь", en: "{{thing}}" },
             { ru: "жилая комната", en: "{{living-room}}" },
@@ -451,7 +451,7 @@ export function BeginnerLesson09Part2() {
             },
             { ru: "Пожалуйста, навести меня снова!", en: "{{Please visit me again!}}" },
             {
-              ru: "Мы знали, что он в (этом) сарае.",
+              ru: "Мы знали, что он был в (этом) сарае.",
               en: "{{We knew he was in the shed.}}",
             },
             { ru: "Это Ваш телевизор?", en: "{{Is this your television set?}}" },
@@ -514,7 +514,7 @@ export function BeginnerLesson09Part2() {
             },
             { en: "He gets up after eight.", ru: "{{Он встает после восьми.}}" },
             { en: "I want to buy a bookcase.", ru: "{{Я хочу купить книжный шкаф.}}" },
-            { en: "We eat tomatoes in summer.", ru: "{{Летом мы едим помидоры.}}" },
+            { en: "We eat tomatoes in summer.", ru: "{{Мы едим помидоры летом.}}" },
             {
               en: "Our house is opposite the school.",
               ru: "{{Наш дом напротив (этой) школы.}}",

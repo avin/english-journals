@@ -84,7 +84,7 @@ export function BeginnerLesson09Part1() {
             { ru: "Они входят в столовую.", en: "They enter the {{dining-room}}." },
             { ru: "Сегодня нет завтрака.", en: "There is no {{breakfast}} today." },
             {
-              ru: "У меня есть коричневый книжный шкаф.",
+              ru: "У меня коричневый книжный шкаф.",
               en: "I have a brown {{bookcase}}.",
             },
             { ru: "Я живу рядом с больницей.", en: "I live near the {{hospital}}." },
@@ -379,7 +379,7 @@ export function BeginnerLesson09Part1() {
               en: "{{Have you put on the red shirt?}}",
             },
             {
-              ru: "У нас есть растения на полках.",
+              ru: "У нас растения на полках.",
               en: "{{We have plants on the shelves.}}",
             },
             {

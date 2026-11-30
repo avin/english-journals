@@ -77,7 +77,7 @@ export function BeginnerLesson23Part1() {
               en: "We want to find the **source** of the Dnieper.",
               ru: "Мы хотим найти исток Днепра.",
             },
-            { en: "How wide is this **canal**?", ru: "Какова ширина этого канала?" },
+            { en: "How wide is this **canal**?", ru: "Насколько широк этот канал?" },
             {
               en: "We live next to a beautiful **lake**.",
               ru: "Мы живём около красивого озера.",
@@ -194,7 +194,7 @@ export function BeginnerLesson23Part1() {
             { en: "Have you __finished__ **reading**?", ru: "Ты *окончила чтение?*" },
             {
               en: "He __prefers__ **leaving** early.",
-              ru: "Он *предпочитает выходить* раньше.",
+              ru: "Он *предпочитает выходить* рано.",
             },
             { en: "They __continued__ **waiting**.", ru: "Они *продолжали ждать.*" },
             { en: "I have __given up__ **smoking**.", ru: "Я *бросил курить.*" },
@@ -226,7 +226,7 @@ export function BeginnerLesson23Part1() {
               en: "He {{continued walking}} for a long time.",
             },
             {
-              ru: "Ты *закончила уборку* пола?",
+              ru: "Ты *закончила мытьё* пола?",
               en: "Have you {{finished mopping}} the floor?",
             },
             {
@@ -279,11 +279,11 @@ export function BeginnerLesson23Part1() {
             },
             {
               en: "They travelled across a **vast** continent.",
-              ru: "Они пересекли громадный континент во время путешествия.",
+              ru: "Они путешествовали через громадный континент.",
             },
             {
               en: "Is your country as **flat** as ours?",
-              ru: "Ваша страна такая же равнинная, как и наша?",
+              ru: "Ваша страна такая же равнинная, как наша?",
             },
           ]}
         />
@@ -328,7 +328,7 @@ export function BeginnerLesson23Part1() {
           excludeFromPractice
           items={[
             { ru: "мелкий", en: "{{shallow}}" },
-            { ru: "огромный, громадный", en: "{{vast}}" },
+            { ru: "обширный, громадный", en: "{{vast}}" },
             { ru: "плоский, гладкий, равнинный", en: "{{flat}}" },
             { ru: "главный", en: "{{main}}" },
             { ru: "гористый", en: "{{mountainous}}" },
@@ -398,7 +398,7 @@ export function BeginnerLesson23Part1() {
             },
             {
               en: "It has **lain** there for hours.",
-              ru: "Это лежало там несколько часов.",
+              ru: "Это лежит там несколько часов.",
             },
             {
               en: "Somebody **stole** her bicycle yesterday.",
@@ -455,7 +455,7 @@ export function BeginnerLesson23Part1() {
               en: "Five pictures have been {{stolen}}.",
             },
             {
-              ru: "Ремонт *обошёлся* им недорого.",
+              ru: "Ремонт *стоил* им очень мало.",
               en: "The repairs {{cost}} them very little.",
             },
             {
@@ -480,7 +480,7 @@ export function BeginnerLesson23Part1() {
           excludeFromPractice
           items={[
             { ru: "стоить", en: "{{to cost}} — {{cost}} — {{cost}}" },
-            { ru: "плыть, плавать", en: "{{to swim}} — {{swam}} — {{swum}}" },
+            { ru: "плавать", en: "{{to swim}} — {{swam}} — {{swum}}" },
             { ru: "значить, иметь в виду", en: "{{to mean}} — {{meant}} — {{meant}}" },
             { ru: "лежать", en: "{{to lie}} — {{lay}} — {{lain}}" },
             { ru: "красть", en: "{{to steal}} — {{stole}} — {{stolen}}" },
@@ -534,7 +534,7 @@ export function BeginnerLesson23Part1() {
             },
             {
               en: "**It's no good** __trying__ to give it up.",
-              ru: "Бесполезно пытаться покончить с этим.",
+              ru: "Бесполезно пытаться бросить это.",
             },
           ]}
         />

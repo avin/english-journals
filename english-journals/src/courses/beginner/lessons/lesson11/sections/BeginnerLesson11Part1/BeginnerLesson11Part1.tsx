@@ -53,7 +53,7 @@ export function BeginnerLesson11Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I don’t like this **cold**.", ru: "Мне не нравится такой холод." },
+            { en: "I don’t like this **cold**.", ru: "Мне не нравится этот холод." },
             { en: "Put on your **coat**.", ru: "Надень свое пальто." },
             {
               en: "There is much **wind**.",
@@ -67,8 +67,8 @@ export function BeginnerLesson11Part1() {
             { en: "He sees the **clouds**.", ru: "Он видит тучи." },
             { en: "This is my best **shawl**.", ru: "Это моя лучшая шаль." },
             { en: "Is this a nice **temperature**?", ru: "Это приятная температура?" },
-            { en: "There is **fog** in winter.", ru: "Зимой бывает туман." },
-            { en: "Is the sun in the **sky**?", ru: "Есть солнце на небе?" },
+            { en: "There is **fog** in winter.", ru: "Зимой туман." },
+            { en: "Is the sun in the **sky**?", ru: "Солнце на небе?" },
             { en: "It is a day without **wind**.", ru: "Это день без ветра." },
           ]}
         />
@@ -149,7 +149,7 @@ export function BeginnerLesson11Part1() {
             { en: "Olga is **a nurse**.", ru: "Ольга - медсестра." },
             { en: "He is **a baker**.", ru: "Он пекарь." },
             { en: "Is this man **a barber**?", ru: "Этот мужчина парикмахер?" },
-            { en: "I am **a Roman Catholic**.", ru: "Я католик." },
+            { en: "I am **a Roman Catholic**.", ru: "Я римский католик." },
           ]}
         />
         <p>
@@ -354,7 +354,7 @@ export function BeginnerLesson11Part1() {
             { en: "They **ate** much that day.", ru: "Они много ели в тот день." },
             {
               en: "Have you **kept** your cigarettes?",
-              ru: "Ты сохранил свои сигареты?",
+              ru: "Ты держал свои сигареты?",
             },
             { en: "She **taught** me that song.", ru: "Она учила меня той песне." },
             { en: "I have **heard** you.", ru: "Я услышал тебя." },
@@ -394,7 +394,7 @@ export function BeginnerLesson11Part1() {
               en: "You {{kept}} many sheep.",
             },
             {
-              ru: "Вчера вечером мы съели две буханки. (*прост. прош. вр.*)",
+              ru: "Прошлой ночью мы съели две буханки. (*прост. прош. вр.*)",
               en: "We {{ate}} two loaves last night.",
             },
             {
@@ -414,7 +414,7 @@ export function BeginnerLesson11Part1() {
               en: "They {{taught}} me to read at school.",
             },
             {
-              ru: "Я сохранил все свои книги. (*наст. заверш. вр.*)",
+              ru: "Я держал все свои книги. (*наст. заверш. вр.*)",
               en: "I {{have kept}} all my books.",
             },
           ]}
@@ -446,7 +446,7 @@ export function BeginnerLesson11Part1() {
               en: "You cannot work in this heat.",
               ru: "{{Вы не можете работать в такую жару.}}",
             },
-            { en: "I put my boots on in winter.", ru: "{{Я надеваю ботинки зимой.}}" },
+            { en: "I put my boots on in winter.", ru: "{{Я надеваю свои ботинки зимой.}}" },
             {
               en: "Have you heard the weather forecast?",
               ru: "{{Ты слышал прогноз погоды?}}",
@@ -456,7 +456,7 @@ export function BeginnerLesson11Part1() {
               ru: "{{Дождей меньше, чем в прошлом году.}}",
             },
             { en: "He has brought his cat.", ru: "{{Он принёс своего кота.}}" },
-            { en: "My shawl is red and blue.", ru: "{{Моя шаль красно-голубая.}}" },
+            { en: "My shawl is red and blue.", ru: "{{Моя шаль красная и голубая.}}" },
             {
               en: "I can’t see that car in the fog.",
               ru: "{{Я не вижу (не могу видеть) в тумане ту машину.}}",
@@ -499,7 +499,7 @@ export function BeginnerLesson11Part1() {
               ru: "Мы пошли на запад в тот туманный день.",
               en: "{{We went West on that foggy day.}}",
             },
-            { ru: "Этот мужчина католик?", en: "{{Is this man a Roman Catholic?}}" },
+            { ru: "Этот мужчина римский католик?", en: "{{Is this man a Roman Catholic?}}" },
           ]}
         />
       </Group>

@@ -57,7 +57,7 @@ export function BeginnerLesson28Part1() {
           items={[
             {
               en: "When is their **wedding day**?",
-              ru: "Когда у них бракосочетание (свадьба)?",
+              ru: "Когда их день бракосочетания (свадьбы)?",
             },
             {
               en: "What a beautiful **wedding** that was!",
@@ -79,7 +79,7 @@ export function BeginnerLesson28Part1() {
             { en: "How many **guests** were there?", ru: "Сколько было гостей?" },
             {
               en: "After his own wedding a man is no longer a **bachelor**.",
-              ru: "После своего бракосочетания мужчина уже больше не холостяк.",
+              ru: "После своего бракосочетания мужчина больше не холостяк.",
             },
             {
               en: "There are many **divorces** every year.",
@@ -87,7 +87,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               en: "They say **marriage** is forever.",
-              ru: "Говорят, что брачный союз - это навсегда.",
+              ru: "Говорят, что супружество навсегда.",
             },
             {
               en: "Were all your **relatives** there?",
@@ -201,7 +201,7 @@ export function BeginnerLesson28Part1() {
           items={[
             {
               en: "The people (I visited) were very nice to me.",
-              ru: "Люди, которых я посетил, были добры ко мне.",
+              ru: "Люди, которых я посетил, были очень добры ко мне.",
             },
             {
               en: "Don’t lose the ticket (he has given to you).",
@@ -231,7 +231,7 @@ export function BeginnerLesson28Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Эти люди, которых я знаю уже долгое время, были вчера уволены (с работы).",
+              ru: "Эти люди, которых я знаю долгое время, были вчера уволены (с работы).",
               en: "{{These people, whom I have known for a long time, were fired yesterday.}}",
             },
             {
@@ -239,11 +239,11 @@ export function BeginnerLesson28Part1() {
               en: "{{The car I bought last week is very fast.}}",
             },
             {
-              ru: "Женщина, которая здесь прогуливается, - сестра моего отца.",
+              ru: "Женщина, которая здесь ходит, - сестра моего отца.",
               en: "{{The woman who walks here is my father’s sister.}}",
             },
             {
-              ru: "Где ты купила вещи, которые на тебе надеты?",
+              ru: "Где ты купила одежду, которая на тебе надета?",
               en: "{{Where have you bought the clothes you are wearing?}}",
             },
             {
@@ -285,7 +285,7 @@ export function BeginnerLesson28Part1() {
           items={[
             {
               en: "Since when have they been **engaged**?",
-              ru: "С какого времени они обручены?",
+              ru: "С какого времени они помолвлены?",
             },
             {
               en: "It was the **happiest** day of their lives.",
@@ -318,7 +318,7 @@ export function BeginnerLesson28Part1() {
               en: "It is {{incredible}} that he is already here.",
             },
             {
-              ru: "Они только недавно были обручены.",
+              ru: "Они были помолвлены только короткое время.",
               en: "They had been {{engaged}} for only a short time.",
             },
             {
@@ -340,7 +340,7 @@ export function BeginnerLesson28Part1() {
           excludeFromPractice
           items={[
             { ru: "невероятный", en: "{{incredible}}" },
-            { ru: "обручённый", en: "{{engaged}}" },
+            { ru: "помолвленный", en: "{{engaged}}" },
             { ru: "холостой, незамужняя", en: "{{single}}" },
             { ru: "огромный", en: "{{enormous}}" },
             { ru: "религиозный", en: "{{religious}}" },
@@ -518,7 +518,7 @@ export function BeginnerLesson28Part1() {
             },
             {
               en: "She has **sworn** never to leave him.",
-              ru: "Она поклялась, что никогда не покинет его.",
+              ru: "Она поклялась никогда не покидать его.",
             },
             { en: "How long have they been **married**?", ru: "Как долго они женаты?" },
             {
@@ -568,7 +568,7 @@ export function BeginnerLesson28Part1() {
               en: "He {{married}} my sister last month.",
             },
             {
-              ru: "Я допускаю, что уже поздно.",
+              ru: "Я допускаю, что уже слишком поздно.",
               en: "I {{believe}} it’s too late already.",
             },
             {
@@ -584,7 +584,7 @@ export function BeginnerLesson28Part1() {
               en: "{{Have}} you ever {{attended}} a wedding service?",
             },
             {
-              ru: "Они верили тому, что люди говорят.",
+              ru: "Они верили тому, что люди говорили.",
               en: "They {{believed}} what people said.",
             },
             {
@@ -702,11 +702,11 @@ export function BeginnerLesson28Part1() {
           items={[
             {
               en: "It happened __the day__ (we bought our house).",
-              ru: "Это произошло __в тот день__, когда мы купили наш дом.",
+              ru: "Это произошло __в день__, когда мы купили наш дом.",
             },
             {
               en: "It was __the year__ (my father died).",
-              ru: "Это было __в тот год__, когда умер мой отец.",
+              ru: "Это был __год__, когда умер мой отец.",
             },
             {
               en: "What is __the time__ (he usually gets up)?",
@@ -797,7 +797,7 @@ export function BeginnerLesson28Part1() {
               en: "{{The day they married was incredibly hot.}}",
             },
             {
-              ru: "Она уже больше не та счастливая женщина, какой она была в день своего бракосочетания.",
+              ru: "Она больше не та счастливая женщина, какой она была в день своего бракосочетания.",
               en: "{{She is no longer the happy woman she was on her wedding day.}}",
             },
             {

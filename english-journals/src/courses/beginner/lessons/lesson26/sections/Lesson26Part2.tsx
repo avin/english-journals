@@ -77,7 +77,7 @@ export function BeginnerLesson26Part2() {
               en: "{{Whatever you say, it will not change anything.}}",
             },
             {
-              ru: "Это что-то, чего я никогда до этого не видел.",
+              ru: "Это что-то, чего я никогда раньше не видел.",
               en: "{{This is something that I have never seen before.}}",
             },
             {
@@ -85,7 +85,7 @@ export function BeginnerLesson26Part2() {
               en: "{{People who read books will learn a lot.}}",
             },
             {
-              ru: "Он отвезёт меня домой сегодня вечером.",
+              ru: "Он везёт меня домой сегодня вечером.",
               en: "{{He is driving me home tonight.}}",
             },
             {
@@ -110,7 +110,7 @@ export function BeginnerLesson26Part2() {
               en: "{{This is the only crop that has already been stored.}}",
             },
             {
-              ru: "Какие бы семена ты ни использовал, погода должна быть благоприятной.",
+              ru: "Какие бы семена ты ни использовал, погода должна будет быть благоприятной.",
               en: "{{Whatever seed you use, the weather will have to be favourable.}}",
             },
             {
@@ -118,7 +118,7 @@ export function BeginnerLesson26Part2() {
               en: "{{This is the mildest weather that we have had in a long time.}}",
             },
             {
-              ru: "Грызуны съедают много зерна.",
+              ru: "Грызуны едят много зерновых.",
               en: "{{The rodents eat a lot of corn.}}",
             },
             {
@@ -130,7 +130,7 @@ export function BeginnerLesson26Part2() {
               en: "{{The most harmful animals that we know are rats.}}",
             },
             {
-              ru: "Животноводство всё ещё прибыльно?",
+              ru: "Животноводческое хозяйство всё ещё выгодно?",
               en: "{{Is cattle farming still profitable?}}",
             },
             {
@@ -150,7 +150,7 @@ export function BeginnerLesson26Part2() {
               en: "{{Why are there hedges along the country lane?}}",
             },
             {
-              ru: "Много старых людей умерло в период жары.",
+              ru: "Много старых людей умерло в период сильной жары.",
               en: "{{Many old people died during the heatwave.}}",
             },
             { ru: "Овцы уже острижены?", en: "{{Have the sheep been shorn yet?}}" },
@@ -159,7 +159,7 @@ export function BeginnerLesson26Part2() {
               en: "{{This is something that doesn't seem to be possible.}}",
             },
             {
-              ru: "Это поле не принесло ничего, что можно было продать.",
+              ru: "Это поле не принесло ничего, что можно продать.",
               en: "{{This field has yielded nothing that can be sold.}}",
             },
             {

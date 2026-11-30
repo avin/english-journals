@@ -184,7 +184,7 @@ export function BeginnerLesson12Part2() {
               en: "{{Have I shown you my table lamp?}}",
             },
             {
-              ru: "(Это) Кресло около (этого) камина.",
+              ru: "(Это) Кресло возле (этого) камина.",
               en: "{{The armchair is next to the fireplace.}}",
             },
             {
@@ -298,17 +298,17 @@ export function BeginnerLesson12Part2() {
             { en: "I have put it there.", ru: "{{Я положила это туда.}}" },
             { en: "He made a table.", ru: "{{Он сделал стол.}}" },
             { en: "Have you cut your leg?", ru: "{{Ты порезал (себе) ногу?}}" },
-            { en: "The moon shone last night.", ru: "{{Вчера вечером светила луна.}}" },
+            { en: "The moon shone last night.", ru: "{{Луна светила прошлой ночью.}}" },
             { en: "John came from Paris.", ru: "{{Джон приехал из Парижа.}}" },
             { en: "Did you put it on the floor?", ru: "{{Ты положил это на пол?}}" },
             { en: "Have you made this?", ru: "{{Ты это сделал?}}" },
             { en: "The doctor has come for you.", ru: "{{Врач пришел за тобой.}}" },
             {
               en: "The sun shone for one hour.",
-              ru: "{{Солнце светило в течение часа.}}",
+              ru: "{{Солнце светило в течение одного часа.}}",
             },
             { en: "I came early.", ru: "{{Я пришла рано.}}" },
-            { en: "Has she cut your hair?", ru: "{{Она тебя подстригла?}}" },
+            { en: "Has she cut your hair?", ru: "{{Она подстригла тебе волосы?}}" },
           ]}
         />
         <p>А теперь переведите с русского на английский:</p>

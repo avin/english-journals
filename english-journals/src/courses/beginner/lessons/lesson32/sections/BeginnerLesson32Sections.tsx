@@ -62,7 +62,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "**Aircraft carriers** are enormous ships.",
-              ru: "Авианосцы - это огромные суда.",
+              ru: "Авианосцы - огромные суда.",
             },
             {
               en: "Our **aircraft** have not yet returned.",
@@ -74,7 +74,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "They are having trouble with their **ammunition**.",
-              ru: "У них есть проблемы с боеприпасами.",
+              ru: "У них проблемы с боеприпасами.",
             },
             {
               en: "A ship makes an easy **target**.",
@@ -236,7 +236,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "Twenty soldiers are reported **missing**.",
-              ru: "Двадцать солдат объявлены пропавшими без вести.",
+              ru: "Двадцать солдат, по сообщениям, пропали без вести.",
             },
             {
               en: "No **hostile** fighters were seen that day.",
@@ -244,7 +244,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "Heavy **jet** bombers will be necessary for those targets.",
-              ru: "Для бомбардировки тех целей будут необходимы тяжелые реактивные бомбардировщики.",
+              ru: "Для тех целей будут необходимы тяжелые реактивные бомбардировщики.",
             },
             {
               en: "Tanks are **vulnerable to** some kinds of aircraft.",
@@ -369,7 +369,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "We **defended** the capital as long as possible.",
-              ru: "Мы защищали столицу так долго, как могли.",
+              ru: "Мы защищали столицу так долго, как было возможно.",
             },
             {
               en: "Three ships **carrying** ammunition were sunk.",
@@ -386,7 +386,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "They have **taken off** to attack a submarine.",
-              ru: "Они взлетели, чтобы атаковать подлодку.",
+              ru: "Они взлетели, чтобы атаковать подводную лодку.",
             },
             {
               en: "The enemy **attacked** before dawn.",
@@ -398,7 +398,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "Our naval aircraft can **carry** nuclear weapons.",
-              ru: "Самолеты наших военно-морских сил могут нести ядерное оружие (на борту).",
+              ru: "Наши морские самолеты могут нести ядерное оружие (на борту).",
             },
           ]}
         />
@@ -421,7 +421,7 @@ export function BeginnerLesson32Part1() {
               en: "They {{bombed}} our fighters before they could take off.",
             },
             {
-              ru: "Половина танков была уничтожена в течение первых же минут.",
+              ru: "Половина танков была уничтожена в течение первых нескольких минут.",
               en: "Half of the tanks were {{destroyed}} in the first few minutes.",
             },
             {
@@ -445,7 +445,7 @@ export function BeginnerLesson32Part1() {
               en: "We {{took}} off in favourable weather.",
             },
             {
-              ru: "Они всегда стараются не бомбить гражданские объекты.",
+              ru: "Они всегда стараются не бомбить гражданские цели.",
               en: "They always try not to {{bomb}} civilian targets.",
             },
             {
@@ -513,7 +513,7 @@ export function BeginnerLesson32Part1() {
           items={[
             {
               en: "Of all the fighters we have, this is the **fastest**.",
-              ru: "Из всех имеющихся у нас истребителей, этот самый скоростной.",
+              ru: "Из всех имеющихся у нас истребителей, этот самый быстрый.",
             },
             {
               en: "Of all the flowers I have seen today, these are the **most beautiful**.",
@@ -551,7 +551,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "He will take **any** room you can offer to him.",
-              ru: "Он возьмет *любую* комнату, какую ты сможешь предложить.",
+              ru: "Он возьмет *любую* комнату, какую ты сможешь предложить ему.",
             },
             {
               en: "Of these tools you can choose **any** two.",
@@ -559,7 +559,7 @@ export function BeginnerLesson32Part1() {
             },
             {
               en: "You may come **any** day you like.",
-              ru: "Можешь прийти в *любой* день.",
+              ru: "Можешь прийти в *любой* день, который тебе нравится.",
             },
           ]}
         />

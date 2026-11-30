@@ -202,7 +202,7 @@ export function BeginnerLesson01Part2() {
             { ru: "У меня есть машина.", en: "I **have** a car." },
             { ru: "Мы смотрим на (эту) женщину.", en: "We **look at** the woman." },
             {
-              ru: "Я должен пройти к (этому) входу.",
+              ru: "Я должен идти к (этому) входу.",
               en: "I **have to** go to the entrance.",
             },
           ]}
@@ -227,7 +227,7 @@ export function BeginnerLesson01Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "**The woman drives** a car.", ru: "Женщина ведет машину." },
+            { en: "**The woman drives** a car.", ru: "Женщина водит машину." },
             {
               en: "**She looks** at the building.",
               ru: "Она смотрит на (это) здание.",
@@ -235,7 +235,7 @@ export function BeginnerLesson01Part2() {
             { en: "**He sees** the car.", ru: "Он видит (эту) машину." },
             {
               en: "**They** enter the building and go to an apartment",
-              ru: "Они входят в это здание и идут в квартиру.",
+              ru: "Они входят в здание и идут в квартиру.",
             },
           ]}
         />
@@ -296,7 +296,7 @@ export function BeginnerLesson01Part2() {
               ru: "(Эта) женщина идет в магазин.",
             },
             { en: "The street **has** a sidewalk.", ru: "(Эта) улица имеет тротуар." },
-            { en: "The bus **has** a door.", ru: "В (этом) автобусе есть дверь." },
+            { en: "The bus **has** a door.", ru: "У (этого) автобуса есть дверь." },
             { en: "The church **has** a tower.", ru: "У (этой) церкви есть башня." },
             { en: "The shop **has** a door.", ru: "У (этого) магазина есть дверь." },
             { en: "I **go** to the bus station.", ru: "Я иду на (эту) автостанцию." },
@@ -399,7 +399,7 @@ export function BeginnerLesson01Part2() {
             { en: "the woman looks at", ru: "(эта) женщина смотрит на ..." },
             { en: "to go", ru: "ходить, идти" },
             { en: "the church", ru: "(эта) церковь" },
-            { en: "they look (at)", ru: "они смотрят" },
+            { en: "they look (at)", ru: "они смотрят (на)" },
             { en: "I have to have.", ru: "Я должен иметь." },
             { en: "the cars", ru: "(эти) машины" },
             { en: "so", ru: "так, итак" },

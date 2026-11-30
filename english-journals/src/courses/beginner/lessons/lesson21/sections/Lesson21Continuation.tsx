@@ -45,11 +45,11 @@ export function Lesson21Continuation() {
             },
             {
               en: "The **older** of the two tables was a beautiful one.",
-              ru: "*Более старый* из этих двух столов был красивый.",
+              ru: "*Более старый* из двух столов был красивый.",
             },
             {
               en: "Is this the **taller** of the two buildings?",
-              ru: "Из этих двух зданий это *выше?*",
+              ru: "Из двух зданий это *выше?*",
             },
             {
               en: "She is the **cleverer** of their two children.",
@@ -98,7 +98,7 @@ export function Lesson21Continuation() {
             },
             {
               en: "He drove **worse** and **worse.**",
-              ru: "Он ехал *всё хуже и хуже.*",
+              ru: "Он вёл машину *всё хуже и хуже.*",
             },
           ]}
         />
@@ -129,7 +129,7 @@ export function Lesson21Continuation() {
             },
             {
               en: "The **left** indicator is out of order.",
-              ru: "Левый указатель не в порядке.",
+              ru: "Левый индикатор не в порядке.",
             },
             {
               en: "The **rear** tyres were very bad, but the front ones were not.",
@@ -152,7 +152,7 @@ export function Lesson21Continuation() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты можешь дать мне *запасные* покрышки?",
+              ru: "Ты можешь дать мне твои *запасные* покрышки?",
               en: "Can you give me your {{spare}} tyres?",
             },
             {
@@ -215,7 +215,7 @@ export function Lesson21Continuation() {
             { en: "**Do** listen to me!", ru: "Послушай же меня!" },
             {
               en: "You tell me you don't know, but what **do** you know?",
-              ru: "Ты говоришь мне, что не знаешь, так что же ты знаешь?",
+              ru: "Ты говоришь мне, что не знаешь, но что же ты знаешь?",
             },
             {
               en: "You say you know him, but **do** you know him?",
@@ -262,7 +262,7 @@ export function Lesson21Continuation() {
           items={[
             {
               en: "Will you **fill it up**, please?",
-              ru: "Вы заполните это доверху, пожалуйста?",
+              ru: "Вы наполните это, пожалуйста?",
             },
             { en: "Have you **checked** the oil?", ru: "Ты проверил масло?" },
             {
@@ -270,12 +270,12 @@ export function Lesson21Continuation() {
               ru: "Они в спешке ремонтировали автобус.",
             },
             { en: "Did you **brake** in time?", ru: "Ты затормозил вовремя?" },
-            { en: "The car **accelerated** easily.", ru: "Машина легко набирала ход." },
+            { en: "The car **accelerated** easily.", ru: "Машина легко набирала скорость." },
             {
               en: "They **overtook** us near Kyiv.",
               ru: "Они обогнали нас возле Киева.",
             },
-            { en: "I have **filled it up**.", ru: "Я наполнила это доверху." },
+            { en: "I have **filled it up**.", ru: "Я наполнила это." },
             {
               en: "They **checked** the indicators only yesterday.",
               ru: "Они только вчера проверили индикаторы.",
@@ -309,7 +309,7 @@ export function Lesson21Continuation() {
             { ru: "Он пытается обогнать её.", en: "He is trying to {{overtake}} her." },
             { ru: "Она затормозила очень резко.", en: "She {{braked}} very hard." },
             {
-              ru: "Индикаторы были мной проверены.",
+              ru: "Индикаторы проверены мной.",
               en: "The indicators have been {{checked}} by me.",
             },
             {
@@ -317,7 +317,7 @@ export function Lesson21Continuation() {
               en: "It {{accelerates}} beautifully.",
             },
             {
-              ru: "Он наполнил бак этого зелёного (автомобиля)?",
+              ru: "Он наполнил бак зелёного (автомобиля)?",
               en: "Has he {{filled}} up the green one?",
             },
             {
@@ -464,7 +464,7 @@ export function Lesson21Continuation() {
             { ru: "То изобретение волнующее.", en: "{{That invention is exciting.}}" },
             { ru: "Это задание трудное.", en: "{{This task is a difficult one.}}" },
             {
-              ru: "(Этот) Фильм очень разочаровал.",
+              ru: "(Этот) Фильм был очень разочаровывающим.",
               en: "{{The film was very disappointing.}}",
             },
             {
@@ -472,7 +472,7 @@ export function Lesson21Continuation() {
               en: "{{Which is the more dangerous of those two diseases?}}",
             },
             {
-              ru: "Я думаю, что это заграничная.",
+              ru: "Я думаю, что это иностранная.",
               en: "{{I think it is the foreign one.}}",
             },
             {
@@ -484,7 +484,7 @@ export function Lesson21Continuation() {
               en: "{{There were many apples, but I have chosen the green ones.}}",
             },
             {
-              ru: "Я просила его пойти со мной на эту пьесу, и он пошел.",
+              ru: "Я просила его пойти со мной на пьесу, и он так и сделал.",
               en: "{{I asked him to go to the play with me and he did so.}}",
             },
             {
@@ -500,7 +500,7 @@ export function Lesson21Continuation() {
               en: "{{Can you do your own hair?}}",
             },
             {
-              ru: "Его борьба была бесполезной.",
+              ru: "Его борьба была бесцельной.",
               en: "{{His struggle was a useless one.}}",
             },
             {

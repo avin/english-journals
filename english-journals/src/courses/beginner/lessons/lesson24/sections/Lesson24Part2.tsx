@@ -81,7 +81,7 @@ export function BeginnerLesson24Part2() {
               en: "{{What beautiful surroundings!}}",
             },
             {
-              ru: "Его отец, который живёт в селе, работает в городе.",
+              ru: "Его отец, который живёт в селе, имеет работу в городе.",
               en: "{{His father, who lives in the country, has a job in town.}}",
             },
             {
@@ -102,7 +102,7 @@ export function BeginnerLesson24Part2() {
             },
             { ru: "Какая это уродливая картина!", en: "{{How ugly a picture this is!}}" },
             {
-              ru: "Ты не можешь и дальше продолжать запрещать это.",
+              ru: "Ты не можешь продолжать запрещать это.",
               en: "{{You can't go on forbidding it.}}",
             },
             {
@@ -138,15 +138,15 @@ export function BeginnerLesson24Part2() {
               en: "{{These people, who live in the suburbs, are rich.}}",
             },
             {
-              ru: "Универмаги находятся в центре.",
+              ru: "Универмаги в центре.",
               en: "{{The department stores are in the centre.}}",
             },
             {
-              ru: "Ты имеешь что-нибудь против кормления животных сегодня?",
+              ru: "Ты имеешь что-то против кормления животных сегодня?",
               en: "{{Do you mind feeding the animals today?}}",
             },
             {
-              ru: "Горы производят очень сильное впечатление.",
+              ru: "Горы очень впечатляющие.",
               en: "{{The mountains are very impressive.}}",
             },
             { ru: "Это много стоило?", en: "{{Has it cost much?}}" },
@@ -163,11 +163,11 @@ export function BeginnerLesson24Part2() {
               en: "{{The ocean lies west of this country.}}",
             },
             {
-              ru: "Они выбросили (этот) чай в гавань.",
+              ru: "Они бросили (этот) чай в гавань.",
               en: "{{They threw the tea into the harbour.}}",
             },
             {
-              ru: "Пересечение этой магистрали опасно.",
+              ru: "Пересечение этой трассы опасно.",
               en: "{{Crossing this thoroughfare is dangerous.}}",
             },
             {
@@ -179,7 +179,7 @@ export function BeginnerLesson24Part2() {
               en: "{{I don't mind taking him to the town hall.}}",
             },
             {
-              ru: "Люди, которые воруют, ненадежны.",
+              ru: "Люди, которые крадут, ненадежны.",
               en: "{{People who steal are not reliable.}}",
             },
             {
@@ -187,7 +187,7 @@ export function BeginnerLesson24Part2() {
               en: "{{This side street, which is not wide, is very crowded.}}",
             },
             {
-              ru: "Рожь и пшеница - это сельскохозяйственная продукция.",
+              ru: "Рожь и пшеница - сельскохозяйственная продукция.",
               en: "{{Rye and wheat are agricultural produce.}}",
             },
             {
@@ -195,11 +195,11 @@ export function BeginnerLesson24Part2() {
               en: "{{Have you ever swum in this canal?}}",
             },
             {
-              ru: "Здесь слишком много улиц с односторонним движением.",
+              ru: "Слишком много улиц с односторонним движением.",
               en: "{{There are too many one-way streets.}}",
             },
             {
-              ru: "Эти люди, которые живут в нашей деревне, были уволены с работы.",
+              ru: "Эти люди, которые являются жителями нашей деревни, были уволены.",
               en: "{{These people, who are inhabitants of our village, have been fired.}}",
             },
           ]}

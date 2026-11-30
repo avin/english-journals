@@ -148,7 +148,7 @@ export function BeginnerLesson04Part2() {
               en: "{{In half an hour I’ll take the bus.}}",
             },
             {
-              ru: "Он входит в (эту) гостиницу через (эту) входную дверь.",
+              ru: "Он входит в (эту) гостиницу через (эту) уличную дверь.",
               en: "{{He goes into the hotel through the street door.}}",
             },
             {

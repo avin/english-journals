@@ -106,7 +106,7 @@ export function BeginnerLesson11Part2() {
             { ru: "Этот телефон не работает.", en: "This {{telephone}} doesn’t work." },
             { ru: "Этот билет годится?", en: "Is this {{ticket}} all right?" },
             {
-              ru: "Приклей эти марки на (это) письмо.",
+              ru: "Положи эти марки на (это) письмо.",
               en: "Put these {{stamps}} on the letter.",
             },
             {
@@ -242,7 +242,7 @@ export function BeginnerLesson11Part2() {
             { en: "I **get on** the bus at six.", ru: "Я сажусь в автобус в шесть." },
             {
               en: "Our house is **next** to the bank.",
-              ru: "Наш дом находится возле (этого) банка.",
+              ru: "Наш дом возле (этого) банка.",
             },
             { en: "What time is it **now**?", ru: "Который сейчас час?" },
             {
@@ -285,7 +285,7 @@ export function BeginnerLesson11Part2() {
             { ru: "входить (в транспорт)", en: "{{to get on}}" },
             { ru: "поздно", en: "{{late}}" },
             { ru: "сейчас", en: "{{now}}" },
-            { ru: "возле, около", en: "{{next to}}" },
+            { ru: "рядом, возле", en: "{{next to}}" },
             { ru: "выходить (из транспорта)", en: "{{to get off}}" },
             { ru: "рано", en: "{{early}}" },
           ]}
@@ -338,10 +338,10 @@ export function BeginnerLesson11Part2() {
             { en: "He **sat** on that chair.", ru: "Он сидел на том стуле." },
             { en: "I have **shown** my ticket.", ru: "Я показал свой билет." },
             { en: "She **bought** many apples.", ru: "Она купила много яблок." },
-            { en: "We have **sung** a song.", ru: "Мы спели песенку." },
+            { en: "We have **sung** a song.", ru: "Мы спели песню." },
             {
               en: "They **drank** much last night.",
-              ru: "Они много пили вчера вечером.",
+              ru: "Они много пили прошлой ночью.",
             },
             { en: "You have **forgotten** the date.", ru: "Ты забыл (эту) дату." },
             {
@@ -569,7 +569,7 @@ export function BeginnerLesson11Part2() {
               ru: "(Эти) Секретари на работе.",
               en: "{{The secretaries are at work.}}",
             },
-            { ru: "День туманный? -Да.", en: "{{Is this a foggy day? -Yes, it is.}}" },
+            { ru: "Этот день туманный? -Да.", en: "{{Is this a foggy day? -Yes, it is.}}" },
             { ru: "Суббота была ветреным днем.", en: "{{Saturday was a windy day.}}" },
             { ru: "Кто научил тебя этому?", en: "{{Who has taught you this?}}" },
           ]}

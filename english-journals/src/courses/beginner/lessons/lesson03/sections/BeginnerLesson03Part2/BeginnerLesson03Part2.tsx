@@ -71,7 +71,7 @@ export function BeginnerLesson03Part2() {
               en: "She sees a red car **through** the window.",
             },
             {
-              ru: "Ты разговариваешь с (этой) женщиной *за* (этим) столом.",
+              ru: "Ты говоришь с (этой) женщиной *за* (этим) столом.",
               en: "You speak to the woman **behind** the table.",
             },
             {
@@ -220,7 +220,7 @@ export function BeginnerLesson03Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "*Есть* ли на этой улице магазин?",
+              ru: "*Есть* ли на улице магазин?",
               en: "{{Is}} there a shop in the street?",
             },
             {
@@ -228,11 +228,11 @@ export function BeginnerLesson03Part2() {
               en: "I know {{some}} {{nice}} shops.",
             },
             {
-              ru: "*Ты хочешь* туда пойти *во второй половине дня*?",
+              ru: "*Ты хочешь* туда пойти *после полудня*?",
               en: "{{Do you want}} to go there {{in the afternoon}}?",
             },
             {
-              ru: "Нет, *ты думаешь* это *хорошо*?",
+              ru: "Нет, *ты думаешь*, это *приятно*?",
               en: "No, {{do you think}} it’s {{nice}}?",
             },
             {
@@ -244,7 +244,7 @@ export function BeginnerLesson03Part2() {
               en: "{{Do you like}} to go {{by bus}}?",
             },
             {
-              ru: "*Он хочет* получить *первый* столик?",
+              ru: "*Он хочет* получить *первый* стол?",
               en: "{{Does he want}} to get the {{first}} table?",
             },
             {
@@ -270,7 +270,7 @@ export function BeginnerLesson03Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "**Where** are the boys?", ru: "Где эти мальчики?" },
+            { en: "**Where** are the boys?", ru: "Где мальчики?" },
             { en: "**Where** do you go?", ru: "Куда ты идешь?" },
             { en: "**Where** is Ivan?", ru: "Где Иван?" },
           ]}
@@ -294,7 +294,7 @@ export function BeginnerLesson03Part2() {
               ru: "*Где* (сквозное) движение?",
             },
             { en: "**Where** do you live?", ru: "*Где* ты живешь?" },
-            { en: "**Where** do you think you are?", ru: "Как ты думаешь, *где* ты?" },
+            { en: "**Where** do you think you are?", ru: "*Где*, ты думаешь, ты находишься?" },
             { en: "**Where** is the big clock?", ru: "*Где* (эти) большие часы?" },
           ]}
         />
@@ -364,7 +364,7 @@ export function BeginnerLesson03Part2() {
             { ru: "*Где* она после полудня?", en: "Where is she in the afternoon?" },
             { ru: "*Где* его велосипеды?", en: "Where are his bicycles?" },
             { ru: "Вам *нравится* водить машину?", en: "Do you like to drive a car?" },
-            { ru: "Ты *знаешь*, где её мама?", en: "Do you know where her mother is?" },
+            { ru: "Ты *знаешь*, где её мать?", en: "Do you know where her mother is?" },
           ]}
         />
       </Group>
@@ -452,7 +452,7 @@ export function BeginnerLesson03Part2() {
             },
             {
               en: "Doesn’t he often ask for seven nice bicycles?",
-              ru: "{{Разве он не часто просит семь красивых велосипедов?}}",
+              ru: "{{Разве он не часто просит семь милых велосипедов?}}",
             },
           ]}
         />
@@ -467,7 +467,7 @@ export function BeginnerLesson03Part2() {
           excludeFromPractice
           items={[
             { ru: "семь больших городов", en: "seven big towns" },
-            { ru: "одни красивые часы", en: "one nice clock" },
+            { ru: "одни милые часы", en: "one nice clock" },
             { ru: "четыре белых входа", en: "four white entrances" },
             { ru: "два плохих стола", en: "two bad tables" },
             { ru: "пять хороших матерей", en: "five good mothers" },
@@ -521,7 +521,7 @@ export function BeginnerLesson03Part2() {
           items={[
             {
               en: "I don't like **green** and **blue**.",
-              ru: "Мне не нравятся *зеленый* и *голубой* цвета.",
+              ru: "Мне не нравятся *зеленый* и *голубой*.",
             },
             {
               en: "There are also **short** streets there.",
@@ -557,11 +557,11 @@ export function BeginnerLesson03Part2() {
             { en: "I **often** __go__ to school.", ru: "Я *часто* хожу в школу." },
             {
               en: "You **also** __like__ the girl.",
-              ru: "Тебе *тоже* нравится та девушка.",
+              ru: "Тебе *тоже* нравится девушка.",
             },
             {
               en: "You __are__ **often** in the hotel.",
-              ru: "Ты *часто* бываешь в гостинице.",
+              ru: "Ты *часто* в гостинице.",
             },
             { en: "He __is__ **also** a nice boy.", ru: "Он *также* милый мальчик." },
           ]}
@@ -577,7 +577,7 @@ export function BeginnerLesson03Part2() {
           items={[
             { ru: "Я ищу часы.", en: "{{I look for a clock.}}" },
             { ru: "одна большая страна", en: "{{one big country}}" },
-            { ru: "прекрасные времена", en: "{{nice times}}" },
+            { ru: "приятные времена", en: "{{nice times}}" },
             { ru: "Где (эта) девушка?", en: "{{Where’s the girl?}}" },
             { ru: "Разве они не зеленые?", en: "{{Aren’t they green?}}" },
             { ru: "Я живу там.", en: "{{I live there.}}" },
@@ -589,8 +589,8 @@ export function BeginnerLesson03Part2() {
             { ru: "Он идет первым?", en: "{{Does he go first?}}" },
             { ru: "Я жду его машину.", en: "{{I wait for his car.}}" },
             { ru: "Я хожу туда четыре раза.", en: "{{I go there four times.}}" },
-            { ru: "Мне нравятся зеленый и белый цвета.", en: "{{I like green and white.}}" },
-            { ru: "Она его мама?", en: "{{Is she his mother?}}" },
+            { ru: "Мне нравятся зеленый и белый.", en: "{{I like green and white.}}" },
+            { ru: "Она его мать?", en: "{{Is she his mother?}}" },
             { ru: "Он хочет два стола.", en: "{{He wants two tables.}}" },
             { ru: "Я думаю, что знаю.", en: "{{I think I know.}}" },
             { ru: "Она просит машину.", en: "{{She asks for a car.}}" },

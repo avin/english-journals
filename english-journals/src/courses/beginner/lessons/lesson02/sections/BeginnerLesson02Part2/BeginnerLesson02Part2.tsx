@@ -134,11 +134,11 @@ export function BeginnerLesson02Part2() {
               en: "{{The tower has two entrances.}}",
             },
             {
-              ru: "Там есть красный и белый входы.",
+              ru: "Там есть красный вход и есть белый вход.",
               en: "{{There’s a red entrance and there’s a white entrance.}}",
             },
             {
-              ru: "(Этот) Дом находится возле (этой) церкви.",
+              ru: "(Этот) Дом возле (этой) церкви.",
               en: "{{The house is near the church.}}",
             },
             {
@@ -198,7 +198,7 @@ export function BeginnerLesson02Part2() {
             },
             { ru: "Это (есть) красный поезд.", en: "{{It’s a red train.}}" },
             {
-              ru: "(Та) школа находится на Привокзальной улице.",
+              ru: "(Та) школа на Привокзальной улице.",
               en: "{{The school is in Station Street.}}",
             },
             { ru: "Там также есть фабрика.", en: "{{There is also a factory there.}}" },
@@ -230,7 +230,7 @@ export function BeginnerLesson02Part2() {
             },
             { ru: "Это (есть) «Волга».", en: "{{It’s a «Volga».}}" },
             {
-              ru: "У него тоже есть два красных велосипеда.",
+              ru: "У него тоже два красных велосипеда.",
               en: "{{He also has two red bicycles.}}",
             },
             {

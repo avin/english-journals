@@ -61,7 +61,7 @@ export function BeginnerLesson08Part1() {
               en: "You have to pay **the barber**.",
               ru: "Ты должен заплатить (этому) парикмахеру.",
             },
-            { en: "Is **August** the third month?", ru: "Август - это третий месяц?" },
+            { en: "Is **August** the third month?", ru: "Август - третий месяц?" },
             { en: "These **shoes** are expensive.", ru: "Эти туфли дорогие." },
             { en: "Do cats have four **legs**?", ru: "У котов четыре ноги?" },
             { en: "He goes **west**.", ru: "Он идет на запад." },
@@ -72,7 +72,7 @@ export function BeginnerLesson08Part1() {
             { en: "This **date** is not right.", ru: "Эта дата неправильная." },
             {
               en: "Can you see **the sun** then?",
-              ru: "Ты можешь тогда увидеть солнце?",
+              ru: "Ты можешь тогда видеть солнце?",
             },
             {
               en: "He has more **hair** than you.",
@@ -84,7 +84,7 @@ export function BeginnerLesson08Part1() {
             },
             {
               en: "Is there a **date** on the letter?",
-              ru: "На этом письме есть дата?",
+              ru: "На письме есть дата?",
             },
             {
               en: "This year there is less **snow**.",
@@ -386,7 +386,7 @@ export function BeginnerLesson08Part1() {
           items={[
             { en: "She has **black** shoes.", ru: "У нее черные туфли." },
             { en: "Is **brown** hair nice?", ru: "Каштановые волосы красивы?" },
-            { en: "English is not **difficult**.", ru: "Английский язык не трудный." },
+            { en: "English is not **difficult**.", ru: "Английский не трудный." },
             { en: "It will **soon** be summer.", ru: "Скоро будет лето." },
             { en: "**What else** do you want?", ru: "Что ты еще хочешь?" },
             { en: "**All** my pens are bad.", ru: "Все мои ручки плохие." },
@@ -601,7 +601,7 @@ export function BeginnerLesson08Part1() {
               ru: "Куда она положила (эту) книгу? (*Где книга сейчас?*)",
               en: "{{Where has she put the book?}}",
             },
-            { ru: "Вчера вечером шел дождь.", en: "{{It rained last night.}}" },
+            { ru: "Прошлой ночью шел дождь.", en: "{{It rained last night.}}" },
             { ru: "Он что-то делает.", en: "{{He makes something.}}" },
             {
               ru: "Что ты сделал? (*к настоящему моменту*)",
@@ -637,7 +637,7 @@ export function BeginnerLesson08Part1() {
             { en: "I will soon forget it.", ru: "{{Я скоро это забуду.}}" },
             { en: "She likes black cats.", ru: "{{Ей нравятся чёрные коты.}}" },
             { en: "The barber is tall.", ru: "{{(Этот) Парикмахер высокий.}}" },
-            { en: "It has not rained much.", ru: "{{Дождь шёл немного.}}" },
+            { en: "It has not rained much.", ru: "{{Дождь не шёл много.}}" },
             { en: "We must go to school.", ru: "{{Мы должны идти в школу.}}" },
             { en: "My legs are too short.", ru: "{{Мои ноги слишком короткие.}}" },
             {
@@ -712,7 +712,7 @@ export function BeginnerLesson08Part1() {
               ru: "Вы были в (этом) саду без туфель.",
               en: "{{You were in the garden without shoes.}}",
             },
-            { ru: "Заплати мне скоро.", en: "{{Pay me soon!}}" },
+            { ru: "Заплати мне скоро!", en: "{{Pay me soon!}}" },
             {
               ru: "Мы подождём хорошей погоды.",
               en: "{{We will wait for nice weather.}}",

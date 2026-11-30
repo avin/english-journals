@@ -56,15 +56,15 @@ export function BeginnerLesson17Part1() {
           direction="en-ru"
           items={[
             { en: "I have many colleagues.", ru: "У меня много коллег." },
-            { en: "There will be negotiations.", ru: "Состоятся переговоры." },
+            { en: "There will be negotiations.", ru: "Будут переговоры." },
             { en: "We are waiting for the management.", ru: "Мы ждём дирекцию." },
             { en: "He has lost his job.", ru: "Он потерял (свою) работу." },
             { en: "The employees want to talk.", ru: "Служащие хотят поговорить." },
             { en: "Have you got a raise?", ru: "Ты получил повышение?" },
-            { en: "Many members have already left.", ru: "Многие члены уже вышли." },
+            { en: "Many members have already left.", ru: "Многие члены уже ушли." },
             {
               en: "Unemployment has become worse.",
-              ru: "Безработица ухудшилась.",
+              ru: "Безработица стала хуже.",
             },
             {
               en: "What will happen to the labourers?",
@@ -91,7 +91,7 @@ export function BeginnerLesson17Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Есть сведения о забастовке?",
+              ru: "Есть новости о забастовке?",
               en: "Is there news about the {{strike}}?",
             },
             {
@@ -123,7 +123,7 @@ export function BeginnerLesson17Part1() {
               en: "The {{employees}} have worried for a long time.",
             },
             {
-              ru: "Профсоюзы много работают.",
+              ru: "Профсоюзы делают много работы.",
               en: "The {{trade unions}} do a lot of work.",
             },
           ]}
@@ -340,7 +340,7 @@ export function BeginnerLesson17Part1() {
             },
             {
               en: "The trade union negotiated for us.",
-              ru: "Профсоюз вёл переговоры от нашего имени.",
+              ru: "Профсоюз вёл переговоры за нас.",
             },
             {
               en: "What job have you applied for?",
@@ -369,13 +369,13 @@ export function BeginnerLesson17Part1() {
               en: "How many bicycles {{were sold}}?",
             },
             { ru: "Книга была дана мне.", en: "The book {{was given}} to me." },
-            { ru: "Кухня убрана.", en: "The kitchen {{is cleaned}}." },
+            { ru: "Кухня убирается.", en: "The kitchen {{is cleaned}}." },
             {
               ru: "Их уволили с работы на прошлой неделе.",
               en: "They {{were fired}} last week.",
             },
             {
-              ru: "На эти рабочие места не подавали заявлений.",
+              ru: "За этими работами не обращались.",
               en: "These jobs {{were not applied}} for.",
             },
             { ru: "Письмо было отправлено.", en: "The letter {{has been sent}}." },
@@ -422,7 +422,7 @@ export function BeginnerLesson17Part1() {
             { ru: "Музыка была услышана ими.", en: "The music {{was heard}} by them." },
             { ru: "Тебя уволили с работы?", en: "{{Have}} you {{been fired}}?" },
             { ru: "Пальто было надето ею.", en: "The coat {{was put on}} by her." },
-            { ru: "Кофе налит нами.", en: "The coffee {{is poured out}} by us." },
+            { ru: "Кофе наливается нами.", en: "The coffee {{is poured out}} by us." },
             { ru: "Дверь была закрыта мной.", en: "The door {{was shut}} by me." },
           ]}
         />
@@ -469,7 +469,7 @@ export function BeginnerLesson17Part1() {
               en: "{{What are the proceeds from this shop?}}",
             },
             {
-              ru: "Всем нам известно о его богатстве.",
+              ru: "Его богатство известно всем нам.",
               en: "{{His riches are known to all of us.}}",
             },
             {

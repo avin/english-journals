@@ -98,13 +98,13 @@ export function BeginnerLesson21Part1() {
               en: "There is no news of the {{struggle}}.",
             },
             {
-              ru: "Мы видели прибытие этих людей.",
+              ru: "Мы видели, как эти люди прибыли.",
               en: "We saw these {{people}} arrive.",
             },
             { ru: "Это был странный жест.", en: "It was a strange {{gesture}}." },
             { ru: "Ты знаешь каких-нибудь шпионов?", en: "Do you know any {{spies}}?" },
             {
-              ru: "Это изобретение слишком дорого.",
+              ru: "Это изобретение слишком дорогое.",
               en: "This {{invention}} is too expensive.",
             },
           ]}
@@ -151,8 +151,8 @@ export function BeginnerLesson21Part1() {
           direction="en-ru"
           items={[
             { en: "This job is exhausting.", ru: "Эта работа утомительна." },
-            { en: "The difference is striking.", ru: "Эта разница поразительна." },
-            { en: "The work is tiring.", ru: "Эта работа утомительна." },
+            { en: "The difference is striking.", ru: "Разница поразительна." },
+            { en: "The work is tiring.", ru: "Работа утомительна." },
             { en: "His gesture was inviting.", ru: "Его жест был приглашающим." },
             { en: "This disease is catching.", ru: "Эта болезнь заразна." },
             { en: "This news is surprising.", ru: "Эта новость удивительна." },
@@ -329,10 +329,10 @@ export function BeginnerLesson21Part1() {
               ru: "Ты когда-нибудь видела более дешевые?",
             },
             { en: "I like these black ones.", ru: "Мне нравятся эти чёрные." },
-            { en: "I will wrap up the green ones.", ru: "Я упакую те зелёные." },
+            { en: "I will wrap up the green ones.", ru: "Я упакую зелёные." },
             {
               en: "Please return the empty ones.",
-              ru: "Пожалуйста, верните те пустые.",
+              ru: "Пожалуйста, верните пустые.",
             },
           ]}
         />
@@ -360,7 +360,7 @@ export function BeginnerLesson21Part1() {
               en: "He lost his watch and paid a lot of money for a new {{one}}.",
             },
             {
-              ru: "Вы продаёте также заграничные?",
+              ru: "Вы продаёте также иностранные?",
               en: "Do you also sell foreign {{ones}}?",
             },
             {
@@ -368,7 +368,7 @@ export function BeginnerLesson21Part1() {
               en: "I like dogs, but this {{one}} isn’t nice.",
             },
             {
-              ru: "У меня немного журналов, я вышлю тот старый.",
+              ru: "У меня немного журналов, я вышлю старый.",
               en: "I don’t have many magazines; I will send the old {{one}}.",
             },
             {

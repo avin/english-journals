@@ -56,7 +56,7 @@ export function BeginnerLesson20Part1() {
             },
             {
               en: "A boy was taken to hospital in an ambulance.",
-              ru: "(Какого-то) Парня забрали в больницу в машине скорой помощи.",
+              ru: "(Какого-то) Мальчика забрали в больницу в машине скорой помощи.",
             },
             {
               en: "The onlookers wanted to see everything.",
@@ -83,7 +83,7 @@ export function BeginnerLesson20Part1() {
               en: "I took a cab to my destination.",
               ru: "Я взял такси до места назначения.",
             },
-            { en: "It is faster by underground.", ru: "Метро быстрее." },
+            { en: "It is faster by underground.", ru: "На метро быстрее." },
           ]}
         />
       </Group>
@@ -96,7 +96,7 @@ export function BeginnerLesson20Part1() {
           items={[
             { ru: "Это старое расписание.", en: "This {{timetable}} is old." },
             { ru: "Было мало пешеходов.", en: "There were few {{pedestrians}}." },
-            { ru: "Зрители быстро разошлись.", en: "The {{onlookers}} soon left." },
+            { ru: "Зрители вскоре ушли.", en: "The {{onlookers}} soon left." },
             {
               ru: "Пешеходные переходы используются не всеми.",
               en: "The {{zebra crossings}} are not used by everybody.",
@@ -191,7 +191,7 @@ export function BeginnerLesson20Part1() {
           items={[
             {
               en: "Many labourers of that factory were injured.",
-              ru: "Много работников той фабрики было ранено.",
+              ru: "Много рабочих той фабрики было ранено.",
             },
             {
               en: "Some of them were unconscious.",
@@ -311,7 +311,7 @@ export function BeginnerLesson20Part1() {
             { en: "4. Two minus two is zero.", ru: "Два минус два равно нулю." },
             {
               en: "All her work was for nought.",
-              ru: "Вся её работа дала нулевой результат.",
+              ru: "Вся её работа была напрасной.",
             },
           ]}
         />
@@ -366,7 +366,7 @@ export function BeginnerLesson20Part1() {
             { en: "He has a doctor’s degree.", ru: "У него степень доктора." },
             {
               en: "I like it only to some degree.",
-              ru: "Мне нравится это только до определенной степени.",
+              ru: "Мне нравится это только до некоторой степени.",
             },
           ]}
         />
@@ -429,7 +429,7 @@ export function BeginnerLesson20Part1() {
             },
             {
               en: "A boy was run over by a car.",
-              ru: "На мальчика наехал автомобиль.",
+              ru: "Мальчика переехал автомобиль.",
             },
             {
               en: "The car hit him on a zebra crossing.",
@@ -447,7 +447,7 @@ export function BeginnerLesson20Part1() {
               en: "Have you ever travelled in Russia?",
               ru: "Ты когда-нибудь путешествовала по России?",
             },
-            { en: "The bus hit the building.", ru: "Автобус врезался в дом." },
+            { en: "The bus hit the building.", ru: "Автобус врезался в здание." },
             { en: "He often hits other cars.", ru: "Он часто ударяет другие машины." },
             {
               en: "The snow has caused a lot of accidents.",
@@ -460,7 +460,7 @@ export function BeginnerLesson20Part1() {
             { en: "We have prevented a strike.", ru: "Мы предотвратили забастовку." },
             {
               en: "I ran over a cat last night.",
-              ru: "Вчера вечером я переехал кота.",
+              ru: "Прошлой ночью я переехал кота.",
             },
             {
               en: "I think we have hit something.",
@@ -487,7 +487,7 @@ export function BeginnerLesson20Part1() {
           direction="en-ru"
           items={[
             { en: "а) Who is that girl?", ru: "Кто та девушка?" },
-            { en: "б) What man did you meet?", ru: "Какого человека ты встретил?" },
+            { en: "б) What man did you meet?", ru: "Какого мужчину ты встретил?" },
           ]}
         />
         <p>
@@ -559,7 +559,7 @@ export function BeginnerLesson20Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "Who comes today?", ru: "Кто придёт сегодня?" },
+            { en: "Who comes today?", ru: "Кто приходит сегодня?" },
             {
               en: "What came with the post yesterday?",
               ru: "Что пришло с почтой вчера?",
@@ -615,7 +615,7 @@ export function BeginnerLesson20Part1() {
               en: "{{Which}} country is more beautiful, yours or mine?",
             },
             {
-              ru: "Какой из домов внизу самый старый?",
+              ru: "Какой из этих домов внизу самый старый?",
               en: "{{Which}} is the oldest of these houses below?",
             },
             {
@@ -704,7 +704,7 @@ export function BeginnerLesson20Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Эти свидетели видели происшествие лучше всего.",
+              ru: "Эти свидетели видели несчастный случай лучше всего.",
               en: "{{These witnesses saw the accident best.}}",
             },
             {
@@ -730,7 +730,7 @@ export function BeginnerLesson20Part1() {
               en: "{{Which of the ambulances came first?}}",
             },
             {
-              ru: "Мы добирались до нашего места назначения.",
+              ru: "Мы путешествовали к нашему месту назначения.",
               en: "{{We travelled to our destination.}}",
             },
             {
@@ -754,7 +754,7 @@ export function BeginnerLesson20Part1() {
               en: "{{Who has made this timetable?}}",
             },
             {
-              ru: "Какими людьми это было вызвано?",
+              ru: "Какие люди это вызвали?",
               en: "{{Which people caused it?}}",
             },
             { ru: "Ее ударил (сбил) автобус.", en: "{{She has been hit by a bus.}}" },

@@ -96,7 +96,7 @@ export function BeginnerLesson23Part2() {
               ru: "Предместья того города меньше.",
             },
             { en: "The **side streets** are narrow.", ru: "Переулки узкие." },
-            { en: "The **slums** are ugly.", ru: "Трущобы ужасны." },
+            { en: "The **slums** are ugly.", ru: "Трущобы уродливы." },
             {
               en: "We know this is a **one-way street**.",
               ru: "Мы знаем, что это улица с односторонним движением.",
@@ -265,7 +265,7 @@ export function BeginnerLesson23Part2() {
               en: "You {{have done}} a little today.",
             },
             {
-              ru: "Удивительные вещи *происходили* в этом году.",
+              ru: "Странные вещи *происходили* в этом году.",
               en: "Strange things {{have happened}} this year.",
             },
             {
@@ -343,7 +343,7 @@ export function BeginnerLesson23Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Улицы города редко *пустынны.*",
+              ru: "Улицы города нечасто *пустынны.*",
               en: "The streets of a town are not often {{deserted}}.",
             },
             {
@@ -478,7 +478,7 @@ export function BeginnerLesson23Part2() {
             { en: "She **has departed** already.", ru: "Она уже отъехала (уехала)." },
             {
               en: "Has she **reached** her destination yet?",
-              ru: "Она уже достигла цели своего путешествия?",
+              ru: "Она уже достигла своего пункта назначения?",
             },
             {
               en: "I **broke** my left leg last week.",
@@ -550,7 +550,7 @@ export function BeginnerLesson23Part2() {
               en: "We {{drew}} more customers that day.",
             },
             {
-              ru: "Он так никогда и не *достиг* этого.",
+              ru: "Он никогда не *достигал* этого.",
               en: "He has never {{reached}} it.",
             },
             { ru: "Они уже *уехали?*", en: "Have they {{departed}} already?" },
@@ -607,7 +607,7 @@ export function BeginnerLesson23Part2() {
               en: "{{The child's bicycle has been stolen.}}",
             },
             {
-              ru: "Сколько стоило строительство ратуши?",
+              ru: "Сколько стоило построить ратушу?",
               en: "{{What has it cost to build the town hall?}}",
             },
             { ru: "У меня три кота.", en: "{{I have got three cats.}}" },

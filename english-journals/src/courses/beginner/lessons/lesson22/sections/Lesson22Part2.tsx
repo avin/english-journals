@@ -86,7 +86,7 @@ export function BeginnerLesson22Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Вчера вечером мы смотрели волнующую пьесу.",
+              ru: "Прошлой ночью мы смотрели волнующую пьесу.",
               en: "{{We saw a moving play last night.}}",
             },
             {
@@ -104,7 +104,7 @@ export function BeginnerLesson22Part2() {
               en: "{{You see more films than I do.}}",
             },
             {
-              ru: "Я просил механика проверить мотор, и он проверил (досл.: это сделал).",
+              ru: "Я просил механика проверить двигатель, и он проверил (досл.: это сделал).",
               en: "{{I asked the mechanic to check the engine and he did so.}}",
             },
             { ru: "Я легко мог его обогнать.", en: "{{I could overtake him easily.}}" },
@@ -133,11 +133,11 @@ export function BeginnerLesson22Part2() {
               en: "{{Are you sure the battery is out of order?}}",
             },
             {
-              ru: "Безопаснее не набирать скорость так быстро.",
+              ru: "Безопаснее не набирать скорость слишком быстро.",
               en: "{{It is safer not to accelerate too fast.}}",
             },
             {
-              ru: "Через заднее стекло я видел полицейского.",
+              ru: "Я видел полицейского через заднее окно.",
               en: "{{I saw the policeman through the rear window.}}",
             },
             {
@@ -145,7 +145,7 @@ export function BeginnerLesson22Part2() {
               en: "{{Before repairing the brakes he checked the indicator.}}",
             },
             {
-              ru: "Замена покрышки не так трудна.",
+              ru: "Замена покрышки не трудна.",
               en: "{{Changing a tyre is not difficult.}}",
             },
             {
@@ -173,7 +173,7 @@ export function BeginnerLesson22Part2() {
               en: "{{Lorries have to have very good brakes.}}",
             },
             {
-              ru: "Они могут это сделать без всех этих жестов.",
+              ru: "Они могут это сделать без того, чтобы делать все эти жесты.",
               en: "{{They can do it without making all these gestures.}}",
             },
             {
@@ -203,7 +203,7 @@ export function BeginnerLesson22Part2() {
             },
             { ru: "Обязательно проверь масло!", en: "{{Do check the oil!}}" },
             {
-              ru: "Это последний платёж, а когда были предыдущие?",
+              ru: "Это последний платёж, но когда были предыдущие?",
               en: "{{This is the last instalment, but when were the previous ones?}}",
             },
             {
@@ -211,11 +211,11 @@ export function BeginnerLesson22Part2() {
               en: "{{It is important to have a spare tyre.}}",
             },
             {
-              ru: "Мы должны были выбирать между снятием денег со счёта и взятием их взаймы.",
+              ru: "Мы должны были выбирать между снятием денег и взятием их взаймы.",
               en: "{{We had to choose between withdrawing money and borrowing it.}}",
             },
             {
-              ru: "Ты можешь продать свою заграничную собственность?",
+              ru: "Ты можешь продать свою иностранную собственность?",
               en: "{{Can you sell your foreign property?}}",
             },
             {

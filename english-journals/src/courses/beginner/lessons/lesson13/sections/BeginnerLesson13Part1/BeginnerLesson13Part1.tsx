@@ -253,7 +253,7 @@ export function BeginnerLesson13Part1() {
             { en: "Your cup is **empty**.", ru: "Твоя чашка пуста." },
             { en: "She smoked **while** I ate.", ru: "Она курила, пока я ел." },
             { en: "Too much **fat** is not good.", ru: "Слишком много жира нехорошо." },
-            { en: "Who is that **fat** boy?", ru: "Кто тот толстый парень?" },
+            { en: "Who is that **fat** boy?", ru: "Кто тот толстый мальчик?" },
           ]}
         />
       </Group>
@@ -509,7 +509,7 @@ export function BeginnerLesson13Part1() {
               en: "{{She poured the tea while I boiled an egg.}}",
             },
             {
-              ru: "Разве эта жареная рыба не вкусная?",
+              ru: "Эта жареная рыба не вкусная?",
               en: "{{Isn’t this fried fish delicious?}}",
             },
             {

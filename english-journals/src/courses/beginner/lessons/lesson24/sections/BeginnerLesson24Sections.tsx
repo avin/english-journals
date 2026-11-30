@@ -69,7 +69,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "**Farmers** always have to work hard.",
-              ru: "Фермеры всегда должны много работать.",
+              ru: "Фермеры всегда должны тяжело работать.",
             },
             { en: "They live near the **river**.", ru: "Они живут около реки." },
             {
@@ -78,7 +78,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "Sometimes a lot of **fertilizer** is necessary.",
-              ru: "Иногда надо много удобрений.",
+              ru: "Иногда необходимо много удобрений.",
             },
             {
               en: "We buy **produce** at the market.",
@@ -172,7 +172,7 @@ export function BeginnerLesson24Part1() {
           items={[
             {
               en: "**How** good of you to visit me!",
-              ru: "**Как** мило (с вашей стороны) посетить меня!",
+              ru: "**Как** хорошо (с вашей стороны) посетить меня!",
             },
             {
               en: "**How** __nice__ of them to help!",
@@ -379,7 +379,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "2. Our __fields__, **which** are near the river, need no fertilizer.",
-              ru: "Наши __поля__, *которые находятся возле реки*, не нуждаются в удобрении.",
+              ru: "Наши __поля__, *которые возле реки*, не нуждаются в удобрении.",
             },
             {
               en: "I like __summer__, **which** brings good weather.",
@@ -414,7 +414,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "My room, **which** is a large one, is expensive.",
-              ru: "Моя комната, *которая велика*, дорого стоит.",
+              ru: "Моя комната, *которая большая*, дорогая.",
             },
             {
               en: "Those farmers, **who** have many fields, live in our village.",
@@ -514,7 +514,7 @@ export function BeginnerLesson24Part1() {
               en: "We have been very busy {{ploughing}}.",
             },
             {
-              ru: "Все фермеры обмолачивают свой урожай?",
+              ru: "Все фермеры обмолачивают свой собственный урожай?",
               en: "Do all farmers {{thresh}} their own crop?",
             },
             {
@@ -640,7 +640,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "In the street I met some children, **__who__**** showed me the way to the station**.",
-              ru: "На улице я встретил детей, *которые показали мне дорогу к вокзалу.*",
+              ru: "На улице я встретил нескольких детей, *которые показали мне дорогу к вокзалу.*",
             },
           ]}
         />
@@ -681,7 +681,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "Many people want houses which are on the outskirts.",
-              ru: "Многие люди хотят (иметь) дома, которые находятся на окраине.",
+              ru: "Многие люди хотят (иметь) дома, которые на окраине.",
             },
             {
               en: "The potatoes which we have dug are too small.",
@@ -689,11 +689,11 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "The crop which we had last year was better.",
-              ru: "Урожай, который мы собрали в прошлом году, был лучше.",
+              ru: "Урожай, который у нас был в прошлом году, был лучше.",
             },
             {
               en: "This is the soil that has not been fertilized.",
-              ru: "Это та почва, которую не удобряли.",
+              ru: "Это почва, которую не удобряли.",
             },
             {
               en: "The baker's was one of the shops which were not yet open.",
@@ -705,7 +705,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "Shoes which are too small hurt.",
-              ru: "Туфли, которые очень малы, жмут (досл.: причиняют боль).",
+              ru: "Туфли, которые слишком малы, жмут (досл.: причиняют боль).",
             },
             {
               en: "Don't worry about the things that you have forgotten.",
@@ -721,7 +721,7 @@ export function BeginnerLesson24Part1() {
             },
             {
               en: "It was the kind of accident which happens very often.",
-              ru: "Это было происшествие (авария, инцидент) такого рода, которые случаются очень часто.",
+              ru: "Это было происшествие (авария, инцидент) такого рода, которое случается очень часто.",
             },
             {
               en: "Those are the letters which I have already finished.",

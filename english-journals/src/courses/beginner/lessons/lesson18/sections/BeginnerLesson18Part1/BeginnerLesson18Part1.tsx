@@ -72,7 +72,7 @@ export function BeginnerLesson18Part1() {
             },
             { en: "Put them in the oven.", ru: "Положи их в духовку." },
             { en: "Bring me a bucket, please.", ru: "Пожалуйста, принеси мне ведро!" },
-            { en: "Water comes out of the tap.", ru: "Вода течёт из крана." },
+            { en: "Water comes out of the tap.", ru: "Вода вытекает из крана." },
             { en: "Is the rubbish bin empty?", ru: "Корзина для мусора пустая?" },
             { en: "We want tiles on the walls.", ru: "Мы хотим кафель на стенах." },
             {
@@ -160,7 +160,7 @@ export function BeginnerLesson18Part1() {
             { en: "a wide street", ru: "широкая улица" },
             { en: "The door was wide open.", ru: "Дверь была широко открыта." },
             { en: "the early afternoon", ru: "раннее послеполуденное время" },
-            { en: "She left early.", ru: "Она вышла рано." },
+            { en: "She left early.", ru: "Она ушла рано." },
             { en: "a hard job", ru: "тяжелая работа" },
             { en: "We work hard.", ru: "Мы тяжело работаем." },
           ]}
@@ -196,7 +196,7 @@ export function BeginnerLesson18Part1() {
             { en: "Is this wire insulated?", ru: "Этот провод изолированный?" },
             {
               en: "My sister’s house is for sale.",
-              ru: "Дом моей сестры выставлен на продажу.",
+              ru: "Дом моей сестры продаётся.",
             },
             { en: "The fridge is out of order.", ru: "Холодильник испорчен." },
             {
@@ -428,10 +428,10 @@ export function BeginnerLesson18Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "She left earlier.", ru: "Она вышла раньше." },
+            { en: "She left earlier.", ru: "Она ушла раньше." },
             { en: "We have waited longest.", ru: "Мы ждали дольше всего." },
             { en: "It happened more often then.", ru: "Это тогда случалось чаще." },
-            { en: "You work hardest.", ru: "Ты работаешь упорнее всего." },
+            { en: "You work hardest.", ru: "Ты работаешь тяжелее всего." },
             { en: "He came later.", ru: "Он пришел позже." },
             { en: "They opened the door wider.", ru: "Они открыли дверь шире." },
             { en: "I bought it most cheaply.", ru: "Я это купила дешевле всего." },
@@ -537,7 +537,7 @@ export function BeginnerLesson18Part1() {
             },
             { ru: "Она понимает его лучше всех.", en: "She understands him {{best}}." },
             { ru: "Мы не можем ждать дольше.", en: "We cannot wait {{longer}}." },
-            { ru: "Ты работал упорнее?", en: "Have you worked {{harder}}?" },
+            { ru: "Ты работал тяжелее?", en: "Have you worked {{harder}}?" },
             { ru: "Он это запаковал хуже.", en: "He has wrapped it up {{worse}}." },
             {
               ru: "Она обычно идёт до офиса пешком.",

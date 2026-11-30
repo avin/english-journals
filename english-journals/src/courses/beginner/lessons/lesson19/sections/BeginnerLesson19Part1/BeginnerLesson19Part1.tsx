@@ -59,17 +59,17 @@ export function BeginnerLesson19Part1() {
             },
             {
               en: "There was some hail this morning.",
-              ru: "Сегодня утром выпало немного града.",
+              ru: "Сегодня утром было немного града.",
             },
             {
               en: "Where were you during that heavy shower yesterday?",
-              ru: "Где Вы были вчера во время того ливня?",
+              ru: "Где Вы были во время того сильного ливня вчера?",
             },
             { en: "There is ice on the water.", ru: "На воде лёд." },
             { en: "People are sitting in the shade.", ru: "Люди сидят в тени." },
             { en: "The dew is on the grass.", ru: "Роса на траве." },
             { en: "There will be a thunderstorm.", ru: "Будет гроза." },
-            { en: "Don’t forget your umbrella.", ru: "Не забудь свой зонтик." },
+            { en: "Don’t forget your umbrella.", ru: "Не забудь свой зонт." },
             { en: "The road is narrow.", ru: "Дорога узкая." },
             { en: "Hurricanes bring much rain.", ru: "Ураганы приносят много дождя." },
             { en: "Will there be a thaw?", ru: "Будет оттепель?" },
@@ -89,8 +89,8 @@ export function BeginnerLesson19Part1() {
             { ru: "Летом много росы?", en: "Is there much {{dew}} in summer?" },
             { ru: "Мы ждём оттепель.", en: "We are waiting for a {{thaw}}." },
             { ru: "Зимой дороги плохие.", en: "The {{roads}} are bad in winter." },
-            { ru: "У Вас красивый зонтик.", en: "You have a nice {{umbrella}}." },
-            { ru: "Весь день шли ливни.", en: "There have been {{showers}} all day." },
+            { ru: "У Вас красивый зонт.", en: "You have a nice {{umbrella}}." },
+            { ru: "Весь день были ливни.", en: "There have been {{showers}} all day." },
             { ru: "Солнечных периодов мало.", en: "There are few {{sunny spells}}." },
             {
               ru: "В тени жара не так тяжела (досл.: не так плоха).",
@@ -106,7 +106,7 @@ export function BeginnerLesson19Part1() {
               en: "There is much {{ice}} in the streets.",
             },
             {
-              ru: "Пять минут назад шёл град.",
+              ru: "Пять минут назад был град.",
               en: "There was {{hail}} five minutes ago.",
             },
           ]}
@@ -121,10 +121,10 @@ export function BeginnerLesson19Part1() {
             { ru: "ураган", en: "{{hurricane}}" },
             { ru: "солнечный период", en: "{{sunny spells}}" },
             { ru: "град", en: "{{hail}}" },
-            { ru: "гроза с молниями", en: "{{thunderstorm}}" },
+            { ru: "гроза", en: "{{thunderstorm}}" },
             { ru: "дорога", en: "{{road}}" },
             { ru: "роса", en: "{{dew}}" },
-            { ru: "шторм, сильный ветер", en: "{{gale}}" },
+            { ru: "шторм, ураганный ветер", en: "{{gale}}" },
             { ru: "ливень", en: "{{shower}}" },
             { ru: "зонт", en: "{{umbrella}}" },
             { ru: "лёд", en: "{{ice}}" },
@@ -408,7 +408,7 @@ export function BeginnerLesson19Part1() {
             { en: "All the ice has melted.", ru: "Весь лёд растаял." },
             { en: "It drizzled all day.", ru: "Весь день моросило." },
             { en: "The temperature has dropped.", ru: "Температура упала." },
-            { en: "I dropped my cup.", ru: "Я уронила чашку." },
+            { en: "I dropped my cup.", ru: "Я уронила свою чашку." },
             { en: "He has always needed help.", ru: "Он всегда нуждался в помощи." },
             { en: "It has drizzled for hours.", ru: "Моросит несколько часов." },
             {
@@ -447,20 +447,20 @@ export function BeginnerLesson19Part1() {
               en: "Something {{dropped}} from the table.",
             },
             { ru: "Лёд тает весной.", en: "The ice {{melts}} in spring." },
-            { ru: "Был шторм (сильный ветер).", en: "The gale {{was}} blowing." },
+            { ru: "Дул шторм (сильный ветер).", en: "The gale {{was}} blowing." },
             {
               ru: "Три недели не было мороза (досл.: не морозило).",
               en: "It didn’t {{freeze}} for three weeks.",
             },
             {
-              ru: "Она часто нуждалась в зонтике.",
+              ru: "Она часто нуждалась в своём зонте.",
               en: "She often {{needed}} her umbrella.",
             },
             { ru: "Оттепель началась поздно.", en: "The thaw {{set in}} late." },
             { ru: "Все ещё моросит.", en: "It is still {{drizzling}}." },
             { ru: "Ты что-то уронила?", en: "Have you {{dropped}} anything?" },
             {
-              ru: "Температура не очень упала.",
+              ru: "Температура не сильно упала.",
               en: "The temperature hasn’t {{dropped}} much.",
             },
             {
@@ -468,7 +468,7 @@ export function BeginnerLesson19Part1() {
               en: "The ice in the street has {{melted}}.",
             },
             {
-              ru: "Ветер ухудшал холод.",
+              ru: "Ветер сделал холод хуже.",
               en: "The wind {{made}} the cold worse.",
             },
             {
@@ -489,7 +489,7 @@ export function BeginnerLesson19Part1() {
               en: "If it is {{drizzling}}, I’ll take a bus.",
             },
             {
-              ru: "Температура понизилась меньше.",
+              ru: "Температура упала меньше.",
               en: "The temperature {{dropped}} less.",
             },
           ]}

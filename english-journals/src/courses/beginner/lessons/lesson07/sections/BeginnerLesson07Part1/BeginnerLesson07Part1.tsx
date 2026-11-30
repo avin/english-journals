@@ -119,11 +119,11 @@ export function BeginnerLesson07Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "На этой фабрике есть радио?",
+              ru: "На фабрике есть радио?",
               en: "Is there a {{radio}} at the factory?",
             },
             {
-              ru: "Я вижу за (этим) окном лошадь.",
+              ru: "Я вижу лошадь через (это) окно.",
               en: "I see a {{horse}} through the window.",
             },
             { ru: "Мы были там год.", en: "We were there for a {{year}}." },
@@ -187,7 +187,7 @@ export function BeginnerLesson07Part1() {
             { en: "fast", ru: "быстро" },
             { en: "easy", ru: "легко" },
             { en: "about", ru: "о" },
-            { en: "What about ...?", ru: "Что слышно ...? Как насчет ...?" },
+            { en: "What about ...?", ru: "Как насчет ...?" },
           ]}
         />
       </Group>
@@ -231,7 +231,7 @@ export function BeginnerLesson07Part1() {
             { en: "What about this chair?", ru: "{{Как насчет этого стула?}}" },
             {
               en: "Here are some of her family.",
-              ru: "{{Здесь некоторые члены ее семьи.}}",
+              ru: "{{Здесь некоторые из ее семьи.}}",
             },
             {
               en: "She will do this in less than a day.",
@@ -279,7 +279,7 @@ export function BeginnerLesson07Part1() {
             { en: "He **smokes** five cigarettes.", ru: "{{Он курит пять сигарет.}}" },
             {
               en: "**Can** you sit here for a short time?",
-              ru: "{{Ты можешь посидеть здесь недолго?}}",
+              ru: "{{Ты можешь посидеть здесь короткое время?}}",
             },
             {
               en: "He shows his clocks to me.",
@@ -287,7 +287,7 @@ export function BeginnerLesson07Part1() {
             },
             {
               en: "They want to buy an expensive radio.",
-              ru: "{{Они хотят купить дорогой радиоприемник.}}",
+              ru: "{{Они хотят купить дорогое радио.}}",
             },
             {
               en: "Can you sing a song for my daughter?",

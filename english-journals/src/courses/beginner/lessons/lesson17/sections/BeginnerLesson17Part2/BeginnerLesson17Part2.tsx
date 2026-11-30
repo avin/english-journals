@@ -55,18 +55,18 @@ export function BeginnerLesson17Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "We pay at the cash desk.", ru: "Мы платим в кассу." },
+            { en: "We pay at the cash desk.", ru: "Мы платим в кассе." },
             {
               en: "How much discount do I get?",
               ru: "Какую скидку я получаю? (досл.: Сколько скидки я получаю?)",
             },
             { en: "I’ve lost my shopping list.", ru: "Я потерял свой список покупок." },
             { en: "There are many customers.", ru: "(Есть) много покупателей." },
-            { en: "When do the sales begin?", ru: "Когда начинается распродажа?" },
+            { en: "When do the sales begin?", ru: "Когда начинаются распродажи?" },
             { en: "My shopping bag is full.", ru: "Моя сумка для покупок полная." },
             { en: "We look at the shop windows.", ru: "Мы смотрим на витрины." },
             { en: "Have you taken a trolley yet?", ru: "Ты уже взял тележку?" },
-            { en: "She’s looking for bargains.", ru: "Она ищет дешёвые товары." },
+            { en: "She’s looking for bargains.", ru: "Она ищет выгодные покупки." },
             { en: "How many shop assistants are there?", ru: "Сколько там продавцов?" },
             { en: "We cannot find the exit.", ru: "Мы не можем найти выход." },
             { en: "Have you got a receipt?", ru: "Ты получил квитанцию?" },
@@ -88,7 +88,7 @@ export function BeginnerLesson17Part2() {
             { ru: "Там четыре выхода.", en: "There are four {{exits}} there." },
             { ru: "Это милый продавец.", en: "This is a nice {{shop assistant}}." },
             {
-              ru: "Многие покупатели уже выходят.",
+              ru: "Многие покупатели уже уходят.",
               en: "Many {{customers}} are already leaving.",
             },
             { ru: "Он потерял свою квитанцию.", en: "He has lost his {{receipt}}." },
@@ -202,7 +202,7 @@ export function BeginnerLesson17Part2() {
             { en: "Is that customer satisfied?", ru: "Тот покупатель доволен?" },
             {
               en: "I was hardly ever in this shop.",
-              ru: "Я почти никогда не бывал в этом магазине.",
+              ru: "Я редко бывал в этом магазине.",
             },
             { en: "Is that story true?", ru: "Та история правдива?" },
             {
@@ -210,7 +210,7 @@ export function BeginnerLesson17Part2() {
               ru: "Он всегда покупает полезные вещи.",
             },
             { en: "That is not important.", ru: "Это неважно." },
-            { en: "There is hardly any salt.", ru: "Здесь почти нет соли." },
+            { en: "There is hardly any salt.", ru: "Почти нет соли." },
             { en: "This is even cheaper.", ru: "Это даже дешевле." },
             { en: "You have to pay cash.", ru: "Ты должен заплатить наличными." },
             {
@@ -237,7 +237,7 @@ export function BeginnerLesson17Part2() {
               ru: "Каждый говорит, что это правда.",
               en: "Everybody says it is {{true}}.",
             },
-            { ru: "Мы получаем ту же зарплату.", en: "We earn the {{same}} wages." },
+            { ru: "Мы зарабатываем ту же зарплату.", en: "We earn the {{same}} wages." },
             {
               ru: "Сколько стоит этот велосипед?",
               en: "{{How much is}} this bicycle?",
@@ -251,7 +251,7 @@ export function BeginnerLesson17Part2() {
             { ru: "Важно вести переговоры.", en: "It is {{important to negotiate}}." },
             { ru: "Она едва говорила.", en: "She {{hardly spoke}}." },
             {
-              ru: "Я почти никогда не хожу на матчи.",
+              ru: "Я редко хожу на матчи.",
               en: "I {{hardly ever}} go to matches.",
             },
             { ru: "Календарь полезная вещь?", en: "Is a calendar a {{useful}} thing?" },
@@ -273,7 +273,7 @@ export function BeginnerLesson17Part2() {
             { ru: "важный", en: "{{important}}" },
             { ru: "едва, лишь", en: "{{hardly}}" },
             { ru: "неквалифицированный", en: "{{unskilled}}" },
-            { ru: "едва ли, когда-нибудь, редко", en: "{{hardly ever}}" },
+            { ru: "едва ли когда-нибудь, редко", en: "{{hardly ever}}" },
             { ru: "тот самый, такой же", en: "{{same}}" },
             { ru: "довольный", en: "{{satisfied}}" },
             { ru: "Сколько стоит...?", en: "{{How much is...?}}" },
@@ -347,7 +347,7 @@ export function BeginnerLesson17Part2() {
               ru: "Я сделаю это с радостью (досл.: радостно).",
             },
             { en: "She sang beautifully.", ru: "Она прекрасно пела." },
-            { en: "The sky was strangely dark.", ru: "Небо было удивительно тёмным." },
+            { en: "The sky was strangely dark.", ru: "Небо было странно тёмным." },
             { en: "This woman is widely known.", ru: "Эта женщина широко известна." },
             { en: "They are truly great.", ru: "Они действительно великие." },
           ]}
@@ -403,10 +403,10 @@ export function BeginnerLesson17Part2() {
             { en: "It will be delivered.", ru: "Это будет доставлено." },
             {
               en: "We have never stocked it.",
-              ru: "У нас никогда не было этого на складе.",
+              ru: "Мы никогда не имели этого на складе.",
             },
             { en: "The sales started yesterday.", ru: "Распродажа началась вчера." },
-            { en: "They supported him gladly.", ru: "Они охотно его поддержали." },
+            { en: "They supported him gladly.", ru: "Они поддержали его с радостью." },
           ]}
         />
       </Group>
@@ -419,7 +419,7 @@ export function BeginnerLesson17Part2() {
         </p>
         <TransExercise
           direction="en-ru"
-          items={[{ en: "Somebody will buy it.", ru: "Кто-нибудь купит это." }]}
+          items={[{ en: "Somebody will buy it.", ru: "Кто-то купит это." }]}
         />
         <p>
           <em>
@@ -430,7 +430,7 @@ export function BeginnerLesson17Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "Will anybody buy it?", ru: "Это кто-нибудь купит?" },
+            { en: "Will anybody buy it?", ru: "Кто-то купит это?" },
             {
               en: "There isn’t anybody who will buy it.",
               ru: "Нет никого, кто это купит.",
@@ -563,7 +563,7 @@ export function BeginnerLesson17Part2() {
             },
             { ru: "Забастовок почти нет.", en: "{{There are hardly any strikes.}}" },
             {
-              ru: "Эти вещи доставляются каждый день.",
+              ru: "Эти вещи доставляются ежедневно.",
               en: "{{These things are delivered daily.}}",
             },
             { ru: "Это может быть сделано просто.", en: "{{It can be done simply.}}" },
@@ -575,11 +575,11 @@ export function BeginnerLesson17Part2() {
               ru: "Тележка для покупок очень полезна.",
               en: "{{A trolley is very useful.}}",
             },
-            { ru: "Работа была выполнена плохо.", en: "{{The work was done badly.}}" },
-            { ru: "На эту работу подали заявление?", en: "{{Was the job applied for?}}" },
+            { ru: "Работа была сделана плохо.", en: "{{The work was done badly.}}" },
+            { ru: "На работу подали заявление?", en: "{{Was the job applied for?}}" },
             { ru: "Покупатели обслуживаются.", en: "{{The customers are served.}}" },
             {
-              ru: "Я почти никогда не плачу наличными.",
+              ru: "Я редко плачу наличными.",
               en: "{{I hardly ever pay cash.}}",
             },
             {

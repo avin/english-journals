@@ -107,7 +107,7 @@ export function BeginnerLesson25Part1() {
               en: "We want to buy a modern {{plough}}.",
             },
             {
-              ru: "Это зерно с нашего поля.",
+              ru: "Это зерновые с нашего поля.",
               en: "This is {{corn}} from our field.",
             },
             {
@@ -230,7 +230,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               en: "You need **fertile** soil for a good crop.",
-              ru: "Для хорошего урожая Вам нужна плодородная земля.",
+              ru: "Для хорошего урожая Вам нужна плодородная почва.",
             },
             {
               en: "The farmers use fertilizer **regularly**.",
@@ -318,7 +318,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               en: "I **am meeting** my friends tonight.",
-              ru: "Сегодня вечером я *встречу* (встречаю) друзей.",
+              ru: "Сегодня вечером я *встречу* (встречаю) своих друзей.",
             },
             {
               en: "He **is leaving** school at the end of this year.",
@@ -364,11 +364,11 @@ export function BeginnerLesson25Part1() {
               en: "{{The labourers are meeting next week.}}",
             },
             {
-              ru: "Он сказал своей жене, что *приведёт* вечером друга.",
+              ru: "Он сказал своей жене, что *приведёт* сегодня вечером друга.",
               en: "{{He has told his wife that he is bringing a friend tonight.}}",
             },
             {
-              ru: "Мы *поедем* в Англию в следующем месяце.",
+              ru: "Мы *уедем* в Англию в следующем месяце.",
               en: "{{We are leaving for England next month.}}",
             },
           ]}
@@ -398,7 +398,7 @@ export function BeginnerLesson25Part1() {
             { en: "Have you **sown** the wheat yet?", ru: "Ты уже посеял пшеницу?" },
             {
               en: "They **stored** the crop in their barns.",
-              ru: "Они складировали урожай в амбарах.",
+              ru: "Они складировали урожай в своих амбарах.",
             },
             {
               en: "We have **harvested** all our corn.",
@@ -406,7 +406,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               en: "The cows **grazed** in the pastures every summer.",
-              ru: "Коровы паслись на пастбище каждое лето.",
+              ru: "Коровы паслись на пастбищах каждое лето.",
             },
             {
               en: "You haven't **milked** the cows yet.",
@@ -422,7 +422,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               en: "Where have you **stored** all that grain?",
-              ru: "Где вы храните всё это зерно?",
+              ru: "Где вы складировали всё это зерно?",
             },
             {
               en: "They **harvested** the rye before the wheat.",
@@ -430,7 +430,7 @@ export function BeginnerLesson25Part1() {
             },
             {
               en: "The cows have **grazed** here for months.",
-              ru: "Коровы паслись здесь месяцами.",
+              ru: "Коровы пасутся здесь месяцами.",
             },
             {
               en: "He **milked** the cows at six in the morning.",
@@ -551,7 +551,7 @@ export function BeginnerLesson25Part1() {
               en: "He **is** always **waiting** for friends who never come!",
               ru: "Он всегда ждёт друзей, которые никогда не приходят!",
             },
-            { en: "Why **are** we **stopping**?", ru: "Ну почему мы останавливаемся?" },
+            { en: "Why **are** we **stopping**?", ru: "Почему мы останавливаемся?" },
           ]}
         />
       </Group>

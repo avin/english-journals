@@ -56,10 +56,10 @@ export function BeginnerLesson21Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "What is the trouble?", ru: "В чём проблема?" },
+            { en: "What is the trouble?", ru: "В чём неисправность?" },
             { en: "Is there enough petrol?", ru: "Бензина достаточно?" },
             { en: "How many litres do you want?", ru: "Сколько литров Вы хотите?" },
-            { en: "This is a heavy lorry.", ru: "Это тяжёлый грузовик." },
+            { en: "This is a heavy lorry.", ru: "Это тяжёлая грузовая машина." },
             { en: "I use a cheap kind of oil.", ru: "Я использую дешёвый вид масла." },
             {
               en: "This is a very good battery.",
@@ -67,7 +67,7 @@ export function BeginnerLesson21Part2() {
             },
             { en: "Her brother is a mechanic.", ru: "Её брат - механик." },
             { en: "You need two new tyres.", ru: "Тебе нужны две новые шины." },
-            { en: "These are foreign brakes.", ru: "Это заграничные тормоза." },
+            { en: "These are foreign brakes.", ru: "Это иностранные тормоза." },
             { en: "Are the indicators all right?", ru: "Индикаторы в порядке?" },
             { en: "I want to sell this engine.", ru: "Я хочу продать этот двигатель." },
             {
@@ -87,7 +87,7 @@ export function BeginnerLesson21Part2() {
           items={[
             { ru: "Пожалуйста, 10 литров.", en: "Ten {{litres}}, please." },
             {
-              ru: "Где продаются эти тормоза?",
+              ru: "Где продают эти тормоза?",
               en: "Where do they sell these {{brakes}}?",
             },
             {
@@ -95,7 +95,7 @@ export function BeginnerLesson21Part2() {
               en: "You have two worn {{tyres}}.",
             },
             {
-              ru: "Я не знаю, в чем проблема.",
+              ru: "Я не знаю, в чём неисправность.",
               en: "I don’t know what the {{trouble}} is.",
             },
             { ru: "Сколько стоит этот двигатель?", en: "How much is this {{engine}}?" },

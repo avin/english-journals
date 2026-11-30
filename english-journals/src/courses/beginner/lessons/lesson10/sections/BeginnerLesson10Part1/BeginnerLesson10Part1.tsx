@@ -208,7 +208,7 @@ export function BeginnerLesson10Part1() {
               en: "The plane **flew** to the West.",
               ru: "(Этот) Самолёт летел на запад.",
             },
-            { en: "Have you **given** the money?", ru: "Ты отдал деньги?" },
+            { en: "Have you **given** the money?", ru: "Ты дал деньги?" },
             { en: "We **understood** the question.", ru: "Мы поняли вопрос." },
             { en: "Have you **read** the book?", ru: "Ты прочитал книгу?" },
             {
@@ -486,7 +486,7 @@ export function BeginnerLesson10Part1() {
               en: "Give me that book, **please**.",
               ru: "Дай мне ту книгу, *пожалуйста*.",
             },
-            { en: "**Here you are.**", ru: "*Вот она.*" },
+            { en: "**Here you are.**", ru: "*Вот, пожалуйста.*" },
             { en: "Thank you.", ru: "Спасибо." },
           ]}
         />
@@ -505,7 +505,7 @@ export function BeginnerLesson10Part1() {
           items={[
             {
               en: "We have **all kinds of** plants in the garden.",
-              ru: "У нас в саду есть *все виды* растений.",
+              ru: "У нас в саду *все виды* растений.",
             },
             {
               en: "They saw **all sorts of** animals there.",
@@ -624,7 +624,7 @@ export function BeginnerLesson10Part1() {
             { ru: "Она сделала (эту) работу.", en: "She has {{done}} the work." },
             { ru: "Пекарь дал мне буханку.", en: "The {{baker}} {{gave}} me a loaf." },
             { ru: "Мы останемся до апреля.", en: "We will stay {{till}} April." },
-            { ru: "Я смотрю за детьми.", en: "I {{watch}} the children." },
+            { ru: "Я наблюдаю за детьми.", en: "I {{watch}} the children." },
             {
               ru: "Она летела в Лондон в июне.",
               en: "She {{flew}} to London in June.",
@@ -655,7 +655,7 @@ export function BeginnerLesson10Part1() {
             },
             {
               en: "There are all kinds of trees there.",
-              ru: "{{Там есть всякие деревья.}}",
+              ru: "{{Там есть разные деревья.}}",
             },
             { en: "Do all cats like milk?", ru: "{{Всем кошкам нравится молоко?}}" },
             { en: "The match was in the evening.", ru: "{{(Этот) Матч был вечером.}}" },
@@ -745,7 +745,7 @@ export function BeginnerLesson10Part1() {
             },
             { ru: "(Эта) Машинистка готова?", en: "{{Is the typist ready?}}" },
             {
-              ru: "Мы видели всякие книжные шкафы.",
+              ru: "Мы видели разные книжные шкафы.",
               en: "{{We saw all sorts of bookcases.}}",
             },
             { ru: "Как дела у твоей дочери?", en: "{{How is your daughter?}}" },
@@ -771,7 +771,7 @@ export function BeginnerLesson10Part1() {
             { ru: "Я сделаю это после шести.", en: "{{I will do it after six.}}" },
             { ru: "Эта чашка слишком полная.", en: "{{This cup is too full.}}" },
             {
-              ru: "Вчера парикмахер подстриг тебе волосы.",
+              ru: "Вчера парикмахер подстриг твои волосы.",
               en: "{{The barber cut your hair yesterday.}}",
             },
             { ru: "У них было десять буханок.", en: "{{They had ten loaves.}}" },
@@ -780,7 +780,7 @@ export function BeginnerLesson10Part1() {
               en: "{{It rained till a quarter past two.}}",
             },
             {
-              ru: "Вчера вечером он видел Луну.",
+              ru: "Прошлой ночью он видел Луну.",
               en: "{{He saw the Moon last night.}}",
             },
             { ru: "Это картофель?", en: "{{Is it a potato?}}" },

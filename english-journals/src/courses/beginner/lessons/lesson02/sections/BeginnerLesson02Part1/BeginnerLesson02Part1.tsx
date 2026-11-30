@@ -156,7 +156,7 @@ export function BeginnerLesson02Part1() {
           direction="en-ru"
           items={[
             { en: "I go there by bus.", ru: "Я еду туда автобусом." },
-            { en: "I see a shop there.", ru: "Там я вижу магазин." },
+            { en: "I see a shop there.", ru: "Я вижу там магазин." },
           ]}
         />
         <p>
@@ -266,11 +266,11 @@ export function BeginnerLesson02Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "*В* (этом) доме есть велосипед.",
+              ru: "*В* (этом) здании есть велосипед.",
               en: "There’s a bicycle in the building.",
             },
             { ru: "Я *часто* вижу (тех) мальчиков.", en: "I often see the boys." },
-            { ru: "Мы идем *возле* (этой) школы.", en: "We walk near the school." },
+            { ru: "Мы идем пешком *возле* (этой) школы.", en: "We walk near the school." },
             {
               ru: "Она *тоже* посещает (эту) церковь.",
               en: "She also visits the church.",
@@ -296,9 +296,9 @@ export function BeginnerLesson02Part1() {
             { en: "He is not in the room.", ru: "Он не (есть) в комнате." },
             {
               en: "She is often near the station.",
-              ru: "Она часто бывает возле станции.",
+              ru: "Она часто возле станции.",
             },
-            { en: "He is also in Kyiv.", ru: "Он также находится в Киеве." },
+            { en: "He is also in Kyiv.", ru: "Он также в Киеве." },
           ]}
         />
       </Group>
@@ -318,7 +318,7 @@ export function BeginnerLesson02Part1() {
             { en: "to know", ru: "знать" },
             { en: "to wait", ru: "ждать" },
             { en: "to speak", ru: "говорить" },
-            { en: "to like", ru: "любить, нравиться" },
+            { en: "to like", ru: "нравиться" },
           ]}
         />
       </Group>
@@ -335,7 +335,7 @@ export function BeginnerLesson02Part1() {
               ru: "Он часто *ждет* около школы.",
               en: "He often waits near the school.",
             },
-            { ru: "Я *разговариваю* с (этим) мальчиком.", en: "I speak to the boy." },
+            { ru: "Я *говорю* с (этим) мальчиком.", en: "I speak to the boy." },
             { ru: "Я *работаю* в Киеве.", en: "I work in Kyiv." },
             { ru: "Мы тоже *знаем* (это) здание.", en: "We also know the building." },
             { ru: "Мне *нравится* (этот) велосипед.", en: "I like the bicycle." },
@@ -351,7 +351,7 @@ export function BeginnerLesson02Part1() {
             { en: "to work at/in", ru: "работать в ..." },
             { en: "to wait for", ru: "ждать кого-либо" },
             { en: "to speak to", ru: "говорить с кем-либо" },
-            { en: "to like to", ru: "любить (что-то делать)" },
+            { en: "to like to", ru: "нравиться (что-то делать)" },
           ]}
         />
       </Group>
@@ -447,7 +447,7 @@ export function BeginnerLesson02Part1() {
             { en: "a walk (to walk)", ru: "прогулка (прогуливаться пешком)" },
             { en: "the work (to work)", ru: "работа (работать)" },
             { en: "the driver (to drive)", ru: "шофер, водитель (водить автомобиль)" },
-            { en: "a speech (to speak)", ru: "речь, выступление (разговаривать)" },
+            { en: "a speech (to speak)", ru: "речь, выступление (говорить)" },
           ]}
         />
       </Group>
@@ -516,7 +516,7 @@ export function BeginnerLesson02Part1() {
               en: "He often goes for a walk {{in the evening}}.",
             },
             {
-              ru: "Мы должны смотреть на эту *белую дверь*.",
+              ru: "Мы должны смотреть на (эту) *белую дверь*.",
               en: "We have to look at the {{white}} door.",
             },
             {
@@ -528,7 +528,7 @@ export function BeginnerLesson02Part1() {
               en: "They also have {{five}} cars.",
             },
             {
-              ru: "Я вижу возле офиса *двух мальчиков*.",
+              ru: "Я вижу *двух мальчиков* возле офиса.",
               en: "I see {{two}} boys near the office.",
             },
             { ru: "Это *плохой велосипед*.", en: "It’s a {{bad}} bicycle." },

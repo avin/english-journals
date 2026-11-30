@@ -200,7 +200,7 @@ export function BeginnerLesson13Part2() {
           items={[
             {
               en: "I open the door **because** I want to go out.",
-              ru: "Я открываю дверь, *потому что* я хочу выйти.",
+              ru: "Я открываю дверь, *потому что* хочу выйти.",
             },
             {
               en: "Do they have **electric** tools?",
@@ -343,7 +343,7 @@ export function BeginnerLesson13Part2() {
             { ru: "Эта вода сладкая *на вкус*.", en: "This water {{tastes}} sweet." },
             { ru: "Она *начала*.", en: "She has {{begun}}." },
             {
-              ru: "Вчера вечером мы *успели* на трамвай.",
+              ru: "Прошлой ночью мы *успели* на трамвай.",
               en: "We {{caught}} a tram last night.",
             },
           ]}

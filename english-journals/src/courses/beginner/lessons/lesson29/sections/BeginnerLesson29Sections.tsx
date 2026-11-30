@@ -151,7 +151,7 @@ export function BeginnerLesson29Part1() {
             { ru: "две недели", en: "{{fortnight}}" },
             { ru: "полночь", en: "{{midnight}}" },
             { ru: "век, столетие", en: "{{century}}" },
-            { ru: "сезон, пора года", en: "{{season}}" },
+            { ru: "сезон, время года", en: "{{season}}" },
             { ru: "послезавтра", en: "{{day after tomorrow}}" },
           ]}
         />
@@ -263,7 +263,7 @@ export function BeginnerLesson29Part1() {
             },
             {
               en: "The accident happened **at 7.30 a.m.**",
-              ru: "Случай произошёл в 7.30 утра.",
+              ru: "Несчастный случай произошёл в 7.30 утра.",
             },
             {
               en: "**Formerly** it wasn’t difficult to get a room.",
@@ -271,7 +271,7 @@ export function BeginnerLesson29Part1() {
             },
             {
               en: "They got a pay rise **recently**.",
-              ru: "Они недавно получили надбавку.",
+              ru: "Они недавно получили прибавку к зарплате.",
             },
             {
               en: "**One day** a hurricane damaged their house.",
@@ -327,8 +327,8 @@ export function BeginnerLesson29Part1() {
           items={[
             { ru: "однажды", en: "{{one day}}" },
             { ru: "с 12 часов дня до 12 часов ночи", en: "{{p.m.}}" },
-            { ru: "недавно, в последнее время", en: "{{recently}}" },
-            { ru: "прежде, когда-то", en: "{{formerly}}" },
+            { ru: "недавно", en: "{{recently}}" },
+            { ru: "давно, прежде, раньше", en: "{{formerly}}" },
             { ru: "с 12 часов ночи до 12 часов дня", en: "{{a.m.}}" },
             { ru: "в будущем", en: "{{in future}}" },
           ]}
@@ -366,7 +366,7 @@ export function BeginnerLesson29Part1() {
               en: "{{Being tired}}, I will stay at home.",
             },
             {
-              ru: "Зная, что уже поздно, он ничего не сказал.",
+              ru: "Зная, что было слишком поздно, он ничего не сказал.",
               en: "{{Knowing that}} it was too late, he said nothing.",
             },
             {
@@ -452,7 +452,7 @@ export function BeginnerLesson29Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Солнце скрылось за тучами.",
+              ru: "Солнце исчезло за облаками.",
               en: "The sun {{has disappeared}} behind the clouds.",
             },
             { ru: "Когда оно снова появится?", en: "When will it {{appear}} again?" },

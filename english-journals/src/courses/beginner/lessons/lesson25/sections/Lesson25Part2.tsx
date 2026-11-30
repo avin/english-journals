@@ -60,7 +60,7 @@ export function BeginnerLesson25Part2() {
           items={[
             {
               en: "A **country lane** is a road through the fields.",
-              ru: "Сельская дорога - это дорога, проходящая через поля.",
+              ru: "Сельская дорога - это дорога через поля.",
             },
             { en: "There are usually **hedges** there.", ru: "Там обычно есть живые изгороди." },
             {
@@ -71,7 +71,7 @@ export function BeginnerLesson25Part2() {
               en: "What is a **scarecrow** for?",
               ru: "Для чего (нужно) огородное пугало?",
             },
-            { en: "The **cattle** are grazing.", ru: "Пасётся крупный рогатый скот." },
+            { en: "The **cattle** are grazing.", ru: "Крупный рогатый скот пасётся." },
             {
               en: "Is there much **cattle farming** in England?",
               ru: "В Англии много животноводческих хозяйств?",
@@ -120,16 +120,16 @@ export function BeginnerLesson25Part2() {
               en: "We were walking along a {{country lane}}.",
             },
             {
-              ru: "Ему не нравится заниматься земледелием.",
+              ru: "Ему не нравится земледелие.",
               en: "He doesn't like {{arable}} farming.",
             },
             { ru: "Живые изгороди не очень высокие.", en: "The {{hedges}} are not very high." },
             {
-              ru: "Огородное пугало бесполезно.",
+              ru: "Бесполезно иметь огородное пугало.",
               en: "It's no use having a {{scarecrow}}.",
             },
             {
-              ru: "Ты знаешь, кто такие грызуны?",
+              ru: "Ты знаешь, что такое грызуны?",
               en: "Do you know what {{rodents}} are?",
             },
             {
@@ -315,12 +315,12 @@ export function BeginnerLesson25Part2() {
             { en: "**Of course** it is true.", ru: "Конечно, это правда." },
             {
               en: "There are hedges **along** the road.",
-              ru: "Вдоль дороги находятся живые изгороди.",
+              ru: "Вдоль дороги есть живые изгороди.",
             },
             { en: "Is smoking **harmful**?", ru: "Курение вредно?" },
             {
               en: "Don't store corn in a **wet** place.",
-              ru: "Не храни зерновые в сыром месте!",
+              ru: "Не храни зерновые в сыром месте.",
             },
             {
               en: "This month has been very **dry**.",
@@ -328,7 +328,7 @@ export function BeginnerLesson25Part2() {
             },
             {
               en: "Is agriculture **profitable**?",
-              ru: "Сельское хозяйство прибыльно?",
+              ru: "Сельское хозяйство выгодно?",
             },
           ]}
         />
@@ -350,7 +350,7 @@ export function BeginnerLesson25Part2() {
               en: "What grows well {{along}} the roads?",
             },
             {
-              ru: "Что более прибыльно, земледелие или животноводство?",
+              ru: "Что более выгодно, земледелие или животноводство?",
               en: "Which is more {{profitable}}, arable farming or cattle farming?",
             },
             { ru: "Грызуны очень вредны.", en: "Rodents are very {{harmful}}." },
@@ -396,13 +396,13 @@ export function BeginnerLesson25Part2() {
           items={[
             {
               en: "Look at **yourself**, not at me!",
-              ru: "Ты должен смотреть не на меня, а на *себя!*",
+              ru: "Смотри на *себя*, а не на меня!",
             },
             {
               en: "How can I support you when I can't even support **myself**!",
-              ru: "Как же я могу тебя содержать, когда я даже *себя* обеспечить не могу?",
+              ru: "Как я могу тебя содержать, когда не могу даже *себя* содержать!",
             },
-            { en: "I was soon **myself** again.", ru: "Я быстро пришел в *себя.*" },
+            { en: "I was soon **myself** again.", ru: "Вскоре я снова был *собой.*" },
             {
               en: "You will only hurt **yourself**!",
               ru: "Ты только *себе* навредишь!",
@@ -444,7 +444,7 @@ export function BeginnerLesson25Part2() {
             { en: "Have I **scared** you?", ru: "Я тебя напугал?" },
             {
               en: "We **sheared** the sheep in March.",
-              ru: "Мы постригли овец в марте.",
+              ru: "Мы остригли овец в марте.",
             },
             {
               en: "Have you **planted** the potatoes yet?",
@@ -452,7 +452,7 @@ export function BeginnerLesson25Part2() {
             },
             {
               en: "The corn **dried** for many weeks.",
-              ru: "Зерно сохло много недель.",
+              ru: "Зерновые сохли много недель.",
             },
             { en: "How much has the crop **yielded**?", ru: "Сколько принёс урожай?" },
             {
@@ -465,7 +465,7 @@ export function BeginnerLesson25Part2() {
               ru: "Она поставила вазу на стол.",
             },
             { en: "The thunderstorm **scared** us.", ru: "Гроза напугала нас." },
-            { en: "Have the sheep been **shorn**?", ru: "Овцы уже пострижены?" },
+            { en: "Have the sheep been **shorn**?", ru: "Овцы острижены?" },
             {
               en: "The farmhands **planted** the potatoes in time.",
               ru: "Сельскохозяйственные рабочие вовремя посадили картофель.",
@@ -473,11 +473,11 @@ export function BeginnerLesson25Part2() {
             { en: "Have my clothes **dried**?", ru: "Моя одежда высохла?" },
             {
               en: "He **yielded** when he saw it was useless.",
-              ru: "Он уступил, когда увидел, что это было бессмысленно.",
+              ru: "Он уступил, когда увидел, что это было бесполезно.",
             },
             {
               en: "What have these fields **yielded**?",
-              ru: "Сколько принесли эти поля?",
+              ru: "Что принесли эти поля?",
             },
             { en: "The moon **set** an hour ago.", ru: "Луна зашла час тому назад." },
             {
@@ -511,7 +511,7 @@ export function BeginnerLesson25Part2() {
               ru: "Огородное пугало не пугает птиц.",
               en: "The scarecrow doesn't {{scare}} the birds.",
             },
-            { ru: "Зерно хорошо сохло.", en: "The corn {{dried}} well." },
+            { ru: "Зерновые хорошо сохли.", en: "The corn {{dried}} well." },
             { ru: "Солнце уже зашло?", en: "Has the sun {{set}} yet?" },
           ]}
         />
@@ -586,7 +586,7 @@ export function BeginnerLesson25Part2() {
               ru: "Он может обеспечить только себя.",
               en: "{{He can support only himself.}}",
             },
-            { ru: "Грызуны едят зерновые.", en: "{{Rodents eat grain.}}" },
+            { ru: "Грызуны едят зерно.", en: "{{Rodents eat grain.}}" },
             {
               ru: "Мне нравится гулять по сельским дорогам.",
               en: "{{I like walking along the country lanes.}}",
@@ -596,7 +596,7 @@ export function BeginnerLesson25Part2() {
               en: "{{Is there a dairy in your village?}}",
             },
             {
-              ru: "Конечно, мы уже постригли овец.",
+              ru: "Конечно, мы уже остригли овец.",
               en: "{{Of course we have already shorn the sheep.}}",
             },
           ]}

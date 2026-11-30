@@ -64,11 +64,11 @@ export function BeginnerLesson27Part1() {
             },
             {
               en: "A **criminal** does things that are forbidden.",
-              ru: "Преступник совершает поступки, которые запрещены.",
+              ru: "Преступник делает вещи, которые запрещены.",
             },
             {
               en: "You sometimes pay a **fine** for doing a forbidden thing.",
-              ru: "Иногда ты платишь штраф за совершение запрещённой вещи.",
+              ru: "Иногда ты платишь штраф за то, что делаешь запрещённую вещь.",
             },
             {
               en: "**Pickpockets** want to steal your purse.",
@@ -93,7 +93,7 @@ export function BeginnerLesson27Part1() {
             },
             {
               en: "**Shoplifters** take things in shops without paying for them.",
-              ru: "Магазинные воры берут вещи в магазине без платы за них.",
+              ru: "Магазинные воры берут вещи в магазинах, не платя за них.",
             },
             {
               en: "A **prisoner** has been caught by the police.",
@@ -114,13 +114,13 @@ export function BeginnerLesson27Part1() {
               ru: "Многие преступники не в тюрьме.",
               en: "Many {{criminals}} are not in prison.",
             },
-            { ru: "Воры обычно хитры.", en: "{{Thieves}} are usually smart." },
+            { ru: "Воры обычно умны.", en: "{{Thieves}} are usually smart." },
             {
               ru: "Кража автомобиля серьёзное преступление?",
               en: "Is car {{theft}} a serious {{crime}}?",
             },
             {
-              ru: "Карманные воры должны действовать быстро.",
+              ru: "Карманные воры должны быть очень быстрыми.",
               en: "{{Pickpockets}} have to be very fast.",
             },
             {
@@ -128,7 +128,7 @@ export function BeginnerLesson27Part1() {
               en: "The {{burglar}} broke a leg in our house.",
             },
             {
-              ru: "Вчера был совершен грабёж возле почты.",
+              ru: "Вчера возле почты был грабёж.",
               en: "There was a {{robbery}} near the post office yesterday.",
             },
             { ru: "Когда был тот взлом?", en: "When was that {{burglary}}?" },
@@ -215,7 +215,7 @@ export function BeginnerLesson27Part1() {
             },
             {
               en: "He **had worked** for an hour when it got too dark.",
-              ru: "Он уже час *работал*, когда стемнело.",
+              ru: "Он уже час *работал*, когда стало слишком темно.",
             },
             {
               en: "When I entered they **had waited** for me for hours.",
@@ -283,7 +283,7 @@ export function BeginnerLesson27Part1() {
               en: "When she was called she {{had waited}} all morning.",
             },
             {
-              ru: "Его спросили, как долго он (уже) использует эту комнату.",
+              ru: "Его спросили, как долго он (уже) использует ту комнату.",
               en: "He was asked how long he {{had used}} that room.",
             },
             {
@@ -329,7 +329,7 @@ export function BeginnerLesson27Part1() {
               en: "They have **obviously** not seen the crime.",
               ru: "Они явно не видели преступления.",
             },
-            { en: "This is an **outrageous** theft.", ru: "Это скандальная кража." },
+            { en: "This is an **outrageous** theft.", ru: "Это возмутительная кража." },
             {
               en: "The woman was **brutally** killed.",
               ru: "(Эта) Женщина была жестоко убита.",
@@ -346,14 +346,14 @@ export function BeginnerLesson27Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты слышала когда-нибудь о таком скандальном преступлении?",
+              ru: "Ты слышала когда-нибудь о таком возмутительном преступлении?",
               en: "Have you ever heard of such an {{outrageous}} crime?",
             },
             {
               ru: "Возможно ли, что она виновна?",
               en: "Is it possible that she is {{guilty}}?",
             },
-            { ru: "Осторожно, собака!", en: "{{Beware}} of the dog!" },
+            { ru: "Берегись собаки!", en: "{{Beware}} of the dog!" },
             {
               ru: "Мужчина, казалось, был невиновен.",
               en: "The man seemed to be {{innocent}}.",
@@ -363,7 +363,7 @@ export function BeginnerLesson27Part1() {
               en: "They have {{obviously}} heard the news.",
             },
             {
-              ru: "О жестоких преступлениях регулярно сообщается в новостях.",
+              ru: "Жестокие преступления регулярно в новостях.",
               en: "{{Brutal}} crimes are regularly in the news.",
             },
           ]}
@@ -378,9 +378,9 @@ export function BeginnerLesson27Part1() {
             { ru: "невиновный", en: "{{innocent}}" },
             { ru: "очевидно", en: "{{obviously}}" },
             { ru: "беречь(ся); Внимание!", en: "{{beware of}}" },
-            { ru: "ужасный", en: "{{brutal}}" },
+            { ru: "жестокий", en: "{{brutal}}" },
             { ru: "виновный", en: "{{guilty}}" },
-            { ru: "скандальный, возмутительный", en: "{{outrageous}}" },
+            { ru: "оскорбительный, возмутительный", en: "{{outrageous}}" },
           ]}
         />
       </Group>
@@ -401,7 +401,7 @@ export function BeginnerLesson27Part1() {
             },
             {
               en: "When she looked out of the window she saw that it **had snowed**.",
-              ru: "Когда она выглянула из окна, то увидела, что *выпал* снег.",
+              ru: "Когда она выглянула из окна, увидела, что *выпал* снег.",
             },
             {
               en: "He told me that he **had not seen** the film.",
@@ -439,7 +439,7 @@ export function BeginnerLesson27Part1() {
               en: "When they stopped working the sun {{had}} not {{set}} yet.",
             },
             {
-              ru: "В шесть часов они уже истратили свои деньги.",
+              ru: "В шесть часов они истратили свои деньги.",
               en: "At six o’clock they {{had spent}} their money.",
             },
             { ru: "Ты выключил радио?", en: "{{Have}} you {{turned}} off the radio?" },
@@ -452,7 +452,7 @@ export function BeginnerLesson27Part1() {
               en: "What {{have}} you {{sown}} in that field?",
             },
             {
-              ru: "Когда они пришли, мы уже разлили кофе.",
+              ru: "Когда они пришли, мы уже налили кофе.",
               en: "When they arrived we {{had}} already {{poured}} out the coffee.",
             },
           ]}
@@ -492,7 +492,7 @@ export function BeginnerLesson27Part1() {
             { en: "**Has** he **confessed** yet?", ru: "Он уже признался?" },
             {
               en: "They **sentenced** him to three years in prison.",
-              ru: "Его приговорили к трём годам заключения.",
+              ru: "Его приговорили к трём годам тюрьмы.",
             },
           ]}
         />
@@ -508,7 +508,7 @@ export function BeginnerLesson27Part1() {
             },
             { ru: "Кто был арестован?", en: "Who has been {{arrested}}?" },
             {
-              ru: "Пять человек вчера обворовали продовольственный (бакалейный) магазин.",
+              ru: "Пять мужчин вчера обворовали продовольственный (бакалейный) магазин.",
               en: "Five men {{robbed}} the grocer’s yesterday.",
             },
             {

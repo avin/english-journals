@@ -64,11 +64,11 @@ export function BeginnerLesson31Part2() {
             },
             {
               en: "In a war the **air forces** are often decisive.",
-              ru: "В войне военно-воздушные силы часто имеют решающее значение.",
+              ru: "В войне военно-воздушные силы часто являются решающими.",
             },
             {
               en: "Many **civilians** were killed.",
-              ru: "Погибло много гражданских лиц.",
+              ru: "Было убито много гражданских.",
             },
             {
               en: "The soldiers had to dig **trenches**.",
@@ -80,7 +80,7 @@ export function BeginnerLesson31Part2() {
             },
             {
               en: "We have no information on the **enemy**.",
-              ru: "У нас нет никакой информации о противнике.",
+              ru: "У нас нет информации о враге.",
             },
             {
               en: "Our **allies** were too late to help us.",
@@ -106,7 +106,7 @@ export function BeginnerLesson31Part2() {
           items={[
             { ru: "Патронов достаточно?", en: "Are there enough {{cartridges}}?" },
             {
-              ru: "У противника есть современные самолеты.",
+              ru: "У врага современные самолеты.",
               en: "The {{enemy}} has modern planes.",
             },
             {
@@ -244,7 +244,7 @@ export function BeginnerLesson31Part2() {
           items={[
             {
               en: "The enemy made a **tactical** mistake.",
-              ru: "Противник сделал тактическую ошибку.",
+              ru: "Враг сделал тактическую ошибку.",
             },
             {
               en: "**Civilian** planes are also used.",
@@ -275,7 +275,7 @@ export function BeginnerLesson31Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Противник имеет две атомные подводные лодки.",
+              ru: "Враг имеет две атомные подводные лодки.",
               en: "The enemy has two {{nuclear}} submarines.",
             },
             {
@@ -291,11 +291,11 @@ export function BeginnerLesson31Part2() {
               en: "{{Live}} cartridges have been found by these children.",
             },
             {
-              ru: "Морской бой был решающим.",
+              ru: "Морская битва была решающей.",
               en: "The {{naval}} battle was decisive.",
             },
             {
-              ru: "Солдаты были одеты в гражданскую одежду.",
+              ru: "Солдаты носили гражданскую одежду.",
               en: "The soldiers were wearing {{civilian}} clothes.",
             },
           ]}
@@ -337,7 +337,7 @@ export function BeginnerLesson31Part2() {
             },
             {
               en: "He doesn’t need your car. He has his *own*.",
-              ru: "Ему не нужна твоя машина, у него есть своя *собственная*.",
+              ru: "Ему не нужна твоя машина. У него есть своя *собственная*.",
             },
             {
               en: "We never buy vegetables. We grow our *own*.",
@@ -385,7 +385,7 @@ export function BeginnerLesson31Part2() {
             { en: "The enemy soon **surrendered**.", ru: "Враг вскоре сдался." },
             {
               en: "He **has joined** his army, we have joined our own.",
-              ru: "Он присоединился к своим войскам, мы присоединились к нашим.",
+              ru: "Он присоединился к своей армии, мы присоединились к нашей собственной.",
             },
             {
               en: "They **armed** themselves with knives; we had had our own.",
@@ -397,7 +397,7 @@ export function BeginnerLesson31Part2() {
             },
             {
               en: "The submarine **sank** five ships in two days.",
-              ru: "Подлодка потопила пять судов за два дня.",
+              ru: "Подводная лодка потопила пять кораблей за два дня.",
             },
             {
               en: "Our allies **have surrendered**.",
@@ -410,11 +410,11 @@ export function BeginnerLesson31Part2() {
             },
             {
               en: "We **fired** at the enemy planes, not at our own.",
-              ru: "Мы стреляли по самолетам противника, а не по нашим собственным.",
+              ru: "Мы стреляли по самолетам врага, а не по нашим собственным.",
             },
             {
               en: "They **have sunk** too many of our ships already.",
-              ru: "Они уже потопили слишком много наших судов.",
+              ru: "Они уже потопили слишком много наших кораблей.",
             },
           ]}
         />
@@ -456,11 +456,11 @@ export function BeginnerLesson31Part2() {
               en: "They {{surrendered}} without {{fighting}}.",
             },
             {
-              ru: "Перед боем две армии соединились.",
+              ru: "Перед битвой две армии соединились.",
               en: "The two armies {{joined}} before the battle.",
             },
             {
-              ru: "Сколько судов потоплено на этой неделе?",
+              ru: "Сколько кораблей потоплено на этой неделе?",
               en: "How many ships {{have been sunk}} this week?",
             },
           ]}
@@ -512,7 +512,7 @@ export function BeginnerLesson31Part2() {
           items={[
             {
               en: "Did you hear last night’s news?",
-              ru: "Вы слышали вчерашние вечерние новости?",
+              ru: "Вы слышали новости прошлой ночи?",
             },
             {
               en: "The train leaves in two hours’ time.",
@@ -520,7 +520,7 @@ export function BeginnerLesson31Part2() {
             },
             {
               en: "The school is two minutes’ walk from here.",
-              ru: "До школы отсюда две минуты пешком.",
+              ru: "Школа в двух минутах ходьбы отсюда.",
             },
           ]}
         />
@@ -556,7 +556,7 @@ export function BeginnerLesson31Part2() {
           items={[
             {
               en: "The attempts of the police were in vain.",
-              ru: "Попытки полиции оказались напрасными.",
+              ru: "Попытки полиции были напрасными.",
             },
             {
               en: "The houses of these people were built in the same year.",
@@ -618,11 +618,11 @@ export function BeginnerLesson31Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Поскольку мой багаж был тяжелым, я быстро устала.",
+              ru: "Поскольку мой багаж был тяжелым, я вскоре устала.",
               en: "{{My luggage being heavy, I soon got tired.}}",
             },
             {
-              ru: "Так как бой продолжался уже долгое время, солдаты покинули свои окопы.",
+              ru: "Так как битва продолжалась уже долгое время, солдаты покинули свои окопы.",
               en: "{{The battle having continued for a long time, the soldiers left their trenches.}}",
             },
             {
@@ -630,7 +630,7 @@ export function BeginnerLesson31Part2() {
               en: "{{Noticing it was getting dark, we joined our allies.}}",
             },
             {
-              ru: "Нам не нужны подлодки их морфлота, у нас есть свои собственные.",
+              ru: "Нам не нужны подводные лодки их военно-морского флота, у нас есть свои собственные.",
               en: "{{We don’t need the submarines of their navy; we have our own.}}",
             },
             {
@@ -638,7 +638,7 @@ export function BeginnerLesson31Part2() {
               en: "{{He made two mistakes, but you made six.}}",
             },
             {
-              ru: "Оружие противника несовременное.",
+              ru: "Оружие врага несовременное.",
               en: "{{The weapons of the enemy are not modern.}}",
             },
             {

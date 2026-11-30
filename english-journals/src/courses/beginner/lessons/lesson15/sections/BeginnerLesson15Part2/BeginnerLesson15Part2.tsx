@@ -58,14 +58,14 @@ export function BeginnerLesson15Part2() {
             },
             { en: "He has a long beard.", ru: "У него длинная борода." },
             { en: "It is a great loss to me.", ru: "Это для меня большая утрата." },
-            { en: "The meeting will be at five.", ru: "Собрание состоится в 5 часов." },
-            { en: "What time is their departure?", ru: "В котором часу их отправление?" },
+            { en: "The meeting will be at five.", ru: "Собрание будет в 5 часов." },
+            { en: "What time is their departure?", ru: "В котором часу их отъезд?" },
             { en: "Our town has an airport.", ru: "В нашем городе есть аэропорт." },
             { en: "We were watching the sunrise.", ru: "Мы наблюдали восход солнца." },
             { en: "She drives a van.", ru: "Она водит фургон." },
             {
               en: "You buy meat at the butcher’s.",
-              ru: "Ты покупаешь мясо в (этой) мясной лавке.",
+              ru: "Ты покупаешь мясо в (этом) мясном магазине.",
             },
             { en: "Nobody saw their arrival.", ru: "Никто не видел их прибытия." },
             { en: "The grocer is at the corner.", ru: "Бакалейщик на углу." },
@@ -85,7 +85,7 @@ export function BeginnerLesson15Part2() {
           items={[
             { ru: "Вы владелец овощного магазина?", en: "Are you a {{greengrocer}}?" },
             {
-              ru: "Их отправление было после полудня.",
+              ru: "Их отъезд был после полудня.",
               en: "Their {{departure}} was in the afternoon.",
             },
             {
@@ -111,7 +111,7 @@ export function BeginnerLesson15Part2() {
               en: "His father is a {{grocer}}.",
             },
             {
-              ru: "Это случилось перед ее приездом.",
+              ru: "Это случилось перед ее прибытием.",
               en: "It happened before her {{arrival}}.",
             },
             { ru: "Домашней работы много?", en: "Is there much {{homework}}?" },
@@ -221,7 +221,7 @@ export function BeginnerLesson15Part2() {
               en: "My parents’ chairs are light.",
               ru: "Стулья моих родителей легкие.",
             },
-            { en: "It was a strange accident.", ru: "Это был странный случай." },
+            { en: "It was a strange accident.", ru: "Это был странный несчастный случай." },
             { en: "We live on a wide street.", ru: "Мы живем на широкой улице." },
           ]}
         />
@@ -381,7 +381,7 @@ export function BeginnerLesson15Part2() {
               ru: "Это самая печальная история.",
               en: "This is the {{saddest}} story.",
             },
-            { ru: "Эти фрукты свежее.", en: "This fruit is {{fresher}}." },
+            { ru: "Этот фрукт свежее.", en: "This fruit is {{fresher}}." },
             { ru: "Здесь улицы шире.", en: "The streets are {{wider}} here." },
             {
               ru: "Она самый умный ребенок.",
@@ -458,14 +458,14 @@ export function BeginnerLesson15Part2() {
             { en: "You have grown a lot.", ru: "Ты очень вырос." },
             {
               en: "We spent that week in Russia.",
-              ru: "Ту неделю мы провели в России.",
+              ru: "Мы провели ту неделю в России.",
             },
             {
               en: "The plane rose into a blue sky.",
               ru: "Самолет поднялся в голубое небо.",
             },
             { en: "I have spent all my money.", ru: "Я истратил все свои деньги." },
-            { en: "We lost the keys yesterday.", ru: "Мы вчера потеряли (эти) ключи." },
+            { en: "We lost the keys yesterday.", ru: "Мы потеряли (эти) ключи вчера." },
             { en: "He met her in the street.", ru: "Он встретил её на улице." },
             { en: "Have they risen yet?", ru: "Они уже встали?" },
             { en: "She shut the window.", ru: "Она закрыла (это) окно." },
@@ -522,12 +522,12 @@ export function BeginnerLesson15Part2() {
           items={[
             {
               en: "My car is as expensive as yours.",
-              ru: "Моя машина такая же дорогая, как и твоя.",
+              ru: "Моя машина такая же дорогая, как твоя.",
             },
             { en: "He is not so old as I am.", ru: "Он не такой старый, как я." },
             {
               en: "They are as good at it as you are.",
-              ru: "Они в этом так же хороши, как и вы.",
+              ru: "Они в этом так же хороши, как вы.",
             },
             {
               en: "This apple is not so sweet as that one.",

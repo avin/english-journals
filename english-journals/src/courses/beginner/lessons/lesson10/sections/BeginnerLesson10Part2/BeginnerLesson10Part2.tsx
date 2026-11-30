@@ -152,7 +152,7 @@ export function BeginnerLesson10Part2() {
               ru: "Через окно я наблюдаю уличное движение.",
               en: "{{Through the window I watch the traffic.}}",
             },
-            { ru: "Этот журнал о футболе?", en: "{{Is this a football magazine?}}" },
+            { ru: "Это футбольный журнал?", en: "{{Is this a football magazine?}}" },
             {
               ru: "Ей нравится кофе без сахара.",
               en: "{{She likes coffee without sugar.}}",
@@ -199,7 +199,7 @@ export function BeginnerLesson10Part2() {
               en: "{{There’s a restaurant at the corner.}}",
             },
             {
-              ru: "У (этого) окна стоят красивые растения.",
+              ru: "У (этого) окна красивые растения.",
               en: "{{There are nice plants by the window.}}",
             },
             { ru: "Не забудь свои носки.", en: "{{Don’t forget your socks.}}" },
@@ -238,7 +238,7 @@ export function BeginnerLesson10Part2() {
             },
             { ru: "Твой галстук на том стуле.", en: "{{Your tie is on that chair.}}" },
             { ru: "(Этот) Автобус снова полон.", en: "{{The bus is full again.}}" },
-            { ru: "Эта птица красно-зелёная.", en: "{{This bird is red and green.}}" },
+            { ru: "Эта птица красная и зелёная.", en: "{{This bird is red and green.}}" },
             { ru: "Январь - первый месяц?", en: "{{Is January the first month?}}" },
             { ru: "Я пока не знаю.", en: "{{I don’t know yet.}}" },
             {
@@ -251,7 +251,7 @@ export function BeginnerLesson10Part2() {
               en: "{{Have you been here before?}}",
             },
             { ru: "Они тоже заняты.", en: "{{They are busy too.}}" },
-            { ru: "Я войду за ним.", en: "{{I will enter after him.}}" },
+            { ru: "Я войду после него.", en: "{{I will enter after him.}}" },
             {
               ru: "Будет ли (этот) пекарь здесь вовремя?",
               en: "{{Will the baker be here in time?}}",

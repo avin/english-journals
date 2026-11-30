@@ -55,7 +55,7 @@ export function BeginnerLesson05Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Он разговаривает со своей дочерью.",
+              ru: "Он говорит со своей дочерью.",
               en: "He talks to his {{daughter}}.",
             },
             {
@@ -126,7 +126,7 @@ export function BeginnerLesson05Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "**Who** are those boys?", ru: "*Кто* те парни?" },
+            { en: "**Who** are those boys?", ru: "*Кто* те мальчики?" },
             { en: "**Who’s** there?", ru: "*Кто* там?" },
             { en: "**Who’s** that man?", ru: "*Кто* тот мужчина?" },
           ]}
@@ -221,7 +221,7 @@ export function BeginnerLesson05Part2() {
             { en: "He walks into the station.", ru: "Он входит на станцию." },
             {
               en: "She takes the baby out of the car.",
-              ru: "Она забирает ребенка из машины.",
+              ru: "Она вынимает ребенка из машины.",
             },
           ]}
         />
@@ -281,7 +281,7 @@ export function BeginnerLesson05Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "(Эта) Мама и (эти) дети вышли из комнаты.",
+              ru: "(Эта) Мать и (эти) младенцы вышли из комнаты.",
               en: "{{The mother and the babies went out of the room.}}",
             },
             {
@@ -397,7 +397,7 @@ export function BeginnerLesson05Part2() {
             { en: "A house **with** four rooms.", ru: "Дом с четырьмя комнатами." },
             {
               en: "Bring me the book, **please**.",
-              ru: "Пожалуйста, принеси мне эту книгу.",
+              ru: "Принеси мне книгу, пожалуйста.",
             },
             {
               en: "**Please** take the baby home.",
@@ -530,7 +530,7 @@ export function BeginnerLesson05Part2() {
           direction="en-ru"
           items={[
             { en: "Your first name is Alex.", ru: "Твое имя - Алекс." },
-            { en: "There’s a little chapel here.", ru: "Тут есть маленькая часовня." },
+            { en: "There’s a little chapel here.", ru: "Здесь маленькая часовня." },
             { en: "He flies by aeroplane.", ru: "Он летит на самолете." },
             { en: "There are eleven bedrooms there!", ru: "Там одиннадцать спален!" },
           ]}
@@ -569,11 +569,11 @@ export function BeginnerLesson05Part2() {
             },
             { ru: "В котором часу ты приходишь?", en: "{{At what time do you come?}}" },
             { ru: "Я люблю их сына.", en: "{{I love their son.}}" },
-            { ru: "Украинский почтамт.", en: "{{(The) Ukrainian post office.}}" },
+            { ru: "Украинская почта.", en: "{{(The) Ukrainian post office.}}" },
             { ru: "Твой третий день.", en: "{{Your third day.}}" },
             { ru: "Я читаю эту книгу.", en: "{{I read this book.}}" },
             {
-              ru: "Я никогда не разговариваю с тем мужчиной.",
+              ru: "Я никогда не говорю с тем мужчиной.",
               en: "{{I never talk to that man.}}",
             },
             { ru: "Да, я приду на этой неделе.", en: "{{Yes, I’ll come this week.}}" },

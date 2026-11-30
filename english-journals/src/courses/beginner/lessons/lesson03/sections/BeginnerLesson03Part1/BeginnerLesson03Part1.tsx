@@ -52,7 +52,7 @@ export function BeginnerLesson03Part1() {
             { en: "The clock is on the table.", ru: "(Эти) Часы на (этом) столе." },
             {
               en: "The town is in this country.",
-              ru: "(Этот) Город находится в этой стране.",
+              ru: "(Этот) Город в этой стране.",
             },
             {
               en: "The mother sees the boy in the afternoon.",
@@ -85,7 +85,7 @@ export function BeginnerLesson03Part1() {
               en: "I have no time to visit you.",
               ru: "У меня нет времени посетить Вас.",
             },
-            { en: "There’s a clock in the office.", ru: "В (этом) офисе есть часы." },
+            { en: "There’s a clock in the office.", ru: "В (этом) офисе часы." },
             {
               en: "He goes to school in the afternoon.",
               ru: "Он идет в школу после полудня.",
@@ -94,7 +94,7 @@ export function BeginnerLesson03Part1() {
             { en: "She likes to go to town.", ru: "Ей нравится ходить в город." },
             { en: "The girl waits for the train.", ru: "Девушка ждет (этот) поезд." },
             { en: "It’s a good day.", ru: "Это хороший день." },
-            { en: "Mary has two tables.", ru: "У Мэри есть два стола." },
+            { en: "Mary has two tables.", ru: "У Мэри два стола." },
             {
               en: "The mother sees the boy.",
               ru: "(Эта) Мать видит (этого) мальчика.",
@@ -136,7 +136,7 @@ export function BeginnerLesson03Part1() {
               en: "The {{mother}} looks for the {{girl}}.",
             },
             {
-              ru: "Я часто целый день жду в городе.",
+              ru: "Я часто жду в городе целый день.",
               en: "I often wait in {{town}} for a {{day}}.",
             },
             {
@@ -211,12 +211,12 @@ export function BeginnerLesson03Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "I have **some** clocks.", ru: "У меня есть несколько часов." },
+            { en: "I have **some** clocks.", ru: "У меня несколько часов." },
             { en: "We have to go **first**.", ru: "Мы должны идти первыми." },
             { en: "He sees a **big** station.", ru: "Он видит большую станцию." },
             {
               en: "**Some** girls go for a day.",
-              ru: "Некоторые девушки едут на целый день.",
+              ru: "Некоторые девушки идут на целый день.",
             },
             { en: "This is the **first** building.", ru: "Это (есть) первое здание." },
             { en: "He drives a **big** car.", ru: "Он ведет большую машину." },
@@ -243,7 +243,7 @@ export function BeginnerLesson03Part1() {
             { ru: "Время идти.", en: "It’s time to go." },
             { ru: "В стране пять городов.", en: "There are five towns in a country." },
             { ru: "Она идет после полудня.", en: "She goes in the afternoon." },
-            { ru: "Анна бывает там часто.", en: "Ann is often there." },
+            { ru: "Анна часто бывает там.", en: "Ann is often there." },
           ]}
         />
       </Group>
@@ -266,7 +266,7 @@ export function BeginnerLesson03Part1() {
               en: "{{A nice boy opens the door.}}",
             },
             {
-              ru: "В (этом) офисе есть большой стол.",
+              ru: "В (этом) офисе большой стол.",
               en: "{{There’s a big table in the office.}}",
             },
             {
@@ -279,7 +279,7 @@ export function BeginnerLesson03Part1() {
             },
             { ru: "Мать входит в церковь.", en: "{{The mother enters a church.}}" },
             {
-              ru: "(Этот) Город находится возле Киева.",
+              ru: "(Этот) Город возле Киева.",
               en: "{{The town is near Kyiv.}}",
             },
             {
@@ -292,7 +292,7 @@ export function BeginnerLesson03Part1() {
               en: "{{The girl is in the country.}}",
             },
             {
-              ru: "Какие-то мальчики ходят вечером.",
+              ru: "Какие-то мальчики идут вечером.",
               en: "{{Some boys go in the evening.}}",
             },
             {
@@ -366,7 +366,7 @@ export function BeginnerLesson03Part1() {
               ru: "Вечером они бывают в (этом) доме.",
               en: "In the evening they are (they’re) in the house.",
             },
-            { ru: "Там есть пять комнат.", en: "There are five rooms there." },
+            { ru: "Там пять комнат.", en: "There are five rooms there." },
             { ru: "Он должен быть в городе.", en: "He has to be in town." },
           ]}
         />
@@ -487,7 +487,7 @@ export function BeginnerLesson03Part1() {
               en: "I know the first hotel in the street.",
             },
             {
-              ru: "Потом он хочет быть в той церкви.",
+              ru: "Потом он хочет быть в церкви.",
               en: "Then he wants to be in the church.",
             },
             { ru: "Мы просим у тебя большой стол.", en: "We ask you for a big table." },

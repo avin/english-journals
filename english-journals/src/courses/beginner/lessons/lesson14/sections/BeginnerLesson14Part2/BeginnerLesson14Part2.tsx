@@ -167,7 +167,7 @@ export function BeginnerLesson14Part2() {
               en: "{{Can you walk on your toes?}}",
             },
             {
-              ru: "Я думаю, что я сейчас слишком устал.",
+              ru: "Я думаю, что сейчас слишком устал.",
               en: "{{I think I’m too tired now.}}",
             },
             { ru: "(Разве) Тот молоток не твой?", en: "{{Isn’t that hammer yours?}}" },
@@ -217,7 +217,7 @@ export function BeginnerLesson14Part2() {
               ru: "От какой платформы он отходит?",
               en: "{{From what platform does it leave?}}",
             },
-            { ru: "Ты поранил себе запястье.", en: "{{You have hurt your wrist.}}" },
+            { ru: "Ты поранил запястье.", en: "{{You have hurt your wrist.}}" },
             {
               ru: "Это болело вчера целый день.",
               en: "{{It hurt all day yesterday.}}",

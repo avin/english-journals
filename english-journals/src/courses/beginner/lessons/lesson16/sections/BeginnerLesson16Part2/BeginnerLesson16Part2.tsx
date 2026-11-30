@@ -122,7 +122,7 @@ export function BeginnerLesson16Part2() {
               en: "{{It is more difficult when it is dark.}}",
             },
             {
-              ru: "(Эта) Библиотека находится рядом с пекарней.",
+              ru: "(Эта) Библиотека рядом с пекарней.",
               en: "{{The library is next to the baker’s.}}",
             },
             { ru: "Мы стали соседями.", en: "{{We have become neighbours.}}" },
@@ -135,14 +135,14 @@ export function BeginnerLesson16Part2() {
               en: "{{It is heavier than I thought.}}",
             },
             {
-              ru: "Что случилось после их приезда?",
+              ru: "Что случилось после их прибытия?",
               en: "{{What happened after their arrival?}}",
             },
             {
               ru: "Этим летом мы видели меньше птиц, чем в прошлом году.",
               en: "{{This summer we saw fewer birds than last year.}}",
             },
-            { ru: "Она не спала неделю.", en: "{{She hasn’t slept for a week.}}" },
+            { ru: "Она не спит неделю.", en: "{{She hasn’t slept for a week.}}" },
             {
               ru: "Ты прочитал все те книги?",
               en: "{{Have you read all those books?}}",
@@ -164,16 +164,16 @@ export function BeginnerLesson16Part2() {
               ru: "Мой отец - владелец бакалейного магазина.",
               en: "{{My father is a grocer.}}",
             },
-            { ru: "Он такой же старый, как ты.", en: "{{He is as old as you.}}" },
+            { ru: "Он такой старый, как ты.", en: "{{He is as old as you.}}" },
             {
               ru: "Мы проводили наши перерывы на улице.",
               en: "{{We spent our breaks outside.}}",
             },
             { ru: "Мы читали весь вечер.", en: "{{We have read all evening.}}" },
-            { ru: "Вчера вечером мы работали.", en: "{{Last night we worked.}}" },
+            { ru: "Прошлой ночью мы работали.", en: "{{Last night we worked.}}" },
             { ru: "Ты закрыла окна?", en: "{{Have you shut the windows?}}" },
             {
-              ru: "Я закрыла их, когда выходила.",
+              ru: "Я закрыла их, когда я выходила.",
               en: "{{I shut them when I was leaving.}}",
             },
             { ru: "Он рано встаёт?", en: "{{Does he get up early?}}" },
@@ -186,12 +186,12 @@ export function BeginnerLesson16Part2() {
             { ru: "Они примеряли туфли.", en: "{{They were trying on shoes.}}" },
             { ru: "Они подошли?", en: "{{Did they fit?}}" },
             {
-              ru: "У мальчиков в карманах находятся самые странные вещи.",
+              ru: "У мальчиков в карманах самые странные вещи.",
               en: "{{Boys have the strangest things in their pockets.}}",
             },
             { ru: "Он наслаждался матчем.", en: "{{He enjoyed the match.}}" },
             {
-              ru: "Они вернулись промокшими.",
+              ru: "Они были промокшими, когда вернулись.",
               en: "{{They were soaked when they returned.}}",
             },
             {
@@ -199,7 +199,7 @@ export function BeginnerLesson16Part2() {
               en: "{{The food was worse there than at home.}}",
             },
             {
-              ru: "Он застегнул свой непромокаемый плащ на молнию.",
+              ru: "Он застегнул своё непромокаемое пальто на молнию.",
               en: "{{He zipped up his waterproof coat.}}",
             },
             {
@@ -231,16 +231,16 @@ export function BeginnerLesson16Part2() {
             },
             { ru: "Его борода быстро росла.", en: "{{His beard grew fast.}}" },
             {
-              ru: "У них самое лёгкое домашнее задание.",
+              ru: "У них самая лёгкая домашняя работа.",
               en: "{{They have the easiest homework.}}",
             },
             {
-              ru: "Я помню, что ты работал у мясника.",
+              ru: "Я помню, что ты работал в мясном магазине.",
               en: "{{I remember you worked at the butcher’s.}}",
             },
             { ru: "Когда я вошёл, он встал.", en: "{{He rose when I entered.}}" },
             {
-              ru: "Я была рада, что присутствовала при их отъезде.",
+              ru: "Я была рада быть при их отъезде.",
               en: "{{I was glad to be at their departure.}}",
             },
             {

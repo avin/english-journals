@@ -57,7 +57,7 @@ export function BeginnerLesson26Part1() {
           items={[
             {
               en: "There hasn't been much **frost** yet.",
-              ru: "Большого мороза ещё не было.",
+              ru: "Много мороза ещё не было.",
             },
             { en: "The **ditches** are frozen over.", ru: "Канавы замёрзли." },
             {
@@ -78,14 +78,14 @@ export function BeginnerLesson26Part1() {
               en: "Can we work after **sunset**?",
               ru: "Мы можем работать после захода солнца?",
             },
-            { en: "The **heatwave** started in June.", ru: "Период жары начался в июне." },
+            { en: "The **heatwave** started in June.", ru: "Период сильной жары начался в июне." },
             {
               en: "The **hailstones** were very big.",
               ru: "Градины были очень большие.",
             },
             {
               en: "Farmers start working at **dawn**.",
-              ru: "Фермеры начинают работу на рассвете.",
+              ru: "Фермеры начинают работать на рассвете.",
             },
             { en: "Did you see the **lightning**?", ru: "Ты видел молнию?" },
           ]}
@@ -100,7 +100,7 @@ export function BeginnerLesson26Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Той зимой были небольшие морозы.",
+              ru: "Той зимой было мало мороза.",
               en: "There was little {{frost}} that winter.",
             },
             { ru: "Гром напугал детей.", en: "The {{thunder}} scared the children." },
@@ -119,11 +119,11 @@ export function BeginnerLesson26Part1() {
             },
             { ru: "Мы не видели молнию.", en: "We didn't see the {{lightning}}." },
             {
-              ru: "Здесь мы редко получаем периоды жары.",
+              ru: "Здесь мы редко получаем периоды сильной жары.",
               en: "We rarely get {{heatwaves}} here.",
             },
             {
-              ru: "Градины были величиной с яйцо.",
+              ru: "Градины были такими же большими, как яйца.",
               en: "The {{hailstones}} were as big as eggs.",
             },
             {
@@ -158,7 +158,7 @@ export function BeginnerLesson26Part1() {
             { ru: "гром", en: "{{thunder}}" },
             { ru: "сумерки, сумрак", en: "{{twilight}}" },
             { ru: "расстояние, даль", en: "{{distance}}" },
-            { ru: "приют, убежище", en: "{{shelter}}" },
+            { ru: "приют, укрытие", en: "{{shelter}}" },
           ]}
         />
       </Group>
@@ -176,7 +176,7 @@ export function BeginnerLesson26Part1() {
             { en: "You have done it **yourself**.", ru: "Ты *сама* это сделала." },
             {
               en: "We will plough the fields **ourselves**.",
-              ru: "Мы *сами* перепашем поля.",
+              ru: "Мы *сами* вспашем поля.",
             },
             {
               en: "He has heard it from the doctor **himself**.",
@@ -243,7 +243,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "The weather has been **unsettled** for a long time.",
-              ru: "Погода была переменчивой долгое время.",
+              ru: "Погода переменчива долгое время.",
             },
             { en: "The **raw** wind was blowing.", ru: "Дул сырой ветер." },
             { en: "In the shade it is **cool**.", ru: "В тени прохладно." },
@@ -270,7 +270,7 @@ export function BeginnerLesson26Part1() {
               en: "We had to work in the {{raw}} wind.",
             },
             {
-              ru: "В прохладную погоду мы работаем лучше.",
+              ru: "Мы работаем лучше, когда прохладно.",
               en: "We work better when it is {{cool}}.",
             },
             {
@@ -290,7 +290,7 @@ export function BeginnerLesson26Part1() {
           excludeFromPractice
           items={[
             { ru: "сырой, промозглый", en: "{{raw}}" },
-            { ru: "неустойчивый, переменный", en: "{{unsettled}}" },
+            { ru: "неустойчивый, переменчивый", en: "{{unsettled}}" },
             { ru: "печальный, унылый", en: "{{gloomy}}" },
             { ru: "пронизывающий", en: "{{piercing}}" },
             { ru: "бесконечный, без конца", en: "{{endless}}" },
@@ -328,12 +328,12 @@ export function BeginnerLesson26Part1() {
           items={[
             {
               en: "**It is time** you **went** home.",
-              ru: "*Пора (Уже время)* идти домой.",
+              ru: "*Пора (Уже время)* тебе идти домой.",
             },
             { en: "**I wish I were** rich.", ru: "*Мне бы хотелось* быть богатым." },
             {
               en: "It would be better **if** we **didn't leave** early.",
-              ru: "Было бы лучше, *если бы* мы не ушли так рано.",
+              ru: "Было бы лучше, *если бы* мы не ушли рано.",
             },
             {
               en: "**If only** there **were** enough time!",
@@ -341,11 +341,11 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "**Suppose** he **came** tonight.",
-              ru: "*Предположим*, что он приехал бы сегодня вечером.",
+              ru: "*Предположим*, что он пришёл бы сегодня вечером.",
             },
             {
               en: "**Suppose** the man you saw **wasn't** your father.",
-              ru: "*Допустим*, что человек, которого ты видел, не был бы твоим отцом.",
+              ru: "*Предположим*, что человек, которого ты видел, не был бы твоим отцом.",
             },
             {
               en: "**Imagine** you **had** no money.",
@@ -367,7 +367,7 @@ export function BeginnerLesson26Part1() {
           items={[
             { ru: "Хотел бы я знать, что делать.", en: "I wish I {{knew}} what to do." },
             {
-              ru: "Пора было бы ему написать письмо тебе.",
+              ru: "Пора ему написать письмо тебе.",
               en: "It is time he {{wrote}} a letter to you.",
             },
             {
@@ -376,7 +376,7 @@ export function BeginnerLesson26Part1() {
             },
             { ru: "Только бы он быстрее ехал!", en: "If only he {{drove}} faster!" },
             {
-              ru: "Я рассказал бы тебе, если бы мог.",
+              ru: "Я сказал бы тебе, если бы мог.",
               en: "I would tell you if I {{could}}.",
             },
             {
@@ -413,7 +413,7 @@ export function BeginnerLesson26Part1() {
             { en: "We **shivered** with cold.", ru: "Мы дрожали от холода." },
             {
               en: "The thunder was **rumbling** in the distance.",
-              ru: "Вдали гремел гром.",
+              ru: "Гром громыхал вдали.",
             },
             {
               en: "The ploughing **seemed** endless.",
@@ -422,7 +422,7 @@ export function BeginnerLesson26Part1() {
             { en: "Who has **died**?", ru: "Кто умер?" },
             {
               en: "The hailstones have **damaged** the crop.",
-              ru: "Град нанёс ущерб урожаю.",
+              ru: "Градины нанесли ущерб урожаю.",
             },
             {
               en: "The cattle are **suffering** from the heat.",
@@ -435,7 +435,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "For days it has **seemed** like it might snow.",
-              ru: "Уже несколько дней кажется, что может пойти снег.",
+              ru: "Несколько дней кажется, что может пойти снег.",
             },
             {
               en: "His mother **died** last year.",
@@ -458,11 +458,11 @@ export function BeginnerLesson26Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Кто повредил вчера вечером нашу машину?",
+              ru: "Кто повредил прошлой ночью нашу машину?",
               en: "Who {{damaged}} our car last night?",
             },
             {
-              ru: "До сих пор это казалось бессмысленным.",
+              ru: "До сих пор это кажется бесполезным.",
               en: "It has {{seemed}} useless till now.",
             },
             {
@@ -470,7 +470,7 @@ export function BeginnerLesson26Part1() {
               en: "We {{shivered}} in the raw cold.",
             },
             {
-              ru: "Они страдали уже слишком долго.",
+              ru: "Они страдают уже слишком долго.",
               en: "They have already {{suffered}} too long.",
             },
             { ru: "Она умерла в аварии.", en: "She {{died}} in an accident." },
@@ -479,9 +479,9 @@ export function BeginnerLesson26Part1() {
               en: "The frost has {{damaged}} many trees.",
             },
             { ru: "Они казались довольными.", en: "They {{seemed}} to be satisfied." },
-            { ru: "Я дрожала всё утро.", en: "I have {{shivered}} all morning." },
+            { ru: "Я дрожу всё утро.", en: "I have {{shivered}} all morning." },
             {
-              ru: "Животные страдали от жары.",
+              ru: "Животные страдали от периода сильной жары.",
               en: "The animals {{suffered}} from the heatwave.",
             },
             {
@@ -595,11 +595,11 @@ export function BeginnerLesson26Part1() {
           items={[
             {
               en: "It is the best film that I have seen.",
-              ru: "Это самый лучший фильм, который я когда-либо видел.",
+              ru: "Это самый лучший фильм, который я видел.",
             },
             {
               en: "He bought the cheapest bicycle that was shown to him.",
-              ru: "Он купил самый дешёвый велосипед из тех, что были ему показаны.",
+              ru: "Он купил самый дешёвый велосипед, который был ему показан.",
             },
             {
               en: "These are the highest wages that any farm here pays.",
@@ -622,7 +622,7 @@ export function BeginnerLesson26Part1() {
             { en: "Everything that you see is his.", ru: "Все, что ты видишь, его." },
             {
               en: "This is something that I don't understand.",
-              ru: "Это то, чего я не могу понять.",
+              ru: "Это то, чего я не понимаю.",
             },
             {
               en: "Is there anything that I have forgotten?",
@@ -630,15 +630,15 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "Don't tell me anything that isn't true.",
-              ru: "Не говори мне ничего, что не соответствует действительности.",
+              ru: "Не говори мне ничего, что не правда.",
             },
             {
               en: "The few guests that were still there were leaving.",
-              ru: "Те немногие гости, которые ещё оставались, уходили.",
+              ru: "Немногие гости, которые ещё были там, уходили.",
             },
             {
               en: "There is little that I can do for you.",
-              ru: "Есть мало того, что я могу сделать для Вас.",
+              ru: "Мало что я могу сделать для Вас.",
             },
             {
               en: "There was much that was worth seeing there.",
@@ -646,7 +646,7 @@ export function BeginnerLesson26Part1() {
             },
             {
               en: "All that we have bought is in the kitchen.",
-              ru: "Все, что мы купили, находится в кухне.",
+              ru: "Все, что мы купили, на кухне.",
             },
           ]}
         />
@@ -743,11 +743,11 @@ export function BeginnerLesson26Part1() {
               en: "{{Whatever she says, I will not listen to her.}}",
             },
             {
-              ru: "Они сами видели град!",
+              ru: "Они сами видели градины!",
               en: "{{They have seen the hailstones themselves!}}",
             },
             {
-              ru: "Это был самый длительный период жары, который когда-либо у нас был.",
+              ru: "Это был самый длительный период сильной жары, который когда-либо у нас был.",
               en: "{{This was the longest heatwave that we have ever had.}}",
             },
             {

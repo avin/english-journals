@@ -58,7 +58,7 @@ export function BeginnerLesson15Part1() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "We buy food every day.", ru: "Каждый день мы покупаем продукты." },
+            { en: "We buy food every day.", ru: "Мы покупаем продукты каждый день." },
             { en: "These pears are sweet.", ru: "Эти груши сладкие." },
             {
               en: "There is a change in the weather.",
@@ -103,7 +103,7 @@ export function BeginnerLesson15Part1() {
             },
             { ru: "Апельсины дорогие?", en: "Are {{oranges}} expensive?" },
             {
-              ru: "Оранжевый - красивый цвет.",
+              ru: "Оранжевый - приятный цвет.",
               en: "{{Orange}} is a nice {{colour}}.",
             },
             { ru: "Мы оставили продукты (еду).", en: "We have left the {{food}}." },
@@ -117,7 +117,7 @@ export function BeginnerLesson15Part1() {
             },
             { ru: "Она съела много винограда.", en: "She ate a lot of {{grapes}}." },
             {
-              ru: "Эта трава бывает иногда коричневой.",
+              ru: "Эта трава иногда коричневая.",
               en: "This {{grass}} is sometimes brown.",
             },
           ]}
@@ -380,11 +380,11 @@ export function BeginnerLesson15Part1() {
             { en: "They returned before six.", ru: "Они вернулись до шести." },
             { en: "The grass has become brown.", ru: "(Эта) Трава стала коричневой." },
             { en: "What happened yesterday?", ru: "Что случилось вчера?" },
-            { en: "I haven’t slept for two days.", ru: "Я не спал два дня." },
+            { en: "I haven’t slept for two days.", ru: "Я не сплю два дня." },
             { en: "He enjoyed the book.", ru: "Ему понравилась (эта) книга." },
             {
               en: "The weather soon changed.",
-              ru: "Погода в скором времени изменилась.",
+              ru: "Погода вскоре изменилась.",
             },
             {
               en: "We have returned the books to the library.",
@@ -452,7 +452,7 @@ export function BeginnerLesson15Part1() {
           items={[
             {
               en: "A bad accident happened yesterday.",
-              ru: "Вчера произошёл несчастный случай.",
+              ru: "Вчера произошёл серьёзный несчастный случай.",
             },
             {
               en: "I bought this coat last week.",

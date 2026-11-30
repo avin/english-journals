@@ -69,7 +69,7 @@ export function BeginnerLesson30Part1() {
             },
             {
               en: "Would you like to see my stamp **collection**?",
-              ru: "Ты хочешь увидеть мою коллекцию марок?",
+              ru: "Ты хотел бы увидеть мою коллекцию марок?",
             },
             {
               en: "Their **appearance** excited us.",
@@ -107,7 +107,7 @@ export function BeginnerLesson30Part1() {
               en: "His second {{attempt}} also failed.",
             },
             {
-              ru: "В школе ты считал историю приятным предметом?",
+              ru: "Ты считал историю приятным предметом в школе?",
               en: "Did you think {{history}} was a nice {{subject}} at school?",
             },
             { ru: "Подписка дешевле.", en: "The {{subscription}} is cheaper." },
@@ -126,7 +126,7 @@ export function BeginnerLesson30Part1() {
               en: "Don’t make too many {{promises}}.",
             },
             {
-              ru: "Его внешний вид вызвал у нас улыбку.",
+              ru: "Его внешний вид заставил нас улыбнуться.",
               en: "His {{appearance}} made us smile.",
             },
             { ru: "Ты прочитал заголовки?", en: "Have you read the {{headlines}}?" },
@@ -214,7 +214,7 @@ export function BeginnerLesson30Part1() {
               en: "{{Wait a minute}}, and your tickets?",
             },
             {
-              ru: "Мы пришли как раз вовремя, чтобы увидеть их отправление.",
+              ru: "Мы были как раз вовремя, чтобы увидеть их отправление.",
               en: "We were {{just in time}} to see their departure.",
             },
             {
@@ -339,7 +339,7 @@ export function BeginnerLesson30Part1() {
             { en: "We **have polluted** the Earth.", ru: "Мы загрязнили Землю." },
             {
               en: "Why **have** you **neglected** your appearance?",
-              ru: "Почему ты пренебрегаешь своим внешним видом?",
+              ru: "Почему ты пренебрёг своим внешним видом?",
             },
             {
               en: "She **subscribed** to two papers.",
@@ -395,7 +395,7 @@ export function BeginnerLesson30Part1() {
               en: "Those farmers {{neglected}} their fields.",
             },
             {
-              ru: "Мы загрязнили также и океан?",
+              ru: "Мы также загрязнили океан?",
               en: "{{Have}} we also {{polluted}} the ocean?",
             },
           ]}
@@ -440,7 +440,7 @@ export function BeginnerLesson30Part1() {
             { en: "to feel: He **feels bad**.", ru: "Он *чувствует себя плохо*." },
             { en: "to smell: That **smells good**.", ru: "То *пахнет хорошо*." },
             { en: "to taste: It **tastes sweet**.", ru: "Это *сладкое на вкус*." },
-            { en: "to sound: That **sounds nice**.", ru: "То *звучит хорошо*." },
+            { en: "to sound: That **sounds nice**.", ru: "То *звучит приятно*." },
           ]}
         />
       </Group>
@@ -477,7 +477,7 @@ export function BeginnerLesson30Part1() {
           items={[
             {
               en: "This is the only book **(there is)** on the subject.",
-              ru: "Это единственная имеющаяся книга *(которая имеется) по этому предмету*.",
+              ru: "Это единственная книга *(которая имеется) по теме*.",
             },
             {
               en: "It was the best opportunity **(there was)** that year.",
@@ -582,7 +582,7 @@ export function BeginnerLesson30Part1() {
               en: "{{There were people selling oranges and grapes.}}",
             },
             {
-              ru: "Люди, *которые хотят (получить) дополнительную информацию*, могут вернуться после пяти.",
+              ru: "Люди, *которые хотят (получить) больше информации*, могут вернуться после пяти.",
               en: "{{People wanting more information can return after five.}}",
             },
           ]}
@@ -622,7 +622,7 @@ export function BeginnerLesson30Part1() {
               en: "{{Animals living in the woods can find enough food.}}",
             },
             {
-              ru: "Подождите, Вы не забыли зонтик?",
+              ru: "Минутку, Вы не забыли зонтик?",
               en: "{{Wait a minute, haven’t you forgotten the umbrella?}}",
             },
             {
@@ -634,7 +634,7 @@ export function BeginnerLesson30Part1() {
               ru: "Они разговаривали по-приятельски.",
               en: "{{They were talking in a friendly manner.}}",
             },
-            { ru: "Эти фрукты выглядят свежими.", en: "{{This fruit looks fresh.}}" },
+            { ru: "Этот фрукт выглядит свежим.", en: "{{This fruit looks fresh.}}" },
             {
               ru: "Он пришёл как раз вовремя; нам не пришлось ждать.",
               en: "{{He came just in time; we didn’t have to wait.}}",

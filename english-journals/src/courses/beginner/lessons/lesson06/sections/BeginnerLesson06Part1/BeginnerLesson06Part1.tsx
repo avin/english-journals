@@ -101,7 +101,7 @@ export function BeginnerLesson06Part1() {
               en: "We went {{on Tuesday}} and {{Wednesday}}.",
             },
             {
-              ru: "У твоей сестры в руке рыба.",
+              ru: "У твоей сестры рыба в руке.",
               en: "Your {{sister}} has a {{fish}} in her {{hand}}.",
             },
             {
@@ -206,11 +206,11 @@ export function BeginnerLesson06Part1() {
           excludeFromPractice
           items={[
             { en: "**__much__** work", ru: "много работы" },
-            { en: "**__much__** traffic", ru: "интенсивное уличное движение" },
+            { en: "**__much__** traffic", ru: "много уличного движения" },
             { en: "**__much__** money", ru: "много денег" },
             { en: "**__much__** time", ru: "много времени" },
-            { en: "**__many__** animals", ru: "много зверей" },
-            { en: "**__many__** desks", ru: "много столов" },
+            { en: "**__many__** animals", ru: "много животных" },
+            { en: "**__many__** desks", ru: "много письменных столов" },
             { en: "**__many__** pens", ru: "много ручек" },
             { en: "**__many__** times", ru: "много раз" },
           ]}
@@ -311,7 +311,7 @@ export function BeginnerLesson06Part1() {
             },
             {
               en: "I hear much traffic behind these houses.",
-              ru: "Я слышу интенсивное уличное движение за этими домами.",
+              ru: "Я слышу много уличного движения за этими домами.",
             },
             {
               en: "He keeps twenty fish at home.",
@@ -340,9 +340,9 @@ export function BeginnerLesson06Part1() {
               ru: "Ему нравится держать это животное.",
               en: "{{He likes to keep this animal.}}",
             },
-            { ru: "Это неправильный путь.", en: "{{This is not the right way.}}" },
+            { ru: "Это неправильный способ.", en: "{{This is not the right way.}}" },
             {
-              ru: "Иногда он посещает два почтамта.",
+              ru: "Иногда он посещает две почты.",
               en: "{{Sometimes he visits two post offices.}}",
             },
             {
@@ -430,7 +430,7 @@ export function BeginnerLesson06Part1() {
               en: "{{They ask for more fish than I want to give them.}}",
             },
             {
-              ru: "Эти парни должны вместе ждать денег, чтобы заплатить за свои костюмы.",
+              ru: "Парни должны вместе ждать денег, чтобы заплатить за свои костюмы.",
               en: "{{The boys have to wait for the money together to pay for their suits.}}",
             },
           ]}
@@ -470,7 +470,7 @@ export function BeginnerLesson06Part1() {
               en: "{{On Wednesday we’ll go together.}}",
             },
             {
-              ru: "Я была в дешёвом магазине.",
+              ru: "Я бывала в дешёвом магазине.",
               en: "{{I have been to a cheap shop.}}",
             },
             {
@@ -595,7 +595,7 @@ export function BeginnerLesson06Part1() {
             { ru: "ее спальня", en: "{{her}} bedroom" },
             { ru: "его костюм", en: "{{his}} suit" },
             { ru: "ваши дома", en: "{{your}} houses" },
-            { ru: "твой стол", en: "{{your}} desk" },
+            { ru: "твой письменный стол", en: "{{your}} desk" },
             { ru: "наши книги", en: "{{our}} books" },
             { ru: "моя дочь", en: "{{my}} daughter" },
             { ru: "ваш сын", en: "{{your}} son" },
@@ -716,7 +716,7 @@ export function BeginnerLesson06Part1() {
               en: "{{There are more than three ways.}}",
             },
             { ru: "Иногда они шли вместе.", en: "{{Sometimes they went together.}}" },
-            { ru: "У этой собаки большой рот.", en: "{{The dog has a big mouth.}}" },
+            { ru: "У собаки большой рот.", en: "{{The dog has a big mouth.}}" },
             { ru: "Я задаю тебе вопросы.", en: "{{I ask you questions.}}" },
             {
               ru: "Я храню этот дорогой костюм.",
@@ -740,7 +740,7 @@ export function BeginnerLesson06Part1() {
               en: "{{On Wednesday they went by bus.}}",
             },
             {
-              ru: "В Париже интенсивное уличное движение.",
+              ru: "В Париже много уличного движения.",
               en: "{{There is much traffic in Paris.}}",
             },
             { ru: "Он приедет завтра.", en: "{{He will come tomorrow.}}" },

@@ -190,7 +190,7 @@ export function BeginnerLesson18Part2() {
             },
             { ru: "Продавцы заняты.", en: "{{The shop assistants are busy.}}" },
             {
-              ru: "Они ещё более заняты во время распродажи.",
+              ru: "Они ещё более заняты во время распродаж.",
               en: "{{They are even busier during the sales.}}",
             },
             {
@@ -216,7 +216,7 @@ export function BeginnerLesson18Part2() {
               en: "{{He earns hardly enough.}}",
             },
             {
-              ru: "На эту работу не подали заявление.",
+              ru: "За работой не обращались.",
               en: "{{The job was not applied for.}}",
             },
             { ru: "Ему была дана квитанция.", en: "{{He was given a receipt.}}" },

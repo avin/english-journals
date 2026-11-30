@@ -196,7 +196,7 @@ export function BeginnerLesson06Part2() {
             },
             { ru: "Эти костюмы недорогие.", en: "{{These suits aren’t expensive.}}" },
             {
-              ru: "В (этом) саду было двенадцать животных",
+              ru: "В (этом) саду было двенадцать животных.",
               en: "{{There were twelve animals in the garden.}}",
             },
             {
