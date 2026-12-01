@@ -42,7 +42,7 @@ export function IntermediateLesson06Part2() {
               ru: "Некоторые виды змей - людоеды.",
               en: "{{Some kinds of snakes are maneaters.}}",
             },
-            { ru: "Жеребец - это самец коня.", en: "{{A stallion is a male horse.}}" },
+            { ru: "Жеребец - это самец лошади.", en: "{{A stallion is a male horse.}}" },
             {
               ru: "Его невеста хочет быть писательницей.",
               en: "{{His fiancee wants to be a writer.}}",
@@ -52,7 +52,7 @@ export function IntermediateLesson06Part2() {
               en: "{{The Finns are good long-distance runners.}}",
             },
             {
-              ru: "Я довольно долго живу в этих бараках.",
+              ru: "Я достаточно долго живу в этих бараках.",
               en: "{{I have lived in this barracks long enough.}}",
             },
             {
@@ -64,7 +64,7 @@ export function IntermediateLesson06Part2() {
               en: "{{Are hovercraft planes or ships?}}",
             },
             {
-              ru: "Есть ли еще какой-нибудь способ повторного входа в атмосферу?",
+              ru: "Есть ли другой способ повторного входа в атмосферу?",
               en: "{{Is there another means of re-entering the atmosphere?}}",
             },
             {
@@ -85,7 +85,7 @@ export function IntermediateLesson06Part2() {
               en: "{{The enemy was completely surprised.}}",
             },
             {
-              ru: "Об этом открытии не было дано никакой информации.",
+              ru: "Об открытии не было дано никакой информации.",
               en: "{{No information was given about the discovery.}}",
             },
           ]}
@@ -97,7 +97,7 @@ export function IntermediateLesson06Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Это существующее 50 лет (досл.: пятидесятилетнее) предприятие закрылось.",
+              ru: "Это существующее 50 лет (досл.: пятидесятилетнее) предприятие было закрыто.",
               en: "This {{fifty-year-old}} business has been closed.",
             },
             {
@@ -105,11 +105,11 @@ export function IntermediateLesson06Part2() {
               en: "We know the {{properties}} of the lunar surface.",
             },
             {
-              ru: "(Этот) Космический корабль вмещает команду из трех человек.",
+              ru: "(Этот) Космический корабль может вместить команду из трех человек.",
               en: "The spacecraft can accommodate a {{three-man}} crew.",
             },
             {
-              ru: "Какие коммерческие заведения находятся на этой улице?",
+              ru: "Какие виды коммерческих заведений есть на этой улице?",
               en: "What kinds of {{businesses}} are there in this street?",
             },
             {
@@ -125,7 +125,7 @@ export function IntermediateLesson06Part2() {
               en: "The {{peninsula}} is visited by thousands of people.",
             },
             {
-              ru: "Мы провели наш отпуск на берегу Балтийского моря.",
+              ru: "Мы провели наш отпуск на Балтийском море.",
               en: "We spent our holidays on the {{Baltic Sea}}.",
             },
             {
@@ -149,7 +149,7 @@ export function IntermediateLesson06Part2() {
               en: "He discovered {{some}} twenty heavenly bodies.",
             },
             {
-              ru: "Им понадобится две дюжины буханок.",
+              ru: "Им понадобится две дюжины буханок хлеба.",
               en: "They will need two {{dozen}} loaves of bread.",
             },
             {
@@ -170,7 +170,7 @@ export function IntermediateLesson06Part2() {
               en: "Many peoples live in {{Croatia}}.",
             },
             {
-              ru: "Радар может их увидеть на расстоянии в пять сотен миль.",
+              ru: "Радар может их обнаружить на расстоянии в пять сотен миль.",
               en: "Radar can detect them from {{five hundred}} miles away.",
             },
           ]}

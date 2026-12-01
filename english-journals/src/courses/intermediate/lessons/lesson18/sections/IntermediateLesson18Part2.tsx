@@ -16,15 +16,15 @@ export function IntermediateLesson18Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Он обычно писал стихи по шесть часов в день.",
+              ru: "Он обычно писал поэзию по шесть часов в день.",
               en: "{{He would write poetry for six hours a day.}}",
             },
             {
-              ru: "Я просил его прорецензировать мои стихи, но он не захотел.",
+              ru: "Я просил его прорецензировать мои стихотворения, но он не захотел.",
               en: "{{I asked him to review my poems, but he wouldn’t.}}",
             },
             {
-              ru: "Она опубликует это, что бы ни говорили критики.",
+              ru: "Она добьётся публикации этого, что бы ни говорили критики.",
               en: "{{She will have it published no matter what the critics say.}}",
             },
             {
@@ -36,7 +36,7 @@ export function IntermediateLesson18Part2() {
               en: "{{Not all the facts have been revealed to us.}}",
             },
             {
-              ru: "Вы ошибаетесь: он не посвящал (эту) книгу своей жене.",
+              ru: "Вы ошибаетесь: он не посвятил (эту) книгу своей жене.",
               en: "{{You’re mistaken: he has not dedicated the book to his wife.}}",
             },
             {
@@ -62,11 +62,11 @@ export function IntermediateLesson18Part2() {
               en: "{{She entrusted her luggage to me.}}",
             },
             {
-              ru: "Меня не заботит, кто будет декламировать.",
+              ru: "Меня не заботит, кто будет читать это наизусть.",
               en: "{{I don’t care who is going to recite it.}}",
             },
             {
-              ru: "Он упомянул мне, что выставка закрывается в воскресенье.",
+              ru: "Он упомянул мне, что выставка будет закрыта в воскресенье.",
               en: "{{He mentioned to me that the exhibition will be closed on Sunday.}}",
             },
             {

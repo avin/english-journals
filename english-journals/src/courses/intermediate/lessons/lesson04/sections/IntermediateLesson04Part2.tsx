@@ -17,11 +17,11 @@ export function IntermediateLesson04Part2() {
               en: "{{Everyone except him knew that.}}",
             },
             {
-              ru: "Эта машина прекрасная. Я думаю, она стоит всех тех денег.",
+              ru: "Машина прекрасная. Я думаю, она стоит всех тех денег.",
               en: "{{The car is beautiful. I think it is worth all that money.}}",
             },
             {
-              ru: "Ласки больше нет. Разве ты не видел, как она убежала?",
+              ru: "Ласка ушла. Разве ты не видел, как она убегала?",
               en: "{{The weasel has gone. Didn’t you see it running away?}}",
             },
             {
@@ -45,7 +45,7 @@ export function IntermediateLesson04Part2() {
               en: "{{Who are they? - It is Henry and his children.}}",
             },
             {
-              ru: "Коза на пастбище. Теперь ей уже пять лет.",
+              ru: "Коза на пастбище. Теперь ей пять лет.",
               en: "{{The goat is in the pasture. She is five years old now.}}",
             },
             {
@@ -58,7 +58,7 @@ export function IntermediateLesson04Part2() {
             },
             { ru: "Ты уже видел лис?", en: "{{Have you seen the foxes yet?}}" },
             { ru: "Ты должен только попросить.", en: "{{You only have to ask.}}" },
-            { ru: "Они часто просыпают?", en: "{{Do they often oversleep?}}" },
+            { ru: "Они часто просыпаются позже, чем нужно?", en: "{{Do they often oversleep?}}" },
             {
               ru: "Выдры живут в той канаве.",
               en: "{{The otters live in that ditch.}}",
@@ -74,7 +74,7 @@ export function IntermediateLesson04Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Вы знаете, сколько стоит проезд до Львова?",
+              ru: "Вы знаете, какова плата за проезд до Львова?",
               en: "Do you know what the {{fare}} to Lviv is?",
             },
             {
@@ -82,7 +82,7 @@ export function IntermediateLesson04Part2() {
               en: "You can {{avail yourself of}} it only in an {{emergency}}.",
             },
             {
-              ru: "Скажите им, что есть короткая задержка. Они поймут.",
+              ru: "Скажите им, что задержка короткая. Они поймут.",
               en: "Tell them there is a {{brief}} delay. They will understand.",
             },
             {

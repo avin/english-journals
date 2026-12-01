@@ -11,19 +11,19 @@ export function IntermediateLesson22Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Это не тот вопрос, на который она может ответить.",
+              ru: "Это вопрос, на который ей не следует отвечать.",
               en: "{{This is no question for her to answer.}}",
             },
             {
-              ru: "Вам присутствовать там необязательно.",
+              ru: "Вам не нужно будет присутствовать там.",
               en: "{{For you to be present there will not be necessary.}}",
             },
             {
-              ru: "Они сбежались, чтобы задать нам разные вопросы.",
+              ru: "Они сбежались, чтобы задать нам всевозможные вопросы.",
               en: "{{They came running to ask us all kinds of questions.}}",
             },
             {
-              ru: "Тогда я осознал, что не было смысла продолжать.",
+              ru: "Тогда я осознал, что не было бы смысла продолжать.",
               en: "{{Then I realised it would be no use continuing.}}",
             },
             {
@@ -39,11 +39,11 @@ export function IntermediateLesson22Part2() {
               en: "{{He despises people who blame others for their own mistakes.}}",
             },
             {
-              ru: "Мы думаем, что это происшествие могло быть предотвращено.",
+              ru: "Мы думаем, что происшествие могло быть предотвращено.",
               en: "{{We think that the accident could have been prevented.}}",
             },
             {
-              ru: "Я всё ещё думал об этом, когда она начала разговор о чём-то другом.",
+              ru: "Я всё ещё думал об этом, когда она начала говорить о чём-то другом.",
               en: "{{I was still thinking about this when she started talking about something else.}}",
             },
             {
@@ -65,11 +65,11 @@ export function IntermediateLesson22Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты можешь воспользоваться письменным столом вон там.",
+              ru: "Ты можешь воспользоваться тем письменным столом вон там.",
               en: "{{You can use that writing desk over there.}}",
             },
             {
-              ru: "В тающем снегу им было трудно держать ноги сухими.",
+              ru: "В тающем снегу им было довольно трудно держать ноги сухими.",
               en: "{{In the melting snow it was quite difficult for them to keep their feet dry.}}",
             },
             {
@@ -77,11 +77,11 @@ export function IntermediateLesson22Part2() {
               en: "{{That reading lamp cost a lot of money.}}",
             },
             {
-              ru: "Время от времени мы получали весточки от моего кузена.",
+              ru: "Время от времени мы получаем весточки от моего кузена.",
               en: "{{We have been hearing from my cousin occasionally.}}",
             },
             {
-              ru: "Вам следует подождать, сейчас он встречается со своим доктором.",
+              ru: "Вам придётся подождать, сейчас он встречается со своим доктором.",
               en: "{{You will have to wait, he is seeing his doctor now.}}",
             },
             {
@@ -113,7 +113,7 @@ export function IntermediateLesson22Part2() {
               en: "{{Water covers much of our planet.}}",
             },
             {
-              ru: "Некоторые растения требуют немного воды.",
+              ru: "Некоторым растениям нужно мало воды.",
               en: "{{Some plants need little water.}}",
             },
             { ru: "Он ездит в офис на автобусе.", en: "{{He goes to the office by bus.}}" },
@@ -122,11 +122,11 @@ export function IntermediateLesson22Part2() {
               en: "{{The lightning struck the house opposite ours.}}",
             },
             {
-              ru: "Нас разбудил какой-то шум, и мы встали посмотреть, что это было.",
+              ru: "Нас разбудил шум, и мы встали посмотреть, что это было.",
               en: "{{A noise woke us up and we got up to see what it was.}}",
             },
             {
-              ru: "Не стой там, теряя зря время!",
+              ru: "Не стой там, теряя время!",
               en: "{{Don’t stand there wasting time!}}",
             },
             {

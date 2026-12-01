@@ -145,7 +145,7 @@ export function IntermediateLesson02Part1() {
               en: "Please translate this into {{English}}.",
             },
             {
-              ru: "Мы старались победить больше всех.",
+              ru: "Мы старались изо всех сил победить.",
               en: "We tried {{hardest}} to win.",
             },
             {
@@ -198,11 +198,11 @@ export function IntermediateLesson02Part1() {
               en: "We go to {{the market}} every week.",
             },
             {
-              ru: "Если мы пойдем пешком, то дорога обойдётся дешевле всего.",
+              ru: "Если мы пойдем пешком, то доберёмся дешевле всего.",
               en: "If we walk we will get there {{cheapest}}.",
             },
             {
-              ru: "Говорят, что эта церковь была построена в 1740 году.",
+              ru: "Говорят, что церковь была построена в 1740 году.",
               en: "They say {{the church}} was built in 1740.",
             },
             {
@@ -210,7 +210,7 @@ export function IntermediateLesson02Part1() {
               en: "Many children were playing in {{the street}}.",
             },
             {
-              ru: "Неужели Вы не видите, что мы работаем?",
+              ru: "Неужели Вы не видите, что мы на работе?",
               en: "Can’t you see we are at {{work}}?",
             },
             { ru: "Почему они ушли первыми?", en: "Why did they leave {{first}}?" },
@@ -262,7 +262,7 @@ export function IntermediateLesson02Part1() {
         <p>Теперь в ином порядке:</p>
         <VocabList
           items={[
-            { en: "runway", ru: "посадочная полоса" },
+            { en: "runway", ru: "взлетно-посадочная полоса" },
             { en: "cockpit", ru: "кабина самолета" },
             { en: "landing", ru: "приземление, посадка" },
             { en: "captain", ru: "капитан" },
@@ -331,7 +331,7 @@ export function IntermediateLesson02Part1() {
             },
             {
               en: "They said goodbye to us in the **departure lounge**.",
-              ru: "Они попрощались с нами в зале вылета.",
+              ru: "Они попрощались с нами в зале ожидания.",
             },
           ]}
         />
@@ -342,15 +342,15 @@ export function IntermediateLesson02Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Многие самолёты могут перевозить более ста пассажиров.",
+              ru: "Многие авиалайнеры могут перевозить более ста пассажиров.",
               en: "Many {{airliners}} can carry more than a hundred passengers.",
             },
             {
-              ru: "Посадочные полосы очень длинные.",
+              ru: "Взлётно-посадочные полосы очень длинные.",
               en: "The {{runways}} are very long.",
             },
             {
-              ru: "Капитан летал на самолётах долгое время.",
+              ru: "Капитан летает на самолётах долгое время.",
               en: "The {{captain}} has flown planes for a long time.",
             },
             {
@@ -370,7 +370,7 @@ export function IntermediateLesson02Part1() {
               en: "During the {{landing}} she felt excited.",
             },
             {
-              ru: "Моторы находятся под крыльями.",
+              ru: "Двигатели находятся под крыльями.",
               en: "The engines are under the {{wings}}.",
             },
             {
@@ -378,7 +378,7 @@ export function IntermediateLesson02Part1() {
               en: "The {{flight attendant}} brings us our drinks.",
             },
             {
-              ru: "Зал вылета часто переполнен.",
+              ru: "Зал ожидания часто переполнен.",
               en: "The {{departure lounge}} is often crowded.",
             },
             {
@@ -386,7 +386,7 @@ export function IntermediateLesson02Part1() {
               en: "This {{seat belt}} doesn’t work very well.",
             },
             {
-              ru: "Мы сменим экипаж в Харькове.",
+              ru: "Мы получим другой экипаж в Харькове.",
               en: "We will get another {{crew}} at Kharkiv.",
             },
           ]}
@@ -495,7 +495,7 @@ export function IntermediateLesson02Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Все погибли, когда самолёт разбился.",
+              ru: "Все погибли, когда самолёт потерпел крушение.",
               en: "Everybody was killed when the plane {{crashed}}.",
             },
             {
@@ -511,11 +511,11 @@ export function IntermediateLesson02Part1() {
               en: "Was anybody injured in that {{forced}} landing?",
             },
             {
-              ru: "Мы вылетели сразу же после посадки в самолет.",
+              ru: "Мы вылетели сразу после посадки на борт.",
               en: "We departed immediately after {{boarding}}.",
             },
             {
-              ru: "Мне нужен кто-нибудь, чтобы присматривать за детьми.",
+              ru: "Мне нужен кто-нибудь, чтобы заботиться о детях.",
               en: "I need somebody to {{look after}} the children.",
             },
             {
@@ -592,15 +592,15 @@ export function IntermediateLesson02Part1() {
             },
             {
               en: "I gave her that present on the occasion of her birthday.",
-              ru: "{{Я сделал ей этот подарок по случаю ее дня рождения.}}",
+              ru: "{{Я подарил ей тот подарок по случаю ее дня рождения.}}",
             },
             {
               en: "We can make this change at the expense of some speed.",
-              ru: "{{Мы можем изменить это за счёт некоторой скорости.}}",
+              ru: "{{Мы можем внести это изменение за счёт некоторой скорости.}}",
             },
             {
               en: "Those pens can be bought by the dozen.",
-              ru: "{{Эти ручки можно купить дюжинами.}}",
+              ru: "{{Те ручки можно купить дюжинами.}}",
             },
             {
               en: "They let everybody go with the exception of the crew.",
@@ -771,7 +771,7 @@ export function IntermediateLesson02Part1() {
           items={[
             {
               en: "**The half** bottle we drank was delicious.",
-              ru: "Те полбутылки, которые мы выпили, были очень вкусны.",
+              ru: "Полбутылки, которые мы выпили, были очень вкусны.",
             },
           ]}
         />
@@ -788,7 +788,7 @@ export function IntermediateLesson02Part1() {
           items={[
             {
               en: "I was offered **double the** amount.",
-              ru: "Мне предложили вдвое больше.",
+              ru: "Мне предложили вдвое большую сумму.",
             },
             {
               en: "You have to use **double the** amount of salt.",
@@ -920,7 +920,7 @@ export function IntermediateLesson02Part1() {
               en: "{{I spoke to half the crew of the Dutch plane.}}",
             },
             {
-              ru: "Эти греки могут запросто заплатить двойную цену.",
+              ru: "Эти греки могут легко заплатить двойную цену.",
               en: "{{These Greeks can easily pay double the price.}}",
             },
             {

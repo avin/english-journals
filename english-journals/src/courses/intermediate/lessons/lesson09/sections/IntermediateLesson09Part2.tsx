@@ -292,7 +292,7 @@ export function IntermediateLesson09Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Зарплата после удержания налогов и других вычетов — это чистый заработок.",
+              ru: "Твоя зарплата после удержания налогов и других вычетов — это твой чистый заработок.",
               en: "Your pay after tax and other deductions is your {{take-home}} pay.",
             },
             {
@@ -312,7 +312,7 @@ export function IntermediateLesson09Part2() {
               en: "My retirement {{pension}} has been raised.",
             },
             {
-              ru: "После увольнения ты можешь обратиться за пособием.",
+              ru: "После потери работы ты можешь обратиться за пособием.",
               en: "After losing your job you can apply for {{benefit}}.",
             },
             {
@@ -320,7 +320,7 @@ export function IntermediateLesson09Part2() {
               en: "I don’t think they will come to an {{agreement}}.",
             },
             {
-              ru: "Уход на пенсию придет (приблизится) быстрее, чем ты думаешь.",
+              ru: "Уход на пенсию придет (приблизится) раньше, чем ты думаешь.",
               en: "{{Retirement}} will come sooner than you think.",
             },
             {
@@ -328,7 +328,7 @@ export function IntermediateLesson09Part2() {
               en: "The {{wage-freeze}} cannot last very long.",
             },
             {
-              ru: "(Эти) Работодатели хотят дать нам повышение.",
+              ru: "(Эти) Работодатели готовы повысить нам зарплату.",
               en: "The {{employers}} are willing to give us a pay rise.",
             },
             {
@@ -367,7 +367,7 @@ export function IntermediateLesson09Part2() {
           items={[
             {
               en: "How much did the plumber **charge**?",
-              ru: "Сколько денег взял (этот) водопроводчик?",
+              ru: "Сколько денег взял (этот) слесарь?",
             },
             {
               en: "We have reached a favourable **collective** agreement.",
@@ -387,7 +387,7 @@ export function IntermediateLesson09Part2() {
             },
             {
               en: "This plant has been **obsolete** for years.",
-              ru: "Этот завод устарел уже много лет.",
+              ru: "Этот завод устаревший уже много лет.",
             },
             {
               en: "Your **gross** income is not what you can spend.",
@@ -430,7 +430,7 @@ export function IntermediateLesson09Part2() {
               en: "Does the agreement also {{apply}} to us?",
             },
             {
-              ru: "(Эти) Рабочие, которым недоплачивают, получат повышение.",
+              ru: "(Эти) Работники, которым недоплачивают, получат повышение зарплаты.",
               en: "The {{underpaid}} employees will get a pay rise.",
             },
             {
@@ -479,11 +479,11 @@ export function IntermediateLesson09Part2() {
           items={[
             {
               en: "This morning I slept late, **which** doesn’t happen very often.",
-              ru: "Сегодня утром я долго спал, *что* случается не так часто.",
+              ru: "Сегодня утром я спал допоздна, *что* случается не очень часто.",
             },
             {
               en: "The wind blew harder and harder, **which** the boys thought was very exciting.",
-              ru: "Ветер дул всё сильнее и сильнее, *что* казалось мальчикам очень волнующим.",
+              ru: "Ветер дул всё сильнее и сильнее, *что* мальчики считали очень волнующим.",
             },
             {
               en: "They say they will not demand more, **which** we don’t believe.",
@@ -549,7 +549,7 @@ export function IntermediateLesson09Part2() {
           items={[
             {
               en: "Years later he was still __the__ same quiet __man__ **that** he had been then.",
-              ru: "Годы спустя он был всё тем же тихим __человеком__, *которым* был тогда.",
+              ru: "Годы спустя он всё ещё был тем же тихим __человеком__, *которым* был тогда.",
             },
             {
               en: "She was not __the__ nice __woman__ **that** we thought she was.",
@@ -573,7 +573,7 @@ export function IntermediateLesson09Part2() {
           items={[
             {
               en: "**The pilots** and **the planes that** were shown to me looked quite impressive.",
-              ru: "*Пилоты* и *самолеты, которых* мне показали, выглядели довольно впечатляюще.",
+              ru: "*Пилоты* и *самолеты, которые* мне показали, выглядели довольно впечатляюще.",
             },
             {
               en: "I will never forget **the people** and **the houses that** I saw there.",
@@ -668,14 +668,14 @@ export function IntermediateLesson09Part2() {
             },
             { ru: "Я взял её за запястье.", en: "I took her by {{the}} wrist." },
             {
-              ru: "Те ремесленники - мои коллеги.",
+              ru: "Те лавочники - мои коллеги.",
               en: "Those tradesmen are colleagues {{of}} mine.",
             },
             {
-              ru: "Его дядя нашел временную работу.",
+              ru: "Один из его дядей нашел временную работу.",
               en: "An uncle {{of his}} has found a temporary job.",
             },
-            { ru: "Их друзья-докеры.", en: "Friends {{of theirs}} are dockers." },
+            { ru: "Их друзья — докеры.", en: "Friends {{of theirs}} are dockers." },
             {
               ru: "Ты так устал? Не можешь мне помочь?",
               en: "Are you {{that}} tired? Can’t you help me?",
@@ -689,11 +689,11 @@ export function IntermediateLesson09Part2() {
               en: "{{Whatever}} shall I do when I am retired?",
             },
             {
-              ru: "Кто же согласился на это замораживание заработной платы?",
+              ru: "Кто же согласился на это замораживание уровня заработной платы?",
               en: "{{Whoever}} agreed to this wage-freeze?",
             },
             {
-              ru: "Ещё три завода будут закрыты, что ещё ухудшит обстановку.",
+              ru: "Ещё три завода будут закрыты, что ухудшит обстановку.",
               en: "Three more plants will be closed, {{which}} will make things worse.",
             },
             {
@@ -709,7 +709,7 @@ export function IntermediateLesson09Part2() {
               en: "He looked like a docker, {{which}} he wasn’t.",
             },
             {
-              ru: "Я помню его тем сильным мужчиной, которым он был тогда.",
+              ru: "Я помню сильного мужчину, которым он был тогда.",
               en: "I remember the strong man {{that}} he was then.",
             },
             {

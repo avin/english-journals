@@ -31,7 +31,7 @@ export function IntermediateLesson27Part1() {
                 en: "The {{thief}} sold the goods he had stolen.",
               },
               {
-                ru: "Мы обязаны соблюдать законы.",
+                ru: "От нас ожидают соблюдения закона.",
                 en: "We are expected to obey the {{law}}.",
               },
               {
@@ -77,7 +77,7 @@ export function IntermediateLesson27Part1() {
                 en: "They had been killed in a {{brutal}} way.",
               },
               {
-                ru: "Его приговорили к пяти годам.",
+                ru: "Его приговорили к пяти годам тюрьмы.",
                 en: "He was {{sentenced}} to five years in prison.",
               },
               { ru: "Остерегайтесь собаки.", en: "{{Beware}} of the dog." },
@@ -162,17 +162,17 @@ export function IntermediateLesson27Part1() {
               ru: "Как далеко от твоего дома до моего?",
               en: "{{How far is it from your house to mine?}}",
             },
-            { ru: "Что находится за этой дверью?", en: "{{What is behind the door?}}" },
+            { ru: "Что находится за дверью?", en: "{{What is behind the door?}}" },
             {
               ru: "Я почти ничего не вижу сквозь эти грязные окна.",
               en: "{{I can see hardly anything through these dirty windows.}}",
             },
             {
-              ru: "Они исчезли в гостинице.",
+              ru: "Они скрылись в гостинице.",
               en: "{{They disappeared into the hotel.}}",
             },
             {
-              ru: "Как мы можем обойти это препятствие?",
+              ru: "Как мы можем обойти ту трудность?",
               en: "{{How can we get around that difficulty?}}",
             },
             {
@@ -180,7 +180,7 @@ export function IntermediateLesson27Part1() {
               en: "{{The moon moves round the earth.}}",
             },
             {
-              ru: "Какое самое короткое расстояние между двумя пунктами?",
+              ru: "Какое самое короткое расстояние между двумя точками?",
               en: "{{What is the shortest distance between two points?}}",
             },
             {
@@ -192,7 +192,7 @@ export function IntermediateLesson27Part1() {
               en: "{{They were standing in front of the post office.}}",
             },
             {
-              ru: "Кто этот парень, который стоит рядом с тобой?",
+              ru: "Кто парень, который стоит рядом с тобой?",
               en: "{{Who is the boy standing next to you?}}",
             },
           ]}
@@ -253,7 +253,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               en: "That is quite a different **aspect** of the matter.",
-              ru: "Это совершенно другой аспект этого дела.",
+              ru: "Это совершенно другой аспект дела.",
             },
             {
               en: "There are four **centenarians** in our town.",
@@ -269,7 +269,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               en: "An **extension** of the road has been necessary for years.",
-              ru: "Эта дорога уже много лет нуждается в расширении.",
+              ru: "Расширение дороги необходимо уже много лет.",
             },
             {
               en: "Was yours a happy **childhood**?",
@@ -290,7 +290,7 @@ export function IntermediateLesson27Part1() {
             { en: "**Prospects** are good.", ru: "Перспективы хорошие." },
             {
               en: "You succeeded because of your **perseverance**.",
-              ru: "Твое упорство привело тебя к успехам.",
+              ru: "Ты добился успеха благодаря своему упорству.",
             },
           ]}
         />
@@ -321,7 +321,7 @@ export function IntermediateLesson27Part1() {
               en: "Do you like the {{prospect}} of being old?",
             },
             {
-              ru: "Это часы высокой точности.",
+              ru: "Эти часы известны своей точностью.",
               en: "These watches are known for their {{accuracy}}.",
             },
             {
@@ -333,7 +333,7 @@ export function IntermediateLesson27Part1() {
               en: "We expect you to show more {{perseverance}}.",
             },
             {
-              ru: "Многие его предсказания сбылись.",
+              ru: "Многие его прогнозы сбылись.",
               en: "Many of his {{predictions}} have come true.",
             },
             {
@@ -341,11 +341,11 @@ export function IntermediateLesson27Part1() {
               en: "What is the {{extent}} of your knowledge?",
             },
             {
-              ru: "Создание этой книги было его наибольшим достижением.",
+              ru: "Написание этой книги было его величайшим достижением.",
               en: "Writing this book was his greatest {{accomplishment}}.",
             },
             {
-              ru: "Будучи столетним, он по-прежнему мог бегать так же быстро, как и в двадцать пять лет.",
+              ru: "Хотя он был долгожителем, он по-прежнему мог бегать так же быстро, как и в двадцать пять лет.",
               en: "Although he was a {{centenarian}}, he could still run as fast as when he was twenty-five.",
             },
           ]}
@@ -358,7 +358,7 @@ export function IntermediateLesson27Part1() {
         </p>
         <VocabList
           items={[
-            { en: "throughout", ru: "через, сквозь" },
+            { en: "throughout", ru: "на протяжении всего; повсюду в" },
             { en: "to extend", ru: "расширить, продолжить" },
             { en: "present-day", ru: "современный" },
             { en: "to overhear", ru: "подслушивать" },
@@ -418,7 +418,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               en: "This writer gives you a good impression of **present-day** England.",
-              ru: "Этот писатель дает хороший образ современной Англии.",
+              ru: "Этот писатель дает тебе хорошее представление о современной Англии.",
             },
             {
               en: "Much has been **accomplished** by the trade unions.",
@@ -433,7 +433,7 @@ export function IntermediateLesson27Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Своевременный короткий дождь принес на поля так необходимую влагу.",
+              ru: "Своевременный ливень принес столь необходимую воду для полей.",
               en: "A {{timely}} shower brought the much needed water for the fields.",
             },
             {
@@ -497,7 +497,7 @@ export function IntermediateLesson27Part1() {
           items={[
             { en: "unless", ru: "если не; кроме;" },
             { en: "provided", ru: "при условии, что...;" },
-            { en: "in case", ru: "в том случае, если...;" },
+            { en: "in case", ru: "на случай, если...;" },
             { en: "suppose", ru: "допустим; а если; когда бы;" },
           ]}
         />
@@ -512,7 +512,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               en: "They’ll get it on time **provided** you post it now.",
-              ru: "Они получат это вовремя, *если* ты отправишь это сейчас.",
+              ru: "Они получат это вовремя, *при условии, что* ты отправишь это сейчас.",
             },
             {
               en: "I will call them **in case** they have forgotten.",
@@ -550,7 +550,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               en: "**If** this is all you can do with it, it isn’t worth buying.",
-              ru: "Если это все, что можно с этим сделать, не стоит этого покупать.",
+              ru: "Если это все, что ты можешь с этим сделать, не стоит этого покупать.",
             },
             {
               en: "He would visit them **if** he knew their address.",
@@ -558,7 +558,7 @@ export function IntermediateLesson27Part1() {
             },
             {
               en: "They would have called **if** they had had any further news.",
-              ru: "Они бы позвонили, если бы получили очередные новости.",
+              ru: "Они бы позвонили, если бы у них были дальнейшие новости.",
             },
           ]}
         />
@@ -584,11 +584,11 @@ export function IntermediateLesson27Part1() {
               en: "{{If you need this book, take it.}}",
             },
             {
-              ru: "Мы поможем тебе при условии, что ты скажешь все, что мы должны знать.",
+              ru: "Мы поможем тебе при условии, что нам скажут все, что нам нужно знать.",
               en: "{{We will help you provided we are told everything we need to know.}}",
             },
             {
-              ru: "А если они не могут отремонтировать автомобиль, то как мы попадем туда вовремя?",
+              ru: "А если они не могут отремонтировать автомобиль? Как мы попадем туда вовремя?",
               en: "{{Suppose they can’t repair the car. How are we going to get there on time?}}",
             },
             {
@@ -707,7 +707,7 @@ export function IntermediateLesson27Part1() {
           items={[
             {
               en: "The shops were still closed, **so that** I had to wait for half an hour.",
-              ru: "Магазины были закрыты, так что мне пришлось ждать полчаса.",
+              ru: "Магазины все еще были закрыты, так что мне пришлось ждать полчаса.",
             },
             {
               en: "It was **such** __a disappointment__ **that** the child burst into tears.",
@@ -737,7 +737,7 @@ export function IntermediateLesson27Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Был шанс получить такую большую прибыль, что жаль было не воспользоваться этой возможностью.",
+              ru: "Можно было получить столько выгоды, что было бы жаль не воспользоваться этой возможностью.",
               en: "{{There was so much to gain that it would be a pity not to take the opportunity.}}",
             },
             {
@@ -745,7 +745,7 @@ export function IntermediateLesson27Part1() {
               en: "{{We burned the papers so that they wouldn’t be found by the enemy.}}",
             },
             {
-              ru: "Была такая большая толпа, что едва можно было отыскать моих друзей.",
+              ru: "Была такая большая толпа, что едва ли было бы возможно отыскать моих друзей.",
               en: "{{There was such a large crowd that it would hardly be possible to find my friends.}}",
             },
             {

@@ -98,7 +98,7 @@ export function IntermediateLesson08Part1() {
                 en: "I have {{almost}} two dozen of them.",
               },
               {
-                ru: "Солнце *не светило* много дней.",
+                ru: "Солнце *не светит* много дней.",
                 en: "The sun hasn’t {{shone}} for many days.",
               },
               {
@@ -214,7 +214,7 @@ export function IntermediateLesson08Part1() {
               en: "It is better to smoke {{less}}.",
             },
             {
-              ru: "Я *плохо* это вижу.",
+              ru: "Я не могу *хорошо* это видеть.",
               en: "I can’t see it {{well}}.",
             },
             {
@@ -290,7 +290,7 @@ export function IntermediateLesson08Part1() {
             },
             {
               en: "What are the **whiskers** of a cat for?",
-              ru: "Для чего у кошек усы?",
+              ru: "Для чего у кошки усы?",
             },
             {
               en: "He has lost a lot of **blood**.",
@@ -345,7 +345,7 @@ export function IntermediateLesson08Part1() {
               en: "We saw five {{lambs}} in the meadow.",
             },
             {
-              ru: "Ужалить могут только самки комаров.",
+              ru: "Ужалить тебя могут только самки комаров.",
               en: "It is only the female {{gnats}} that can sting you.",
             },
             {
@@ -535,7 +535,7 @@ export function IntermediateLesson08Part1() {
           items={[
             {
               en: "Can we get any **further** information?",
-              ru: "Не можем ли мы получить дополнительную информацию?",
+              ru: "Можем ли мы получить дополнительную информацию?",
             },
             {
               en: "There will be a **further** delay.",
@@ -596,7 +596,7 @@ export function IntermediateLesson08Part1() {
           items={[
             {
               en: "The **darker** it grew, **the more restless** they became.",
-              ru: "Чем темнее становилось, тем беспокойнее им было.",
+              ru: "Чем темнее становилось, тем беспокойнее они становились.",
             },
             {
               en: "She gets **more impatient** because there is not much time left.",
@@ -673,7 +673,7 @@ export function IntermediateLesson08Part1() {
           items={[
             {
               en: "The cat lay **purring** on the armchair.",
-              ru: "Кошка лежала, мурлыкая, в мягком кресле.",
+              ru: "Кошка лежала, мурлыкая, в кресле.",
             },
             {
               en: "Kittens are very **playful**.",
@@ -681,7 +681,7 @@ export function IntermediateLesson08Part1() {
             },
             {
               en: "The dog **growled** when it heard a sound.",
-              ru: "Собака зарычала, когда услышала какой-то звук.",
+              ru: "Собака зарычала, когда услышала звук.",
             },
             {
               en: "Reptiles are **cold-blooded** animals.",
@@ -697,7 +697,7 @@ export function IntermediateLesson08Part1() {
             },
             {
               en: "The eagle **swooped down** on the rabbit.",
-              ru: "Орел бросился вниз на кролика.",
+              ru: "Орел устремился вниз на кролика.",
             },
             {
               en: "Gnats are abundant near **stagnant** water.",
@@ -713,7 +713,7 @@ export function IntermediateLesson08Part1() {
             },
             {
               en: "The cats **meowed** because they were hungry.",
-              ru: "Кошки мяукали, потому что хотели есть.",
+              ru: "Кошки мяукали, потому что были голодны.",
             },
             {
               en: "Wild animals are always **alert**.",
@@ -732,7 +732,7 @@ export function IntermediateLesson08Part1() {
           items={[
             { ru: "Она игривый ребенок.", en: "She is a {{playful}} child." },
             {
-              ru: "Наши истребители с высоты атаковали вражеские бомбардировщики.",
+              ru: "Наши истребители устремились вниз на вражеские бомбардировщики.",
               en: "Our fighters {{swooped}} down on the enemy bombers.",
             },
             {
@@ -744,7 +744,7 @@ export function IntermediateLesson08Part1() {
               en: "Their dog always {{growls}} at cats.",
             },
             {
-              ru: "Кошка побежала к своим мяукающим котятам.",
+              ru: "Кошка побежала к своим тихо мяукающим котятам.",
               en: "The cat ran to her {{mewing}} kittens.",
             },
             {
@@ -756,7 +756,7 @@ export function IntermediateLesson08Part1() {
               en: "Cats {{purr}} when they are content.",
             },
             {
-              ru: "Вы должны быть настороже днем и ночью.",
+              ru: "Вы должны быть настороже ночью и днем.",
               en: "You have to be {{alert}} night and day.",
             },
             {
@@ -806,7 +806,7 @@ export function IntermediateLesson08Part1() {
           items={[
             {
               en: "**The injured woman** was taken to hospital.",
-              ru: "Раненую женщину забрали в больницу.",
+              ru: "Раненую женщину отвезли в больницу.",
             },
             {
               en: "We gave some money to **those poor people**.",
@@ -842,7 +842,7 @@ export function IntermediateLesson08Part1() {
             },
             {
               en: "What is **the most important part** of it?",
-              ru: "Что самое важное в этом?",
+              ru: "Какая самая важная часть этого?",
             },
           ]}
         />
@@ -912,7 +912,7 @@ export function IntermediateLesson08Part1() {
           items={[
             {
               en: "We could ask **John** and **Henry**, but **the former** is ill and **the latter** has no time.",
-              ru: "Мы могли попросить Джона и Генри, но первый болен, а у второго нет времени.",
+              ru: "Мы могли бы попросить Джона и Генри, но первый болен, а у второго нет времени.",
             },
           ]}
         />
@@ -1106,7 +1106,7 @@ export function IntermediateLesson08Part1() {
               en: "The {{worst thing}} in this country is the climate.",
             },
             {
-              ru: "Это самое *последнее* расписание?",
+              ru: "Это *последнее* расписание?",
               en: "Is this the {{latest}} time-table?",
             },
             {
@@ -1130,11 +1130,11 @@ export function IntermediateLesson08Part1() {
               en: "Have you flown {{lately}}?",
             },
             {
-              ru: "Я *чуть* не сел на другой автобус.",
+              ru: "Я *чуть* не сел не на тот автобус.",
               en: "I {{nearly}} took the wrong bus.",
             },
             {
-              ru: "Он *почти не* понимал, где находился.",
+              ru: "Он *почти не* знал, где находился.",
               en: "He {{hardly}} knew where he was.",
             },
             {

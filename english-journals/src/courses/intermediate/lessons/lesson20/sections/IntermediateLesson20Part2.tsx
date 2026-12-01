@@ -34,7 +34,7 @@ export function IntermediateLesson20Part2() {
               en: "{{Do you feel that we are earning too little?}}",
             },
             {
-              ru: "Он чувствовал, что боль через некоторое время возобновилась.",
+              ru: "Он почувствовал, как боль через некоторое время возвращается.",
               en: "{{He felt the pain coming back after some time.}}",
             },
             {
@@ -46,7 +46,7 @@ export function IntermediateLesson20Part2() {
               en: "{{From this place we could see the harbour attacked by the plane.}}",
             },
             {
-              ru: "Ты всегда вынуждаешь меня говорить неуместные вещи.",
+              ru: "Ты всегда вынуждаешь меня говорить неправильные вещи.",
               en: "{{You always make me say the wrong things.}}",
             },
             {
@@ -58,15 +58,15 @@ export function IntermediateLesson20Part2() {
               en: "{{Have him translate this page.}}",
             },
             {
-              ru: "Позволь им воспользоваться этим домом во время отпуска.",
+              ru: "Позволь им воспользоваться домом во время отпуска.",
               en: "{{Let them have the house during the holidays.}}",
             },
             {
-              ru: "Она ожидает, что я буду проводить с ней все время.",
+              ru: "Она ожидает, что я буду проводить с ней все свое время.",
               en: "{{She expects me to spend all my time with her.}}",
             },
             {
-              ru: "(Этот) Учитель приказал детям сидеть тихо.",
+              ru: "(Этот) Учитель приказал детям вести себя тихо.",
               en: "{{The teacher ordered the children to be quiet.}}",
             },
             {
@@ -97,11 +97,11 @@ export function IntermediateLesson20Part2() {
             },
             {
               en: "He considered the coat to be too expensive.",
-              ru: "{{Он считал, что это пальто слишком дорогое.}}",
+              ru: "{{Он считал, что пальто слишком дорогое.}}",
             },
             {
               en: "I understand that a complete recovery will take months.",
-              ru: "{{Я понимаю, что полное выздоровление займет много месяцев.}}",
+              ru: "{{Я понимаю, что полное выздоровление займет месяцы.}}",
             },
             {
               en: "They imagined we knew hardly anything about it.",
@@ -117,7 +117,7 @@ export function IntermediateLesson20Part2() {
             },
             {
               en: "Did you get her to have dinner with you?",
-              ru: "{{Удалось ли тебе уговорить ее пообедать вместе?}}",
+              ru: "{{Удалось ли тебе уговорить ее пообедать с тобой?}}",
             },
             {
               en: "We persuaded him to enlarge the photograph.",
@@ -125,11 +125,11 @@ export function IntermediateLesson20Part2() {
             },
             {
               en: "I can trust my wife to remember all their birthdays.",
-              ru: "{{Я могу быть уверенным, что моя жена помнит о всех их днях рождения.}}",
+              ru: "{{Я могу рассчитывать, что моя жена вспомнит обо всех их днях рождения.}}",
             },
             {
               en: "They ordered the subject to be taught at our school.",
-              ru: "{{Они приказали преподавать этот предмет в нашей школе.}}",
+              ru: "{{Они приказали преподавать предмет в нашей школе.}}",
             },
             {
               en: "I would love that song to be sung tonight.",
@@ -137,7 +137,7 @@ export function IntermediateLesson20Part2() {
             },
             {
               en: "He got me to be advised by somebody else.",
-              ru: "{{Он уговорил меня, чтобы я консультировался у кого-нибудь другого.}}",
+              ru: "{{Он уговорил меня обратиться за советом к кому-нибудь другому.}}",
             },
             {
               en: "He ordered the town to be bombed.",

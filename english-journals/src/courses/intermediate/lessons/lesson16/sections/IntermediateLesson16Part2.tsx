@@ -24,15 +24,15 @@ export function IntermediateLesson16Part2() {
             { ru: "Ей нужно это сделать?", en: "{{Does}} she {{need}} to do this?" },
             { ru: "Кто вам это сказал?", en: "Who {{told}} you that?" },
             {
-              ru: "Кому не нравятся такие песни?",
+              ru: "Кому не нравятся песни такого рода?",
               en: "Who {{doesn’t like}} this kind of song?",
             },
             {
-              ru: "Пока я не заговорил с ним, он не посмотрел на меня.",
+              ru: "Пока я не поговорил с ним, он не посмотрел на меня.",
               en: "Not until I had spoken to him {{did he look}} at me.",
             },
             {
-              ru: "Они не предполагали, что никогда не смогут иметь успеха.",
+              ru: "Они не знали, что никогда не смогут добиться успеха.",
               en: "Little {{did they know}} that they could never succeed.",
             },
             {
@@ -100,7 +100,7 @@ export function IntermediateLesson16Part2() {
               en: "{{Wake me up if I should fall asleep.}}",
             },
             {
-              ru: "Это должно быть легко, так как дверь не закрыта.",
+              ru: "Это должно быть легко, так как дверь не заперта.",
               en: "{{It should be easy because the door is not locked.}}",
             },
             {
@@ -118,7 +118,7 @@ export function IntermediateLesson16Part2() {
               en: "{{We had it repaired last week.}}",
             },
             {
-              ru: "Я попрошу дочь отнести их вам.",
+              ru: "Я поручу дочери отнести их вам.",
               en: "{{I will have my daughter take them to you.}}",
             },
             {

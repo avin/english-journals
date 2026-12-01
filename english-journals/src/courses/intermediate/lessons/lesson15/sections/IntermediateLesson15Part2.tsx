@@ -31,7 +31,7 @@ export function IntermediateLesson15Part2() {
                 en: "His {{beard}} has grown very long.",
               },
               {
-                ru: "Бакалейщик продает различные продукты (досл.: виды пищи).",
+                ru: "Бакалейщик продает все виды продуктов (досл.: виды пищи).",
                 en: "A {{grocer}} sells all kinds of food.",
               },
               {
@@ -52,7 +52,7 @@ export function IntermediateLesson15Part2() {
                 en: "Get some oranges at the {{greengrocer’s}}.",
               },
               {
-                ru: "Они поднялись до рассвета.",
+                ru: "Они встали до восхода солнца.",
                 en: "They got up before {{sunrise}}.",
               },
               {
@@ -60,7 +60,7 @@ export function IntermediateLesson15Part2() {
                 en: "The children have finished their {{homework}}.",
               },
               {
-                ru: "Мы должны были ожидать прибытия этого поезда.",
+                ru: "Мы должны были ждать прибытия поезда.",
                 en: "We had to wait for the {{arrival}} of the train.",
               },
             ]}
@@ -73,10 +73,10 @@ export function IntermediateLesson15Part2() {
           <TransExercise
             direction="ru-en"
             items={[
-              { ru: "Ты уже достаточно выпил.", en: "You have drunk {{enough}}." },
+              { ru: "Ты достаточно выпил.", en: "You have drunk {{enough}}." },
               { ru: "Вы их всех встретили?", en: "Did you {{meet}} all of them?" },
               {
-                ru: "В такой ранний час все еще темно.",
+                ru: "В тот ранний час все еще темно.",
                 en: "At that early hour it is still {{dark}}.",
               },
               { ru: "Солнце еще не взошло.", en: "The sun hasn’t {{risen}} yet." },
@@ -248,7 +248,7 @@ export function IntermediateLesson15Part2() {
             },
             {
               en: "We don’t know what **heaven** is like.",
-              ru: "Мы не знаем, на что похож рай.",
+              ru: "Мы не знаем, на что похожи небеса.",
             },
             {
               en: "Show a bit more **charity**.",
@@ -280,7 +280,7 @@ export function IntermediateLesson15Part2() {
             },
             {
               en: "Don’t risk **damnation**!",
-              ru: "Не рискуйте быть проклятым.",
+              ru: "Не рискуйте быть проклятым!",
             },
             {
               en: "This book is about the history of **Christianity**.",
@@ -402,7 +402,7 @@ export function IntermediateLesson15Part2() {
             },
             {
               en: "Christ **redeemed** us from sin.",
-              ru: "Христос искупил наши грехи.",
+              ru: "Христос избавил нас от греха.",
             },
             {
               en: "They are **damned** forever.",
@@ -429,7 +429,7 @@ export function IntermediateLesson15Part2() {
               en: "I {{rewarded}} him for helping me.",
             },
             {
-              ru: "Он всегда сохранял верность своим работодателям.",
+              ru: "Он всегда верен своим работодателям.",
               en: "He has always been {{faithful}} to his employers.",
             },
             {
@@ -515,11 +515,11 @@ export function IntermediateLesson15Part2() {
           items={[
             {
               en: "We **are to meet** in front of the hotel.",
-              ru: "Мы *должны встретиться* напротив гостиницы.",
+              ru: "Мы *должны встретиться* перед гостиницей.",
             },
             {
               en: "He **is to appear** on television tonight.",
-              ru: "Он *должен появиться* сегодня по телевидению.",
+              ru: "Он *должен появиться* сегодня вечером по телевидению.",
             },
           ]}
         />
@@ -529,7 +529,7 @@ export function IntermediateLesson15Part2() {
           items={[
             {
               en: "How **am I to do** this without tools?",
-              ru: "Как же мне это *сделать* без инструментов?",
+              ru: "Как мне это *сделать* без инструментов?",
             },
           ]}
         />
@@ -610,7 +610,7 @@ export function IntermediateLesson15Part2() {
             },
             {
               en: "I’ll **have my hair cut** tomorrow.",
-              ru: "Я пойду стричься завтра.",
+              ru: "Я постригусь завтра.",
             },
           ]}
         />
@@ -629,7 +629,7 @@ export function IntermediateLesson15Part2() {
               en: "{{She doesn’t always join us.}}",
             },
             {
-              ru: "Мы не стремимся делать это снова.",
+              ru: "Мы не очень хотим делать это снова.",
               en: "{{We are not eager to do it again.}}",
             },
             { ru: "Мне не нужно ждать этого.", en: "{{I needn’t wait for it.}}" },
@@ -653,7 +653,7 @@ export function IntermediateLesson15Part2() {
               en: "{{Hardly had he taken off when he was attacked.}}",
             },
             {
-              ru: "Она остановилась у своей мамы.",
+              ru: "Она живет у своей мамы.",
               en: "{{She is staying with her mother.}}",
             },
             { ru: "Их вскоре арестовали.", en: "{{They were soon arrested.}}" },

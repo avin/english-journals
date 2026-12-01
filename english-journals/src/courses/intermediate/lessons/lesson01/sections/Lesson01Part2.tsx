@@ -17,7 +17,7 @@ export function IntermediateLesson01Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "На железнодорожной станции имеется более, чем один вход.",
+              ru: "На железнодорожной станции больше одного входа.",
               en: "The railway station has more than one {{entrance}}.",
             },
             {
@@ -100,7 +100,7 @@ export function IntermediateLesson01Part2() {
               en: "{{Is this man a bus driver?}}",
             },
             {
-              ru: "Он мало зарабатывает, занимаясь фермерством.",
+              ru: "Он мало зарабатывает как фермер.",
               en: "{{He earns little as a farmer.}}",
             },
             {
@@ -282,7 +282,7 @@ export function IntermediateLesson01Part2() {
               en: "I’m in a hurry: I’ll take a {{fast train}}.",
             },
             {
-              ru: "Пять пассажиров пострадали.",
+              ru: "Пять пассажиров получили травмы.",
               en: "Five {{passengers}} were injured.",
             },
             {
@@ -294,7 +294,7 @@ export function IntermediateLesson01Part2() {
               en: "The {{engine}} that pulls this train is very modern.",
             },
             {
-              ru: "Товарные поезда перевозят все виды товаров.",
+              ru: "Товарные поезда перевозят все виды вещей.",
               en: "{{Goods trains}} carry all kinds of things.",
             },
             {
@@ -314,7 +314,7 @@ export function IntermediateLesson01Part2() {
               en: "She often goes by {{train}} to her home town.",
             },
             {
-              ru: "Вчера вечером произошло серьезное железнодорожное происшествие.",
+              ru: "Прошлой ночью произошло серьезное железнодорожное крушение.",
               en: "A serious {{railway accident}} happened last night.",
             },
           ]}
@@ -403,7 +403,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               en: "Today you can **insure** almost anything.",
-              ru: "Сегодня можно застраховать почти всё.",
+              ru: "Сегодня ты можешь застраховать почти всё.",
             },
             {
               en: "When is the train **due**?",
@@ -422,7 +422,7 @@ export function IntermediateLesson01Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Автобус прибудет через полчаса.",
+              ru: "Автобус ожидается по расписанию через полчаса.",
               en: "The bus is {{due}} in half an hour.",
             },
             {
@@ -485,10 +485,10 @@ export function IntermediateLesson01Part2() {
             { en: "to have an appetite", ru: "иметь аппетит" },
             { en: "three times a week", ru: "три раза в неделю" },
             { en: "to have a right to...", ru: "иметь право..." },
-            { en: "in a loud voice", ru: "вслух, громко" },
+            { en: "in a loud voice", ru: "громким голосом" },
             { en: "to take an interest in...", ru: "интересоваться..." },
             { en: "as a rule", ru: "как правило" },
-            { en: "to go on a journey", ru: "пойти в поход, отправиться в поездку" },
+            { en: "to go on a journey", ru: "отправиться в поездку" },
             { en: "an average of", ru: "в среднем" },
             { en: "to plan to", ru: "намереваться" },
             { en: "to earn a living", ru: "зарабатывать на жизнь" },
@@ -503,7 +503,7 @@ export function IntermediateLesson01Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "У него есть право говорить так.",
+              ru: "У него есть право сказать это.",
               en: "He {{has a right}} to say that.",
             },
             {
@@ -526,7 +526,7 @@ export function IntermediateLesson01Part2() {
               ru: "У него еще не было возможности.",
               en: "He hasn’t had {{an opportunity}} yet.",
             },
-            { ru: "Она громко сказала мне.", en: "She spoke to me {{in a loud voice}}." },
+            { ru: "Она громко говорила со мной.", en: "She spoke to me {{in a loud voice}}." },
             { ru: "У ребенка жар.", en: "The child has {{a fever}}." },
             {
               ru: "Разве ты не интересуешься фильмами?",
@@ -581,7 +581,7 @@ export function IntermediateLesson01Part2() {
             },
             {
               en: "**Wood** comes from trees.",
-              ru: "*Древесина* производится из деревьев.",
+              ru: "*Древесину* получают из деревьев.",
             },
             {
               en: "**Glass** breaks easily.",
@@ -614,7 +614,7 @@ export function IntermediateLesson01Part2() {
               en: "This book is about {{the life of Copernicus}}",
             },
             {
-              ru: "Узнаем ли мы, что такое мир на Земле?",
+              ru: "Познаем ли мы когда-нибудь мир на Земле?",
               en: "Will we ever know {{peace}} on Earth?",
             },
             {
@@ -642,7 +642,7 @@ export function IntermediateLesson01Part2() {
               en: "I think {{glass}} is cheaper than {{wood}}.",
             },
             {
-              ru: "Вы уверены, что дерево для этого стула шведское?",
+              ru: "Вы уверены, что древесина этого стула из Швеции?",
               en: "Are you sure {{the wood of this chair}} comes from Sweden?",
             },
             {

@@ -62,7 +62,7 @@ export function IntermediateLesson13Part2() {
                 en: "He was a man with an enormous {{belly}}.",
               },
               {
-                ru: "У того докера очень широкие запястья.",
+                ru: "У того докера очень толстые запястья.",
                 en: "That docker has very thick {{wrists}}.",
               },
             ]}
@@ -96,7 +96,7 @@ export function IntermediateLesson13Part2() {
                 ru: "Они построили это перед войной.",
                 en: "They {{built}} it before the war.",
               },
-              { ru: "Ты выглядишь уставшим.", en: "You look very {{tired}}." },
+              { ru: "Ты выглядишь очень уставшим.", en: "You look very {{tired}}." },
               {
                 ru: "Это началось пять минут спустя.",
                 en: "It {{began}} five minutes later.",
@@ -106,11 +106,11 @@ export function IntermediateLesson13Part2() {
                 en: "Most children like {{sweet}} things.",
               },
               {
-                ru: "Со вчерашнего дня она почувствовала себя лучше.",
+                ru: "Со вчерашнего дня она чувствует себя лучше.",
                 en: "She has {{felt}} better since yesterday.",
               },
               {
-                ru: "Это - единственная возможность, которую ты получишь.",
+                ru: "Это - единственная возможность, которая у тебя есть.",
                 en: "This is the {{only}} opportunity you have.",
               },
               { ru: "Это ужасно на вкус.", en: "It {{tastes}} horrible." },
@@ -139,10 +139,10 @@ export function IntermediateLesson13Part2() {
               en: "{{They have rerecorded most of the records.}}",
             },
             {
-              ru: "Ты положил в него слишком много соли.",
+              ru: "Ты положил на это слишком много соли.",
               en: "{{You have put too much salt on it.}}",
             },
-            { ru: "Завтра будет ещё дождь.", en: "{{More rain will fall tomorrow.}}" },
+            { ru: "Завтра выпадет больше дождя.", en: "{{More rain will fall tomorrow.}}" },
             {
               ru: "То-область, в которой каждый год больше всего снега.",
               en: "{{That is the region with the most snow every year.}}",
@@ -152,7 +152,7 @@ export function IntermediateLesson13Part2() {
               en: "{{They use a lot of fertiliser.}}",
             },
             {
-              ru: "За окном мы видели много птиц.",
+              ru: "За нашим окном мы видели много птиц.",
               en: "{{We saw a lot of birds outside our window.}}",
             },
             {
@@ -184,7 +184,7 @@ export function IntermediateLesson13Part2() {
               en: "{{There are few green leaves left.}}",
             },
             {
-              ru: "В этих магазинах все так же мало мяса?",
+              ru: "В магазинах все так же мало мяса?",
               en: "{{Is there still so little meat in the shops?}}",
             },
             {
@@ -213,7 +213,7 @@ export function IntermediateLesson13Part2() {
               en: "{{This loudspeaker costs the least.}}",
             },
             {
-              ru: "Этот мальчик делает меньше ошибок.",
+              ru: "Мальчик делает меньше ошибок.",
               en: "{{The boy makes fewer mistakes.}}",
             },
           ]}
@@ -286,7 +286,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               en: "Can you remember the lyrics of that song?",
-              ru: "Ты помнишь слова той песни?",
+              ru: "Ты помнишь текст той песни?",
             },
             {
               en: "That melody is not easy to play.",
@@ -337,7 +337,7 @@ export function IntermediateLesson13Part2() {
               en: "Thousands of {{fans}} were disappointed.",
             },
             {
-              ru: "В этом городе несколько магазинов грампластинок.",
+              ru: "В городе несколько магазинов грампластинок.",
               en: "There are several {{record-shops}} in the town.",
             },
             {
@@ -345,7 +345,7 @@ export function IntermediateLesson13Part2() {
               en: "A {{piano}} is a heavy instrument.",
             },
             {
-              ru: "Это-слова их последней песни.",
+              ru: "Это-текст их последней песни.",
               en: "These are the {{lyrics}} of their last song.",
             },
             {
@@ -357,7 +357,7 @@ export function IntermediateLesson13Part2() {
               en: "We go to a {{disco}} every Saturday night.",
             },
             {
-              ru: "Она собирается купить билеты на их следующее представление.",
+              ru: "Она собирается купить билеты на их следующее выступление.",
               en: "She is going to buy tickets for their next {{performance}}.",
             },
           ]}
@@ -389,15 +389,15 @@ export function IntermediateLesson13Part2() {
             { en: "You are singing out of tune.", ru: "Ты поешь фальшиво." },
             {
               en: "The lyrics are very obscure to me.",
-              ru: "Те слова мне очень непонятны.",
+              ru: "Текст песни мне очень непонятен.",
             },
             {
               en: "Dozens of fans fainted.",
-              ru: "Десятки поклонников теряли сознание.",
+              ru: "Десятки поклонников потеряли сознание.",
             },
             {
               en: "Who will replace their sick drummer?",
-              ru: "Кто заменит их барабанщика, который болен?",
+              ru: "Кто заменит их больного ударника?",
             },
             {
               en: "You will find a lot of screaming teenagers there.",
@@ -457,7 +457,7 @@ export function IntermediateLesson13Part2() {
               en: "That song was {{composed}} by their guitarist.",
             },
             {
-              ru: "Красочная толпа пришла посмотреть на их выступление.",
+              ru: "Яркая толпа пришла посмотреть на их выступление.",
               en: "A {{colourful}} crowd came to see their performance.",
             },
             {
@@ -494,7 +494,7 @@ export function IntermediateLesson13Part2() {
           direction="en-ru"
           items={[
             { en: "You must give it back!", ru: "Ты должен это отдать обратно!" },
-            { en: "You must leave now!", ru: "Теперь ты должен уйти!" },
+            { en: "You must leave now!", ru: "Ты должен уйти сейчас!" },
           ]}
         />
         <p>
@@ -505,7 +505,7 @@ export function IntermediateLesson13Part2() {
           items={[
             {
               en: "He must be careful not to say too much.",
-              ru: "Он должен быть осторожен и не говорить слишком много.",
+              ru: "Он должен быть осторожен, чтобы не сказать слишком много.",
             },
             {
               en: "They must leave now if they want to catch that train.",
@@ -538,7 +538,7 @@ export function IntermediateLesson13Part2() {
           items={[
             {
               en: "It must be clear to everybody that I could not do anything else.",
-              ru: "Это должно быть понятно каждому, что я не смог больше ничего сделать.",
+              ru: "Каждому должно быть понятно, что я не мог сделать ничего другого.",
             },
             { en: "They must be there now.", ru: "Они сейчас должны быть там." },
           ]}
@@ -549,10 +549,10 @@ export function IntermediateLesson13Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "Must you be late again?", ru: "Тебе опять нужно было опоздать?" },
+            { en: "Must you be late again?", ru: "Тебе обязательно снова опаздывать?" },
             {
               en: "Of course you must ask a stupid question like that.",
-              ru: "Конечно, тебе просто необходимо задавать такие глупые вопросы.",
+              ru: "Конечно, тебе необходимо задать такой глупый вопрос.",
             },
           ]}
         />
@@ -603,7 +603,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               en: "Will she have to stay till we have finished?",
-              ru: "Ей придется остаться, пока мы закончим?",
+              ru: "Ей придется остаться, пока мы не закончим?",
             },
             {
               en: "They had to sell their house last month.",
@@ -674,7 +674,7 @@ export function IntermediateLesson13Part2() {
             },
             {
               en: "It oughtn’t to be too expensive to repair it.",
-              ru: "Ремонт, должно быть, не будет слишком дорогим.",
+              ru: "Починить это должно быть не слишком дорого.",
             },
           ]}
         />
@@ -693,7 +693,7 @@ export function IntermediateLesson13Part2() {
               ru: "Можно мне положить это на стол?",
               en: "{{May I put it on the table?}}",
             },
-            { ru: "Он может это забыть.", en: "{{He may forget about it.}}" },
+            { ru: "Он может об этом забыть.", en: "{{He may forget about it.}}" },
             {
               ru: "Возможно, они купят это по дороге домой.",
               en: "{{They may buy it on their way home.}}",
@@ -703,7 +703,7 @@ export function IntermediateLesson13Part2() {
               en: "{{She is allowed to read all the letters.}}",
             },
             {
-              ru: "Детям разрешат смотреть эту программу.",
+              ru: "Детям разрешат смотреть программу.",
               en: "{{The children will be allowed to watch the programme.}}",
             },
             {
@@ -715,15 +715,15 @@ export function IntermediateLesson13Part2() {
               en: "{{He would have come if he had been permitted to.}}",
             },
             {
-              ru: "Она сказала, что, возможно, она уйдет рано.",
+              ru: "Она сказала, что, возможно, уйдет рано.",
               en: "{{She said she might leave early.}}",
             },
             {
-              ru: "Возможно, я бы это и нашел, если бы хорошенько постарался.",
+              ru: "Возможно, я бы это нашел, если бы очень постарался.",
               en: "{{I might find it if I tried very hard.}}",
             },
             {
-              ru: "Возможно, у тебя и получится, если всё пойдёт хорошо.",
+              ru: "Возможно, у тебя получится, если всё пойдёт хорошо.",
               en: "{{You might succeed if everything goes well.}}",
             },
             { ru: "Ты должен прийти со мной.", en: "{{You must come with me.}}" },
@@ -736,7 +736,7 @@ export function IntermediateLesson13Part2() {
               en: "{{I must have another opportunity.}}",
             },
             {
-              ru: "Я чувствовал, что-то, должно быть не так.",
+              ru: "Я чувствовал, что что-то, должно быть, не так.",
               en: "{{I felt there must be something wrong.}}",
             },
             {
@@ -748,7 +748,7 @@ export function IntermediateLesson13Part2() {
               en: "{{Will we have to pay before Saturday?}}",
             },
             {
-              ru: "Нам ещё не приходилось занимать денег.",
+              ru: "Нам до сих пор не приходилось занимать денег.",
               en: "{{We haven’t had to borrow money so far.}}",
             },
             {
@@ -756,7 +756,7 @@ export function IntermediateLesson13Part2() {
               en: "{{You must not take it home.}}",
             },
             {
-              ru: "Он должен был бы это знать лучше.",
+              ru: "Он должен знать лучше.",
               en: "{{He ought to know better.}}",
             },
             {

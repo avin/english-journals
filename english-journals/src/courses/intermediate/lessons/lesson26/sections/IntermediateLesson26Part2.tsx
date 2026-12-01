@@ -11,11 +11,11 @@ export function IntermediateLesson26Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "У него не было никаких проблем с поисками этого дома.",
+              ru: "У него не было никаких проблем с поисками дома.",
               en: "{{He didn’t have any trouble finding the house.}}",
             },
             {
-              ru: "Ты хорошо провел время, когда был у своих родственников?",
+              ru: "Ты хорошо провел время, когда гостил у своих родственников?",
               en: "{{Did you have a good time when you were staying with your relatives?}}",
             },
             {
@@ -23,11 +23,11 @@ export function IntermediateLesson26Part2() {
               en: "{{I don’t care what they do or what they say.}}",
             },
             {
-              ru: "На завтрак ты пьешь кофе или чай?",
+              ru: "На завтрак ты пьешь чай или кофе?",
               en: "{{Do you have tea or coffee with your breakfast?}}",
             },
             {
-              ru: "Я не мог остаться на обед, так как у меня была встреча с друзьями в городе.",
+              ru: "Я не мог остаться на обед, так как собирался встретиться с друзьями в городе.",
               en: "{{I couldn’t stay for dinner because I was meeting friends in town.}}",
             },
             {
@@ -43,11 +43,11 @@ export function IntermediateLesson26Part2() {
               en: "{{They didn’t stop eating until there was nothing left.}}",
             },
             {
-              ru: "Когда я закончил работу, то поспешил домой.",
+              ru: "После того как я закончил работу, я поспешил домой.",
               en: "{{After I had finished the job I hurried home.}}",
             },
             {
-              ru: "Ты можешь это закончить, пока я отправлю эти письма.",
+              ru: "Ты можешь это закончить, пока я буду отправлять эти письма.",
               en: "{{You can finish this while I post these letters.}}",
             },
             {
@@ -63,11 +63,11 @@ export function IntermediateLesson26Part2() {
               en: "{{I found it where I had left it the day before.}}",
             },
             {
-              ru: "Везде, где есть толпы, есть также и карманники.",
+              ru: "Везде, где есть толпы, есть карманники.",
               en: "{{Wherever there are crowds, there are pickpockets.}}",
             },
             {
-              ru: "Раз ты сам написал это письмо, то должен знать, что в нем.",
+              ru: "Раз ты сам написал письмо, то должен знать, что в нем.",
               en: "{{Since you wrote the letter yourself you should know what is in it.}}",
             },
           ]}
@@ -87,7 +87,7 @@ export function IntermediateLesson26Part2() {
               en: "{{You didn’t have any trouble with the children, did you?}}",
             },
             {
-              ru: "Мы выпили еще по одной, пока ждали.",
+              ru: "Мы выпили еще по одному напитку, пока ждали.",
               en: "{{We had another drink while we waited.}}",
             },
             { ru: "У него было что сказать?", en: "{{Did he have anything to say?}}" },
@@ -96,11 +96,11 @@ export function IntermediateLesson26Part2() {
               en: "{{They didn’t have any letters this morning, did they?}}",
             },
             {
-              ru: "Дети и их учителя поехали в Англию.",
+              ru: "Дети и их учителя отправились в поездку в Англию.",
               en: "{{The children and their teachers went on a trip to England.}}",
             },
             {
-              ru: "Я хотел вернуться последним поездом, но он уже отправился.",
+              ru: "Я хотел вернуться домой последним поездом, но он уже отправился.",
               en: "{{I wanted to take the last train home, but it had already left.}}",
             },
             {
@@ -132,11 +132,11 @@ export function IntermediateLesson26Part2() {
               en: "{{They wanted to go on playing football but it was already getting dark.}}",
             },
             {
-              ru: "Она не могла найти телефонный номер, потому что справочник унесли.",
+              ru: "Она не могла найти номер в справочнике, потому что справочник унесли.",
               en: "{{She couldn’t look up the number because the directory had been taken away.}}",
             },
             {
-              ru: "Когда бы я ни набрал номер, он занят.",
+              ru: "Когда бы я ни набирал номер, он занят.",
               en: "{{Whenever I dial the number, it’s engaged.}}",
             },
             {

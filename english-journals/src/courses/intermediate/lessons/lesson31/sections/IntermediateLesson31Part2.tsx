@@ -58,7 +58,7 @@ export function IntermediateLesson31Part2() {
                 en: "They tried to avoid killing {{civilians}}.",
               },
               {
-                ru: "Военно-воздушные силы бомбили их фабрики день и ночь.",
+                ru: "Военно-воздушные силы продолжали бомбить их фабрики день и ночь.",
                 en: "The {{air force}} kept bombing their factories day and night.",
               },
               {
@@ -128,7 +128,7 @@ export function IntermediateLesson31Part2() {
           items={[
             { ru: "Ей нравится плавать?", en: "{{Does she like swimming?}}" },
             {
-              ru: "Разве ты не видишь, что он ничего не хочет сейчас говорить?",
+              ru: "Разве ты не видишь, что он предпочитает сейчас ничего не говорить?",
               en: "{{Can’t you see he prefers not to say anything now?}}",
             },
             {
@@ -156,16 +156,16 @@ export function IntermediateLesson31Part2() {
               en: "{{Would you like to listen to some of my records?}}",
             },
             {
-              ru: "Я предпочитаю лучше сделать что-нибудь сам, чем платить кому-нибудь за то, чтобы это сделали для меня.",
+              ru: "Я предпочитаю делать все сам, а не платить кому-нибудь за то, чтобы это сделали для меня.",
               en: "{{I prefer doing things myself to having to pay somebody to do them for me.}}",
             },
-            { ru: "Она ненавидит спешку.", en: "{{She hates hurrying.}}" },
+            { ru: "Она ненавидит спешить.", en: "{{She hates hurrying.}}" },
             {
               ru: "Я хотел бы посмотреть те фотографии сейчас.",
               en: "{{I would love to see those photographs now.}}",
             },
             {
-              ru: "Мне неприятно покидать тебя сейчас.",
+              ru: "Я ненавижу покидать тебя сейчас.",
               en: "{{I hate to leave you now.}}",
             },
             {
@@ -173,7 +173,7 @@ export function IntermediateLesson31Part2() {
               en: "{{Your shirt needs mending.}}",
             },
             {
-              ru: "Растения должны получать достаточно воды и солнечного света.",
+              ru: "Растениям нужно получать достаточно воды и солнечного света.",
               en: "{{Plants need to get enough water and sunlight.}}",
             },
             {
@@ -181,7 +181,7 @@ export function IntermediateLesson31Part2() {
               en: "{{The floor needs sweeping.}}",
             },
             {
-              ru: "Скажи ему, что его ждут у телефона.",
+              ru: "Скажи ему, что кто-то звонит ему по телефону.",
               en: "{{Tell him someone is on the phone for him.}}",
             },
             {
@@ -242,7 +242,7 @@ export function IntermediateLesson31Part2() {
           items={[
             {
               en: "That Christmas story is about **a miser**.",
-              ru: "Эта рождественская история об одном скряге.",
+              ru: "Та рождественская история о скряге.",
             },
             {
               en: "**Idleness** is said to be a vice.",
@@ -254,7 +254,7 @@ export function IntermediateLesson31Part2() {
             },
             {
               en: "The man was widely known for his **avarice**.",
-              ru: "Этот человек был известен своей жадностью.",
+              ru: "Человек был широко известен своей жадностью.",
             },
             {
               en: "**Idlers** are people who avoid work.",
@@ -262,7 +262,7 @@ export function IntermediateLesson31Part2() {
             },
             {
               en: "It’s a film with a lot of **suspense**.",
-              ru: "Это фильм, который держит в напряжении.",
+              ru: "Это фильм, в котором много напряжения.",
             },
             {
               en: "At that moment their **survival** seemed uncertain.",
@@ -313,7 +313,7 @@ export function IntermediateLesson31Part2() {
               en: "His {{avarice}} made him blind to the needs of other people.",
             },
             {
-              ru: "Ради безопасности порядок действий постоянно изменяется.",
+              ru: "Ради безопасности порядок действий регулярно изменяется.",
               en: "For safety’s sake the {{procedure}} is regularly changed.",
             },
             {
@@ -325,7 +325,7 @@ export function IntermediateLesson31Part2() {
               en: "That writer’s books are full of {{suspense}}.",
             },
             {
-              ru: "В это время улицы полны праздными людьми.",
+              ru: "В то время улицы полны лентяев.",
               en: "At that time the streets are full of {{idlers}}.",
             },
             {
@@ -382,7 +382,7 @@ export function IntermediateLesson31Part2() {
             },
             {
               en: "Do you know how to **proceed** in a matter like this?",
-              ru: "Знаешь ли ты, как вести дело, подобное этому?",
+              ru: "Знаешь ли ты, как действовать в подобном деле?",
             },
             {
               en: "He answered my question **cautiously**.",
@@ -438,7 +438,7 @@ export function IntermediateLesson31Part2() {
               en: "This equipment has been standing {{idle}} for weeks.",
             },
             {
-              ru: "Они отрабатывали приземление самолетов на очень короткой взлетной полосе.",
+              ru: "Они отрабатывали приземление своих самолетов на очень короткой взлетной полосе.",
               en: "They {{practised}} landing their planes on a very short runway.",
             },
             {
@@ -501,7 +501,7 @@ export function IntermediateLesson31Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "У кого ты занял эти деньги?",
+              ru: "У кого ты занял деньги?",
               en: "From whom have you {{borrowed}} the money?",
             },
             {
@@ -517,7 +517,7 @@ export function IntermediateLesson31Part2() {
               en: "{{Judging}} from your clothes it’s raining.",
             },
             {
-              ru: "Две следующие модели были разработаны на основе этого самолета.",
+              ru: "Два следующих типа были разработаны на основе этого самолета.",
               en: "Two further types were {{derived}} from this plane.",
             },
             {
@@ -533,7 +533,7 @@ export function IntermediateLesson31Part2() {
               en: "Your furniture is not very {{different}} from mine.",
             },
             {
-              ru: "Она не могла удержаться, чтобы не сказать нам то, что она об этом знает.",
+              ru: "Она не могла удержаться, чтобы не сказать нам то, что знала об этом.",
               en: "She couldn’t {{refrain}} from telling us what she knew about it.",
             },
             {
@@ -541,7 +541,7 @@ export function IntermediateLesson31Part2() {
               en: "I cannot {{distinguish}} one car from another.",
             },
             {
-              ru: "Эти произведения искусства испанского происхождения.",
+              ru: "Эти произведения искусства происходят из Испании.",
               en: "These pieces of art {{originate}} from Spain.",
             },
           ]}
@@ -601,7 +601,7 @@ export function IntermediateLesson31Part2() {
               en: "It never {{occurred}} to him that others might be right too.",
             },
             {
-              ru: "Он сослался на то, что я говорил за день перед этим.",
+              ru: "Он сослался на то, что я сказал накануне.",
               en: "He {{referred}} to what I had said the day before.",
             },
             {
@@ -610,7 +610,7 @@ export function IntermediateLesson31Part2() {
             },
             { ru: "Я сразу же займусь этим.", en: "I will {{see}} to it at once." },
             {
-              ru: "Я с самого начала был против этого.",
+              ru: "Я с самого начала против этого.",
               en: "I have been {{opposed}} to it from the beginning.",
             },
           ]}
@@ -649,7 +649,7 @@ export function IntermediateLesson31Part2() {
               en: "{{We have to allow for the fact that she is still a child.}}",
             },
             {
-              ru: "Я думаю, что это слово произошло от какого-то французского слова.",
+              ru: "Я думаю, что это слово произошло от французского слова.",
               en: "{{I think this word is derived from a French one.}}",
             },
             {
@@ -665,7 +665,7 @@ export function IntermediateLesson31Part2() {
               en: "{{Reliability makes up for the car’s lack of speed.}}",
             },
             {
-              ru: "Откуда происходит этот стиль музыки?",
+              ru: "Откуда происходит этот вид музыки?",
               en: "{{Where does this kind of music originate from?}}",
             },
             {
@@ -673,7 +673,7 @@ export function IntermediateLesson31Part2() {
               en: "{{The artist referred to his earlier paintings.}}",
             },
             {
-              ru: "Не говори так быстро. Я не могу за тобой успеть.",
+              ru: "Не говори так быстро. Я не могу за тобой угнаться.",
               en: "{{Don’t speak so fast. I can’t keep up with you.}}",
             },
             {
@@ -685,7 +685,7 @@ export function IntermediateLesson31Part2() {
               en: "{{How can you distinguish one kitten from another?}}",
             },
             {
-              ru: "Я боюсь, что тебе следует с этим примириться.",
+              ru: "Я боюсь, что тебе придется с этим смириться.",
               en: "{{I am afraid you will have to resign yourself to it.}}",
             },
           ]}

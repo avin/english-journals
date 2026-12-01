@@ -43,7 +43,7 @@ export function IntermediateLesson17Part1() {
                 en: "How many {{employees}} does that business have?",
               },
               {
-                ru: "Все члены организации участвовали в собрании на прошлой неделе.",
+                ru: "Все члены присутствовали на собрании на прошлой неделе.",
                 en: "All the {{members}} attended last week’s meeting.",
               },
               {
@@ -55,7 +55,7 @@ export function IntermediateLesson17Part1() {
                 en: "You should inform your {{trade-union}}.",
               },
               {
-                ru: "Только забастовка поможет нам получить то, что мы хотим.",
+                ru: "Только забастовка может помочь нам получить то, что мы хотим.",
                 en: "Only a {{strike}} can help us to get what we want.",
               },
               {
@@ -194,7 +194,7 @@ export function IntermediateLesson17Part1() {
               en: "She {{wrote}} novels in those days.",
             },
             {
-              ru: "Я был здесь всю вторую половину дня.",
+              ru: "Я здесь всю вторую половину дня.",
               en: "I {{have been}} here all afternoon.",
             },
             {
@@ -292,7 +292,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               en: "**Talent** is not the only thing you need.",
-              ru: "Талант - не единственная вещь, которая необходима.",
+              ru: "Талант - не единственное, что тебе необходимо.",
             },
             {
               en: "His **landscapes** are famous.",
@@ -300,7 +300,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               en: "Do you ever go to an **art gallery**?",
-              ru: "Ты когда-нибудь ходишь в картинную галерею?",
+              ru: "Ты когда-нибудь ходишь в художественную галерею?",
             },
             {
               en: "Have you heard of that **sculptor**?",
@@ -308,7 +308,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               en: "The works of that **photographer** have appeared in many magazines.",
-              ru: "Работы этого фотографа появились во многих журналах.",
+              ru: "Работы того фотографа появились во многих журналах.",
             },
           ]}
         />
@@ -425,7 +425,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               en: "You **should develop** your talents.",
-              ru: "Вам следует развивать ваши способности.",
+              ru: "Вам следует развивать ваши таланты.",
             },
             {
               en: "Does it have any **artistic** value?",
@@ -437,7 +437,7 @@ export function IntermediateLesson17Part1() {
             },
             {
               en: "Those old houses are very **picturesque**.",
-              ru: "Те старые здания очень живописны.",
+              ru: "Те старые дома очень живописны.",
             },
             {
               en: "He is one of the most **prominent** painters of his country.",
@@ -455,7 +455,7 @@ export function IntermediateLesson17Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Эту плёнку уже проявили? (досл.: Эта плёнка проявлена?)",
+              ru: "Эту плёнку проявили? (досл.: Эта плёнка проявлена?)",
               en: "Has this film been {{developed}}?",
             },
             {
@@ -477,7 +477,7 @@ export function IntermediateLesson17Part1() {
               en: "Can you {{enlarge}} the photograph yourself?",
             },
             {
-              ru: "Существует программа, посвященная современному роману.",
+              ru: "Существует программа о современном романе.",
               en: "There is a programme about the {{contemporary}} novel.",
             },
             {

@@ -92,7 +92,7 @@ export function IntermediateLesson32Part1() {
                 en: "They will {{attack}} at dawn.",
               },
               {
-                ru: "Три наших самолета потеряны.",
+                ru: "Три наших самолета пропали без вести.",
                 en: "Three of our planes are {{missing}}.",
               },
               {
@@ -135,7 +135,7 @@ export function IntermediateLesson32Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я с сожалением говорю тебе, что уже поздно.",
+              ru: "Я с сожалением сообщаю тебе, что сейчас слишком поздно.",
               en: "{{I regret to tell you it’s too late now.}}",
             },
             {
@@ -151,7 +151,7 @@ export function IntermediateLesson32Part1() {
               en: "{{She regrets not having written to him.}}",
             },
             {
-              ru: "Ты помнишь о том, чтобы закрыть все окна?",
+              ru: "Ты не забудешь закрыть все окна?",
               en: "{{Will you remember to close all the windows?}}",
             },
             {
@@ -164,7 +164,7 @@ export function IntermediateLesson32Part1() {
             },
             { ru: "Стоит ли этого ждать?", en: "{{Is it worth waiting for?}}" },
             {
-              ru: "Этих животных уже невозможно спасти.",
+              ru: "Этих животных невозможно спасти.",
               en: "{{These animals are beyond saving.}}",
             },
             {
@@ -184,7 +184,7 @@ export function IntermediateLesson32Part1() {
               en: "{{Their performance starts at 9 p.m.}}",
             },
             {
-              ru: "Я позвоню тебе, как только буду иметь билеты.",
+              ru: "Я позвоню тебе, как только у меня будут билеты.",
               en: "{{I will phone you as soon as I have the tickets.}}",
             },
             {
@@ -196,7 +196,7 @@ export function IntermediateLesson32Part1() {
               en: "{{We ran into them only yesterday!}}",
             },
             {
-              ru: "Тебе не стоило подметать пол.",
+              ru: "Тебе не стоило утруждать себя подметанием пола.",
               en: "{{You needn’t have bothered to sweep the floor.}}",
             },
             { ru: "Поезд уходит в 12.40.", en: "{{The train leaves at 12.40.}}" },
@@ -295,7 +295,7 @@ export function IntermediateLesson32Part1() {
             },
             {
               en: "I call this **deception** of the worst kind.",
-              ru: "Я называю это самым подлым (плохим) обманом.",
+              ru: "Я называю это самым худшим (плохим) обманом.",
             },
           ]}
         />
@@ -326,7 +326,7 @@ export function IntermediateLesson32Part1() {
               en: "Those years of {{captivity}} have made him an old man.",
             },
             {
-              ru: "На свадьбе было много знаменитостей.",
+              ru: "На свадьбе присутствовало много знаменитостей.",
               en: "Many {{celebrities}} were present at the wedding.",
             },
             {
@@ -446,7 +446,7 @@ export function IntermediateLesson32Part1() {
               en: "You are sometimes {{deceived}} by your own eyes.",
             },
             {
-              ru: "Поспешные меры нежелательны.",
+              ru: "Поспешная мера нежелательна.",
               en: "A {{premature}} measure is not advisable.",
             },
             {
@@ -474,7 +474,7 @@ export function IntermediateLesson32Part1() {
               en: "I {{ignored}} his foolish remarks.",
             },
             {
-              ru: "Мне было трудно сосредоточиться на окружающих предметах.",
+              ru: "Мне было немного трудно сфокусировать взгляд на окружающих предметах.",
               en: "I had some difficulty {{focusing}} my eyes on the things around me.",
             },
           ]}
@@ -662,7 +662,7 @@ export function IntermediateLesson32Part1() {
               en: "He is {{looked upon}} as the best player of the team.",
             },
             {
-              ru: "Что ты имеешь в виду, задавая этот вопрос?",
+              ru: "Что ты имеешь в виду под этим вопросом?",
               en: "What do you {{mean by}} this question?",
             },
             {
@@ -682,7 +682,7 @@ export function IntermediateLesson32Part1() {
               en: "This food is very {{rich in}} vitamins.",
             },
             {
-              ru: "Пожалуйста, свободно используй мой опыт.",
+              ru: "Пожалуйста, не стесняйся воспользоваться моим опытом.",
               en: "Please feel free to {{profit by}} my experience.",
             },
             {
@@ -751,7 +751,7 @@ export function IntermediateLesson32Part1() {
               en: "Can you {{divide}} this cake {{into}} four equal parts?",
             },
             {
-              ru: "Нужно заняться этим неприятным делом как можно быстрее.",
+              ru: "Это неприятное дело нужно исследовать как можно скорее.",
               en: "This unpleasant matter has to be {{looked into}} as soon as possible.",
             },
             {
@@ -790,7 +790,7 @@ export function IntermediateLesson32Part1() {
               en: "{{He only glanced at the papers I put in front of him.}}",
             },
             {
-              ru: "Я приду к тебе между 7 и 8 вечера.",
+              ru: "Я навещу тебя между 7 и 8 вечера.",
               en: "{{I will call on you between 7 and 8 p.m.}}",
             },
             {
@@ -798,7 +798,7 @@ export function IntermediateLesson32Part1() {
               en: "{{Such a person has to be looked upon as neutral.}}",
             },
             {
-              ru: "Ты не можешь всегда полагаться на свою память.",
+              ru: "Ты не можешь всегда рассчитывать на свою память.",
               en: "{{You cannot always rely on your memory.}}",
             },
             {
@@ -806,11 +806,11 @@ export function IntermediateLesson32Part1() {
               en: "{{I’m glad that there is somebody for me to confide in.}}",
             },
             {
-              ru: "Акулы питаются всем, что могут найти.",
+              ru: "Акулы будут питаться всем, что могут найти.",
               en: "{{Sharks will feed on anything they can find.}}",
             },
             {
-              ru: "Этих заработков ей едва хватает, чтобы на них жить.",
+              ru: "Той зарплаты ей едва хватает, чтобы на нее жить.",
               en: "{{Those wages are hardly sufficient for her to live on.}}",
             },
             {

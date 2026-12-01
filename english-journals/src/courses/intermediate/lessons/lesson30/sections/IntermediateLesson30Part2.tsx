@@ -43,7 +43,7 @@ export function IntermediateLesson30Part2() {
             },
             {
               en: "Why must you always criticize the length of my hair?",
-              ru: "{{Почему ты всегда критикуешь длину моих волос?}}",
+              ru: "{{Почему тебе всегда нужно критиковать длину моих волос?}}",
             },
             {
               en: "He prefers solitude to large crowds.",
@@ -60,7 +60,7 @@ export function IntermediateLesson30Part2() {
             },
             {
               en: "Such valour is seldom seen.",
-              ru: "{{Редко можно увидеть подобное мужество.}}",
+              ru: "{{Редко можно увидеть подобную доблесть.}}",
             },
             {
               en: "I can’t live in such a squalid place.",
@@ -119,7 +119,7 @@ export function IntermediateLesson30Part2() {
               en: "{{A regular service was started between the two towns.}}",
             },
             {
-              ru: "С ним обращались как и с другими.",
+              ru: "С ним обращались как со всеми остальными.",
               en: "{{He was treated like everybody else.}}",
             },
             {
@@ -139,11 +139,11 @@ export function IntermediateLesson30Part2() {
               en: "{{Samson was known as a man of great strength.}}",
             },
             {
-              ru: "Она начала продвигаться к двери.",
+              ru: "Она начала двигаться к двери.",
               en: "{{She started moving towards the door.}}",
             },
             {
-              ru: "Они купили себе теплую одежду в ожидании наступающей зимы.",
+              ru: "Они купили теплую одежду в ожидании наступающей зимы.",
               en: "{{They bought warm clothes against the approaching winter.}}",
             },
             {
@@ -151,15 +151,15 @@ export function IntermediateLesson30Part2() {
               en: "{{The contents of the bottle were poured into a glass.}}",
             },
             {
-              ru: "Кто же не восхищается великолепием звезд ночью?",
+              ru: "Кто не восхищается великолепием звезд ночью?",
               en: "{{Who doesn’t admire the splendour of the stars at night?}}",
             },
             {
-              ru: "Его вялые движения дали понять, чтобы я не ожидал от него большой помощи.",
+              ru: "Его вялые движения предупредили меня, чтобы я не ожидал от него большой помощи.",
               en: "{{His languid movements warned me not to expect much help from him.}}",
             },
             {
-              ru: "Он надел свои самые старые вещи.",
+              ru: "Он надел свою самую старую одежду.",
               en: "{{He put his oldest clothes on.}}",
             },
             {

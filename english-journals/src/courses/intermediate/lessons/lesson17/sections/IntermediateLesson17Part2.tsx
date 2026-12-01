@@ -34,7 +34,7 @@ export function IntermediateLesson17Part2() {
                 en: "Pay at the {{cash-desk}}, please.",
               },
               {
-                ru: "Вам нужна сумка побольше.",
+                ru: "Вам нужна сумка для покупок побольше.",
                 en: "You need a larger {{shopping-bag}}.",
               },
               {
@@ -46,7 +46,7 @@ export function IntermediateLesson17Part2() {
                 en: "You can take a {{trolley}} outside to your car.",
               },
               {
-                ru: "Это платье - выгодная покупка; оно стоит половину обычной цены.",
+                ru: "Это платье - очень выгодная покупка; оно стоит только половину обычной цены.",
                 en: "This dress is a great {{bargain}}; it costs only half the usual price.",
               },
               {
@@ -112,7 +112,7 @@ export function IntermediateLesson17Part2() {
                 en: "Will you please {{wrap it up}} for me?",
               },
               {
-                ru: "Не покупай вещи, которые *не пригодятся*.",
+                ru: "Не покупай вещи, которые *не полезны*.",
                 en: "Don’t buy things that are not {{useful}}",
               },
               {
@@ -142,7 +142,7 @@ export function IntermediateLesson17Part2() {
             { ru: "Она принесла это с собой.", en: "She has {{brought}} it with her." },
             { ru: "Они ели молча.", en: "They {{ate}} in silence." },
             {
-              ru: "Я хранила это все эти годы.",
+              ru: "Я храню это все эти годы.",
               en: "I have {{kept}} it all these years.",
             },
             { ru: "Кто заплатил за это?", en: "Who {{paid}} for it?" },
@@ -168,7 +168,7 @@ export function IntermediateLesson17Part2() {
             },
             { ru: "Мы купили это во Франции.", en: "We {{bought}} it in France." },
             {
-              ru: "С тех пор они никогда больше это не пели.",
+              ru: "С тех пор они больше это не пели.",
               en: "They have not {{sung}} it again since then.",
             },
             {
@@ -188,7 +188,7 @@ export function IntermediateLesson17Part2() {
             },
             { ru: "Я видел, как они нам махали.", en: "I {{saw}} them waving to us." },
             {
-              ru: "Мы отослали это в тот же день.",
+              ru: "Мы отослали это обратно в тот же день.",
               en: "We {{sent}} it back the same day.",
             },
             {
@@ -270,7 +270,7 @@ export function IntermediateLesson17Part2() {
             },
             {
               en: "**Criticism** may teach you how to do things better.",
-              ru: "Критика может научить тебя, как сделать лучше.",
+              ru: "Критика может научить тебя делать всё лучше.",
             },
             {
               en: "His **judgement** is not worth much.",
@@ -290,7 +290,7 @@ export function IntermediateLesson17Part2() {
             },
             {
               en: "The **critics** do not agree very often.",
-              ru: "Критики не так уж часто соглашаются друг с другом.",
+              ru: "Критики не очень часто соглашаются друг с другом.",
             },
             {
               en: "We have seats in the fifth **row**.",
@@ -340,7 +340,7 @@ export function IntermediateLesson17Part2() {
               en: "We all need {{praise}} now and then.",
             },
             {
-              ru: "Он много знает о писателях XIX века.",
+              ru: "Он много знает о романистах XIX века.",
               en: "He knows a lot about the 19th century {{novelists}}",
             },
             {
@@ -429,7 +429,7 @@ export function IntermediateLesson17Part2() {
             },
             {
               en: "I can hardly **judge** without more information.",
-              ru: "Едва ли я могу судить без достаточной информации.",
+              ru: "Едва ли я могу судить без дополнительной информации.",
             },
             {
               en: "You will always be **welcome** here.",
@@ -459,7 +459,7 @@ export function IntermediateLesson17Part2() {
               en: "Can you {{judge}} the quality of this fridge?",
             },
             {
-              ru: "То, что ты предлагаешь, слишком дорого.",
+              ru: "То, что ты предлагаешь, слишком уж дорого.",
               en: "What you {{propose}} is far too expensive.",
             },
             {
@@ -548,11 +548,11 @@ export function IntermediateLesson17Part2() {
             { en: "They will soon be spoken to.", ru: "С ними скоро поговорят." },
             {
               en: "People look upon it as something serious.",
-              ru: "Люди считают это чем-то важным.",
+              ru: "Люди считают это чем-то серьёзным.",
             },
             {
               en: "It is looked upon as something serious.",
-              ru: "Это считается чем-то важным.",
+              ru: "Это считается чем-то серьёзным.",
             },
             {
               en: "They did not arrive at an agreement.",
@@ -601,7 +601,7 @@ export function IntermediateLesson17Part2() {
               en: "Will you be kind enough to close the door?",
               ru: "Будьте так добры, закройте дверь.",
             },
-            { en: "Have a good time!", ru: "Желаю приятно провести время! Счастливо оставаться!" },
+            { en: "Have a good time!", ru: "Желаю приятно провести время!" },
             {
               en: "I had the time of my life.",
               ru: "Никогда в жизни не проводил время так хорошо.",
@@ -674,7 +674,7 @@ export function IntermediateLesson17Part2() {
             },
             { ru: "Меня попросили сесть.", en: "{{I was asked to sit down.}}" },
             {
-              ru: "Им сказали прийти позже.",
+              ru: "Им сказали вернуться позже.",
               en: "{{They were told to come back later.}}",
             },
             {
@@ -702,7 +702,7 @@ export function IntermediateLesson17Part2() {
               en: "{{Something better will have to be looked for.}}",
             },
             {
-              ru: "Большое спасибо за описание этого ребёнка.",
+              ru: "Большое спасибо за то, что описали мне этого ребёнка.",
               en: "{{Thank you very much for describing this child for me.}}",
             },
             {
@@ -723,7 +723,7 @@ export function IntermediateLesson17Part2() {
               en: "{{Will I be seeing you again soon?}}",
             },
             {
-              ru: "Я случайно назвала ему её имя.",
+              ru: "Я случайно упомянула ему её имя.",
               en: "{{I happened to mention her name to him.}}",
             },
           ]}

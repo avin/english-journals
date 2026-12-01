@@ -19,7 +19,7 @@ export function IntermediateLesson07Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "*Вчера вечером* они ходили в кино.",
+              ru: "*Прошлой ночью* они ходили в кино.",
               en: "They went to the cinema {{last night}}.",
             },
             {
@@ -27,7 +27,7 @@ export function IntermediateLesson07Part2() {
               en: "The English drink {{tea}} in the afternoon.",
             },
             {
-              ru: "*Кошка* хорошо видит в темноте.",
+              ru: "*Кошка* может хорошо видеть в темноте.",
               en: "A {{cat}} can see well in the dark.",
             },
             {
@@ -142,7 +142,7 @@ export function IntermediateLesson07Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Есть еще *гораздо больше* инструментов.",
+              ru: "Инструментов *гораздо больше*.",
               en: "There are many {{more}} tools.",
             },
             {
@@ -150,7 +150,7 @@ export function IntermediateLesson07Part2() {
               en: "Do you want any {{more}} coffee?",
             },
             {
-              ru: "Из-за них произошло *большинство* несчастных случаев.",
+              ru: "Они стали причиной *большинства* несчастных случаев.",
               en: "They caused {{most}} accidents.",
             },
             {
@@ -190,7 +190,7 @@ export function IntermediateLesson07Part2() {
               en: "It is even {{worse}} than I thought.",
             },
             {
-              ru: "*Самое худшее* уже позади.",
+              ru: "*Самое худшее* теперь позади.",
               en: "The {{worst}} is over now.",
             },
             {
@@ -465,11 +465,11 @@ export function IntermediateLesson07Part2() {
             },
             {
               en: "The animals got restless when they **sensed** danger.",
-              ru: "Животные забеспокоились, когда учуяли опасность.",
+              ru: "Животные забеспокоились, когда почувствовали опасность.",
             },
             {
               en: "The predators came nearer in a **stealthy** way.",
-              ru: "Хищники тайком подходили ближе.",
+              ru: "Хищники тайком подошли ближе.",
             },
             {
               en: "She **is very keen on** going to the cinema.",
@@ -481,7 +481,7 @@ export function IntermediateLesson07Part2() {
             },
             {
               en: "A hedgehog **curls up** when it is attacked.",
-              ru: "Еж сворачивается, когда на него нападают.",
+              ru: "Еж сворачивается в клубок, когда на него нападают.",
             },
             {
               en: "I don’t know how to **approach** her.",
@@ -516,11 +516,11 @@ export function IntermediateLesson07Part2() {
               en: "Being envious is {{human}}.",
             },
             {
-              ru: "Двое из нас отстали от других и заблудились.",
+              ru: "Двое из нас отбились от остальных.",
               en: "The two of us have {{strayed from}} the others.",
             },
             {
-              ru: "Ему очень нравится смотреть телевизор.",
+              ru: "Он очень увлекается просмотром телевизора.",
               en: "He is very {{keen}} on watching television.",
             },
             {
@@ -688,19 +688,19 @@ export function IntermediateLesson07Part2() {
             },
             {
               en: "She **was** already **awake**.",
-              ru: "Она уже проснулась.",
+              ru: "Она уже бодрствовала.",
             },
             {
               en: "They **are aware** of the difficulties.",
-              ru: "Они знают об этих трудностях.",
+              ru: "Они осознают трудности.",
             },
             {
               en: "You don’t think **I’m afraid**, do you?",
-              ru: "Ты же не думаешь, что я боюсь, не правда ли?",
+              ru: "Ты не думаешь, что я боюсь, не правда ли?",
             },
             {
               en: "She **has been ill** for weeks.",
-              ru: "Она болеет уже несколько недель.",
+              ru: "Она болеет несколько недель.",
             },
             {
               en: "He **will** go there **alone**.",
@@ -771,11 +771,11 @@ export function IntermediateLesson07Part2() {
               en: "{{You cannot take those cigarettes. They are father’s.}}",
             },
             {
-              ru: "Чья это машина? Того мясника.",
+              ru: "Чья это машина? Мясника.",
               en: "{{Whose car is that? It is the butcher’s.}}",
             },
             {
-              ru: "(Этот) Зоопарк совсем рядом с железнодорожным вокзалом.",
+              ru: "(Этот) Зоопарк всего в двух шагах от железнодорожного вокзала.",
               en: "{{The zoo is only a stone’s throw from the railway station.}}",
             },
             {
@@ -811,7 +811,7 @@ export function IntermediateLesson07Part2() {
               en: "{{He was awake before dawn.}}",
             },
             {
-              ru: "Это не стоит всего этого беспокойства.",
+              ru: "Это не стоит всех этих хлопот.",
               en: "{{It is not worth all this trouble.}}",
             },
             {

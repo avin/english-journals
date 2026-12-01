@@ -35,7 +35,7 @@ export function IntermediateLesson14Part1() {
                 en: "Too many {{accidents}} happen on that road.",
               },
               {
-                ru: "В этом овощном магазине всегда есть свежие овощи.",
+                ru: "В овощном магазине всегда есть свежие овощи.",
                 en: "There are always fresh {{vegetables}} at the greengrocer’s.",
               },
               {
@@ -128,7 +128,7 @@ export function IntermediateLesson14Part1() {
             },
             { ru: "В году 12 месяцев.", en: "There are {{twelve}} months in a year." },
             {
-              ru: "Он поменял работу, когда ему было 35.",
+              ru: "Он поменял работу в возрасте 35 лет.",
               en: "He changed his job at the age of {{thirty-five}}.",
             },
             { ru: "Четыре дюжины-это 48.", en: "Four dozen is {{forty-eight}}." },
@@ -169,7 +169,7 @@ export function IntermediateLesson14Part1() {
               en: "The {{twenty-second}} of December is the shortest day of the year.",
             },
             {
-              ru: "В четвёртый раз она ответила правильно.",
+              ru: "Она ответила правильно с четвёртой попытки.",
               en: "She answered correctly on the {{fourth}} attempt.",
             },
             { ru: "Мы посетили их 5 раз.", en: "We visited them {{five}} times." },
@@ -253,7 +253,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "Writing all that music is quite an achievement.",
-              ru: "Написать всю эту музыку-прямо достижение.",
+              ru: "Написать всю ту музыку — настоящее достижение.",
             },
             { en: "The pianist is the youngest.", ru: "Пианист самый молодой." },
             {
@@ -271,7 +271,7 @@ export function IntermediateLesson14Part1() {
             { en: "Their success was enormous.", ru: "Их успех был огромен." },
             {
               en: "Why are there white and black keys?",
-              ru: "Почему там есть белые и черные клавиши?",
+              ru: "Почему есть белые и черные клавиши?",
             },
             {
               en: "You are standing too far from the microphone.",
@@ -279,7 +279,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "Most modern groups have one or more keyboards.",
-              ru: "У большинства современных групп есть один или несколько клавишных инструментов.",
+              ru: "У большинства современных групп есть один или несколько синтезаторов.",
             },
           ]}
         />
@@ -306,7 +306,7 @@ export function IntermediateLesson14Part1() {
               en: "The {{audience}} were screaming all the time.",
             },
             {
-              ru: "Многие клавишные-портативные.",
+              ru: "Многие синтезаторы портативные.",
               en: "Many {{keyboards}} are portable.",
             },
             {
@@ -322,7 +322,7 @@ export function IntermediateLesson14Part1() {
               en: "The {{microphone}} is too high for the child.",
             },
             {
-              ru: "Тебе следует прочищать записывающую головку регулярно.",
+              ru: "Ты должен регулярно чистить записывающую головку.",
               en: "You have to clean the {{recording-head}} regularly.",
             },
             {
@@ -377,7 +377,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "I’ve achieved all I was going to do.",
-              ru: "Я достиг всего, что хотел сделать.",
+              ru: "Я достиг всего, что собирался сделать.",
             },
             {
               en: "Many old people grow deaf.",
@@ -389,7 +389,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "They were well-equipped for the journey.",
-              ru: "Они были хорошо снаряжены для этого путешествия.",
+              ru: "Они были хорошо снаряжены для путешествия.",
             },
             { en: "Pick me up at the hotel.", ru: "Подбери меня у гостиницы." },
             {
@@ -410,7 +410,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "It was a successful adaptation of an old song.",
-              ru: "Это была удачная обработка старой песни.",
+              ru: "Это была удачная аранжировка старой песни.",
             },
           ]}
         />
@@ -442,7 +442,7 @@ export function IntermediateLesson14Part1() {
               en: "They want to {{postpone}} the pop festival.",
             },
             {
-              ru: "Оглушительную музыку слышно на большом расстоянии.",
+              ru: "Оглушительную музыку было слышно на большом расстоянии.",
               en: "The {{deafening}} music could be heard at a great distance.",
             },
             {
@@ -462,7 +462,7 @@ export function IntermediateLesson14Part1() {
               en: "Loud music can make you {{deaf}} in the end.",
             },
             {
-              ru: "Он очень удачливый дирижер.",
+              ru: "Он очень успешный дирижер.",
               en: "He is a very {{successful}} conductor.",
             },
           ]}
@@ -565,7 +565,7 @@ export function IntermediateLesson14Part1() {
           items={[
             {
               en: "She **needn’t have written** this letter.",
-              ru: "Ей не нужно было писать это письмо, но она его написала.",
+              ru: "Ей не нужно было писать это письмо.",
             },
             {
               en: "You **needn’t have bought** the tickets. I’ve already bought them.",
@@ -601,7 +601,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "**Daren’t** he say it? / **Doesn’t** he **dare to say** it?",
-              ru: "Не смеет ли он говорить это?",
+              ru: "Не смеет ли он сказать это?",
             },
             {
               en: "He **dared not say** it. / He **didn’t dare to say** it.",
@@ -637,7 +637,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "He **will dare to** say it.",
-              ru: "Он осмелится говорить это.",
+              ru: "Он осмелится сказать это.",
             },
             {
               en: "He **doesn’t dare** (to) say it.",
@@ -677,7 +677,7 @@ export function IntermediateLesson14Part1() {
           items={[
             { ru: "Ему не нужно менять это.", en: "{{He needn’t change it.}}" },
             {
-              ru: "Нам не нужно тратить все те деньги.",
+              ru: "Нам не нужно тратить все деньги.",
               en: "{{We needn’t spend all the money.}}",
             },
             {
@@ -708,7 +708,7 @@ export function IntermediateLesson14Part1() {
               en: "{{Did he dare to overtake the other car?}}",
             },
             {
-              ru: "Я говорил, что ему не было необходимости это делать.",
+              ru: "Я сказал, что ему не было необходимости это делать.",
               en: "{{I said he needn’t have done it.}}",
             },
           ]}
@@ -748,7 +748,7 @@ export function IntermediateLesson14Part1() {
             },
             {
               en: "She **used to** return by the last train.",
-              ru: "Она часто возвращалась последним поездом.",
+              ru: "Она обычно возвращалась последним поездом.",
             },
           ]}
         />
@@ -765,7 +765,7 @@ export function IntermediateLesson14Part1() {
           items={[
             {
               en: "**Used** he **to** go for a walk every morning?",
-              ru: "Он, бывало, ходил по утрам на прогулку?",
+              ru: "Он, бывало, каждое утро ходил на прогулку?",
             },
             {
               en: "He **used not** to say much.",
@@ -786,7 +786,7 @@ export function IntermediateLesson14Part1() {
           items={[
             {
               en: "**Did** he **use to** go for a walk every morning?",
-              ru: "Он, бывало, ходил по утрам на прогулку?",
+              ru: "Он, бывало, каждое утро ходил на прогулку?",
             },
             {
               en: "He **didn’t use to** say much.",
@@ -888,7 +888,7 @@ export function IntermediateLesson14Part1() {
               en: "Children {{used to}} play there.",
             },
             {
-              ru: "Тогда он всегда вставал рано.",
+              ru: "Тогда он обычно вставал рано.",
               en: "He {{used to}} get up early then.",
             },
             {

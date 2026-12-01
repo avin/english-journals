@@ -14,7 +14,7 @@ export function IntermediateLesson08Part2() {
         <TransExercise
           direction="ru-en"
           items={[
-            { ru: "Это кровь не человека.", en: "{{This blood is not human.}}" },
+            { ru: "Эта кровь не человеческая.", en: "{{This blood is not human.}}" },
             { ru: "Ради бога, помолчи!", en: "{{For goodness’ sake, be silent!}}" },
             {
               ru: "У этого животного шкура полосатая, как у зебры.",
@@ -33,7 +33,7 @@ export function IntermediateLesson08Part2() {
               en: "{{That animal looks very savage.}}",
             },
             {
-              ru: "Ему очень нравится футбол.",
+              ru: "Он очень увлекается футболом.",
               en: "{{He is very keen on football.}}",
             },
             {
@@ -45,7 +45,7 @@ export function IntermediateLesson08Part2() {
               en: "{{These wooden cages are empty.}}",
             },
             {
-              ru: "Тот попугай - его любимец.",
+              ru: "Тот попугай - его любимое домашнее животное.",
               en: "{{That parrot is his favourite pet.}}",
             },
             {
@@ -74,7 +74,7 @@ export function IntermediateLesson08Part2() {
               en: "{{The car belonged to my former wife.}}",
             },
             {
-              ru: "Никогда еще он не был более несчастен.",
+              ru: "Он никогда не был несчастнее.",
               en: "{{He has never been unhappier.}}",
             },
             {
@@ -142,17 +142,17 @@ export function IntermediateLesson08Part2() {
               en: "Is the {{lamb}} still {{alive}}?",
             },
             {
-              ru: "Тебе придется довольствоваться этим.",
+              ru: "Тебе приходится довольствоваться этим.",
               en: "You have to be {{content}} with it.",
             },
             { ru: "Она все еще спит?", en: "Is she still {{asleep}}?" },
-            { ru: "Ты ведь не болен, не так ли?", en: "You’re not {{ill}}, are you?" },
+            { ru: "Ты не болен, не так ли?", en: "You’re not {{ill}}, are you?" },
             {
               ru: "Щенки издавали довольные звуки.",
               en: "The puppies were making {{contented}} sounds.",
             },
             {
-              ru: "Они удивились даже больше, чем ты.",
+              ru: "Они были удивлены даже больше, чем ты.",
               en: "They were even {{more surprised}} than you were.",
             },
             {

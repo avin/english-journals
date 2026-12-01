@@ -35,7 +35,7 @@ export function IntermediateLesson01Part1() {
                 en: "What do they sell in that {{shop}}?",
               },
               {
-                ru: "Мы живем в маленьком домике.",
+                ru: "Мы живем в маленьком доме.",
                 en: "We live in a small {{house}}.",
               },
               {
@@ -156,7 +156,7 @@ export function IntermediateLesson01Part1() {
             },
             { ru: "Её брат - рабочий.", en: "Her brother is {{a}} worker." },
             {
-              ru: "Ты когда-нибудь видел такого некрасивого человека?",
+              ru: "Ты когда-нибудь видел такого некрасивого мужчину?",
               en: "Have you ever seen such {{an}} ugly man?",
             },
             { ru: "Я увидел мальчика в воде.", en: "I saw {{a}} boy in the water." },
@@ -255,7 +255,7 @@ export function IntermediateLesson01Part1() {
             { en: "Who is our **guide**?", ru: "Кто наш гид?" },
             {
               en: "He made a **trip** to the capital.",
-              ru: "Он съездил в столицу.",
+              ru: "Он совершил поездку в столицу.",
             },
             {
               en: "Go to that **ticket window**.",
@@ -275,11 +275,11 @@ export function IntermediateLesson01Part1() {
             },
             {
               en: "The **waiting room** is crowded.",
-              ru: "Зал ожидания полон.",
+              ru: "Зал ожидания переполнен.",
             },
             {
               en: "She has finished her **preparations**.",
-              ru: "Она закончила сборы.",
+              ru: "Она закончила свои сборы.",
             },
           ]}
         />
@@ -294,7 +294,7 @@ export function IntermediateLesson01Part1() {
               en: "A {{voyage}} across the ocean is sometimes dangerous.",
             },
             {
-              ru: "Люди из турбюро не могли мне помочь.",
+              ru: "Люди из бюро по туризму не могли мне помочь.",
               en: "The people at the {{travel agency}} couldn’t help me.",
             },
             {
@@ -322,7 +322,7 @@ export function IntermediateLesson01Part1() {
               en: "Only one {{ticket window}} was open.",
             },
             {
-              ru: "Проводник попросил их показать билеты.",
+              ru: "Проводник попросил их показать свои билеты.",
               en: "The {{guard}} asked them to show their tickets.",
             },
             {
@@ -334,7 +334,7 @@ export function IntermediateLesson01Part1() {
               en: "They are busy making {{preparations}}.",
             },
             {
-              ru: "Если Вы собираетесь вернуться, можно купить билет в оба конца.",
+              ru: "Если Вы собираетесь вернуться, Вы можете купить билет в оба конца.",
               en: "If you plan to return, you can buy a {{return ticket}}.",
             },
           ]}
@@ -469,11 +469,11 @@ export function IntermediateLesson01Part1() {
               en: "Travelling {{by air}} is the fastest way.",
             },
             {
-              ru: "Увидеть другие страны - поучительно.",
+              ru: "Видеть другие страны - поучительно.",
               en: "Seeing other countries is {{instructive}}.",
             },
             {
-              ru: "Неужели не скучно сидеть дома всё время?",
+              ru: "Разве не скучно оставаться дома всё время?",
               en: "Isn’t it {{boring}} to stay at home all the time?",
             },
             {
@@ -556,7 +556,7 @@ export function IntermediateLesson01Part1() {
             },
             {
               en: "What do they call a plane __without__ an engine?",
-              ru: "Как называется самолет *без двигателя*?",
+              ru: "Как они называют самолет *без двигателя*?",
             },
             {
               en: "We live in a square __with__ a statue.",
@@ -636,7 +636,7 @@ export function IntermediateLesson01Part1() {
               en: "{{What a pity}} they can’t come!",
             },
             {
-              ru: "Что бы ты хотел (получить) *в качестве подарка*?",
+              ru: "Есть ли что-нибудь, что ты хочешь (получить) *в качестве подарка*?",
               en: "Is there anything you want {{for a present}}?",
             },
             {

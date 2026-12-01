@@ -38,7 +38,7 @@ export function IntermediateLesson31Part1() {
                 en: "This {{idea}} of yours will save us a lot of money.",
               },
               {
-                ru: "Достаточно ли здесь места для такого большого книжного шкафа?",
+                ru: "Достаточно ли места для такого большого книжного шкафа?",
                 en: "Is there enough {{space}} for such a large bookcase?",
               },
               {
@@ -50,11 +50,11 @@ export function IntermediateLesson31Part1() {
                 en: "I want you to tell me nothing but the {{facts}}.",
               },
               {
-                ru: "Он всегда путешествует с возможно меньшим багажом.",
+                ru: "Он всегда путешествует с как можно меньшим количеством багажа.",
                 en: "He always travels with as little {{luggage}} as possible.",
               },
               {
-                ru: "Десять миллионов людей погибло на той войне.",
+                ru: "Десять миллионов человек были убиты на той войне.",
                 en: "Ten million people were killed in that {{war}}.",
               },
               {
@@ -84,7 +84,7 @@ export function IntermediateLesson31Part1() {
                 en: "She {{decided}} to stay a bit longer.",
               },
               {
-                ru: "Какая же это спокойная деревня!",
+                ru: "Какая это спокойная деревня!",
                 en: "What a {{peaceful}} village this is!",
               },
               {
@@ -101,7 +101,7 @@ export function IntermediateLesson31Part1() {
                 en: "The outcome of that battle was {{decisive}}.",
               },
               {
-                ru: "Я не заметил, что они уже вышли.",
+                ru: "Я не заметил, что они ушли.",
                 en: "I hadn’t {{noticed}} that they had left.",
               },
               {
@@ -113,7 +113,7 @@ export function IntermediateLesson31Part1() {
                 en: "Why are you always {{complaining}}?",
               },
               {
-                ru: "Твои предположения не настолько конкретны, как я надеялся.",
+                ru: "Твои предложения не настолько конкретны, как я надеялся.",
                 en: "Your suggestions are not so {{concrete}} as I had hoped.",
               },
               {
@@ -148,7 +148,7 @@ export function IntermediateLesson31Part1() {
               ru: "Ты забыла отослать им письмо.",
               en: "{{You forgot to send them a letter.}}",
             },
-            { ru: "Они шли целый день.", en: "{{They kept on walking all day.}}" },
+            { ru: "Они продолжали идти целый день.", en: "{{They kept on walking all day.}}" },
             {
               ru: "Он возмущается тем, что должен разговаривать со всеми этими людьми.",
               en: "{{He resents having to talk to all those people.}}",
@@ -175,7 +175,7 @@ export function IntermediateLesson31Part1() {
               en: "{{We have to avoid making the same mistakes again and again.}}",
             },
             {
-              ru: "Она отрицает, что видела их раньше.",
+              ru: "Она отрицает, что встречала их раньше.",
               en: "{{She denies having met them before.}}",
             },
             {
@@ -183,11 +183,11 @@ export function IntermediateLesson31Part1() {
               en: "{{I propose to tell her the truth.}}",
             },
             {
-              ru: "Он всегда откладывает работу, которую ненавидит.",
+              ru: "Он всегда откладывает дела, которые ненавидит.",
               en: "{{He always postpones the jobs he hates.}}",
             },
             {
-              ru: "Не пренебрегай тем, чтобы регулярно навещать эту старую женщину.",
+              ru: "Не пренебрегай тем, чтобы регулярно навещать старую женщину.",
               en: "{{Do not neglect to visit the old woman regularly.}}",
             },
             {
@@ -321,7 +321,7 @@ export function IntermediateLesson31Part1() {
               en: "Their {{engagement}} was a very short one.",
             },
             {
-              ru: "Мой спутник молчал всю дорогу.",
+              ru: "Мой товарищ молчал всю дорогу.",
               en: "My {{companion}} was silent throughout the journey.",
             },
             {
@@ -329,7 +329,7 @@ export function IntermediateLesson31Part1() {
               en: "Are you a member of a political {{party}}?",
             },
             {
-              ru: "Его гордость удерживает его от того, чтобы делать такие вещи.",
+              ru: "Его гордость удерживает его от того, чтобы делать такую вещь.",
               en: "His {{pride}} prevents him from doing such a thing.",
             },
             {
@@ -376,7 +376,7 @@ export function IntermediateLesson31Part1() {
           items={[
             {
               en: "The child **was scolded** for making the floor dirty.",
-              ru: "Ребенка выругали за то, что он испачкал пол.",
+              ru: "Ребенка бранили за то, что он испачкал пол.",
             },
             {
               en: "They are **close** friends.",
@@ -392,7 +392,7 @@ export function IntermediateLesson31Part1() {
             },
             {
               en: "**Gullible** people believe anything you tell them.",
-              ru: "Наивные люди верят всему, что им говорят.",
+              ru: "Наивные люди верят всему, что ты им говоришь.",
             },
             {
               en: "These glasses **enable** me to read the papers again.",
@@ -400,7 +400,7 @@ export function IntermediateLesson31Part1() {
             },
             {
               en: "Don’t be so **rude** to your mother.",
-              ru: "Не будь таким невежливым по отношению к своей маме.",
+              ru: "Не будь таким грубым по отношению к своей маме.",
             },
             {
               en: "I **lack** the tools to do this job.",
@@ -447,11 +447,11 @@ export function IntermediateLesson31Part1() {
               en: "It was not easy to remain {{honest}} among those thieves and other criminals.",
             },
             {
-              ru: "Мой день был испорчен головной болью.",
+              ru: "День был испорчен для меня головной болью.",
               en: "The day was {{spoiled}} for me by a headache.",
             },
             {
-              ru: "Никто не говорил с этим грубым человеком.",
+              ru: "Никто не говорил с грубым человеком.",
               en: "Nobody spoke to the {{rude}} man.",
             },
             {
@@ -463,7 +463,7 @@ export function IntermediateLesson31Part1() {
               en: "Don’t be so {{gullible}}: not a word of it is true.",
             },
             {
-              ru: "Ее ругали за каждую небольшую ошибку, которую она делала.",
+              ru: "Ее бранили за каждую небольшую ошибку, которую она делала.",
               en: "She was {{scolded}} for every little mistake she made.",
             },
             {
@@ -521,11 +521,11 @@ export function IntermediateLesson31Part1() {
               en: "{{How much more do we have to put up with?}}",
             },
             {
-              ru: "Ты не должен вмешиваться в чужие дела.",
+              ru: "Тебе не следует вмешиваться в дела другого человека.",
               en: "{{You shouldn’t meddle with another person’s affairs.}}",
             },
             {
-              ru: "Во время такой погоды невозможно обойтись без теплой одежды.",
+              ru: "В такую погоду ты не можешь обойтись без теплой одежды.",
               en: "{{In this weather you can’t dispense with warm clothes.}}",
             },
             {
@@ -600,7 +600,7 @@ export function IntermediateLesson31Part1() {
               en: "We have to {{allow for}} the high rate of interest.",
             },
             {
-              ru: "Ты должен будешь наверстать упущенное время.",
+              ru: "Ты должен будешь наверстать время, которое потратил впустую.",
               en: "You will have to {{make up for}} the time you have wasted.",
             },
             {

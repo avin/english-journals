@@ -73,7 +73,7 @@ export function IntermediateLesson11Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Большинство людей чувствует себя лучше в солнечные дни.",
+                ru: "Большинство людей чувствует себя лучше в солнечный день.",
                 en: "Most people feel better on a {{sunny}} day.",
               },
               {
@@ -81,7 +81,7 @@ export function IntermediateLesson11Part1() {
                 en: "How much have you {{paid}} for it?",
               },
               {
-                ru: "Облачное небо сделало меня мрачным.",
+                ru: "Облачное небо заставило меня почувствовать себя мрачным.",
                 en: "The {{cloudy}} sky made me feel gloomy.",
               },
               {
@@ -115,7 +115,7 @@ export function IntermediateLesson11Part1() {
                 en: "Where do you {{keep}} your tools?",
               },
               {
-                ru: "Я простудился в один из ветреных дней.",
+                ru: "Я простудился в ветреный день.",
                 en: "I caught a cold on a {{windy}} day.",
               },
             ]}
@@ -134,7 +134,7 @@ export function IntermediateLesson11Part1() {
               ru: "Мы купили немного овощей в овощной лавке.",
               en: "We bought {{some}} vegetables at the greengrocer’s.",
             },
-            { ru: "Времени больше не остается.", en: "There isn’t {{any}} time left." },
+            { ru: "Времени не осталось.", en: "There isn’t {{any}} time left." },
             {
               ru: "Давай кого-нибудь спросим, где это.",
               en: "Let’s ask {{somebody}} where it is.",
@@ -194,7 +194,7 @@ export function IntermediateLesson11Part1() {
               en: "It’s easy; {{anybody}} can do it.",
             },
             {
-              ru: "Здесь кто-то хочет вас видеть.",
+              ru: "Кто-то хочет вас видеть.",
               en: "There is {{somebody}} who wants to see you.",
             },
             {
@@ -215,7 +215,7 @@ export function IntermediateLesson11Part1() {
             { en: "loudspeaker", ru: "динамик; громкоговоритель" },
             { en: "set", ru: "приемник, аппарат, прибор" },
             { en: "amplifier", ru: "усилитель" },
-            { en: "broadcast", ru: "телевизионная передача, трансляция" },
+            { en: "broadcast", ru: "передача, трансляция" },
             { en: "interference", ru: "помеха, помехи" },
             { en: "reception", ru: "прием" },
             { en: "picture", ru: "картина, изображение" },
@@ -234,7 +234,7 @@ export function IntermediateLesson11Part1() {
             { en: "screen", ru: "экран" },
             { en: "station", ru: "станция" },
             { en: "picture", ru: "картина, изображение" },
-            { en: "broadcast", ru: "телевизионная передача, трансляция" },
+            { en: "broadcast", ru: "передача, трансляция" },
             { en: "loudspeaker", ru: "динамик; громкоговоритель" },
             { en: "programme", ru: "программа" },
             { en: "amplifier", ru: "усилитель" },
@@ -292,11 +292,11 @@ export function IntermediateLesson11Part1() {
             },
             {
               en: "Did you see the **broadcast** of the match?",
-              ru: "Ты видел трансляцию этого матча?",
+              ru: "Ты видел трансляцию матча?",
             },
             {
               en: "The television set has separate **loudspeakers**.",
-              ru: "У этого телевизора раздельные динамики.",
+              ru: "У телевизора отдельные динамики.",
             },
           ]}
         />
@@ -311,7 +311,7 @@ export function IntermediateLesson11Part1() {
               en: "The {{interference}} is getting worse and worse.",
             },
             {
-              ru: "Прием (передач) значительно улучшился с прошлого года.",
+              ru: "Прием (передач) значительно улучшается с прошлого года.",
               en: "The {{reception}} has improved a lot since last year.",
             },
             {
@@ -461,7 +461,7 @@ export function IntermediateLesson11Part1() {
               en: "His face was {{distorted}} with fear.",
             },
             {
-              ru: "Не переключайте все время на другой канал.",
+              ru: "Не переключайте все время на другую станцию.",
               en: "Don’t {{switch}} over to another station all the time.",
             },
             {
@@ -473,14 +473,14 @@ export function IntermediateLesson11Part1() {
               en: "I’m glad this film has not been {{dubbed}}.",
             },
             {
-              ru: "Не слишком ли он тяжелый для переносного аппарата?",
+              ru: "Разве этот переносной аппарат не тяжеловат?",
               en: "Isn’t this {{portable}} set a bit too heavy?",
             },
             {
               ru: "Решение было объявлено на следующий день.",
               en: "The decision was {{announced}} the next day.",
             },
-            { ru: "Это прямая трансляция?", en: "Is this a {{live}} programme?" },
+            { ru: "Это программа в прямом эфире?", en: "Is this a {{live}} programme?" },
             {
               ru: "Они часто настраиваются на эту станцию.",
               en: "They often {{tune}} in to this station.",
@@ -514,7 +514,7 @@ export function IntermediateLesson11Part1() {
             },
             {
               en: "He spends **all his free time** in the reading-room.",
-              ru: "Он проводит все свободное время в читальном зале.",
+              ru: "Он проводит все свое свободное время в читальном зале.",
             },
           ]}
         />
@@ -639,7 +639,7 @@ export function IntermediateLesson11Part1() {
           items={[
             {
               en: "**Each of** them had something different to say.",
-              ru: "Каждый из них говорил что-то другое.",
+              ru: "У каждого из них было что-то свое, что он хотел сказать.",
             },
             {
               en: "**Each of** their cars has its own parking space.",
@@ -694,7 +694,7 @@ export function IntermediateLesson11Part1() {
           items={[
             {
               en: "We helped him in **every way**.",
-              ru: "Мы помогали ему всеми возможными способами.",
+              ru: "Мы помогали ему всеми способами.",
             },
           ]}
         />

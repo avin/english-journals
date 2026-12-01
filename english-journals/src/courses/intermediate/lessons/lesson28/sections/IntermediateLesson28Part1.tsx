@@ -25,7 +25,7 @@ export function IntermediateLesson28Part1() {
                 en: "The weather was fine on their {{wedding day}}.",
               },
               {
-                ru: "Были приглашены все их родственники.",
+                ru: "Все их родственники приглашены.",
                 en: "All their {{relatives}} have been invited.",
               },
               {
@@ -109,7 +109,7 @@ export function IntermediateLesson28Part1() {
                 en: "{{Swearing}} is a silly habit.",
               },
               {
-                ru: "Они обручены уже полгода.",
+                ru: "Они обручены полгода.",
                 en: "They have been {{engaged}} for half a year.",
               },
               {
@@ -261,7 +261,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               en: "Shall I give you a few **instances**?",
-              ru: "Могу ли я привести тебе несколько примеров?",
+              ru: "Привести тебе несколько примеров?",
             },
             {
               en: "Look at the words in the **margin** of the page.",
@@ -273,7 +273,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               en: "Several **options** are open to you.",
-              ru: "У тебя есть выбор из нескольких вариантов.",
+              ru: "Тебе доступно несколько вариантов.",
             },
             {
               en: "This is the latest **modification**.",
@@ -308,7 +308,7 @@ export function IntermediateLesson28Part1() {
               en: "It took him only an {{instant}} to reach the door.",
             },
             {
-              ru: "Нам остался только один выбор.",
+              ru: "Это единственный оставшийся для нас вариант.",
               en: "This is the only {{option}} left for us.",
             },
             {
@@ -332,7 +332,7 @@ export function IntermediateLesson28Part1() {
               en: "Will you be strong enough to resist {{corruption}}?",
             },
             {
-              ru: "Он затаил на меня обиду с тех пор, как мне дали эту работу.",
+              ru: "Он имеет на меня зуб с тех пор, как мне дали эту работу.",
               en: "He has had this {{grudge}} against me since this job was given to me.",
             },
             {
@@ -372,7 +372,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               en: "Don’t think you can **corrupt** me with your money.",
-              ru: "Не думай, что тебе удастся подкупить меня деньгами.",
+              ru: "Не думай, что ты можешь подкупить меня своими деньгами.",
             },
             {
               en: "Can you **justify** such treatment?",
@@ -384,7 +384,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               en: "Surely you don’t **envy** him for his success?",
-              ru: "Ведь ты, определенно, не завидуешь его успехам?",
+              ru: "Неужели ты завидуешь ему из-за его успеха?",
             },
             {
               en: "They demand **instant** payment.",
@@ -392,7 +392,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               en: "Perhaps it doesn’t have to be **modified**.",
-              ru: "Быть может, это не нужно модифицировать?",
+              ru: "Быть может, это не нужно модифицировать.",
             },
             {
               en: "**At the moment** it is sold out.",
@@ -412,7 +412,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               en: "We heard about those **momentous** events.",
-              ru: "Мы слышали об этих важных событиях.",
+              ru: "Мы слышали о тех важных событиях.",
             },
           ]}
         />
@@ -435,7 +435,7 @@ export function IntermediateLesson28Part1() {
               en: "{{Momentous}} decisions were made that day.",
             },
             {
-              ru: "Эти люди, например, должны были ждать очень долго.",
+              ru: "Этих людей, например, заставили ждать слишком долго.",
               en: "These people, {{for instance}}, have been kept waiting for too long.",
             },
             {
@@ -443,7 +443,7 @@ export function IntermediateLesson28Part1() {
               en: "Have you seen it in its {{modified}} version?",
             },
             {
-              ru: "Почему ты хочешь оправдать то, что сделал?",
+              ru: "Почему ты пытаешься оправдать то, что сделал?",
               en: "Why are you trying to {{justify}} what you have done?",
             },
             {
@@ -521,7 +521,7 @@ export function IntermediateLesson28Part1() {
             },
             {
               en: "I think **__that__**__ it is time to go now__.",
-              ru: "Я думаю, что уже пора идти.",
+              ru: "Я думаю, что сейчас пора идти.",
             },
             {
               en: "She knows **__where__**__ they live__.",
@@ -587,7 +587,7 @@ export function IntermediateLesson28Part1() {
               en: "{{Do you think it is important that he should be paid in advance?}}",
             },
             {
-              ru: "Он считает, что, делая это, можно заработать немного.",
+              ru: "Он считает, что, делая это, многого не добьешься.",
               en: "{{He thinks that there is not much to be gained by doing that.}}",
             },
             {
@@ -595,7 +595,7 @@ export function IntermediateLesson28Part1() {
               en: "{{It is almost incredible that you are here already.}}",
             },
             {
-              ru: "Ты спросил, что уже выполнено?",
+              ru: "Ты спросил, что было выполнено?",
               en: "{{Did you ask what had been accomplished?}}",
             },
           ]}
@@ -637,7 +637,7 @@ export function IntermediateLesson28Part1() {
               en: "{{My father is what his father was.}}",
             },
             {
-              ru: "Результатом этой забастовки было то, что было предсказано.",
+              ru: "Результатом забастовки было то, что было предсказано.",
               en: "{{The result of the strike was what had been predicted.}}",
             },
             {
@@ -709,7 +709,7 @@ export function IntermediateLesson28Part1() {
               en: "{{The thought that it might be too late already kept coming back to him.}}",
             },
             {
-              ru: "Страх, что он может умереть, добавил ему много сил.",
+              ru: "Страх, что он может умереть, придал ему много сил.",
               en: "{{The fear that he might die gave him great strength.}}",
             },
             {
@@ -791,7 +791,7 @@ export function IntermediateLesson28Part1() {
               en: "{{That is not what I have been told.}}",
             },
             {
-              ru: "Оставь все так, как ты застанешь это.",
+              ru: "Оставь все в точности так, как ты это застанешь.",
               en: "{{Leave everything exactly as you find it.}}",
             },
             {
@@ -803,7 +803,7 @@ export function IntermediateLesson28Part1() {
               en: "{{There is no doubt that their stupidity will cost them money.}}",
             },
             {
-              ru: "Она мне нравится за свою простоту.",
+              ru: "Она мне нравится за ее простоту.",
               en: "{{I like her for her simplicity.}}",
             },
             {
@@ -823,7 +823,7 @@ export function IntermediateLesson28Part1() {
               en: "{{He likes reading books about antiquity.}}",
             },
             {
-              ru: "Есть быстрый рост безработицы.",
+              ru: "Наблюдается быстрый рост безработицы.",
               en: "{{There is a rapid increase in unemployment.}}",
             },
             {

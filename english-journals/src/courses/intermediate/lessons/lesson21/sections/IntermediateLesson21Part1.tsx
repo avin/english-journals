@@ -18,7 +18,7 @@ export function IntermediateLesson21Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Борьба между этими двумя народами длилась много лет.",
+                ru: "Борьба между двумя народами длилась много лет.",
                 en: "The {{struggle}} between the two peoples went on for years.",
               },
               {
@@ -30,7 +30,7 @@ export function IntermediateLesson21Part1() {
                 en: "What {{disease}} is she suffering from?",
               },
               {
-                ru: "Я не вижу никакой разницы между этими двумя.",
+                ru: "Я не вижу никакой разницы между ними двумя.",
                 en: "I can’t see any {{difference}} between the two.",
               },
               {
@@ -62,7 +62,7 @@ export function IntermediateLesson21Part1() {
                 en: "That {{film}} was released many years ago.",
               },
               {
-                ru: "Большинство людей считало это важным изобретением.",
+                ru: "Большинство людей считало изобретение важным.",
                 en: "The {{invention}} was considered important by most people.",
               },
             ]}
@@ -105,7 +105,7 @@ export function IntermediateLesson21Part1() {
                 en: "I don’t want you to {{disappoint}} me again.",
               },
               {
-                ru: "Кто захотел бы дать деньги на такие бесполезные вещи?",
+                ru: "Кто дал бы деньги за такие бесполезные вещи?",
                 en: "Who would give money for such {{useless}} things?",
               },
               {
@@ -139,7 +139,7 @@ export function IntermediateLesson21Part1() {
               en: "{{The children are watching a film on television.}}",
             },
             {
-              ru: "Какую книгу ты читаешь?",
+              ru: "Какого рода книгу ты читаешь?",
               en: "{{What kind of book are you reading?}}",
             },
             { ru: "Кому она пишет?", en: "{{To whom is she writing?}}" },
@@ -156,7 +156,7 @@ export function IntermediateLesson21Part1() {
               en: "{{The sun is shining, won’t you join me for a walk?}}",
             },
             {
-              ru: "Они как раз входят на фабрику.",
+              ru: "Они сейчас входят на фабрику.",
               en: "{{They are entering the factory now.}}",
             },
             {
@@ -170,7 +170,7 @@ export function IntermediateLesson21Part1() {
               en: "{{We are stopping in Kharkiv for the night.}}",
             },
             {
-              ru: "Сегодня вечером они обедают с друзьями.",
+              ru: "Сегодня вечером они ужинают с друзьями.",
               en: "{{They are dining with friends tonight.}}",
             },
             {
@@ -263,11 +263,11 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "We have **a cradle** standing ready for the baby.",
-              ru: "Мы приготовили колыбель для ребенка.",
+              ru: "У нас стоит готовая колыбель для ребенка.",
             },
             {
               en: "There came an unexpected end to their **friendship**.",
-              ru: "Их дружба внезапно закончилась.",
+              ru: "Их дружба неожиданно закончилась.",
             },
             {
               en: "He accepted his loss with **resignation**.",
@@ -287,7 +287,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "Their **enmity** makes things very difficult.",
-              ru: "Их вражда сильно затрудняет многие вещи.",
+              ru: "Их вражда сильно всё усложняет.",
             },
           ]}
         />
@@ -305,7 +305,7 @@ export function IntermediateLesson21Part1() {
               ru: "Ты не можешь считать близнецов несчастьем.",
               en: "You can’t consider {{twins}} a misfortune.",
             },
-            { ru: "Я восхищаюсь ее смирением.", en: "I admire her {{resignation}}." },
+            { ru: "Я восхищаюсь ее покорностью.", en: "I admire her {{resignation}}." },
             {
               ru: "Она положила младенца перед чьей-то дверью.",
               en: "She laid the {{infant}} in front of somebody’s door.",
@@ -335,7 +335,7 @@ export function IntermediateLesson21Part1() {
               en: "{{Infant mortality}} is steadily decreasing.",
             },
             {
-              ru: "Именно тот инцидент привел к появлению вражды между ними.",
+              ru: "Именно тот инцидент привел к их вражде.",
               en: "It was that incident that led to their {{enmity}}.",
             },
           ]}
@@ -375,7 +375,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "The accident caused **minor** damage.",
-              ru: "Авария причинила незначительный ущерб.",
+              ru: "Авария причинила несущественный ущерб.",
             },
             {
               en: "You haven’t **aged** at all.",
@@ -399,7 +399,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "A **middle-aged** gentleman wanted to speak to me for a moment.",
-              ru: "Какой-то мужчина средних лет хотел со мной минутку поговорить.",
+              ru: "Мужчина средних лет хотел со мной минутку поговорить.",
             },
             {
               en: "I **can’t bear** listening to him any more.",
@@ -454,7 +454,7 @@ export function IntermediateLesson21Part1() {
           items={[
             {
               en: "It is __time__ **for him to do** something about it.",
-              ru: "Для него уже настало время сделать что-то по этому поводу.",
+              ru: "Для него настало время сделать что-то по этому поводу.",
             },
             {
               en: "He gave a __command__ **for the soldiers to withdraw**.",
@@ -495,7 +495,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "**For them to pay** in time would be the last thing to expect.",
-              ru: "Трудно рассчитывать на то, что они заплатят вовремя.",
+              ru: "Меньше всего можно было ожидать, что они заплатят вовремя.",
             },
             {
               en: "**For the weather to change** is something we are all waiting for.",
@@ -503,7 +503,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "The most decent thing would be **for you to marry** her.",
-              ru: "Наиболее подходящим поступком с твоей стороны было бы жениться на ней.",
+              ru: "Самым порядочным поступком с твоей стороны было бы жениться на ней.",
             },
             {
               en: "The best thing would be **for him to confess** his crime.",
@@ -563,7 +563,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "There is much for him to account for.",
-              ru: "{{Существует много вещей, которые ему придётся объяснить.}}",
+              ru: "{{Ему многое нужно объяснить.}}",
             },
             {
               en: "For the bus to be late is something that happens almost every day.",
@@ -571,7 +571,7 @@ export function IntermediateLesson21Part1() {
             },
             {
               en: "Perhaps an even better thing would be for you to ask him yourself.",
-              ru: "{{Наверное, ещё лучше тебе спросить его самому.}}",
+              ru: "{{Возможно, было бы ещё лучше, если бы ты спросил его сам.}}",
             },
           ]}
         />
@@ -582,11 +582,11 @@ export function IntermediateLesson21Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Уже слишком поздно, чтобы ты шла домой.",
+              ru: "Сейчас слишком поздно, чтобы ты шла домой.",
               en: "{{It is too late for you to go home now.}}",
             },
             {
-              ru: "У меня ещё будет случай, увидеться с ними.",
+              ru: "У меня будет другой случай увидеться с ними.",
               en: "{{There will be another occasion for me to see them.}}",
             },
             {
@@ -602,7 +602,7 @@ export function IntermediateLesson21Part1() {
               en: "{{The best thing would be for you to find another job soon.}}",
             },
             {
-              ru: "Чтобы таблетки были эффективными, нужно пить их дважды в день.",
+              ru: "Чтобы таблетки были эффективными, их нужно принимать дважды в день.",
               en: "{{For the pills to be effective they have to be taken twice a day.}}",
             },
           ]}

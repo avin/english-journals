@@ -23,7 +23,7 @@ export function IntermediateLesson15Part1() {
                 en: "There used to be a {{library}} here.",
               },
               {
-                ru: "Перед самым заходом солнце было оранжевым.",
+                ru: "Незадолго до захода солнце было оранжевым.",
                 en: "Shortly before sunset the sun was {{orange}}.",
               },
               {
@@ -52,14 +52,14 @@ export function IntermediateLesson15Part1() {
                 en: "It is time to mow the {{grass}} again.",
               },
               {
-                ru: "Я устала, давай сделаем перерыв.",
+                ru: "Я устала, давай сейчас сделаем перерыв.",
                 en: "I am tired, let’s have a {{break}} now.",
               },
               {
                 ru: "Мы сделали некоторые изменения в наших планах.",
                 en: "We’ve made some {{changes}} in our plans.",
               },
-              { ru: "Котам нравится эта еда.", en: "Cats like this kind of {{food}}." },
+              { ru: "Котам нравится такой вид еды.", en: "Cats like this kind of {{food}}." },
             ]}
           />
         </Group>
@@ -275,7 +275,7 @@ export function IntermediateLesson15Part1() {
             },
             {
               en: "Whose **grave** is near your father’s?",
-              ru: "Чья это могила рядом с могилой Вашего отца?",
+              ru: "Чья могила рядом с могилой Вашего отца?",
             },
             {
               en: "You can do it with God’s **grace**.",
@@ -291,7 +291,7 @@ export function IntermediateLesson15Part1() {
             },
             {
               en: "There is a small **churchyard** there.",
-              ru: "Там есть небольшой церковный двор.",
+              ru: "Там небольшой церковный двор.",
             },
             {
               en: "I have never thought it was a **sin**.",
@@ -319,7 +319,7 @@ export function IntermediateLesson15Part1() {
               en: "The news was read to us from the {{pulpit}}.",
             },
             {
-              ru: "Они больше не приходили на могилу.",
+              ru: "Они больше не посещали могилу.",
               en: "They didn’t visit the {{grave}} any more.",
             },
             {
@@ -348,7 +348,7 @@ export function IntermediateLesson15Part1() {
               en: "There used to be a {{churchyard}} next to the hotel.",
             },
             {
-              ru: "На нефе будет новая крыша.",
+              ru: "У нефа будет новая крыша.",
               en: "The {{nave}} will get a new roof.",
             },
           ]}
@@ -387,7 +387,7 @@ export function IntermediateLesson15Part1() {
           items={[
             {
               en: "Not everybody can live a **holy** life.",
-              ru: "Не каждый может жить в святости.",
+              ru: "Не каждый может жить святой жизнью.",
             },
             {
               en: "You have to **repent of** your sins.",
@@ -427,7 +427,7 @@ export function IntermediateLesson15Part1() {
             },
             {
               en: "What is he going to **preach** about?",
-              ru: "О чем он собирается читать проповедь?",
+              ru: "О чем он собирается проповедовать?",
             },
             {
               en: "Do you often attend **divine service**?",
@@ -452,7 +452,7 @@ export function IntermediateLesson15Part1() {
               en: "Is it a {{Roman Catholic}} church?",
             },
             {
-              ru: "Этот священник не будет читать проповедь в следующее воскресенье.",
+              ru: "Этот священник не будет проповедовать в следующее воскресенье.",
               en: "This {{priest}} will not {{preach}} next Sunday.",
             },
             {
@@ -464,7 +464,7 @@ export function IntermediateLesson15Part1() {
               en: "There was a fire in the {{central}} part of the town.",
             },
             {
-              ru: "Перед завтраком мы читаем благодарственную молитву.",
+              ru: "Перед завтраком мы произносим благодарственную молитву.",
               en: "Before having breakfast we {{say grace}}.",
             },
             {
@@ -473,7 +473,7 @@ export function IntermediateLesson15Part1() {
             },
             { ru: "Он пишет изящно.", en: "He writes in a {{graceful}} way." },
             {
-              ru: "Это церковь, где мы молимся каждое воскресенье.",
+              ru: "Это церковь, где мы поклоняемся Богу каждое воскресенье.",
               en: "This is the church where we {{worship}} every Sunday.",
             },
             {
@@ -655,7 +655,7 @@ export function IntermediateLesson15Part1() {
             },
             {
               en: "**Not until very late did** they arrive.",
-              ru: "Они прибыли совсем поздно.",
+              ru: "Они прибыли только очень поздно.",
             },
           ]}
         />
@@ -707,11 +707,11 @@ export function IntermediateLesson15Part1() {
               en: "{{Who doesn’t want to be happy?}}",
             },
             {
-              ru: "Едва он вошел в комнату, как тут же стал задавать вопросы.",
+              ru: "Едва он вошел в комнату, как стал задавать вопросы.",
               en: "{{Hardly had he entered the room when he started asking questions.}}",
             },
             {
-              ru: "Лишь через два дня я вспомнил, куда я положил это.",
+              ru: "Лишь через два дня я вспомнил, куда положил это.",
               en: "{{Only after two days did I remember where I had put it.}}",
             },
             {

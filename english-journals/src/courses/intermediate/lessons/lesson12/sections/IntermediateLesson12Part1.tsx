@@ -81,7 +81,7 @@ export function IntermediateLesson12Part1() {
               },
               { ru: "Откуда они пришли?", en: "Where have they come {{from}}?" },
               {
-                ru: "Солнце не светило на протяжении многих дней.",
+                ru: "Солнце не светит уже несколько дней.",
                 en: "The sun hasn’t {{shone}} for days.",
               },
               { ru: "Дай мне сесть у окна.", en: "Let me sit {{by}} the window." },
@@ -144,7 +144,7 @@ export function IntermediateLesson12Part1() {
             { ru: "Они забыли свои книги?", en: "Have they forgotten their books?" },
             { ru: "У тебя есть на это право.", en: "You {{have}} a right to it." },
             {
-              ru: "У этого приемника большие динамики.",
+              ru: "У этого приемника большие громкоговорители.",
               en: "This set {{has}} big loudspeakers.",
             },
             { ru: "Она знает, где это?", en: "{{Does}} she know where it is?" },
@@ -154,7 +154,7 @@ export function IntermediateLesson12Part1() {
               en: "They {{do}} everything that is necessary.",
             },
             { ru: "Он работает там?", en: "{{Does}} he work there?" },
-            { ru: "Они помнят?", en: "{{Can}} they remember?" },
+            { ru: "Они могут вспомнить?", en: "{{Can}} they remember?" },
             { ru: "Это будет трудно?", en: "{{Will}} it be difficult?" },
             { ru: "Они это объявили?", en: "{{Have}} they announced it?" },
             {
@@ -162,7 +162,7 @@ export function IntermediateLesson12Part1() {
               en: "{{Can’t}} you wait till tomorrow?",
             },
             {
-              ru: "Разве ты не видел этого мальчика?",
+              ru: "Разве ты не видел мальчика?",
               en: "{{Haven’t}} you seen the boy?",
             },
             {
@@ -188,7 +188,7 @@ export function IntermediateLesson12Part1() {
               en: "They {{don’t}} often interrupt the film.",
             },
             {
-              ru: "Мы их не видели неделями.",
+              ru: "Мы их не видим уже несколько недель.",
               en: "We {{haven’t}} seen them for weeks.",
             },
             { ru: "Я ничего не могу обещать.", en: "I {{can’t}} promise anything." },
@@ -263,7 +263,7 @@ export function IntermediateLesson12Part1() {
             },
             {
               en: "Put your **signature** here, please.",
-              ru: "Распишитесь здесь, пожалуйста.",
+              ru: "Поставьте свою подпись здесь, пожалуйста.",
             },
             {
               en: "How many minutes of music can you put on this **cassette**?",
@@ -314,7 +314,7 @@ export function IntermediateLesson12Part1() {
               en: "I am going to borrow a {{video}} tape today.",
             },
             {
-              ru: "У этого проигрывателя есть собственные колонки.",
+              ru: "У этого проигрывателя собственные громкоговорители.",
               en: "This {{record}} player has its own loudspeakers.",
             },
             {
@@ -322,7 +322,7 @@ export function IntermediateLesson12Part1() {
               en: "Put another {{cassette}} in, will you?",
             },
             {
-              ru: "Как я могу вынуть кассету из (этой) коробки?",
+              ru: "Как я могу вынуть кассету из (этой) коробки из-под кассеты?",
               en: "How can I get the cassette out of the {{cassette}} holder?",
             },
             {
@@ -385,11 +385,11 @@ export function IntermediateLesson12Part1() {
             },
             {
               en: "**Topical** programmes keep you informed.",
-              ru: "Злободневные передачи держат Вас в курсе событий.",
+              ru: "Злободневные программы держат Вас в курсе событий.",
             },
             {
               en: "Are you going **to record**/tape this programme?",
-              ru: "Ты собираешься записать эту передачу?",
+              ru: "Ты собираешься записать эту программу?",
             },
             {
               en: "They have an **old-fashioned** set.",
@@ -397,7 +397,7 @@ export function IntermediateLesson12Part1() {
             },
             {
               en: "Will you **sign** that paper?",
-              ru: "Ты подпишешь эту бумагу?",
+              ru: "Ты подпишешь ту бумагу?",
             },
             {
               en: "He looked **backwards**.",
@@ -436,7 +436,7 @@ export function IntermediateLesson12Part1() {
               en: "Do you often watch {{topical}} programmes?",
             },
             {
-              ru: "То, что ты здесь написал, неразборчиво.",
+              ru: "То, что ты написал, неразборчиво.",
               en: "What you have written is {{illegible}}",
             },
             {
@@ -464,7 +464,7 @@ export function IntermediateLesson12Part1() {
               en: "Do you like this {{old-fashioned}} lamp?",
             },
             {
-              ru: "Солдаты медленно двигались вперед.",
+              ru: "Солдаты медленно шли вперед.",
               en: "Soldiers walked slowly {{forward}}",
             },
           ]}
@@ -583,7 +583,7 @@ export function IntermediateLesson12Part1() {
           items={[
             {
               en: "I don’t have a dictionary. I must buy **one** (=dictionary).",
-              ru: "У меня нет словаря. Я должен купить его (=словарь).",
+              ru: "У меня нет словаря. Я должен купить словарь (=словарь).",
             },
           ]}
         />
@@ -661,7 +661,7 @@ export function IntermediateLesson12Part1() {
               en: "{{She was none the sleepier after having worked all day.}}",
             },
             {
-              ru: "Им немногое сказали об этих компонентах.",
+              ru: "Им немногое сказали о компонентах.",
               en: "{{They were told nothing much about the components.}}",
             },
             {
@@ -673,7 +673,7 @@ export function IntermediateLesson12Part1() {
               en: "{{I am not the one to get excited easily.}}",
             },
             {
-              ru: "Я не думал, что он из тех, кто может бросить так быстро.",
+              ru: "Я не думал, что он из тех, кто сдается так скоро.",
               en: "{{I didn’t think he was the one to give up this soon.}}",
             },
           ]}
@@ -788,7 +788,7 @@ export function IntermediateLesson12Part1() {
             },
             {
               en: "He **would leave** first.",
-              ru: "Он уйдет первым.",
+              ru: "Он ушел бы первым.",
             },
           ]}
         />
@@ -825,7 +825,7 @@ export function IntermediateLesson12Part1() {
             },
             {
               en: "Such jobs **can** be boring.",
-              ru: "Такая работа *может* быть нудной. (*вероятность*)",
+              ru: "Такие работы *могут* быть скучными. (*вероятность*)",
             },
           ]}
         />
@@ -846,7 +846,7 @@ export function IntermediateLesson12Part1() {
             },
             {
               en: "I **can hear** some noise.",
-              ru: "*Слышен* какой-то шум.",
+              ru: "Я *слышу* какой-то шум.",
             },
           ]}
         />
@@ -906,7 +906,7 @@ export function IntermediateLesson12Part1() {
             },
             {
               en: "I **could have told** you **if** we had met.",
-              ru: "Я *бы* тебе *сказал*, если бы мы встретились.",
+              ru: "Я *мог бы* тебе *сказать*, если бы мы встретились.",
             },
           ]}
         />
@@ -1018,7 +1018,7 @@ export function IntermediateLesson12Part1() {
               en: "{{She could have caught the train if she had hurried.}}",
             },
             {
-              ru: "Мы были довольны, что (мы) смогли защитить себя.",
+              ru: "Мы были рады, что (мы) смогли защитить себя.",
               en: "{{We were glad we had been able to defend ourselves.}}",
             },
             {
@@ -1026,7 +1026,7 @@ export function IntermediateLesson12Part1() {
               en: "{{Will we be able to return in time?}}",
             },
             {
-              ru: "Хотя оно и маленькое, но никак не дешевле.",
+              ru: "Оно маленькое, но ничуть не дешевле.",
               en: "{{It’s small but none the cheaper.}}",
             },
             {
@@ -1038,11 +1038,11 @@ export function IntermediateLesson12Part1() {
               en: "{{One has to choose in such a situation.}}",
             },
             {
-              ru: "Он из тех, кто никогда не слушает.",
+              ru: "Он из тех, кто никогда не может слушать.",
               en: "{{He is the one who can never listen.}}",
             },
             {
-              ru: "Ничего страшного. Я ничего не чувствую.",
+              ru: "Ничего особенного. Я ничего не чувствую.",
               en: "{{It’s nothing much. I don’t feel anything.}}",
             },
           ]}

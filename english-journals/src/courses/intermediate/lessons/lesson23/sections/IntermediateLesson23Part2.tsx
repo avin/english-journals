@@ -25,7 +25,7 @@ export function IntermediateLesson23Part2() {
                 en: "How can people live in such {{slums}}?",
               },
               {
-                ru: "Какой город является столицей Швейцарии?",
+                ru: "Какая столица Швейцарии?",
                 en: "What is the {{capital}} of Switzerland?",
               },
               {
@@ -57,7 +57,7 @@ export function IntermediateLesson23Part2() {
                 en: "The {{centre}} is the oldest part of the town.",
               },
               {
-                ru: "(Эти) большие универмаги торгуют почти всем, что Вам хотелось бы иметь.",
+                ru: "(Эти) большие универмаги продают почти всё, что Вам могло бы захотеться иметь.",
                 en: "The large {{department-stores}} sell almost anything you might want to have.",
               },
               {
@@ -140,7 +140,7 @@ export function IntermediateLesson23Part2() {
               en: "{{The prisoner will be released tomorrow.}}",
             },
             {
-              ru: "Мне будет очень приятно прийти на ваше бракосочетание.",
+              ru: "Я буду рад присутствовать на вашей свадьбе.",
               en: "{{I will be glad to attend your wedding.}}",
             },
             {
@@ -174,7 +174,7 @@ export function IntermediateLesson23Part2() {
               en: "{{My aunt said she would look after the children.}}",
             },
             {
-              ru: "Я была уверена, что он это отдаст.",
+              ru: "Я была уверена, что он это вернет.",
               en: "{{I was sure he would give it back.}}",
             },
           ]}
@@ -223,14 +223,14 @@ export function IntermediateLesson23Part2() {
         <TransExercise
           direction="en-ru"
           items={[
-            { en: "There is one delivery a day.", ru: "Есть одна доставка в день." },
+            { en: "There is one delivery a day.", ru: "Одна доставка в день." },
             {
               en: "There is a pile of wood behind the house.",
-              ru: "За домом находится куча дров.",
+              ru: "За домом куча дров.",
             },
             {
               en: "Sometimes the addressee has to pay a surcharge.",
-              ru: "Иногда получатель должен делать доплату.",
+              ru: "Иногда адресату приходится делать доплату.",
             },
             {
               en: "My bank sends a statement every fortnight.",
@@ -238,7 +238,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "We speak of an overdraft when you have to withdraw more money than you have in your account.",
-              ru: "Мы говорим об овердрафте, когда нужно снять больше денег, чем есть на счете.",
+              ru: "Мы говорим о превышении банковского кредита, когда тебе нужно снять больше денег, чем у тебя на счете.",
             },
             {
               en: "Please give me that list of addresses.",
@@ -246,11 +246,11 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "She could hardly wait to open that parcel.",
-              ru: "Она не могла дождаться, чтобы открыть сверток.",
+              ru: "Ей не терпелось открыть тот сверток.",
             },
             {
               en: "We need another employee to take care of our correspondence.",
-              ru: "Нам нужен еще один работник, который занялся бы нашей перепиской.",
+              ru: "Нам нужен еще один работник, который занялся бы нашей корреспонденцией.",
             },
             {
               en: "The rate of exchange is favourable now.",
@@ -258,7 +258,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "There is still a large debt to be paid.",
-              ru: "Мы по-прежнему имеем к уплате большой долг.",
+              ru: "Большой долг всё еще нужно уплатить.",
             },
             {
               en: "It is cheaper to send it as printed matter.",
@@ -281,7 +281,7 @@ export function IntermediateLesson23Part2() {
               en: "The {{list}} of names did not include mine.",
             },
             {
-              ru: "Эти сделки имели место в январе.",
+              ru: "Те сделки имели место в январе.",
               en: "Those {{transactions}} took place in January.",
             },
             {
@@ -289,11 +289,11 @@ export function IntermediateLesson23Part2() {
               en: "What is the present {{rate of exchange}}?",
             },
             {
-              ru: "Значительная часть нашей переписки ведется на французском языке.",
+              ru: "Значительная часть нашей корреспонденции на французском языке.",
               en: "Much of our {{correspondence}} is in French.",
             },
             {
-              ru: "Все его долги были уплачены.",
+              ru: "Все его долги уплачены.",
               en: "His {{debts}} have all been paid.",
             },
             {
@@ -313,7 +313,7 @@ export function IntermediateLesson23Part2() {
               en: "Do you know what that parcel contains?",
             },
             {
-              ru: "Сегодняшняя справка о состоянии счета показывает овердрафт.",
+              ru: "Сегодняшняя справка о состоянии счета показывает превышение банковского кредита.",
               en: "Today’s statement shows an overdraft.",
             },
             {
@@ -355,7 +355,7 @@ export function IntermediateLesson23Part2() {
           items={[
             {
               en: "This statement lists last month’s transactions.",
-              ru: "Эта справка о состоянии счета перечисляет сделки за последний месяц.",
+              ru: "Эта справка о состоянии счета перечисляет сделки за прошлый месяц.",
             },
             {
               en: "Owing to the strike your letter did not arrive in time.",
@@ -363,7 +363,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "Our correspondence has been piling up for weeks.",
-              ru: "Наша переписка скапливалась в течение недель.",
+              ru: "Наша корреспонденция накапливается уже несколько недель.",
             },
             {
               en: "We are confident that you will soon find a job.",
@@ -375,11 +375,11 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "He accepted the present in a very hesitant way.",
-              ru: "Он принял этот подарок с большими колебаниями.",
+              ru: "Он принял подарок очень нерешительно.",
             },
             {
               en: "Take care that the envelope is not understamped.",
-              ru: "Позаботься, чтобы конверт имел соответствующее количество марок.",
+              ru: "Позаботься, чтобы на конверте было достаточно марок.",
             },
             {
               en: "A debt is something that you owe to somebody.",
@@ -435,7 +435,7 @@ export function IntermediateLesson23Part2() {
               en: "Don’t tell anybody: it’s {{confidential}}.",
             },
             {
-              ru: "Они без колебаний сели с нами за стол.",
+              ru: "Они без колебаний присоединились к нам за столом.",
               en: "They did not {{hesitate}} to join us at the table.",
             },
             {
@@ -443,7 +443,7 @@ export function IntermediateLesson23Part2() {
               en: "They are {{confident}} they will succeed.",
             },
             {
-              ru: "Приходится их складировать у стены.",
+              ru: "Их приходится складывать у стены.",
               en: "They have to be {{piled up}} against the wall.",
             },
           ]}
@@ -466,7 +466,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "I **would like** __to go__ now.",
-              ru: "Я хотел бы уже идти.",
+              ru: "Я хотел бы сейчас идти.",
             },
             {
               en: "He **prefers** __walking__ to sitting in a bus.",
@@ -474,7 +474,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "Please go now, he **prefers** __to be__ alone.",
-              ru: "Пожалуйста, сейчас уйдите, он предпочитает остаться один.",
+              ru: "Пожалуйста, сейчас уйдите, он предпочитает быть один.",
             },
             {
               en: "She **loves** __going__ to the cinema.",
@@ -498,7 +498,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "It’s **no use** __reading__ the letter again; you know what is in it.",
-              ru: "Нет смысла читать это письмо снова; ты знаешь, что в нем.",
+              ru: "Нет смысла читать письмо снова; ты знаешь, что в нем.",
             },
           ]}
         />
@@ -519,7 +519,7 @@ export function IntermediateLesson23Part2() {
             },
             {
               en: "She **needs** __to sleep__ eight hours a night.",
-              ru: "Ей необходимо спать восемь часов в сутки.",
+              ru: "Ей необходимо спать восемь часов каждую ночь.",
             },
           ]}
         />
@@ -586,8 +586,8 @@ export function IntermediateLesson23Part2() {
           items={[
             { en: "Drop me a line, will you?", ru: "Напиши мне, хорошо?" },
             { en: "Do you have a phone?", ru: "У тебя есть телефон?" },
-            { en: "Someone is on the phone for you.", ru: "Тебя к телефону." },
-            { en: "Hold on a minute.", ru: "Прошу не класть трубку." },
+            { en: "Someone is on the phone for you.", ru: "Кто-то ждет тебя у телефона." },
+            { en: "Hold on a minute.", ru: "Подожди минуту." },
             { en: "What is your home number?", ru: "Какой твой домашний номер?" },
             { en: "He hung up.", ru: "Он положил трубку." },
             { en: "Leave me alone.", ru: "Оставь меня в покое." },
@@ -608,7 +608,7 @@ export function IntermediateLesson23Part2() {
               en: "{{My son wants to learn Spanish.}}",
             },
             {
-              ru: "Какое-то время она пробовала писать стихи, но это было не то, чем она действительно хотела бы заниматься.",
+              ru: "Какое-то время она пробовала писать стихи, но это было не то, чем она действительно хотела заниматься.",
               en: "{{She tried writing poems for some time, but it was not what she really wanted to do.}}",
             },
             {
@@ -616,7 +616,7 @@ export function IntermediateLesson23Part2() {
               en: "{{She burst out crying when they told her about it.}}",
             },
             {
-              ru: "Мой отец собирается лишить меня наследства по неизвестной причине.",
+              ru: "Мой отец намеревается лишить меня наследства по какой-то причине.",
               en: "{{My father intends to disinherit/disinheriting me for some reason or other.}}",
             },
             {
@@ -628,11 +628,11 @@ export function IntermediateLesson23Part2() {
               en: "{{The car needs washing.}}",
             },
             {
-              ru: "Он пробовал поднять стол, но он был слишком тяжелым.",
+              ru: "Он пытался поднять стол, но он был слишком тяжелым.",
               en: "{{He tried to lift the table but it was too heavy.}}",
             },
             {
-              ru: "Мне неприятно говорить вам об этом, но они хотят, чтобы ты сейчас ушел.",
+              ru: "Мне неприятно говорить тебе об этом, но они хотят, чтобы ты сейчас ушел.",
               en: "{{I hate to say this to you but they want you to leave now.}}",
             },
             { ru: "Пол нуждается в протирке.", en: "{{The floor needs mopping.}}" },
@@ -641,7 +641,7 @@ export function IntermediateLesson23Part2() {
               en: "{{It’s no use hiding: they have already seen you.}}",
             },
             {
-              ru: "Тот учитель ненавидит повторять что-то дважды.",
+              ru: "Тот учитель ненавидит, когда ему приходится говорить что-то дважды.",
               en: "{{That teacher hates having to say things twice.}}",
             },
             {
@@ -653,7 +653,7 @@ export function IntermediateLesson23Part2() {
               en: "{{Your fingernails need cutting.}}",
             },
             {
-              ru: "(Это) Невероятно прочесть в газетах о собственной смерти!",
+              ru: "(Это) Невероятно прочесть в газете, что ты умер!",
               en: "{{Fancy reading in the paper that you have died!}}",
             },
           ]}

@@ -38,11 +38,11 @@ export function IntermediateLesson22Part1() {
                 en: "What was the {{balance}} of your account on the first of January?",
               },
               {
-                ru: "Я должен был сделать очередное изъятие со счета, чтобы заплатить за мое новое пальто.",
+                ru: "Я должен был сделать ещё одно изъятие, чтобы заплатить за мое новое пальто.",
                 en: "I had to make another {{withdrawal}} to pay for my new coat.",
               },
               {
-                ru: "Вот ещё один чек, по которому ты можешь получить (наличными).",
+                ru: "Вот ещё один чек, по которому ты можешь получить деньги (наличными).",
                 en: "Here is another {{cheque}} for you to cash.",
               },
               {
@@ -54,7 +54,7 @@ export function IntermediateLesson22Part1() {
                 en: "You will have to make the first {{deposit}} within three days.",
               },
               {
-                ru: "Ему будет позволено платить помесячно.",
+                ru: "Ему будет позволено платить ежемесячными взносами.",
                 en: "He will be allowed to pay in monthly {{instalments}}.",
               },
               {
@@ -131,7 +131,7 @@ export function IntermediateLesson22Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Вождение автомобиля не так уж сложно, как Вам кажется.",
+              ru: "Вождение автомобиля не так сложно, как Вам может казаться.",
               en: "{{Driving is not so difficult as you may think.}}",
             },
             {
@@ -154,7 +154,7 @@ export function IntermediateLesson22Part1() {
             { ru: "Никому не нравится ждать.", en: "{{Nobody likes waiting.}}" },
             { ru: "Увидеть - значит поверить.", en: "{{Seeing is believing.}}" },
             {
-              ru: "Ты здорово нам поможешь, если будешь писать разборчиво.",
+              ru: "Ты можешь нам очень помочь, если будешь писать разборчиво.",
               en: "{{You can help us a lot by writing clearly.}}",
             },
             {
@@ -166,11 +166,11 @@ export function IntermediateLesson22Part1() {
               en: "{{She likes swimming in the river.}}",
             },
             {
-              ru: "Хороший завтрак очень важен.",
+              ru: "Хорошо завтракать важно.",
               en: "{{Having a good breakfast is important.}}",
             },
             {
-              ru: "Съесть яблоко время от времени - полезно для зубов.",
+              ru: "Съесть яблоко время от времени - полезно для твоих зубов.",
               en: "{{Eating an apple now and then is good for your teeth.}}",
             },
             {
@@ -194,7 +194,7 @@ export function IntermediateLesson22Part1() {
               en: "{{Who can prevent him from drinking so much?}}",
             },
             {
-              ru: "Будучи учителем, он, кроме того, переводит книги.",
+              ru: "Помимо того что он учитель, он переводит книги.",
               en: "{{Besides being a teacher he translates books.}}",
             },
           ]}
@@ -249,7 +249,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               en: "We will have to send for an **undertaker**.",
-              ru: "Нам следует вызвать похоронного агента.",
+              ru: "Нам придется вызвать похоронного агента.",
             },
             {
               en: "The negotiations took place in a friendly **atmosphere**.",
@@ -265,7 +265,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               en: "When their parents died my cousins became **orphans**.",
-              ru: "Когда умерли их родители, мои двоюродные братья остались сиротами.",
+              ru: "Когда умерли их родители, мои двоюродные братья стали сиротами.",
             },
             {
               en: "Hundreds of people followed the **hearse** through the streets.",
@@ -277,7 +277,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               en: "She won’t have to bear her **sorrow** alone.",
-              ru: "Она не должна будет переносить свою печаль в одиночестве.",
+              ru: "Ей не придется переносить свою печаль в одиночестве.",
             },
             {
               en: "The coffin was covered with **wreaths**.",
@@ -289,7 +289,7 @@ export function IntermediateLesson22Part1() {
             },
             {
               en: "Only then did he realize **the gravity** of the situation.",
-              ru: "Только тогда он осознал всю серьёзность ситуации.",
+              ru: "Только тогда он осознал серьёзность ситуации.",
             },
           ]}
         />
@@ -332,7 +332,7 @@ export function IntermediateLesson22Part1() {
               en: "These {{orphans}} will have to be taken care of.",
             },
             {
-              ru: "Многие соболезнования пришли из-за границы.",
+              ru: "Многие из соболезнований пришли из-за границы.",
               en: "Many of the {{condolences}} came from abroad.",
             },
             {
@@ -376,7 +376,7 @@ export function IntermediateLesson22Part1() {
           items={[
             {
               en: "The news of his death **affected** her deeply.",
-              ru: "Известие о его смерти тронуло её очень глубоко.",
+              ru: "Известие о его смерти глубоко тронуло её.",
             },
             {
               en: "There was a **solemn** atmosphere in the church.",
@@ -641,11 +641,11 @@ export function IntermediateLesson22Part1() {
               en: "{{Do you suppose they will finish it in time?}}",
             },
             {
-              ru: "Я чувствую, что мы не знаем достаточно, чтобы судить об этом.",
+              ru: "Я чувствую, что мы недостаточно знаем, чтобы судить.",
               en: "{{I feel we don’t know enough to judge.}}",
             },
             {
-              ru: "Почему ты думаешь, что у нас нет времени?",
+              ru: "Почему ты думаешь, что нам нельзя терять время?",
               en: "{{Why do you think there is no time for us to lose?}}",
             },
             {
@@ -686,7 +686,7 @@ export function IntermediateLesson22Part1() {
             { en: "the living room", ru: "гостиная, общая комната" },
             { en: "the waiting room", ru: "комната (зал) ожидания" },
             { en: "living conditions", ru: "условия жизни" },
-            { en: "a warning light", ru: "предупредительные огни" },
+            { en: "a warning light", ru: "предупредительный огонь" },
             { en: "a shopping centre", ru: "торговый центр" },
             { en: "a removal van", ru: "мебельный фургон" },
             { en: "a booking office", ru: "бюро заказов" },
@@ -777,7 +777,7 @@ export function IntermediateLesson22Part1() {
               en: "{{You will find the newspaper in the living room.}}",
             },
             {
-              ru: "Этот предупредительный огонь совсем не работает.",
+              ru: "Предупредительный огонь совсем не работает.",
               en: "{{The warning light does not work at all.}}",
             },
             {
@@ -803,11 +803,11 @@ export function IntermediateLesson22Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ей нравится этот новый костюм, который ты купила.",
+              ru: "Ей нравится новый костюм, который ты купила.",
               en: "{{She likes the new suit you have bought.}}",
             },
             {
-              ru: "Я верю этому парню, так как он никогда мне не лгал.",
+              ru: "Я верю парню, так как он никогда мне не лгал.",
               en: "{{I believe the boy because he has never lied to me.}}",
             },
             {
@@ -836,7 +836,7 @@ export function IntermediateLesson22Part1() {
             },
             { ru: "Слышишь ли ты тот шум?", en: "{{Do you hear that noise?}}" },
             {
-              ru: "То, что ты слышал, было мяуканием кота.",
+              ru: "То, что ты слышал, было мяукающим котом.",
               en: "{{What you heard was a meowing cat.}}",
             },
             {

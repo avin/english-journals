@@ -82,7 +82,7 @@ export function IntermediateLesson27Part2() {
                 en: "She is a very {{envious}} woman.",
               },
               {
-                ru: "Есть достаточно много улик, чтобы признать его виновным.",
+                ru: "Достаточно улик, чтобы признать его виновным.",
                 en: "There is enough evidence to {{convict}} him.",
               },
               {
@@ -130,7 +130,7 @@ export function IntermediateLesson27Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Она обычно ждала меня каждый день вечером у одного и того же магазина.",
+              ru: "Она обычно ждала меня каждый вечер перед одним и тем же магазином.",
               en: "{{She would wait for me in front of the same shop every night.}}",
             },
             {
@@ -158,7 +158,7 @@ export function IntermediateLesson27Part2() {
               en: "{{It will be described to them very clearly.}}",
             },
             {
-              ru: "Те ее секреты доверялись только ее маме.",
+              ru: "Ее секреты доверялись только ее маме.",
               en: "{{Her secrets were confided only to her mother.}}",
             },
             {
@@ -246,11 +246,11 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "Those noisy neighbours are **a nuisance**.",
-              ru: "Эти шумные соседи нам надоедают.",
+              ru: "Те шумные соседи — беда.",
             },
             {
               en: "**Indifference** won’t get you very far.",
-              ru: "Безразличие не позволит тебе продвигаться вперед.",
+              ru: "С безразличием ты далеко не продвинешься.",
             },
             {
               en: "Has any **wreckage** been found?",
@@ -262,7 +262,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "We thank you for your **hospitality**.",
-              ru: "Спасибо Вам за Ваше гостеприимство.",
+              ru: "Мы благодарим Вас за Ваше гостеприимство.",
             },
             {
               en: "Have you never felt the **urge** to go travelling?",
@@ -270,7 +270,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "This door gives **access** to a large cellar.",
-              ru: "Эта дверь представляет собой вход в большой подвал.",
+              ru: "Эта дверь дает доступ в большой подвал.",
             },
             {
               en: "Before us lay a vast **expanse** of forest.",
@@ -282,7 +282,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "A **treaty** is unlikely.",
-              ru: "Заключение договора маловероятно.",
+              ru: "Договор маловероятен.",
             },
             {
               en: "The article is supplied with many accessories.",
@@ -309,7 +309,7 @@ export function IntermediateLesson27Part2() {
               en: "The {{treaty}} was welcomed by everybody.",
             },
             {
-              ru: "Ты всем надоедаешь.",
+              ru: "Ты надоедаешь.",
               en: "You are making a {{nuisance}} of yourself.",
             },
             {
@@ -317,7 +317,7 @@ export function IntermediateLesson27Part2() {
               en: "Several people were found among the {{wreckage}}.",
             },
             {
-              ru: "Можно ли использовать это без всех этих аксессуаров?",
+              ru: "Могу ли я использовать это без всех этих аксессуаров?",
               en: "Can I use it without all these {{accessories}}?",
             },
             {
@@ -341,7 +341,7 @@ export function IntermediateLesson27Part2() {
               en: "Those people are well-known for their {{hospitality}}.",
             },
             {
-              ru: "Это желание было слишком сильным, чтобы она могла ему сопротивляться.",
+              ru: "Потребность была слишком сильной, чтобы она могла ей сопротивляться.",
               en: "The {{urge}} was too strong for her to resist.",
             },
           ]}
@@ -385,7 +385,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "**The planes receded into the distance.**",
-              ru: "Самолёты удалялись вдаль.",
+              ru: "Самолёты удалились вдаль.",
             },
             {
               en: "**At first** he didn’t know what to think of it.",
@@ -409,7 +409,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "**Meanwhile**, I was able to finish my letter.",
-              ru: "Тем временем я мог закончить мое письмо.",
+              ru: "Тем временем я смог закончить мое письмо.",
             },
             {
               en: "Our trade with other countries is **expanding**.",
@@ -425,7 +425,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "Only afterwards did I realize that I had said the wrong things.",
-              ru: "Только потом я действительно осознал, что я сказал неправильные вещи.",
+              ru: "Только потом я осознал, что сказал неправильные вещи.",
             },
           ]}
         />
@@ -440,7 +440,7 @@ export function IntermediateLesson27Part2() {
               en: "The war has come to an end {{at last}}.",
             },
             {
-              ru: "Я ничего не добьюсь, если обману тебя.",
+              ru: "Я ничего не выиграю, если буду лгать тебе.",
               en: "I have nothing {{to gain}} by lying to you.",
             },
             {
@@ -472,7 +472,7 @@ export function IntermediateLesson27Part2() {
               en: "{{Meanwhile}} you can shave.",
             },
             {
-              ru: "Уже давно (было) заметно их желание расширить деятельность.",
+              ru: "Их желание расширяться уже давно (было) заметно.",
               en: "Their wish to {{expand}} has been evident for a long time.",
             },
             {
@@ -504,11 +504,11 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "The performance ended **as** we had been told it would.",
-              ru: "Представление закончилось *так, как* нам раньше говорили.",
+              ru: "Представление закончилось *так, как* нам говорили.",
             },
             {
               en: "The sky looked **as though** it might start raining any moment.",
-              ru: "Небо выглядело *так, как* будто в любой момент мог начаться дождь.",
+              ru: "Небо выглядело *так, будто* в любой момент мог начаться дождь.",
             },
           ]}
         />
@@ -564,7 +564,7 @@ export function IntermediateLesson27Part2() {
             },
             {
               en: "The village was **as** peaceful **as** I remembered it.",
-              ru: "Деревня была *такой же* спокойной, *какой* я ее запомнил.",
+              ru: "Деревня была *такой же* спокойной, *какой* я ее помнил.",
             },
             {
               en: "He can do it better **than** you could ever do it yourself.",
@@ -603,7 +603,7 @@ export function IntermediateLesson27Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Он действительно такой гордый, как люди говорят?",
+              ru: "Он такой же гордый, как говорят люди?",
               en: "{{Is he as proud as people say?}}",
             },
             {
@@ -639,7 +639,7 @@ export function IntermediateLesson27Part2() {
               en: "{{As far as I know, there is no meeting tonight.}}",
             },
             {
-              ru: "По мере того, как становилось темно, все сложнее было увидеть, кто входил в дом.",
+              ru: "По мере того как становилось темнее, было все труднее увидеть, кто вошел в дом.",
               en: "{{As it grew darker, it became more and more difficult to see who entered the house.}}",
             },
             {
@@ -647,11 +647,11 @@ export function IntermediateLesson27Part2() {
               en: "{{It is not so expensive now as it was last year.}}",
             },
             {
-              ru: "Мы сделали так, как было сказано.",
+              ru: "Мы сделали так, как нам сказали.",
               en: "{{We did as we were told.}}",
             },
             {
-              ru: "Стоял такой шум, что людям было трудно докричаться друг до друга.",
+              ru: "Стоял такой шум, что людям было трудно сделать так, чтобы их услышали.",
               en: "{{There was such a noise that people had trouble making themselves heard.}}",
             },
             {

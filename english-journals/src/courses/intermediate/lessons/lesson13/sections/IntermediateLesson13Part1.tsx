@@ -19,7 +19,7 @@ export function IntermediateLesson13Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Не клади столько масла на хлеб.",
+                ru: "Не клади столько масла на свой хлеб.",
                 en: "Don’t put so much {{butter}} on your bread.",
               },
               { ru: "Солонка снова пуста.", en: "The {{salt-cellar}} is empty again." },
@@ -49,7 +49,7 @@ export function IntermediateLesson13Part1() {
                 en: "Don’t use too much {{salt}}.",
               },
               {
-                ru: "Ешь это мясо своей вилкой.",
+                ru: "Используй свою вилку для этого мяса.",
                 en: "Use your {{fork}} for this meat.",
               },
               { ru: "Это серебряные ложки?", en: "Are these silver {{spoons}}?" },
@@ -68,7 +68,7 @@ export function IntermediateLesson13Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Почитай эту газету, пока я закончу это письмо.",
+                ru: "Почитай газету, пока я закончу это письмо.",
                 en: "Read the newspaper {{while}} I finish this letter.",
               },
               {
@@ -83,7 +83,7 @@ export function IntermediateLesson13Part1() {
                 ru: "Ты для этого пользуешься ножом?",
                 en: "Do you {{use}} a knife for that?",
               },
-              { ru: "Он стал слишком толстым.", en: "He has grown much too {{fat}}." },
+              { ru: "Он стал чересчур толстым.", en: "He has grown much too {{fat}}." },
               { ru: "Пожалуйста, налей чай.", en: "Please {{pour out}} the tea." },
               {
                 ru: "Тебе нравится жареная картошка?",
@@ -127,7 +127,7 @@ export function IntermediateLesson13Part1() {
             { ru: "Включи телевизор.", en: "{{Switch on the television set!}}" },
             { ru: "Отдай это своему брату!", en: "{{Give this to your brother!}}" },
             {
-              ru: "В прошлую пятницу мы встретили их напротив этого отеля.",
+              ru: "В прошлую пятницу мы встретили их напротив отеля.",
               en: "{{We met them opposite the hotel last Friday.}}",
             },
             {
@@ -143,7 +143,7 @@ export function IntermediateLesson13Part1() {
               en: "{{We will meet here at eight tonight.}}",
             },
             {
-              ru: "Этот матч начнется днем в половине третьего.",
+              ru: "Матч начнется днем в половине третьего.",
               en: "{{The match will start at half past two in the afternoon.}}",
             },
             {
@@ -267,7 +267,7 @@ export function IntermediateLesson13Part1() {
             { en: "My nephew is a drummer.", ru: "Мой племянник-ударник." },
             {
               en: "He collects pictures of pop music singers.",
-              ru: "Он собирает картинки с поп-музыкантами.",
+              ru: "Он собирает картинки с певцами поп-музыки.",
             },
             {
               en: "Can you feel the beat of the music?",
@@ -284,11 +284,11 @@ export function IntermediateLesson13Part1() {
             { en: "What is that conductor’s name?", ru: "Как зовут этого дирижера?" },
             {
               en: "The guitarist has come from another group recently.",
-              ru: "Этот гитарист недавно пришел из другой группы.",
+              ru: "Гитарист недавно пришел из другой группы.",
             },
             {
               en: "He earns a living as a musician.",
-              ru: "Он зарабатывает на жизнь тем, что он музыкант.",
+              ru: "Он зарабатывает на жизнь как музыкант.",
             },
           ]}
         />
@@ -307,11 +307,11 @@ export function IntermediateLesson13Part1() {
               en: "Don’t think that the {{drums}} are easy to play.",
             },
             {
-              ru: "Многие люди учатся играть на инструментах.",
+              ru: "Многие люди учатся играть на инструменте.",
               en: "Many people learn to play an {{instrument}}.",
             },
             {
-              ru: "Дирижер был недоволен тем, как играет оркестр.",
+              ru: "Дирижер был недоволен тем, как играл оркестр.",
               en: "The {{conductor}} was not satisfied with the way the orchestra played.",
             },
             {
@@ -327,7 +327,7 @@ export function IntermediateLesson13Part1() {
               en: "That {{group}} no longer exists.",
             },
             {
-              ru: "Ритм этой музыки очень волнует.",
+              ru: "Ритм музыки очень волнует.",
               en: "The {{beat}} of the music is very exciting.",
             },
             {
@@ -343,7 +343,7 @@ export function IntermediateLesson13Part1() {
               en: "Who is the {{drummer}} of this group?",
             },
             {
-              ru: "Только небольшое число музыкантов становится богатыми.",
+              ru: "Только небольшое число музыкантов становится очень богатыми.",
               en: "Only a few {{musicians}} become very rich.",
             },
           ]}
@@ -378,7 +378,7 @@ export function IntermediateLesson13Part1() {
           items={[
             {
               en: "The group was loudly cheered.",
-              ru: "Группу громко приветствовали.",
+              ru: "Группу громко поддерживали.",
             },
             { en: "He is a popular writer.", ru: "Он-популярный писатель." },
             {
@@ -465,7 +465,7 @@ export function IntermediateLesson13Part1() {
               en: "Mr. Brown is a {{middle-aged}} man.",
             },
             {
-              ru: "Она предпочитает классическую музыку популярной.",
+              ru: "Она предпочитает классическую музыку поп-музыке.",
               en: "She prefers {{classical}} music to pop music.",
             },
           ]}
@@ -482,9 +482,9 @@ export function IntermediateLesson13Part1() {
           items={[
             {
               en: "You may spend all of the money.",
-              ru: "Ты можешь потратить все эти деньги.",
+              ru: "Ты можешь потратить все деньги.",
             },
-            { en: "May I sit down?", ru: "Можно садиться?" },
+            { en: "May I sit down?", ru: "Можно мне сесть?" },
             { en: "They may arrive early.", ru: "Они могут приехать рано." },
             {
               en: "It may rain this afternoon.",
@@ -606,11 +606,11 @@ export function IntermediateLesson13Part1() {
               en: "{{You may borrow my records.}}",
             },
             {
-              ru: "Тебе разрешат присутствовать на этом митинге?",
+              ru: "Тебе разрешат присутствовать на собрании?",
               en: "{{Will you be allowed to attend the meeting?}}",
             },
             {
-              ru: "Она сказала, что, возможно, она уйдет через четверть часа.",
+              ru: "Она сказала, что, возможно, уйдет через четверть часа.",
               en: "{{She said that she might leave in a quarter of an hour.}}",
             },
             {

@@ -87,7 +87,7 @@ export function IntermediateLesson30Part1() {
                 en: "We got there {{just in time}} to catch the train.",
               },
               {
-                ru: "Ты очень пренебрегаешь своим здоровьем.",
+                ru: "Ты сильно пренебрегал своим здоровьем.",
                 en: "You have badly {{neglected}} your health.",
               },
               {
@@ -119,7 +119,7 @@ export function IntermediateLesson30Part1() {
                 en: "Don’t hurry: there’s {{plenty of time}}.",
               },
               {
-                ru: "Жаль терять так много еды.",
+                ru: "Жаль тратить столько еды впустую.",
                 en: "It’s a pity {{to waste}} so much food.",
               },
             ]}
@@ -143,7 +143,7 @@ export function IntermediateLesson30Part1() {
               en: "{{She thinks we may not notice it.}}",
             },
             {
-              ru: "Много недель мы ничего не слышали о них.",
+              ru: "Мы не получаем от них вестей уже много недель.",
               en: "{{We haven’t heard from them for weeks.}}",
             },
             {
@@ -159,7 +159,7 @@ export function IntermediateLesson30Part1() {
               en: "{{We all despise people who do such horrible things.}}",
             },
             {
-              ru: "Я слышал, многое изменилось в твоей стране.",
+              ru: "Я слышал, что в твоей стране произошли изменения.",
               en: "{{I’ve heard things have changed in your country.}}",
             },
             {
@@ -167,11 +167,11 @@ export function IntermediateLesson30Part1() {
               en: "{{He feels there is no reason at all for doing it.}}",
             },
             {
-              ru: "Действительно ли она ненавидит его так сильно?",
+              ru: "Она ненавидит его так сильно?",
               en: "{{Does she hate him that much?}}",
             },
             {
-              ru: "Доктор щупал мой пульс, когда его позвали к телефону.",
+              ru: "Доктор щупал мой пульс, когда кто-то позвал его к телефону.",
               en: "{{The doctor was feeling my pulse when someone called him to the phone.}}",
             },
             {
@@ -267,7 +267,7 @@ export function IntermediateLesson30Part1() {
           items={[
             {
               en: "He did all kinds of **odd jobs** that year.",
-              ru: "В тот год он брался за всякие разовые работы.",
+              ru: "В тот год он выполнял всевозможные случайные работы.",
             },
             {
               en: "The **remainder** is eight.",
@@ -338,11 +338,11 @@ export function IntermediateLesson30Part1() {
               en: "Are you good at {{multiplication}}?",
             },
             {
-              ru: "Карманные калькуляторы уже недорогие.",
+              ru: "Карманные калькуляторы больше не стоят дорого.",
               en: "{{Pocket calculators}} are no longer expensive.",
             },
             {
-              ru: "Мог бы ты продиктовать эти цифры?",
+              ru: "Мог бы ты продиктовать те цифры?",
               en: "Could you dictate those {{figures}}?",
             },
             {
@@ -412,7 +412,7 @@ export function IntermediateLesson30Part1() {
             { en: "2.15 is a decimal number.", ru: "2,15 - десятичное число." },
             {
               en: "How much has been subtracted from it?",
-              ru: "Сколько от этого отняли?",
+              ru: "Сколько из этого вычли?",
             },
             { en: "Twelve is an even number.", ru: "Двенадцать - четное число." },
             {
@@ -422,7 +422,7 @@ export function IntermediateLesson30Part1() {
             { en: "Nine is an odd number.", ru: "Девять - нечетное число." },
             {
               en: "How much do I have to add to arrive at your gross income?",
-              ru: "Сколько я должен добавить, чтобы получить твой валовой доход?",
+              ru: "Сколько я должен прибавить, чтобы получить твой валовой доход?",
             },
             { en: "3/4 is a common fraction.", ru: "3/4 - это простая дробь." },
             {
@@ -462,7 +462,7 @@ export function IntermediateLesson30Part1() {
               en: "Twenty {{minus}} five is fifteen.",
             },
             {
-              ru: "Она добавила, что, так или иначе, было уже поздно.",
+              ru: "Она добавила, что, так или иначе, было слишком поздно.",
               en: "She {{added}} that it was too late anyway.",
             },
             {
@@ -470,7 +470,7 @@ export function IntermediateLesson30Part1() {
               en: "Four and six are {{even}} numbers.",
             },
             {
-              ru: "В течение этих трудных лет наши проблемы умножились.",
+              ru: "В течение тех трудных лет наши проблемы умножились.",
               en: "During those difficult years our problems {{multiplied}}.",
             },
             {
@@ -608,7 +608,7 @@ export function IntermediateLesson30Part1() {
               en: "{{Everybody was against his proposal.}}",
             },
             {
-              ru: "В последний раз мы дошли *до* конца страницы.",
+              ru: "В прошлый раз мы дошли *до* конца страницы.",
               en: "{{Last time we got as far as the bottom of the page.}}",
             },
             {
@@ -649,7 +649,7 @@ export function IntermediateLesson30Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Это великолепный случай, чтобы с ним познакомиться.",
+              ru: "Это великолепная возможность с ним познакомиться.",
               en: "This is a {{splendid}} opportunity to make his acquaintance.",
             },
             {
@@ -657,7 +657,7 @@ export function IntermediateLesson30Part1() {
               en: "I can’t doubt the {{candour}} of his words.",
             },
             {
-              ru: "Это было очень ужасное переживание.",
+              ru: "Это было крайне ужасное переживание.",
               en: "It was a most {{horrible}} experience.",
             },
             {
@@ -669,7 +669,7 @@ export function IntermediateLesson30Part1() {
               en: "How can we stir her from her {{languor}}?",
             },
             {
-              ru: "Располагая горсткой людей, они сделали мужественную попытку обороны города.",
+              ru: "Имея всего горстку людей, они предприняли доблестную попытку защитить город.",
               en: "They made a {{valiant}} attempt to defend the town with only a handful of men.",
             },
             {
@@ -681,11 +681,11 @@ export function IntermediateLesson30Part1() {
               en: "Can you give me your {{candid}} opinion?",
             },
             {
-              ru: "Мне редко приходилось видеть такую грязную комнату.",
+              ru: "Я редко видел такую грязную комнату.",
               en: "I have seldom seen such a {{squalid}} room.",
             },
             {
-              ru: "Мы удивляемся энергии его представления.",
+              ru: "Мы восхищаемся энергией его выступления.",
               en: "We admire the {{vigour}} of his performance.",
             },
             {
@@ -693,12 +693,12 @@ export function IntermediateLesson30Part1() {
               en: "Such a climate makes you {{languid}}.",
             },
             {
-              ru: "Великолепие сцены нас поразило.",
+              ru: "Великолепие сцены произвело на нас впечатление.",
               en: "The {{splendour}} of the scene impressed us.",
             },
             { ru: "Тебе нравятся фильмы ужасов?", en: "Do you like {{horror}} films?" },
             {
-              ru: "Мы никогда не забудем мужество тех солдат.",
+              ru: "Мы никогда не забудем доблесть тех солдат.",
               en: "We shall never forget the {{valour}} of those soldiers.",
             },
           ]}
@@ -716,11 +716,11 @@ export function IntermediateLesson30Part1() {
           items={[
             {
               en: "1. He came running **down** the staircase.",
-              ru: "Он сбежал по ступенькам.",
+              ru: "Он сбежал по лестнице.",
             },
             {
               en: "2. Put that dangerous weapon **down**!",
-              ru: "Опусти это опасное оружие!",
+              ru: "Положи то опасное оружие!",
             },
             {
               en: "1. I think he is **in** the cellar now.",
@@ -753,7 +753,7 @@ export function IntermediateLesson30Part1() {
             },
             {
               en: "2. Won’t you **come along**?",
-              ru: "Не зайдете ли Вы?",
+              ru: "Не присоединитесь ли Вы?",
             },
             {
               en: "1. Sunlight fell **through** the window.",
@@ -769,7 +769,7 @@ export function IntermediateLesson30Part1() {
             },
             {
               en: "2. He **looked round** to see who was following him.",
-              ru: "Он оглянулся, чтобы увидеть, кто за ним идет.",
+              ru: "Он оглянулся, чтобы увидеть, кто за ним шел.",
             },
             {
               en: "1. She fell **off** a horse last week.",
@@ -805,7 +805,7 @@ export function IntermediateLesson30Part1() {
               en: "{{The only possibility was to swim across.}}",
             },
             {
-              ru: "Прочти внимательно все это письмо.",
+              ru: "Внимательно прочти письмо целиком.",
               en: "{{Read the letter carefully through.}}",
             },
             {
@@ -817,7 +817,7 @@ export function IntermediateLesson30Part1() {
               en: "{{This game can be played all year round.}}",
             },
             {
-              ru: "Мы должны найти способ обойти это препятствие.",
+              ru: "Мы должны найти способ обойти эту трудность.",
               en: "{{We have to find a way round the difficulty.}}",
             },
           ]}
@@ -875,7 +875,7 @@ export function IntermediateLesson30Part1() {
               en: "The change was hardly {{perceptible}}.",
             },
             {
-              ru: "Твой почерк вполне разборчивый.",
+              ru: "Твой почерк совершенно разборчивый.",
               en: "Your handwriting is perfectly {{legible}}.",
             },
             {
@@ -917,13 +917,13 @@ export function IntermediateLesson30Part1() {
               ru: "Ближе к концу путешествия я становился все более нетерпеливым.",
               en: "{{Towards the end of the journey I was growing more and more impatient.}}",
             },
-            { ru: "У нас был откровенный разговор.", en: "{{We had a candid talk.}}" },
+            { ru: "У нас был искренний разговор.", en: "{{We had a candid talk.}}" },
             {
-              ru: "Зрелище было настолько жутким, что не поддавалось описанию.",
+              ru: "Ужас сцены невозможно было передать словами.",
               en: "{{The horror of the scene was too much for words.}}",
             },
             {
-              ru: "После еды мы со свежими силами вернулись к работе.",
+              ru: "После еды мы с новой энергией вернулись к работе.",
               en: "{{After the meal we resumed our work with fresh vigour.}}",
             },
             {
@@ -949,7 +949,7 @@ export function IntermediateLesson30Part1() {
             },
             { ru: "Он подлый человек.", en: "{{He is a contemptible person.}}" },
             {
-              ru: "Есть ли какое-нибудь заметное улучшение?",
+              ru: "Есть ли какое-нибудь ощутимое улучшение?",
               en: "{{Is there any perceptible improvement?}}",
             },
             {

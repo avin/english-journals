@@ -16,11 +16,11 @@ export function IntermediateLesson10Part2() {
               en: "{{The bookseller has broken his arm.}}",
             },
             {
-              ru: "Грабители ударили (этого) аптекаря по голове. (страд. залог)",
+              ru: "(Этот) Аптекарь был ударен грабителями по голове. (страд. залог)",
               en: "{{The chemist was hit on the head by the burglars.}}",
             },
             {
-              ru: "Куда ты положил свои канцелярские принадлежности?",
+              ru: "Куда ты положил те свои канцтовары?",
               en: "{{Where have you put that stationery of yours?}}",
             },
             {
@@ -68,7 +68,7 @@ export function IntermediateLesson10Part2() {
               en: "{{Does it also apply to us? I don’t believe so.}}",
             },
             {
-              ru: "Этот профсоюз требовал или более высоких заработков, или более раннего срока выхода на пенсию.",
+              ru: "Профсоюз требовал более высокой заработной платы или более раннего выхода на пенсию.",
               en: "{{The trade union demanded higher wages or earlier retirement.}}",
             },
             {
@@ -80,7 +80,7 @@ export function IntermediateLesson10Part2() {
               en: "{{It is neither possible nor profitable.}}",
             },
             {
-              ru: "Они не пойдут по магазинам, ведь так?",
+              ru: "Они не пойдут по магазинам, не так ли?",
               en: "{{They won’t go shopping, will they?}}",
             },
             {

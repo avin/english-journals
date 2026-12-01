@@ -46,7 +46,7 @@ export function IntermediateLesson09Part1() {
                 en: "My {{bookcase}} is getting too small for all my books.",
               },
               {
-                ru: "В офисе нужно носить галстук.",
+                ru: "В офисе тебе нужно носить галстук.",
                 en: "At the office you have to wear a {{tie}}.",
               },
               { ru: "Какого размера эта рубашка?", en: "What size is this {{shirt}}?" },
@@ -69,7 +69,7 @@ export function IntermediateLesson09Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "А теперь давай пойдем *вниз*.",
+                ru: "Давай теперь пойдем *вниз*.",
                 en: "Let’s go {{downstairs}} now.",
               },
               {
@@ -229,7 +229,7 @@ export function IntermediateLesson09Part1() {
               en: "By {{whom}} was it written?",
             },
             {
-              ru: "*Кого* из людей на этой фотографии ты узнаёшь?",
+              ru: "*Какого* человека на этой фотографии ты узнаёшь?",
               en: "{{Which}} person in this photograph do you recognise?",
             },
           ]}
@@ -311,7 +311,7 @@ export function IntermediateLesson09Part1() {
             },
             {
               en: "The **factory workers** met last night.",
-              ru: "Работники фабрики встретились вчера вечером.",
+              ru: "Рабочие фабрики встретились прошлой ночью.",
             },
             {
               en: "**Dockers** have to work hard.",
@@ -354,7 +354,7 @@ export function IntermediateLesson09Part1() {
               en: "What tools does a {{plumber}} use?",
             },
             {
-              ru: "Я ожидаю увольнения в любой момент.",
+              ru: "Я ожидаю своего увольнения в любой момент.",
               en: "I’m expecting my {{discharge}} at any moment.",
             },
             {
@@ -370,7 +370,7 @@ export function IntermediateLesson09Part1() {
               en: "Good {{tradesmen}} can earn high wages.",
             },
             {
-              ru: "На том автомобильном заводе нужно гораздо больше рабочих.",
+              ru: "Тому автомобильному заводу нужно гораздо больше рабочих.",
               en: "That car factory needs a lot more {{factory}} workers.",
             },
           ]}
@@ -436,7 +436,7 @@ export function IntermediateLesson09Part1() {
             },
             {
               en: "I’m glad I have a **regular** job.",
-              ru: "Я рада, что у меня есть постоянная работа.",
+              ru: "Я рада, что у меня постоянная работа.",
             },
             {
               en: "Who can repair our **leaking** roof?",
@@ -464,7 +464,7 @@ export function IntermediateLesson09Part1() {
             },
             { ru: "С какой целью они бастуют?", en: "What do they {{strike}} for?" },
             {
-              ru: "(Эти) Безработные больше не будут молчать.",
+              ru: "(Эти) Безработные не будут молчать еще долго.",
               en: "The {{unemployed}} will not be quiet much longer.",
             },
             {
@@ -571,7 +571,7 @@ export function IntermediateLesson09Part1() {
             },
             {
               en: "This is **the colleague of mine** that I told you about.",
-              ru: "Это тот *мой коллега*, о котором я тебе говорил.",
+              ru: "Это *мой коллега*, о котором я тебе говорил.",
             },
           ]}
         />
@@ -618,7 +618,7 @@ export function IntermediateLesson09Part1() {
             },
             {
               en: "Choose **whichever** school suits the children best.",
-              ru: "Выберите школу, которая лучше всего подходит детям.",
+              ru: "Выберите любую школу, которая лучше всего подходит детям.",
             },
           ]}
         />
@@ -664,7 +664,7 @@ export function IntermediateLesson09Part1() {
               en: "{{Whoever would do such a thing?}}",
             },
             {
-              ru: "Какие часы выбрать, цифровые или те золотые?",
+              ru: "Какие часы мне выбрать, цифровые или те золотые?",
               en: "{{Which watch should I choose, the digital one or that gold one?}}",
             },
           ]}

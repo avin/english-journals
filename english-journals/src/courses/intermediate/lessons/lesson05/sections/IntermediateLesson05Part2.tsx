@@ -66,7 +66,7 @@ export function IntermediateLesson05Part2() {
                 en: "She writes all the letters at that {{desk}}.",
               },
               {
-                ru: "Вы можете присмотреть за ребенком в течение дня?",
+                ru: "Вы можете присмотреть за ребенком один день?",
                 en: "Can you look after the {{baby}} for a day?",
               },
               {
@@ -92,7 +92,7 @@ export function IntermediateLesson05Part2() {
                 en: "You can do the job {{with}} these tools.",
               },
               {
-                ru: "(Эта) Кошка *не ела* неделю.",
+                ru: "(Эта) Кошка *не ест* неделю.",
                 en: "The cat hasn’t {{eaten}} for a week.",
               },
               {
@@ -116,7 +116,7 @@ export function IntermediateLesson05Part2() {
                 en: "Don’t forget to {{bring}} the money.",
               },
               {
-                ru: "Мы можем разместить *двенадцать* человек.",
+                ru: "Мы можем вместить *двенадцать* человек.",
                 en: "We can accommodate {{twelve}} people.",
               },
               {
@@ -170,7 +170,7 @@ export function IntermediateLesson05Part2() {
               en: "{{The information was given too late.}}",
             },
             {
-              ru: "Какой прогресс был достигнут?",
+              ru: "Насколько большой прогресс был достигнут?",
               en: "{{How much progress has been made?}}",
             },
             { ru: "Ее силы были истощены.", en: "{{Her strength was exhausted.}}" },
@@ -211,7 +211,7 @@ export function IntermediateLesson05Part2() {
               en: "{{What are the children’s ages?}}",
             },
             {
-              ru: "Сколько у тебя пар ботинок?",
+              ru: "Сколько у тебя пар туфель?",
               en: "{{How many pairs of shoes have you got?}}",
             },
             {
@@ -293,7 +293,7 @@ export function IntermediateLesson05Part2() {
             },
             {
               en: "The Sun is an average **star**.",
-              ru: "Солнце - это обычная звезда.",
+              ru: "Солнце - это средняя звезда.",
             },
             {
               en: "The plane is armed with **missiles**.",
@@ -332,7 +332,7 @@ export function IntermediateLesson05Part2() {
               en: "With {{radar}} you can see in the dark.",
             },
             {
-              ru: "Чтобы поразить цель, была нужна лишь одна ракета.",
+              ru: "Чтобы уничтожить цель, была нужна лишь одна ракета.",
               en: "Only one {{missile}} was necessary to destroy the target.",
             },
             {
@@ -353,7 +353,7 @@ export function IntermediateLesson05Part2() {
             },
             { ru: "Они ели молча.", en: "They were eating in {{silence}}." },
             {
-              ru: "При температуре ниже нуля вода становится твердой.",
+              ru: "При температуре ниже нуля вода твердая.",
               en: "At temperatures below zero water is a {{solid}}.",
             },
             {
@@ -365,7 +365,7 @@ export function IntermediateLesson05Part2() {
               en: "{{Radiation}} comes from the Sun.",
             },
             {
-              ru: "После обнаружения золота многие люди пришли в (этот) город.",
+              ru: "После открытия золота многие люди пришли в (этот) город.",
               en: "After the {{discovery}} of gold many people came to the town.",
             },
           ]}
@@ -440,7 +440,7 @@ export function IntermediateLesson05Part2() {
             },
             {
               en: "In 1969 people walked on the **lunar** surface for the first time.",
-              ru: "В 1969 году люди впервые ступили на поверхность Луны.",
+              ru: "В 1969 году люди впервые ходили по лунной поверхности.",
             },
             {
               en: "Some parts of the Earth have not been **explored** yet.",
@@ -456,7 +456,7 @@ export function IntermediateLesson05Part2() {
             },
             {
               en: "The Moon is a **silent** world.",
-              ru: "Луна - это мир безмолвия.",
+              ru: "Луна - это безмолвный мир.",
             },
             {
               en: "The **solar** surface is not solid.",
@@ -635,11 +635,11 @@ export function IntermediateLesson05Part2() {
           items={[
             {
               en: "That **family has lived** here for two centuries.",
-              ru: "Та семья живет здесь на протяжении уже двух столетий.",
+              ru: "Та семья живет здесь на протяжении двух столетий.",
             },
             {
               en: "The **family were enjoying** the sun after work.",
-              ru: "Вся семья (имеется в виду: все члены семьи) наслаждалась солнцем после работы.",
+              ru: "Семья (имеется в виду: все члены семьи) наслаждалась солнцем после работы.",
             },
           ]}
         />

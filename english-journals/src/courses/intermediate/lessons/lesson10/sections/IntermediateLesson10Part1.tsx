@@ -58,7 +58,7 @@ export function IntermediateLesson10Part1() {
                 en: "How many {{typists}} are employed at this office?",
               },
               {
-                ru: "Газета сегодня утром пришла поздно.",
+                ru: "Газета сегодня утром опоздала.",
                 en: "The {{newspaper}} was late this morning.",
               },
               {
@@ -157,7 +157,7 @@ export function IntermediateLesson10Part1() {
               en: "People {{who/that}} drive too fast are dangerous to others.",
             },
             {
-              ru: "Человек, *который* обвинил Вас, сам это сделал.",
+              ru: "Человек, *который* обвинил Вас, сам сделал это раньше.",
               en: "The man {{who/that}} accused you had done it himself.",
             },
             {
@@ -283,7 +283,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "He has been **a bookseller** all his life.",
-              ru: "Всю жизнь он был продавцом книг.",
+              ru: "Всю жизнь он работает продавцом книг.",
             },
             {
               en: "These **articles** are sold at a discount.",
@@ -318,7 +318,7 @@ export function IntermediateLesson10Part1() {
               en: "There is little left of our {{stock}}.",
             },
             {
-              ru: "Продавец книг сказал, что эту книгу стоит купить.",
+              ru: "Продавец книг сказал, что книгу стоит купить.",
               en: "The {{bookseller}} said that the book was worth buying.",
             },
             {
@@ -389,7 +389,7 @@ export function IntermediateLesson10Part1() {
           items={[
             {
               en: "There is **considerable** demand for it.",
-              ru: "На это (есть) большой спрос.",
+              ru: "На это (есть) значительный спрос.",
             },
             {
               en: "Let’s **go shopping** this afternoon.",
@@ -397,11 +397,11 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "These prices are quite **reasonable**.",
-              ru: "Эти цены вполне умеренны.",
+              ru: "Эти цены вполне разумны.",
             },
             {
               en: "What medicine has the doctor **prescribed**?",
-              ru: "Какое лекарство прописал доктор?",
+              ru: "Какое лекарство выписал доктор?",
             },
             {
               en: "This bag is **rather** heavy.",
@@ -409,11 +409,11 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "We can **supply** those articles again.",
-              ru: "Мы снова можем поставлять те товары.",
+              ru: "Мы снова можем поставлять те вещи.",
             },
             {
               en: "I am afraid they are **sold out** at the moment.",
-              ru: "Боюсь, что сейчас они уже проданы.",
+              ru: "Боюсь, что сейчас они проданы.",
             },
             {
               en: "I have been too long **in debt**.",
@@ -429,7 +429,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "The articles are **displayed** in the shop-window.",
-              ru: "Эти вещи демонстрируются в (этой) витрине.",
+              ru: "Вещи демонстрируются в (этой) витрине.",
             },
             {
               en: "We **advised** the customer not to buy the most expensive radio.",
@@ -448,11 +448,11 @@ export function IntermediateLesson10Part1() {
               en: "It is good that our business is no longer {{in debt}}.",
             },
             {
-              ru: "Пожалуйста, уйди, если не можешь быть рассудительным.",
+              ru: "Пожалуйста, уйди, если не можешь быть разумным.",
               en: "Please go away if you can’t be {{reasonable}}.",
             },
             {
-              ru: "Мы можем поставить вам товары, если они всё ещё нужны Вам.",
+              ru: "Мы можем поставить вам товары, если вы всё ещё хотите их получить.",
               en: "We can {{supply}} the goods if you still want them.",
             },
             {
@@ -477,7 +477,7 @@ export function IntermediateLesson10Part1() {
             },
             { ru: "Что он советовал?", en: "What did he {{advise}}?" },
             {
-              ru: "Пожалуйста, пропишите более сильное лекарство, доктор.",
+              ru: "Пожалуйста, выпишите более сильное лекарство, доктор.",
               en: "Please {{prescribe}} a stronger medicine, doctor.",
             },
             {
@@ -591,11 +591,11 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "I don’t know if it is easy, but **I hope so**.",
-              ru: "Я не знаю, легко ли это будет (сделать), но надеюсь на это.",
+              ru: "Я не знаю, легко ли это (сделать), но надеюсь на это.",
             },
             {
               en: "We asked him to help us, and **he did so**.",
-              ru: "Мы попросили его помочь, и он так и сделал.",
+              ru: "Мы попросили его помочь нам, и он так и сделал.",
             },
             {
               en: "Is it going to be cold? - **I am afraid so**.",
@@ -623,15 +623,15 @@ export function IntermediateLesson10Part1() {
           items={[
             {
               en: "**Either** you pay **or** you leave.",
-              ru: "Или плати, или уходи.",
+              ru: "Или ты платишь, или уходишь.",
             },
             {
               en: "You must choose **either** this **or** that.",
-              ru: "Ты должен выбрать или то, или это.",
+              ru: "Ты должен выбрать или это, или то.",
             },
             {
               en: "**Either** my sister **or** I will go.",
-              ru: "Пойду или я, или моя сестра.",
+              ru: "Пойдёт или моя сестра, или я.",
             },
           ]}
         />
@@ -663,7 +663,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "They **neither** saw **nor** heard the planes.",
-              ru: "Они и не видели, и не слышали этих самолётов.",
+              ru: "Они не видели и не слышали самолётов.",
             },
           ]}
         />
@@ -682,7 +682,7 @@ export function IntermediateLesson10Part1() {
             { en: "Whitsun", ru: "Троица" },
             { en: "Whitsunday", ru: "Первый день Троицы (воскресенье)" },
             { en: "Whitmonday", ru: "Второй день Троицы (понедельник)" },
-            { en: "All Saints’ Day", ru: "Праздник всех Святых" },
+            { en: "All Saints’ Day", ru: "День Всех Святых" },
             { en: "Christmas", ru: "Рождество" },
             { en: "Christmas Eve", ru: "канун Рождества" },
             { en: "Christmas Day", ru: "Рождество (первый день)" },
@@ -800,7 +800,7 @@ export function IntermediateLesson10Part1() {
             },
             {
               en: "You think you have worked hard, **do you**?",
-              ru: "Ты думаешь, ты хорошо поработал, не так ли?",
+              ru: "Ты думаешь, что усердно поработал, не так ли?",
             },
             {
               en: "You were late, **were you**?",
@@ -826,7 +826,7 @@ export function IntermediateLesson10Part1() {
               en: "{{These shoes have been mended well. So they have.}}",
             },
             {
-              ru: "Тот сантехник часто берет слишком много денег. Так он и делает.",
+              ru: "Тот слесарь часто берет слишком много денег. Так он и делает.",
               en: "{{That plumber often charges too much. So he does.}}",
             },
             {
@@ -834,7 +834,7 @@ export function IntermediateLesson10Part1() {
               en: "{{Their business is thriving. So it is.}}",
             },
             {
-              ru: "Вы хороший торговец, и он тоже.",
+              ru: "Вы хороший лавочник, и он тоже.",
               en: "{{You are a good tradesman, and so is he.}}",
             },
             {
@@ -842,15 +842,15 @@ export function IntermediateLesson10Part1() {
               en: "{{They are underpaid, and so are we.}}",
             },
             {
-              ru: "Он даёт работу многим женщинам, и другие работодатели тоже.",
+              ru: "Он принимает на работу многих женщин, и другие работодатели тоже.",
               en: "{{He employs many women, and so do the other employers.}}",
             },
             {
-              ru: "Теперь стол стал сухим, и я надеюсь, ты его в таком виде и сохранишь.",
+              ru: "Теперь стол сухой, и я надеюсь, ты сохранишь его таким.",
               en: "{{The table is dry now, and I hope you will keep it so.}}",
             },
             {
-              ru: "Они скоро вернутся? Я думаю, да.",
+              ru: "Они скоро вернутся? Я предполагаю, что да.",
               en: "{{Will they return soon? I suppose so.}}",
             },
             {
@@ -866,7 +866,7 @@ export function IntermediateLesson10Part1() {
               en: "{{He hasn’t got a regular job either.}}",
             },
             {
-              ru: "Ни почтальоны, ни докеры не получат повышения.",
+              ru: "Ни почтальоны, ни докеры не получат повышения зарплаты.",
               en: "{{Neither the postmen nor the dockers will get a pay rise.}}",
             },
             {
@@ -886,7 +886,7 @@ export function IntermediateLesson10Part1() {
               en: "{{Your job is only a temporary one, isn’t it?}}",
             },
             {
-              ru: "Это и чинить не стоит, не так ли?",
+              ru: "Это не стоит чинить, не так ли?",
               en: "{{It isn’t worth mending, is it?}}",
             },
             {

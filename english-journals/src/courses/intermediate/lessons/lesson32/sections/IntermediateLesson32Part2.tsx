@@ -15,11 +15,11 @@ export function IntermediateLesson32Part2() {
             },
             {
               en: "We have to cope with an unexpected increase in prices.",
-              ru: "{{Мы должны справиться с этим неожиданным повышением цен.}}",
+              ru: "{{Мы должны справиться с неожиданным повышением цен.}}",
             },
             {
               en: "How much longer do we have to put up with his rude remarks?",
-              ru: "{{Как долго мы еще должны переносить его невежливые замечания?}}",
+              ru: "{{Как долго еще мы должны переносить его грубые замечания?}}",
             },
             {
               en: "You have to allow for his lack of experience.",
@@ -39,7 +39,7 @@ export function IntermediateLesson32Part2() {
             },
             {
               en: "Judging by what you say there is little time left.",
-              ru: "{{Судя по тому, что ты говоришь, осталось немного времени.}}",
+              ru: "{{Судя по тому, что ты говоришь, осталось мало времени.}}",
             },
             {
               en: "Potatoes originate from America.",
@@ -52,7 +52,7 @@ export function IntermediateLesson32Part2() {
             },
             {
               en: "Has it ever occurred to you that you might be badly paid for this work?",
-              ru: "{{Приходило ли тебе на ум, что тебе плохо платят за эту работу?}}",
+              ru: "{{Приходило ли тебе на ум, что тебе могут плохо платить за эту работу?}}",
             },
             {
               en: "Where can I dispose of this?",
@@ -91,7 +91,7 @@ export function IntermediateLesson32Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Наши заработки не поспевают за стоимостью жизни.",
+              ru: "Наши заработки не поспели за стоимостью жизни.",
               en: "{{Our wages have not kept up with the cost of living.}}",
             },
             {
@@ -115,7 +115,7 @@ export function IntermediateLesson32Part2() {
               en: "{{Let’s refrain from demanding even more money.}}",
             },
             {
-              ru: "К счастью, мне удалось удержать его от глупостей.",
+              ru: "К счастью, мне удалось удержать его от совершения какой-либо глупости.",
               en: "{{Fortunately I was able to prevent him from doing anything stupid.}}",
             },
             {
@@ -139,7 +139,7 @@ export function IntermediateLesson32Part2() {
               en: "{{Many workmen complain of the tools they have to work with.}}",
             },
             {
-              ru: "Моему шефу не понравилось, что я ушел раньше в тот день.",
+              ru: "Мой шеф не одобрил того, что я ушел раньше в тот день.",
               en: "{{My boss didn’t approve of my leaving earlier that day.}}",
             },
             {
@@ -147,16 +147,16 @@ export function IntermediateLesson32Part2() {
               en: "{{I’m disgusted at his laziness.}}",
             },
             {
-              ru: "Нет смысла стрелять в это на таком большом расстоянии.",
+              ru: "Нет смысла стрелять в это со слишком большого расстояния.",
               en: "{{It’s no use firing at it from too great a distance.}}",
             },
             {
               ru: "Хорошего водопроводчика трудно найти.",
               en: "{{A good plumber is hard to come by.}}",
             },
-            { ru: "Что ты имеешь в виду?", en: "{{What do you mean by that?}}" },
+            { ru: "Что ты имеешь в виду под этим?", en: "{{What do you mean by that?}}" },
             {
-              ru: "Я не буду долго останавливаться на истории нашего предприятия.",
+              ru: "Я не буду слишком долго останавливаться на истории нашего предприятия.",
               en: "{{I shall not dwell too long on the history of our business.}}",
             },
           ]}

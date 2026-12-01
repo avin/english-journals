@@ -26,7 +26,7 @@ export function IntermediateLesson18Part1() {
                 en: "Put it in the {{oven}} for 10 minutes.",
               },
               {
-                ru: "В кухне на стенах мне хотелось бы (иметь) кафель.",
+                ru: "Мне хотелось бы (иметь) кафель на стене моей кухни.",
                 en: "I would like to have {{tiles}} on the wall of my kitchen.",
               },
               {
@@ -42,7 +42,7 @@ export function IntermediateLesson18Part1() {
                 en: "I can’t use this dirty {{towel}}.",
               },
               {
-                ru: "Поставь эти тарелки опять в буфет.",
+                ru: "Поставь тарелки опять в буфет.",
                 en: "Put the plates back in the {{cupboard}}.",
               },
               { ru: "Кто сломал этот кран?", en: "Who has broken this {{tap}}?" },
@@ -93,7 +93,7 @@ export function IntermediateLesson18Part1() {
                 en: "Will you {{peel}} these potatoes for me?",
               },
               {
-                ru: "Невозможно вымыть жирные тарелки холодной водой.",
+                ru: "Ты не можешь вымыть жирные тарелки холодной водой.",
                 en: "You can’t clean {{greasy}} plates in cold water.",
               },
               {
@@ -464,11 +464,11 @@ export function IntermediateLesson18Part1() {
               en: "That biblical line has often been {{quoted}}.",
             },
             {
-              ru: "У него хороший голос для декламации стихов.",
+              ru: "У него хороший голос для чтения стихов наизусть.",
               en: "He has a good voice for {{reciting}} poems.",
             },
             {
-              ru: "Ты не переведешь это для меня на польский?",
+              ru: "Ты переведёшь, пожалуйста, это на польский для меня?",
               en: "Will you please {{translate}} that into Polish for me?",
             },
             {
@@ -631,11 +631,11 @@ export function IntermediateLesson18Part1() {
             },
             {
               en: "They **took** __sufficient__ **notice** of it.",
-              ru: "Они достаточно хорошо подметили это.",
+              ru: "Они уделили этому достаточно внимания.",
             },
             {
               en: "Sufficient notice was taken of it.",
-              ru: "Это было достаточно хорошо подмечено.",
+              ru: "Этому было уделено достаточно внимания.",
             },
             {
               en: "We **took** __good__ **care of** the patient.",
@@ -725,11 +725,11 @@ export function IntermediateLesson18Part1() {
             },
             {
               en: "The brown shoes **fit** __me__.",
-              ru: "Эти коричневые туфли __мне__ *подходят*.",
+              ru: "Коричневые туфли __мне__ *подходят*.",
             },
             {
               en: "The novel **consists of** __four chapters__.",
-              ru: "Этот роман *состоит из* __четырёх глав__.",
+              ru: "Роман *состоит из* __четырёх глав__.",
             },
             {
               en: "They **have** __two cars__.",
@@ -787,7 +787,7 @@ export function IntermediateLesson18Part1() {
               en: "{{That child resembles their parents very much.}}",
             },
             {
-              ru: "Тому, что перевод так плох, уже ничем не поможешь.",
+              ru: "Тому, что перевод так плох, ничем не поможешь.",
               en: "{{It can’t be helped that the translation is so bad.}}",
             },
             {
@@ -817,7 +817,7 @@ export function IntermediateLesson18Part1() {
               en: "{{The picture was taken from the wall.}}",
             },
             {
-              ru: "Сколько в нём глав?",
+              ru: "Из скольких глав он состоит?",
               en: "{{How many chapters does it consist of?}}",
             },
             {

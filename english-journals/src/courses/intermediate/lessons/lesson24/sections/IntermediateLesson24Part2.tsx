@@ -30,11 +30,11 @@ export function IntermediateLesson24Part2() {
             },
             {
               en: "We prefer to go on foot because otherwise we will be there much too early.",
-              ru: "{{Мы предпочитаем идти пешком, так как в противном случае мы будем там слишком рано.}}",
+              ru: "{{Мы предпочитаем идти пешком, так как в противном случае мы будем там намного раньше, чем нужно.}}",
             },
             {
               en: "I need to look up a few telephone numbers.",
-              ru: "{{Я должен найти несколько телефонных номеров.}}",
+              ru: "{{Мне нужно поискать несколько телефонных номеров.}}",
             },
             {
               en: "This shirt needs ironing.",
@@ -62,11 +62,11 @@ export function IntermediateLesson24Part2() {
             },
             {
               en: "He forgot that he had enclosed it in his previous letter.",
-              ru: "{{Он забыл, что приложил это к предыдущему письму.}}",
+              ru: "{{Он забыл, что приложил это к своему предыдущему письму.}}",
             },
             {
               en: "Let me have a shot at translating the letter.",
-              ru: "{{Позвольте мне попытаться (досл.: сделать попытку) перевести это письмо.}}",
+              ru: "{{Позвольте мне попытаться (досл.: сделать попытку) перевести письмо.}}",
             },
             {
               en: "I fail to see why it can’t bear comparing with other paintings.",
@@ -74,7 +74,7 @@ export function IntermediateLesson24Part2() {
             },
             {
               en: "You needn’t have bothered; it isn’t worth spending time on.",
-              ru: "{{Вам не стоило беспокоиться, не нужно было на это тратить время.}}",
+              ru: "{{Вам не стоило беспокоиться; на это не стоит тратить время.}}",
             },
             {
               en: "The task before us is beyond imagining.",
@@ -101,19 +101,19 @@ export function IntermediateLesson24Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Я обижаюсь, если кто-то обращается ко мне в такой манере.",
+              ru: "Я обижаюсь, когда ко мне обращаются в этой манере.",
               en: "{{I resent being addressed in this manner.}}",
             },
             {
-              ru: "Почему ты откладывал с обращением по поводу этой работы?",
+              ru: "Почему ты отложил подачу заявления на эту работу?",
               en: "{{Why have you postponed applying for this job?}}",
             },
             {
-              ru: "Она также собирается пригласить всех своих двоюродных родственников.",
+              ru: "Она также намеревается пригласить всех своих двоюродных родственников.",
               en: "{{She intends to invite all her cousins too.}}",
             },
             {
-              ru: "Они перестали платить по неизвестной причине.",
+              ru: "Они перестали платить по какой-то причине.",
               en: "{{They have ceased paying for some reason or other.}}",
             },
             {
@@ -150,11 +150,11 @@ export function IntermediateLesson24Part2() {
               en: "{{This record is worth buying.}}",
             },
             {
-              ru: "Таких старых людей уже невозможно изменить.",
+              ru: "Таких старых людей невозможно изменить.",
               en: "{{Such old people are past changing.}}",
             },
             {
-              ru: "Последний автобус уедет в полночь.",
+              ru: "Последний автобус уезжает в полночь.",
               en: "{{The last bus leaves at midnight.}}",
             },
             {

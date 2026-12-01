@@ -21,7 +21,7 @@ export function IntermediateLesson26Part1() {
                 en: "The {{distance}} between our houses is quite short.",
               },
               {
-                ru: "В соседний дом ударила молния.",
+                ru: "В дом рядом с нашим ударила молния.",
                 en: "The house next to ours was struck by {{lightning}}.",
               },
               {
@@ -33,7 +33,7 @@ export function IntermediateLesson26Part1() {
                 en: "These are the biggest {{hailstones}} I’ve ever seen.",
               },
               {
-                ru: "В тропических странах вскоре после захода солнца становится темно.",
+                ru: "В тропических странах вскоре после захода солнца темно.",
                 en: "In tropical countries it is dark soon after {{sunset}}.",
               },
               {
@@ -45,7 +45,7 @@ export function IntermediateLesson26Part1() {
                 en: "The heavy rain made us run for {{shelter}}.",
               },
               {
-                ru: "В последнюю зиму не было сильных морозов.",
+                ru: "Прошлой зимой не было сильных морозов.",
                 en: "There wasn’t much {{frost}} last winter.",
               },
               {
@@ -85,7 +85,7 @@ export function IntermediateLesson26Part1() {
                 en: "Near the ocean the climate is {{mild}}.",
               },
               {
-                ru: "Много старых людей умирает в период сильной жары.",
+                ru: "Много пожилых людей умирает в периоды сильной жары.",
                 en: "Many older people {{die}} during heatwaves.",
               },
               {
@@ -113,7 +113,7 @@ export function IntermediateLesson26Part1() {
                 en: "It {{seems}} it’s going to be a fine day.",
               },
               {
-                ru: "Никто не вышел на этот пронизывающий холод.",
+                ru: "Никто не вышел на пронизывающий холод.",
                 en: "Nobody went out into the {{piercing}} cold.",
               },
             ]}
@@ -133,7 +133,7 @@ export function IntermediateLesson26Part1() {
               en: "{{Let me know when you are ready.}}",
             },
             {
-              ru: "Гостям были предложены напитки, когда они приехали.",
+              ru: "Гостям предложили выпить, когда они приехали.",
               en: "{{The guests were offered a drink when they arrived.}}",
             },
             {
@@ -160,22 +160,22 @@ export function IntermediateLesson26Part1() {
               ru: "Не создавай шума, когда будешь выходить.",
               en: "{{Make no noise when you leave.}}",
             },
-            { ru: "Какая же она рассеянная!", en: "{{How absent-minded she is!}}" },
+            { ru: "Какая она рассеянная!", en: "{{How absent-minded she is!}}" },
             {
               ru: "Как щедры эти люди!",
               en: "{{How generous these people are!}}",
             },
             {
-              ru: "Ну и сыпал снег, когда мы выехали в Киев!",
+              ru: "Как сильно шел снег, когда мы выехали в Киев!",
               en: "{{How hard it snowed when we left for Kyiv!}}",
             },
             {
-              ru: "Как же мы работали, чтобы исправить это повреждение!",
+              ru: "Как мы работали, чтобы исправить повреждение!",
               en: "{{How we worked to repair the damage!}}",
             },
-            { ru: "Как дороги эти часы!", en: "{{How expensive a watch this is!}}" },
+            { ru: "Какие дорогие это часы!", en: "{{How expensive a watch this is!}}" },
             {
-              ru: "Какая же она назойливая женщина!",
+              ru: "Какая она дотошная женщина!",
               en: "{{How meddlesome a woman she is!}}",
             },
             { ru: "Какой глупый это был вопрос!", en: "{{How foolish a question that was!}}" },
@@ -208,11 +208,11 @@ export function IntermediateLesson26Part1() {
               en: "{{There will be another opportunity soon.}}",
             },
             {
-              ru: "Ему нужны другие очки.",
+              ru: "Ему нужна другая пара очков.",
               en: "{{He needs another pair of glasses.}}",
             },
             {
-              ru: "Как они радовались, когда узнали эти новости!",
+              ru: "Как они ликовали, когда узнали новости!",
               en: "{{How they cheered when they got the news!}}",
             },
           ]}
@@ -276,7 +276,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               en: "There’s a letter on the **doormat**.",
-              ru: "На половике (есть) какое-то письмо.",
+              ru: "На половике (есть) письмо.",
             },
             {
               en: "I consider it an **insult**.",
@@ -288,7 +288,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               en: "It was quite a **reassurance** to see him in good health.",
-              ru: "Настоящим облегчением было увидеть его в добром здравии.",
+              ru: "Было большим облегчением увидеть его в добром здравии.",
             },
             {
               en: "We stopped in the street for a brief **chat**.",
@@ -363,7 +363,7 @@ export function IntermediateLesson26Part1() {
               en: "It is amazing how fast {{gossip}} spreads.",
             },
             {
-              ru: "Только некоторые из нас не закончили марш.",
+              ru: "Только немногие из нас не закончили марш.",
               en: "Only a few of us did not finish the {{march}}.",
             },
             {
@@ -406,7 +406,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               en: "Those **vain** girls only think of beautiful clothes.",
-              ru: "Эти тщеславные девушки думают только о красивой одежде.",
+              ru: "Те тщеславные девушки думают только о красивой одежде.",
             },
             {
               en: "Be careful not **to insult** these people.",
@@ -473,7 +473,7 @@ export function IntermediateLesson26Part1() {
               en: "The {{shy}} child hid their face in their mother’s dress.",
             },
             {
-              ru: "Большую часть дороги мы прошли ночью.",
+              ru: "Большую часть пути мы прошли маршем ночью.",
               en: "We {{marched}} most of the distance at night.",
             },
             {
@@ -536,11 +536,11 @@ export function IntermediateLesson26Part1() {
             },
             {
               en: "Do you **have** any work to do?",
-              ru: "У тебя есть какая-нибудь работа?",
+              ru: "У тебя есть какая-нибудь работа, которую нужно сделать?",
             },
             {
               en: "It was late already, so we **didn’t have** another game.",
-              ru: "Было уже поздно, поэтому мы не сыграли следующую игру.",
+              ru: "Было уже поздно, поэтому мы не сыграли еще одну игру.",
             },
           ]}
         />
@@ -595,7 +595,7 @@ export function IntermediateLesson26Part1() {
               en: "{{Did you have my letter before you left?}}",
             },
             {
-              ru: "После того инцидента у них не было (досл.: они не имели) с ним никаких затруднений.",
+              ru: "После того инцидента у них больше не было (досл.: они не имели) с ним никаких затруднений.",
               en: "{{After that incident they didn’t have any more trouble with him.}}",
             },
             {
@@ -677,7 +677,7 @@ export function IntermediateLesson26Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Им невозможно заплатить, так как уже не осталось денег.",
+              ru: "Им невозможно заплатить, так как не осталось денег.",
               en: "{{They cannot be paid, for there is no money left.}}",
             },
             {
@@ -697,7 +697,7 @@ export function IntermediateLesson26Part1() {
               en: "{{Either he or you will have to pay for it.}}",
             },
             {
-              ru: "Это лежит где-то в другом месте, или ты не искал достаточно хорошо.",
+              ru: "Это положили где-то в другом месте, или ты недостаточно хорошо искал.",
               en: "{{It has been put somewhere else or you haven’t looked well enough.}}",
             },
             {
@@ -709,7 +709,7 @@ export function IntermediateLesson26Part1() {
               en: "{{She said there was little time but she would try.}}",
             },
             {
-              ru: "Я не могу сказать тебе, когда они ушли и куда пошли.",
+              ru: "Я не могу сказать тебе, когда они ушли, и не могу сказать, куда они пошли.",
               en: "{{I can’t tell you when they left, nor can I tell you where they went.}}",
             },
             {
@@ -742,7 +742,7 @@ export function IntermediateLesson26Part1() {
             },
             {
               en: "Show it to me **after** you have finished.",
-              ru: "Покажи мне это, когда закончишь.",
+              ru: "Покажи мне это после того, как закончишь.",
             },
             {
               en: "**Before** he left he made a call.",
@@ -815,7 +815,7 @@ export function IntermediateLesson26Part1() {
               en: "{{I will help you whenever I can.}}",
             },
             {
-              ru: "Много вещей изменилось с тех пор, когда закончилась война.",
+              ru: "Много вещей изменилось с тех пор, как закончилась война.",
               en: "{{Many things have changed since the war ended.}}",
             },
             {
@@ -856,11 +856,11 @@ export function IntermediateLesson26Part1() {
             },
             {
               en: "**As** I had visitors I could not do any work.",
-              ru: "Так как у меня были посетители, я не мог ничего делать.",
+              ru: "Так как у меня были посетители, я не мог работать.",
             },
             {
               en: "**Since** you won’t do it, I will have to do it myself.",
-              ru: "Поскольку ты не хочешь это делать, то я вынужден сделать это сам.",
+              ru: "Поскольку ты не хочешь это делать, мне придется сделать это самому.",
             },
           ]}
         />
@@ -915,7 +915,7 @@ export function IntermediateLesson26Part1() {
               en: "{{He never has sugar in his tea, does he?}}",
             },
             {
-              ru: "Она говорит, что это слишком трудно, и она уже прекратила попытки.",
+              ru: "Она говорит, что это слишком трудно и она прекратила попытки.",
               en: "{{She says that it’s too difficult and that she has stopped trying.}}",
             },
             {
@@ -923,15 +923,15 @@ export function IntermediateLesson26Part1() {
               en: "{{We were told to wait, but that was impossible.}}",
             },
             {
-              ru: "Всякий раз, когда я слушаю радио, меня просят уменьшить громкость.",
+              ru: "Всякий раз, когда я слушаю радио, они просят меня уменьшить громкость.",
               en: "{{Whenever I listen to the radio they ask me to turn the volume down.}}",
             },
             {
-              ru: "Она много страдала с тех пор, как попала в ту аварию.",
+              ru: "Она много страдает с тех пор, как попала в ту аварию.",
               en: "{{She has suffered a lot since she was in that accident.}}",
             },
             {
-              ru: "Сними деньги со счета, как только ты туда попадешь.",
+              ru: "Сними деньги, как только ты туда попадешь.",
               en: "{{Withdraw the money as soon as you get there.}}",
             },
             {
@@ -939,7 +939,7 @@ export function IntermediateLesson26Part1() {
               en: "{{Since you can’t wait I will tell you right now.}}",
             },
             {
-              ru: "Он не может это купить, так как оно слишком дорого.",
+              ru: "Он не может это купить, так как это слишком дорого.",
               en: "{{He can’t buy it because it is much too expensive.}}",
             },
             {

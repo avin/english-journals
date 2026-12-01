@@ -30,7 +30,7 @@ export function IntermediateLesson02Part2() {
               en: "{{Such a kind crew we had.}}",
             },
             {
-              ru: "В Швейцарии вы платите полцены за такие часы.",
+              ru: "В Швейцарии вы платите полцены за те часы.",
               en: "{{In Switzerland you pay half the price for that watch.}}",
             },
             {
@@ -70,7 +70,7 @@ export function IntermediateLesson02Part2() {
               en: "{{Prices will no longer rise.}}",
             },
             {
-              ru: "Я не могу решить, что делать с двуспальной кроватью.",
+              ru: "Я не знаю, что делать с двуспальной кроватью.",
               en: "{{I am at a loss what to do with a double bed.}}",
             },
             {
@@ -99,7 +99,7 @@ export function IntermediateLesson02Part2() {
               en: "You can use that bucket {{as a seat}}.",
             },
             {
-              ru: "У этой церкви есть башня без часов.",
+              ru: "У церкви есть башня без часов.",
               en: "The church has a tower {{without a clock}}.",
             },
             { ru: "Как вы спешите!", en: "{{What a hurry}} you are in!" },
@@ -120,11 +120,11 @@ export function IntermediateLesson02Part2() {
               en: "The history of this {{Greek}} village is interesting.",
             },
             {
-              ru: "Сезонные билеты можно купить в другой кассе.",
+              ru: "Проездные билеты можно купить в другой кассе.",
               en: "{{Season tickets}} can be bought at the other ticket-window.",
             },
             {
-              ru: "Жизнь снова подорожала.",
+              ru: "Жизнь снова стала дороже.",
               en: "{{Life}} has again become more expensive.",
             },
             {

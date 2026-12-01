@@ -18,7 +18,7 @@ export function IntermediateLesson25Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "В тракторе не осталось ни капли топлива.",
+                ru: "В тракторе не осталось топлива.",
                 en: "There was no fuel left in the {{tractor}}.",
               },
               {
@@ -30,7 +30,7 @@ export function IntermediateLesson25Part1() {
                 en: "The {{farmhands}} are busy harvesting.",
               },
               {
-                ru: "На пастбище много пасущихся животных.",
+                ru: "Пастбище полно пасущихся животных.",
                 en: "The {{pasture}} is full of grazing animals.",
               },
               {
@@ -50,7 +50,7 @@ export function IntermediateLesson25Part1() {
                 en: "We use the best {{seed}} only.",
               },
               {
-                ru: "Ячмень является одной из разновидностей зерновых.",
+                ru: "Ячмень является одной из многих разновидностей зерновых.",
                 en: "Barley is one of many kinds of {{corn}}.",
               },
               {
@@ -62,7 +62,7 @@ export function IntermediateLesson25Part1() {
                 en: "We will have to buy a new {{plough}}.",
               },
               {
-                ru: "Как ты можешь делать такие прямые борозды?",
+                ru: "Как ты можешь делать борозды такими прямыми?",
                 en: "How can you make the {{furrows}} so straight?",
               },
             ]}
@@ -94,7 +94,7 @@ export function IntermediateLesson25Part1() {
                 en: "After {{grazing}} the cows lie down on the grass.",
               },
               {
-                ru: "Эти животные, по-моему, выглядят здоровыми.",
+                ru: "Те животные, по-моему, выглядят здоровыми.",
                 en: "Those animals look {{healthy}} to me.",
               },
               {
@@ -146,7 +146,7 @@ export function IntermediateLesson25Part1() {
               en: "{{Across the street I saw a man posting a letter.}}",
             },
             {
-              ru: "Людей, страдающих этой болезнью, уже нельзя вылечить.",
+              ru: "Людей, страдающих той болезнью, нельзя вылечить.",
               en: "{{People suffering from that disease cannot be cured.}}",
             },
             {
@@ -158,11 +158,11 @@ export function IntermediateLesson25Part1() {
               en: "{{With the workers threatening to go on strike, the employers gave in.}}",
             },
             {
-              ru: "Пока многие сидели дома и смотрели матч, мы с женой пошли за покупками.",
+              ru: "Пока многие сидели дома, чтобы посмотреть матч, мы с женой пошли за покупками.",
               en: "{{With many people staying at home to watch the match, my wife and I went shopping.}}",
             },
             {
-              ru: "Падали первые капли дождя, а нам предстояло еще пройти какое-то расстояние.",
+              ru: "Начинался дождь, а нам предстояло еще пройти какое-то расстояние.",
               en: "{{With the rain starting to fall, we still had some way to go.}}",
             },
             {
@@ -174,7 +174,7 @@ export function IntermediateLesson25Part1() {
               en: "{{With the last guests gone, there were only three bottles left.}}",
             },
             {
-              ru: "С восходом солнца мы видели, как меняется пейзаж.",
+              ru: "С восходом солнца мы могли видеть, как меняется пейзаж.",
               en: "{{With the sun rising, we could see the landscape changing.}}",
             },
             {
@@ -242,7 +242,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               en: "Whatever I do, this **rash** won’t disappear.",
-              ru: "Что я ни делаю, а эта сыпь не исчезает.",
+              ru: "Что бы я ни делал, эта сыпь не исчезает.",
             },
             {
               en: "Some of the **victims** are people we know.",
@@ -305,7 +305,7 @@ export function IntermediateLesson25Part1() {
               en: "Do you know what causes this {{rash}}?",
             },
             {
-              ru: "После сердечного удара он никогда уже не был таким человеком, как раньше.",
+              ru: "После сердечного удара он не такой, как раньше.",
               en: "He hasn’t been his old self since his {{heart attack}}.",
             },
             {
@@ -313,7 +313,7 @@ export function IntermediateLesson25Part1() {
               en: "She may have another {{stroke}} before long.",
             },
             {
-              ru: "Первая помощь пришла к нему слишком поздно.",
+              ru: "К тому времени, как он получил первую помощь, было слишком поздно.",
               en: "By the time he received {{first aid}}, it was too late.",
             },
             {
@@ -369,7 +369,7 @@ export function IntermediateLesson25Part1() {
           items={[
             {
               en: "The cat has **scratched** me.",
-              ru: "Этот кот меня поцарапал.",
+              ru: "Кот меня поцарапал.",
             },
             {
               en: "After a **hearty meal** they felt better.",
@@ -409,7 +409,7 @@ export function IntermediateLesson25Part1() {
             },
             {
               en: "She has **sprained** her ankle.",
-              ru: "Она растянула себе лодыжку.",
+              ru: "Она растянула связки лодыжки.",
             },
             {
               en: "Her soft voice was almost **inaudible** to me.",
@@ -428,7 +428,7 @@ export function IntermediateLesson25Part1() {
               en: "They were given a {{hearty}} welcome.",
             },
             {
-              ru: "Сам доктор это перевязывал.",
+              ru: "Сам доктор это перевязал.",
               en: "The doctor himself has {{bandaged}} it.",
             },
             { ru: "Котам нравится, когда их гладят.", en: "Cats like to be {{stroked}}." },
@@ -609,7 +609,7 @@ export function IntermediateLesson25Part1() {
             { en: "a gold watch", ru: "золотые часы" },
             { en: "a silver coin", ru: "серебряная монета" },
             { en: "a silk dress", ru: "шелковое платье" },
-            { en: "a plastic bag", ru: "пластиковая сумка" },
+            { en: "a plastic bag", ru: "пластмассовая сумка" },
             { en: "a linen sheet", ru: "льняная простыня" },
             { en: "an iron tool", ru: "железный инструмент" },
             { en: "a glass ash-tray", ru: "стеклянная пепельница" },
@@ -628,11 +628,11 @@ export function IntermediateLesson25Part1() {
             { en: "She’s down with the flu.", ru: "Она больна гриппом." },
             { en: "I’ll be down in a minute.", ru: "Я спущусь вниз через минуту." },
             { en: "Let’s hope for the best.", ru: "Будем надеяться на лучшее." },
-            { en: "He’s got a slight headache.", ru: "У него немного болит голова." },
+            { en: "He’s got a slight headache.", ru: "У него легкая головная боль." },
             { en: "This is a great improvement.", ru: "Это большое улучшение." },
             { en: "She was scared out of her wits.", ru: "Она ужасно испугалась." },
             { en: "The situation is rather hopeless.", ru: "Ситуация скорее безнадежная." },
-            { en: "They asked how you were feeling.", ru: "Они интересовались твоим здоровьем." },
+            { en: "They asked how you were feeling.", ru: "Они спросили, как ты себя чувствуешь." },
           ]}
         />
       </Group>
@@ -674,7 +674,7 @@ export function IntermediateLesson25Part1() {
               en: "{{How do you like our new garden furniture?}}",
             },
             {
-              ru: "Давай выпьем кофе в больничном кафе.",
+              ru: "Давай выпьем кофе в больничном ресторане.",
               en: "{{Let’s have coffee in the hospital restaurant.}}",
             },
             {
@@ -686,7 +686,7 @@ export function IntermediateLesson25Part1() {
               en: "{{Have you ever seen the Rotterdam docks?}}",
             },
             {
-              ru: "Население Берлина не спало из-за круглосуточной бомбежки.",
+              ru: "Жителям Берлина не давала спать круглосуточная бомбежка.",
               en: "{{The people of Berlin were kept awake by bombing around the clock.}}",
             },
             {

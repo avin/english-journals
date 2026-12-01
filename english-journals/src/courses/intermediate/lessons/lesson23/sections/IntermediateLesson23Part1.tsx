@@ -42,11 +42,11 @@ export function IntermediateLesson23Part1() {
                 en: "Our climate is affected by the Atlantic {{Ocean}}",
               },
               {
-                ru: "В этом регионе находится много скотоводческих ферм.",
+                ru: "В этом регионе широко развито скотоводство.",
                 en: "There is much cattle farming in this {{region}}",
               },
               {
-                ru: "Балтика - это море, которое находится севернее Польши.",
+                ru: "Балтика - это море к северу от Польши.",
                 en: "The Baltic is a {{sea}} north of Poland.",
               },
               {
@@ -77,7 +77,7 @@ export function IntermediateLesson23Part1() {
                 en: "That’s the {{main}} reason why he hasn’t done it.",
               },
               { ru: "Он бросил плавание.", en: "He has {{given up}} swimming." },
-              { ru: "Это большая страна.", en: "It is a {{vast}} country." },
+              { ru: "Это огромная страна.", en: "It is a {{vast}} country." },
               {
                 ru: "Он ненавидит, когда приходится спешить.",
                 en: "He {{hates}} having to hurry.",
@@ -94,7 +94,7 @@ export function IntermediateLesson23Part1() {
                 ru: "Океан здесь имеет глубину семь миль.",
                 en: "The ocean is seven miles {{deep}} here.",
               },
-              { ru: "Ты уже окончил осмотр?", en: "Have you {{finished}} watching?" },
+              { ru: "Ты закончил смотреть?", en: "Have you {{finished}} watching?" },
               {
                 ru: "Река здесь такая мелкая, что можно перейти на другую сторону.",
                 en: "The river is so {{shallow}} here that you can walk to the other side.",
@@ -128,7 +128,7 @@ export function IntermediateLesson23Part1() {
               en: "{{He enjoys watching the ships returning to the harbour.}}",
             },
             {
-              ru: "Я не против навести справки для тебя.",
+              ru: "Я не против навести те справки для тебя.",
               en: "{{I don’t mind making those inquiries for you.}}",
             },
             {
@@ -136,7 +136,7 @@ export function IntermediateLesson23Part1() {
               en: "{{We prefer going there in winter.}}",
             },
             {
-              ru: "Она не могла удержаться от улыбки, когда увидела, как я выгляжу.",
+              ru: "Она не могла удержаться от улыбки, когда увидела, как я выглядел.",
               en: "{{She couldn’t help smiling when she saw how I looked.}}",
             },
             {
@@ -157,7 +157,7 @@ export function IntermediateLesson23Part1() {
               en: "{{The labourers went on striking for five weeks.}}",
             },
             {
-              ru: "Ты не против того, чтобы снять туфли, перед тем как войти?",
+              ru: "Ты не против снять обувь перед тем, как войти?",
               en: "{{Do you mind taking off your shoes before entering?}}",
             },
             {
@@ -177,7 +177,7 @@ export function IntermediateLesson23Part1() {
               en: "{{They continued driving until midnight.}}",
             },
             {
-              ru: "Нехорошо забирать землю у крестьян.",
+              ru: "Нехорошо забирать землю у фермеров.",
               en: "{{It’s no good taking the land away from the farmers.}}",
             },
             {
@@ -193,7 +193,7 @@ export function IntermediateLesson23Part1() {
               en: "{{Do you mind my smoking in this room?}}",
             },
             {
-              ru: "Стоит ли употреблять эти снотворные таблетки?",
+              ru: "Есть ли смысл принимать эти снотворные таблетки?",
               en: "{{Is it any use taking these sleeping pills?}}",
             },
             {
@@ -262,7 +262,7 @@ export function IntermediateLesson23Part1() {
             },
             {
               en: "The post is rather reliable.",
-              ru: "На почту вполне можно положиться.",
+              ru: "Почта довольно надёжна.",
             },
             { en: "Who is the sender?", ru: "Кто отправитель?" },
             {
@@ -292,7 +292,7 @@ export function IntermediateLesson23Part1() {
             },
             {
               en: "The letter-box hadn’t been emptied for a week.",
-              ru: "(Этот) почтовый ящик не разбирали целую неделю.",
+              ru: "(Этот) почтовый ящик не опустошали неделю.",
             },
           ]}
         />
@@ -303,11 +303,11 @@ export function IntermediateLesson23Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Это было в сегодняшней утренней почте.",
+              ru: "Это было в почте сегодня утром.",
               en: "It was in the {{post}} this morning.",
             },
             {
-              ru: "Письма вынимаются три раза в день.",
+              ru: "Выемка писем производится три раза в день.",
               en: "There are three {{collections}} a day.",
             },
             {
@@ -343,7 +343,7 @@ export function IntermediateLesson23Part1() {
               en: "The {{envelope}} contained a letter and some money.",
             },
             {
-              ru: "Сможешь ли ты прочесть фамилию адресата?",
+              ru: "Можешь ли ты прочесть имя адресата?",
               en: "Can you read the name of the {{addressee}}?",
             },
             {
@@ -424,7 +424,7 @@ export function IntermediateLesson23Part1() {
               en: "Ask them to reply by return.",
               ru: "Попроси их прислать ответ обратной почтой.",
             },
-            { en: "It’s much faster by airmail.", ru: "Авиапочта намного быстрее." },
+            { en: "It’s much faster by airmail.", ru: "Авиапочтой намного быстрее." },
           ]}
         />
       </Group>
@@ -434,7 +434,7 @@ export function IntermediateLesson23Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Не трогай ничего своими липкими пальцами.",
+              ru: "Не трогай ничего своими клейкими пальцами.",
               en: "Don’t touch anything with those {{sticky}} fingers of yours.",
             },
             {
@@ -442,7 +442,7 @@ export function IntermediateLesson23Part1() {
               en: "I have almost finished {{dictating}} letters.",
             },
             {
-              ru: "Если это содержит что-нибудь дорогое, ты должен выслать это заказным письмом.",
+              ru: "Если это содержит что-нибудь ценное, тебе следует выслать это заказным письмом.",
               en: "If it contains anything valuable you should have it {{registered}}.",
             },
             {
@@ -459,7 +459,7 @@ export function IntermediateLesson23Part1() {
             },
             { ru: "Эта марка не приклеится.", en: "This stamp will not {{stick}}." },
             {
-              ru: "Ловкими движениями пальцев он сделал так, что спички исчезли.",
+              ru: "Ловким движением пальцев он сделал так, что спички исчезли.",
               en: "With a {{dexterous}} movement of his fingers he made the matches disappear.",
             },
             {
@@ -515,7 +515,7 @@ export function IntermediateLesson23Part1() {
           items={[
             {
               en: "His son **suggested** __registering__ the letters.",
-              ru: "Его сын предложил отправить эти письма заказными.",
+              ru: "Его сын предложил отправить письма заказными.",
             },
             {
               en: "**Fancy** __making__ such a bad mistake!",
@@ -523,11 +523,11 @@ export function IntermediateLesson23Part1() {
             },
             {
               en: "He **resents** __having__ to fill in all those forms.",
-              ru: "Он возмущается тем, что приходится заполнять все те формуляры.",
+              ru: "Он возмущается тем, что ему приходится заполнять все те формуляры.",
             },
             {
               en: "You have to **avoid** __catching__ a cold.",
-              ru: "Вам нужно избегать простуды.",
+              ru: "Вам нужно стараться не простудиться.",
             },
             {
               en: "They **kept on** __giving__ the same answers.",
@@ -535,11 +535,11 @@ export function IntermediateLesson23Part1() {
             },
             {
               en: "I have **postponed** __seeing__ him as long as possible.",
-              ru: "Я откладывал встречу с ним настолько, насколько это было возможно.",
+              ru: "Я отложил встречу с ним настолько, насколько возможно.",
             },
             {
               en: "She **burst out** __laughing__ when I told her about the incident.",
-              ru: "Она взорвалась смехом, когда я рассказал об инциденте.",
+              ru: "Она взорвалась смехом, когда я рассказал ей об инциденте.",
             },
             {
               en: "The man **denied** __committing__ the theft.",
@@ -566,7 +566,7 @@ export function IntermediateLesson23Part1() {
               en: "{{Don’t postpone writing to her.}}",
             },
             {
-              ru: "Девочка взорвалась плачем, когда услышала эту новость.",
+              ru: "Девочка взорвалась плачем, когда услышала новость.",
               en: "{{The girl burst out crying when she heard the news.}}",
             },
             {
@@ -641,7 +641,7 @@ export function IntermediateLesson23Part1() {
             },
             {
               en: "I can no longer **delay** __sending__ that telegram.",
-              ru: "Я не могу уже дольше задерживать отправку той телеграммы.",
+              ru: "Я больше не могу задерживать отправку той телеграммы.",
             },
             {
               en: "He **attempted** __to get in__ through the window.",
@@ -658,11 +658,11 @@ export function IntermediateLesson23Part1() {
         <VocabList
           items={[
             { en: "It’s all the same to me.", ru: "Мне все равно." },
-            { en: "I won’t be a minute.", ru: "Сейчас вернусь." },
+            { en: "I won’t be a minute.", ru: "Меня не будет и минуты." },
             { en: "Is that so?", ru: "В самом деле?" },
             { en: "For some reason or other.", ru: "По какой-то (неизвестной) причине." },
             { en: "This way, please.", ru: "Сюда, пожалуйста." },
-            { en: "There’s no need for you to worry.", ru: "Вам не стоит беспокоиться." },
+            { en: "There’s no need for you to worry.", ru: "Вам не нужно беспокоиться." },
           ]}
         />
       </Group>
@@ -691,7 +691,7 @@ export function IntermediateLesson23Part1() {
               en: "{{We should avoid hurting other people.}}",
             },
             {
-              ru: "Я предлагаю выслать им это заявление.",
+              ru: "Я предлагаю выслать им справку о состоянии счёта.",
               en: "{{I suggest mailing the statement to them.}}",
             },
             {
@@ -703,7 +703,7 @@ export function IntermediateLesson23Part1() {
               en: "{{Do you intend to dictate/dictating it?}}",
             },
             {
-              ru: "Они продолжают посылать это по ошибочному адресу.",
+              ru: "Они продолжают посылать это по неправильному адресу.",
               en: "{{They continue to send/sending it to the wrong address.}}",
             },
             {

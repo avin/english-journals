@@ -14,7 +14,7 @@ export function IntermediateLesson28Part2() {
           items={[
             {
               en: "Suppose our neutrality is violated, what shall we do?",
-              ru: "{{А если наш нейтралитет будет нарушен, что мы будем делать?}}",
+              ru: "{{Допустим, наш нейтралитет будет нарушен, что мы будем делать?}}",
             },
             {
               en: "I would have done it if I had known it was necessary.",
@@ -22,15 +22,15 @@ export function IntermediateLesson28Part2() {
             },
             {
               en: "She tried to think of other things so that she wouldn’t lose her sanity.",
-              ru: "{{Она пробовала думать о других делах, чтобы не потерять здравомыслие.}}",
+              ru: "{{Она старалась думать о других вещах, чтобы не потерять здравомыслие.}}",
             },
             {
               en: "They have taken these measures in order that the prosperity of the country may increase.",
-              ru: "{{Они предприняли эти меры, чтобы росло благополучие страны.}}",
+              ru: "{{Они предприняли эти меры, чтобы процветание страны увеличилось.}}",
             },
             {
               en: "The fog was very dense, so that it was too dangerous to drive.",
-              ru: "{{Туман был очень плотным, поэтому было опасно вести автомобиль.}}",
+              ru: "{{Туман был очень плотным, поэтому вести автомобиль было слишком опасно.}}",
             },
             {
               en: "The water rose so rapidly that we had to leave the house in a hurry.",
@@ -38,11 +38,11 @@ export function IntermediateLesson28Part2() {
             },
             {
               en: "It looks as though his sanity is in doubt.",
-              ru: "{{Похоже, в его здравом уме можно усомниться.}}",
+              ru: "{{Похоже, его здравомыслие под сомнением.}}",
             },
             {
               en: "We all did as we had been ordered to do.",
-              ru: "{{Мы все делали так, как нам было приказано делать.}}",
+              ru: "{{Мы все сделали так, как нам было приказано.}}",
             },
             {
               en: "Although the furniture was antique, it was sold at a very low price.",
@@ -50,7 +50,7 @@ export function IntermediateLesson28Part2() {
             },
             {
               en: "He was impressed by the speech, though he wasn’t aware of the profundity of the words.",
-              ru: "{{Речь произвела на него впечатление, хотя он не осознал глубины этих слов.}}",
+              ru: "{{Речь произвела на него впечатление, хотя он не осознавал глубины слов.}}",
             },
             {
               en: "The soil is not so fertile as I had expected.",
@@ -93,11 +93,11 @@ export function IntermediateLesson28Part2() {
               en: "{{I know how that teacher’s severity can be accounted for.}}",
             },
             {
-              ru: "Он боится, что его недомогание вскоре сделает невозможной ходьбу. *(досл. перевод)*",
+              ru: "Он боится, что его недомогания вскоре помешают ему ходить. *(досл. перевод)*",
               en: "{{He is afraid that his infirmities will soon prevent him from walking.}}",
             },
             {
-              ru: "Она считала необходимым сказать ему, что он был очень несмелым.",
+              ru: "Она считала необходимым сказать ему, что он был очень застенчивым.",
               en: "{{She thought it necessary to tell him he was very timid.}}",
             },
             {
@@ -109,7 +109,7 @@ export function IntermediateLesson28Part2() {
               en: "{{He called me what I didn’t like to be called at all.}}",
             },
             {
-              ru: "Они сделали дом таким, каким, я всегда представлял, он будет однажды.",
+              ru: "Они сделали дом таким, каким я всегда представлял, что он однажды будет.",
               en: "{{They have made the house what I have always imagined it would be one day.}}",
             },
             {
@@ -117,7 +117,7 @@ export function IntermediateLesson28Part2() {
               en: "{{The question how we would move the heavy bookcase was not easy to answer.}}",
             },
             {
-              ru: "Их страх, что скоро начнется дождь, был напрасным.",
+              ru: "Их страх, что скоро начнется дождь, был необоснованным.",
               en: "{{Their fear that it would soon start raining was unfounded.}}",
             },
             {

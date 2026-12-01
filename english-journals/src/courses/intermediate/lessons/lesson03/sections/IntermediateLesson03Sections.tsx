@@ -58,7 +58,7 @@ export function IntermediateLesson03Part1() {
               },
               { ru: "Ты купил это для меня?", en: "Have you bought it {{for}} me?" },
               {
-                ru: "Мы тебя прождали весь день.",
+                ru: "Мы тебя ждем весь день.",
                 en: "We have {{waited}} for you all day.",
               },
               { ru: "Спроси его, как его зовут.", en: "{{Ask}} him what his name is." },
@@ -90,7 +90,7 @@ export function IntermediateLesson03Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я их не видел несколько недель.",
+              ru: "Я их не вижу несколько недель.",
               en: "{{I haven’t seen them for weeks.}}",
             },
             {
@@ -194,7 +194,7 @@ export function IntermediateLesson03Part1() {
           items={[
             {
               en: "A **slow train** makes many stops.",
-              ru: "Пассажирский поезд делает много остановок.",
+              ru: "Медленный поезд делает много остановок.",
             },
             {
               en: "Is there a **bookstall** here?",
@@ -253,7 +253,7 @@ export function IntermediateLesson03Part1() {
               en: "He could not pay the {{fare}}.",
             },
             {
-              ru: "Иди и купи газету в том книжном киоске.",
+              ru: "Иди и возьми газету в том книжном ларьке.",
               en: "Go and get a newspaper at that {{bookstall}}.",
             },
             {
@@ -281,7 +281,7 @@ export function IntermediateLesson03Part1() {
               en: "The {{inquiry}} office is closed.",
             },
             {
-              ru: "Есть пассажирский поезд в половине шестого.",
+              ru: "Медленный поезд отправляется в половине шестого.",
               en: "There is a {{slow}} train at half past five.",
             },
             { ru: "Я наведу справки.", en: "I will make {{inquiries}}." },
@@ -352,7 +352,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               en: "The train **is about to** leave.",
-              ru: "Поезд уже почти отходит (собирается отправляться).",
+              ru: "Поезд скоро отправится (собирается отправляться).",
             },
             {
               en: "Does it **connect with** a fast train?",
@@ -380,7 +380,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               en: "The train arrived **on time**.",
-              ru: "Поезд прибыл в положенное (по расписанию) время.",
+              ru: "Поезд прибыл вовремя (по расписанию).",
             },
           ]}
         />
@@ -411,7 +411,7 @@ export function IntermediateLesson03Part1() {
               en: "She {{is about to}} go to the office.",
             },
             {
-              ru: "Ты свободно говоришь по-французски?",
+              ru: "Ты бегло говоришь по-французски?",
               en: "Do you speak French {{fluently}}?",
             },
             {
@@ -541,7 +541,7 @@ export function IntermediateLesson03Part1() {
               en: "{{You will have to ask yourself.}}",
             },
             {
-              ru: "Я думаю, они еще не могут об этом знать.",
+              ru: "Я думаю, они еще не могут знать.",
               en: "{{I think they cannot know yet.}}",
             },
             {
@@ -583,7 +583,7 @@ export function IntermediateLesson03Part1() {
             },
             {
               en: "There is a **mouse** in my room. **It** is very small.",
-              ru: "У меня в комнате живет *мышь*. *Она* очень маленькая.",
+              ru: "У меня в комнате *мышь*. *Она* очень маленькая.",
             },
             {
               en: "Turn that **music** off, please. I don’t like **it**.",

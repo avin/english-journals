@@ -142,7 +142,7 @@ export function IntermediateLesson29Part1() {
               en: "{{It’s too hot for me to sleep.}}",
             },
             {
-              ru: "Будет ли здесь что-нибудь, чем заняться детям?",
+              ru: "Будет ли что-нибудь, чем заняться детям?",
               en: "{{Will there be anything for the children to do?}}",
             },
             {
@@ -150,7 +150,7 @@ export function IntermediateLesson29Part1() {
               en: "{{This is too difficult for me to understand.}}",
             },
             {
-              ru: "Для нас это был шанс убежать.",
+              ru: "Это был шанс для нас убежать.",
               en: "{{That was a chance for us to get away.}}",
             },
             {
@@ -177,7 +177,7 @@ export function IntermediateLesson29Part1() {
               ru: "Вот немного денег, чтобы ты потратил.",
               en: "{{Here is some money for you to spend.}}",
             },
-            { ru: "Сейчас нам уже время идти.", en: "{{It’s time for us to go now.}}" },
+            { ru: "Сейчас нам время идти.", en: "{{It’s time for us to go now.}}" },
             {
               ru: "Слушать других было бы очень необычным для них.",
               en: "{{For them to listen to others would be very unusual.}}",
@@ -187,7 +187,7 @@ export function IntermediateLesson29Part1() {
               en: "{{A solution would be for you to retire.}}",
             },
             {
-              ru: "Единственная возможность, которая у тебя есть, - это вернуть все назад.",
+              ru: "Единственная возможность - тебе вернуть все назад.",
               en: "{{The only possibility is for you to give everything back.}}",
             },
           ]}
@@ -248,7 +248,7 @@ export function IntermediateLesson29Part1() {
             },
             {
               en: "Keep your **sentences** as short as possible.",
-              ru: "Пиши предложения как можно короче.",
+              ru: "Пусть твои предложения будут как можно короче.",
             },
             {
               en: "Do you know the **definition** by heart?",
@@ -280,7 +280,7 @@ export function IntermediateLesson29Part1() {
             },
             {
               en: "You have forgotten the **question mark**.",
-              ru: "Ты забыл о вопросительном знаке.",
+              ru: "Ты забыл вопросительный знак.",
             },
             {
               en: "My **exclamation** made her look up from the paper.",
@@ -402,11 +402,11 @@ export function IntermediateLesson29Part1() {
             },
             {
               en: "This paragraph is rather **misleading**.",
-              ru: "Этот абзац вводит в заблуждение.",
+              ru: "Этот абзац довольно сильно вводит в заблуждение.",
             },
             {
               en: "She is still very **fit** for her age.",
-              ru: "Для своего возраста она по-прежнему в хорошей физической форме.",
+              ru: "Для своего возраста она по-прежнему в очень хорошей физической форме.",
             },
             {
               en: "We have underlined the most important parts.",
@@ -437,7 +437,7 @@ export function IntermediateLesson29Part1() {
               en: "{{Cross out}} the words that are not necessary.",
             },
             {
-              ru: "Это была умышленная попытка сломать автомобиль.",
+              ru: "Это была умышленная попытка повредить автомобиль.",
               en: "It was a {{deliberate}} attempt to damage the car.",
             },
             {
@@ -605,7 +605,7 @@ export function IntermediateLesson29Part1() {
         </p>
         <VocabList
           items={[
-            { en: "jealous — jealousy", ru: "ревнивый; завистливый; зависть" },
+            { en: "jealous — jealousy", ru: "ревнивый; завистливый; ревность; зависть" },
             { en: "decent — decency", ru: "порядочный; порядочность" },
             { en: "secret — secrecy", ru: "секретный; секретность" },
             { en: "frequent — frequency", ru: "частый; частота" },
@@ -625,7 +625,7 @@ export function IntermediateLesson29Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Я ищу вакансию в офисе.",
+              ru: "Я ищу свободную должность в офисе.",
               en: "I’m looking for a {{vacant}} position in an office.",
             },
             {
@@ -645,7 +645,7 @@ export function IntermediateLesson29Part1() {
               en: "After a few weeks the {{frequency}} of her visits decreased.",
             },
             {
-              ru: "Я хочу, чтобы Вы дружили только с приличными людьми.",
+              ru: "Я хочу, чтобы Вы подружились только с порядочными людьми.",
               en: "I want you to make friends with {{decent}} people only.",
             },
             {
@@ -653,11 +653,11 @@ export function IntermediateLesson29Part1() {
               en: "The landing on the Moon was carried out with unbelievable {{accuracy}}.",
             },
             {
-              ru: "Этот срочный ремонт откладывался уже очень долго.",
+              ru: "Эти срочные ремонтные работы откладывались уже слишком долго.",
               en: "These {{urgent}} repairs have been postponed too long already.",
             },
             {
-              ru: "Деликатность (этого) дела сделала его более осторожным, чем раньше.",
+              ru: "Деликатность (этого) дела сделала его более осторожным, чем когда-либо.",
               en: "The {{delicacy}} of the matter made him more careful than ever.",
             },
             {

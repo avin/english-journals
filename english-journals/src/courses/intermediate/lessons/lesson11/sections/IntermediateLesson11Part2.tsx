@@ -88,7 +88,7 @@ export function IntermediateLesson11Part2() {
                 en: "They live {{next}} to the baker’s.",
               },
               {
-                ru: "Посмотри,что я тебе купил.",
+                ru: "Посмотри, что я тебе купил.",
                 en: "Look what I have {{bought}} for you.",
               },
               {
@@ -96,12 +96,12 @@ export function IntermediateLesson11Part2() {
                 en: "I’m {{getting}} off at the next stop.",
               },
               {
-                ru: "Давай присядем на минуточку.",
+                ru: "Давай присядем на минуту.",
                 en: "Let’s {{sit}} down for a minute.",
               },
               { ru: "Постарайся быть здесь рано.", en: "Try to be here {{early}}." },
               {
-                ru: "Ты понимаешь, что они поют?",
+                ru: "Ты можешь понять, что они поют?",
                 en: "Can you understand what they are {{singing}}?",
               },
               {
@@ -117,7 +117,7 @@ export function IntermediateLesson11Part2() {
                 en: "The horse {{drank}} a lot of water.",
               },
               {
-                ru: "Уже слишком поздно пытаться успеть на тот поезд.",
+                ru: "Сейчас слишком поздно успеть на тот поезд.",
                 en: "It’s too late to catch that train {{now}}.",
               },
             ]}
@@ -264,19 +264,19 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "There is a weekly **broadcast** in English.",
-              ru: "Есть еженедельная программа на английском.",
+              ru: "Есть еженедельная передача на английском.",
             },
             {
               en: "After the programme **listeners** were invited to telephone the radio station.",
-              ru: "После передачи слушателей попросили звонить на радио по телефону.",
+              ru: "После программы слушателям предложили позвонить на радиостанцию.",
             },
             {
               en: "I can’t understand German films without **subtitles**.",
-              ru: "Я не понимаю немецкие фильмы без субтитров.",
+              ru: "Я не могу понять немецкие фильмы без субтитров.",
             },
             {
               en: "The **picture tube** is still good after eight years.",
-              ru: "Эта телевизионная трубка все еще хорошая после 8 лет.",
+              ru: "Кинескоп все еще в хорошем состоянии после восьми лет.",
             },
             {
               en: "Where are these **components** made?",
@@ -284,7 +284,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "They switched over to another **channel**.",
-              ru: "Они переключили на другой канал.",
+              ru: "Они переключились на другой канал.",
             },
             {
               en: "This sound **volume** is sufficient for our living-room.",
@@ -304,7 +304,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "Twenty million **viewers** watched the programme.",
-              ru: "Двадцать миллионов зрителей смотрели эту программу.",
+              ru: "Двадцать миллионов зрителей смотрели программу.",
             },
           ]}
         />
@@ -331,7 +331,7 @@ export function IntermediateLesson11Part2() {
               en: "How many {{buttons}} there are on this set!",
             },
             {
-              ru: "На какой канал ты переключил?",
+              ru: "На какой канал ты переключился?",
               en: "What {{channel}} have you switched to?",
             },
             {
@@ -355,7 +355,7 @@ export function IntermediateLesson11Part2() {
               en: "This {{broadcast}} will be remembered for a long time.",
             },
             {
-              ru: "Телевизионная трубка в основном состоит из стекла.",
+              ru: "Кинескоп в основном состоит из стекла.",
               en: "A {{picture}} tube consists largely of glass.",
             },
             {
@@ -406,7 +406,7 @@ export function IntermediateLesson11Part2() {
           items={[
             {
               en: "How do you **control** the volume?",
-              ru: "Как регулировать громкость?",
+              ru: "Как вы управляете громкостью?",
             },
             {
               en: "The programme was **interrupted**.",
@@ -414,7 +414,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "This component has **worn out**.",
-              ru: "Эта деталь износилась.",
+              ru: "Этот компонент износился.",
             },
             {
               en: "Radio and television keep you **informed**.",
@@ -422,7 +422,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "What have you **requested**?",
-              ru: "Что ты заказывал?",
+              ru: "Что ты заказал?",
             },
             {
               en: "**Turn down** the radio, please.",
@@ -446,7 +446,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "There are more and more **commercial** stations.",
-              ru: "Есть все больше и больше коммерческих станций.",
+              ru: "Коммерческих станций становится все больше и больше.",
             },
             {
               en: "They say it’s easy **to get addicted** to television.",
@@ -454,7 +454,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "Could you **turn up** the volume?",
-              ru: "Ты можешь усилить звук?",
+              ru: "Ты мог бы увеличить громкость?",
             },
           ]}
         />
@@ -465,7 +465,7 @@ export function IntermediateLesson11Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Мы просим Вас доставить эти усилители поскорее.",
+              ru: "Мы просим Вас доставить усилители раньше.",
               en: "We {{request}} you to deliver the amplifiers sooner.",
             },
             {
@@ -481,7 +481,7 @@ export function IntermediateLesson11Part2() {
               en: "Those tropical regions are not easily {{accessible}}.",
             },
             {
-              ru: "Телевизионная трубка обычно изнашивается первой.",
+              ru: "Кинескоп обычно изнашивается первым.",
               en: "The picture tube usually {{wears}} out first.",
             },
             {
@@ -502,7 +502,7 @@ export function IntermediateLesson11Part2() {
               en: "{{Commercial stations}} have more money to spend.",
             },
             {
-              ru: "Когда впервые передали эту программу?",
+              ru: "Когда впервые передали ту программу?",
               en: "When was that programme {{broadcast}} first?",
             },
             {
@@ -561,7 +561,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "**Either parent** can take the child to school.",
-              ru: "Любой из родителей сможет отвезти ребенка в школу.",
+              ru: "Любой из родителей может отвезти ребенка в школу.",
             },
           ]}
         />
@@ -598,7 +598,7 @@ export function IntermediateLesson11Part2() {
             },
             {
               en: "**Both my daughters** are married.",
-              ru: "Мои обе дочери замужем.",
+              ru: "Обе мои дочери замужем.",
             },
           ]}
         />
@@ -654,7 +654,7 @@ export function IntermediateLesson11Part2() {
           items={[
             {
               en: "**Neither parent** knew where the child was.",
-              ru: "Ни один из родителей не знал, где ребенок.",
+              ru: "Ни один из родителей не знал, где был ребенок.",
             },
             {
               en: "I asked **two colleagues** of mine, but **neither** could tell me.",
@@ -707,12 +707,12 @@ export function IntermediateLesson11Part2() {
               en: "{{All broadcasts are in English.}}",
             },
             {
-              ru: "У всех домиков на нашей улице есть сады.",
+              ru: "У всех домов на нашей улице есть сады.",
               en: "{{All the houses in our street have gardens.}}",
             },
             { ru: "Они все приехали поездом.", en: "{{They have all come by train.}}" },
             {
-              ru: "Все детали этого приемника голландского производства.",
+              ru: "Все компоненты этого прибора голландского производства.",
               en: "{{All the components in this set are Dutch.}}",
             },
             {
@@ -728,7 +728,7 @@ export function IntermediateLesson11Part2() {
               en: "{{Each of these cars has a radio.}}",
             },
             {
-              ru: "Каждый из них уже долгое время владеет магазином.",
+              ru: "Каждый из них долгое время является владельцем магазина.",
               en: "{{Each of them has been a shopkeeper for a long time.}}",
             },
             {
@@ -776,7 +776,7 @@ export function IntermediateLesson11Part2() {
               en: "{{His radio is not portable. Neither is yours.}}",
             },
             {
-              ru: "Мне не понравился ни один из тех двух динамиков.",
+              ru: "Мне не понравился ни один из двух громкоговорителей.",
               en: "{{I liked neither of the two loudspeakers.}}",
             },
           ]}

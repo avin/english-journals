@@ -86,7 +86,7 @@ export function IntermediateLesson19Part2() {
               { ru: "Я бреюсь перед завтраком.", en: "I {{shave}} before breakfast." },
               { ru: "Мы живем на тихой улице.", en: "We live in a {{quiet}} street." },
               {
-                ru: "Ей снилось, что она падает с самолета.",
+                ru: "Ей снилось, что она падает из самолета.",
                 en: "She {{dreamt}} of falling from a plane.",
               },
               {
@@ -161,7 +161,7 @@ export function IntermediateLesson19Part2() {
               en: "{{It has been written on a very small piece of paper.}}",
             },
             {
-              ru: "Кем управлялся этот автомобиль?",
+              ru: "Кем управлялся автомобиль?",
               en: "{{By whom was the car driven?}}",
             },
             { ru: "Это было очищено?", en: "{{Has it been cleaned?}}" },
@@ -169,12 +169,12 @@ export function IntermediateLesson19Part2() {
               ru: "Эта газета читается миллионами людей.",
               en: "{{This newspaper is read by millions of people.}}",
             },
-            { ru: "Он погиб в катастрофе.", en: "{{He was killed in an accident.}}" },
+            { ru: "Он погиб в результате несчастного случая.", en: "{{He was killed in an accident.}}" },
             {
               ru: "Много кораблей разбилось во время (того) урагана.",
               en: "{{Many ships were wrecked in the hurricane.}}",
             },
-            { ru: "Когда сгорел этот дом?", en: "{{When was the house burnt down?}}" },
+            { ru: "Когда сгорел дом?", en: "{{When was the house burnt down?}}" },
             {
               ru: "Это было сочинено весной 1873 года.",
               en: "{{It was composed in the spring of 1873.}}",
@@ -241,7 +241,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               en: "We speak of a **fever** when the body temperature is too high.",
-              ru: "Говорят о горячке, когда температура тела слишком высокая.",
+              ru: "Мы говорим о горячке, когда температура тела слишком высокая.",
             },
             {
               en: "He has a very dark **skin**.",
@@ -261,11 +261,11 @@ export function IntermediateLesson19Part2() {
             },
             {
               en: "He touched his **forehead** and saw there was blood on his fingers.",
-              ru: "Он прикоснулся ко лбу и заметил, что на его пальцах есть кровь.",
+              ru: "Он прикоснулся ко лбу и увидел, что на его пальцах кровь.",
             },
             {
               en: "My **joints** feel stiff.",
-              ru: "Чувствую, что мои суставы деревенеют.",
+              ru: "Я чувствую скованность в суставах.",
             },
             {
               en: "There were hardly any **wrinkles** in her face.",
@@ -277,7 +277,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               en: "Don’t take too much salt when you have **hypertension**.",
-              ru: "Не употребляйте много соли, если у Вас повышенное давление.",
+              ru: "Не употребляйте слишком много соли, если у Вас повышенное давление.",
             },
           ]}
         />
@@ -304,11 +304,11 @@ export function IntermediateLesson19Part2() {
               en: "A {{joint}} is where two bones meet.",
             },
             {
-              ru: "Потоотделение помогает охладиться.",
+              ru: "Потение поможет Вам снова почувствовать прохладу.",
               en: "{{Perspiration}} will make you feel cool again.",
             },
             {
-              ru: "Из-за морщин он выглядел старше своих лет.",
+              ru: "Из-за морщин он выглядел старше, чем был.",
               en: "The {{wrinkles}} made him look older than he was.",
             },
             {
@@ -324,11 +324,11 @@ export function IntermediateLesson19Part2() {
               en: "He has a weak stomach: he often has {{indigestion}}.",
             },
             {
-              ru: "Эта высокая температура опасна, если продлится слишком долго.",
+              ru: "Эта сильная горячка опасна, если продлится слишком долго.",
               en: "This high {{fever}} is dangerous if it lasts too long.",
             },
             {
-              ru: "Такое воспаление небезопасно.",
+              ru: "Такое воспаление не лишено риска.",
               en: "Such an {{inflammation}} is not without risk.",
             },
             {
@@ -399,7 +399,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               en: "It must be **inflamed** because it looks red.",
-              ru: "Это, должно быть, воспалено, так как выглядит покрасневшим.",
+              ru: "Это, должно быть, воспалено, так как выглядит красным.",
             },
             {
               en: "Did the doctor also **examine** you?",
@@ -415,7 +415,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               en: "He **recovered** in a very short time.",
-              ru: "Он выздоровел очень быстро.",
+              ru: "Он выздоровел за очень короткое время.",
             },
           ]}
         />
@@ -434,7 +434,7 @@ export function IntermediateLesson19Part2() {
               en: "I was told that I would {{recover}} within a fortnight.",
             },
             {
-              ru: "Ту болезнь пока еще нельзя вылечить.",
+              ru: "Ту болезнь пока нельзя вылечить.",
               en: "That illness can’t be {{cured}} yet.",
             },
             {
@@ -442,7 +442,7 @@ export function IntermediateLesson19Part2() {
               en: "What you need is a {{wholesome}} climate.",
             },
             {
-              ru: "Мы очень сильно потели во время жары.",
+              ru: "Мы сильно потели в жару.",
               en: "We {{perspired}} heavily in the heat.",
             },
             {
@@ -459,7 +459,7 @@ export function IntermediateLesson19Part2() {
               en: "Today it can be done in a {{painless}} way.",
             },
             {
-              ru: "У всех яблок была (досл.: Все яблоки имели ...) сморщенная кожица.",
+              ru: "У всех яблок была (досл.: Все яблоки имели ...) морщинистая кожица.",
               en: "All the apples had {{wrinkled}} skins.",
             },
             {
@@ -514,7 +514,7 @@ export function IntermediateLesson19Part2() {
             },
             {
               en: "They **permitted** __us__ **to** leave.",
-              ru: "Они позволили нам уехать.",
+              ru: "Они позволили нам уйти.",
             },
             {
               en: "I **want** __you__ **to** tell me everything.",
@@ -583,7 +583,7 @@ export function IntermediateLesson19Part2() {
               en: "{{He asked me not to write this article.}}",
             },
             {
-              ru: "Она сказала нам увеличить эту фотографию.",
+              ru: "Она сказала нам увеличить фотографию.",
               en: "{{She told us to enlarge the photograph.}}",
             },
             {
@@ -623,7 +623,7 @@ export function IntermediateLesson19Part2() {
               en: "{{Did you see her doing anything strange?}}",
             },
             {
-              ru: "Я вижу, что уже слишком поздно для этого.",
+              ru: "Я вижу, что для этого слишком уж поздно.",
               en: "{{I see that it is far too late for it.}}",
             },
             {
@@ -635,7 +635,7 @@ export function IntermediateLesson19Part2() {
               en: "{{We heard our friends calling to us.}}",
             },
             {
-              ru: "Когда я заглянул внутрь, то увидел, как он пишет какое-то письмо.",
+              ru: "Когда я заглянул внутрь, то увидел, как он пишет письмо.",
               en: "{{When I looked in I saw him writing a letter.}}",
             },
             {
@@ -650,9 +650,9 @@ export function IntermediateLesson19Part2() {
               ru: "Позволь мне подержать это минутку.",
               en: "{{Let me hold it for a minute.}}",
             },
-            { ru: "Это сделало меня счастливым.", en: "{{It made me feel happy.}}" },
+            { ru: "Это заставило меня почувствовать себя счастливым.", en: "{{It made me feel happy.}}" },
             {
-              ru: "Пожалуйста, прикажи доставить мне это.",
+              ru: "Пожалуйста, сделай так, чтобы мне это доставили.",
               en: "{{Have it delivered to me, please.}}",
             },
             {
@@ -660,11 +660,11 @@ export function IntermediateLesson19Part2() {
               en: "{{I asked her to take his temperature.}}",
             },
             {
-              ru: "Мы хотим, чтобы Вы оставались до конца.",
+              ru: "Мы хотели бы, чтобы Вы остались до конца.",
               en: "{{We would like you to stay till the end.}}",
             },
             {
-              ru: "Я хочу, чтобы Вы проверили, нет ли у ребенка лихорадки.",
+              ru: "Я хочу, чтобы Вы выяснили, есть ли у ребенка горячка.",
               en: "{{I want you to find out if the child is feverish.}}",
             },
             {
@@ -672,7 +672,7 @@ export function IntermediateLesson19Part2() {
               en: "{{We expect you to pay today.}}",
             },
             {
-              ru: "Он хотел остаться дома из-за плохого самочувствия.",
+              ru: "Он хотел остаться дома, потому что плохо себя чувствовал.",
               en: "{{He wanted to stay at home because he wasn’t feeling well.}}",
             },
             {

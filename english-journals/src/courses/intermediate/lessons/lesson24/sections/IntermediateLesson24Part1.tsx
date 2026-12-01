@@ -83,7 +83,7 @@ export function IntermediateLesson24Part1() {
                 en: "The weather has been {{favourable}}.",
               },
               {
-                ru: "Рожь еще не была перемолота.",
+                ru: "Рожь еще не перемолота.",
                 en: "The rye hasn’t been {{ground}} yet.",
               },
               {
@@ -107,7 +107,7 @@ export function IntermediateLesson24Part1() {
                 en: "He liked the {{rural}} atmosphere here.",
               },
               {
-                ru: "Целый день мы копали картошку.",
+                ru: "Мы копаем картошку целый день.",
                 en: "We’ve been {{digging}} potatoes all day.",
               },
               {
@@ -115,7 +115,7 @@ export function IntermediateLesson24Part1() {
                 en: "Do you like living {{in the country}}?",
               },
               {
-                ru: "Мы уже в течение многих лет не выращивали овощей.",
+                ru: "Мы не выращиваем овощи много лет.",
                 en: "We haven’t {{grown}} vegetables for years.",
               },
             ]}
@@ -131,7 +131,7 @@ export function IntermediateLesson24Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Посылая письмо, он заметил, что следующая выемка писем будет в шесть.",
+              ru: "Посылая письмо, он увидел, что следующая выемка писем будет в шесть.",
               en: "{{Posting the letter, he saw that the next collection would be at six o’clock.}}",
             },
             {
@@ -159,11 +159,11 @@ export function IntermediateLesson24Part1() {
               en: "{{Protecting my eyes from the sun, I tried to discover the approaching planes.}}",
             },
             {
-              ru: "Сильно потея, он толкал книжный шкаф под стену.",
+              ru: "Сильно потея, он подвинул книжный шкаф к стене.",
               en: "{{Perspiring heavily, he pushed the bookcase against the wall.}}",
             },
             {
-              ru: "Вырвав третий раз за полчаса, он решил, что уже никогда не будет пить.",
+              ru: "Вырвав третий раз за полчаса, он решил больше никогда не пить.",
               en: "{{Vomiting for the third time in half an hour, he decided never to drink again.}}",
             },
             {
@@ -183,7 +183,7 @@ export function IntermediateLesson24Part1() {
               en: "{{Picking up the receiver, he sat down.}}",
             },
             {
-              ru: "Громко крича, публика поприветствовала популярную группу.",
+              ru: "Громко крича, публика поприветствовала поп-группу.",
               en: "{{Loudly screaming, the audience welcomed the pop group.}}",
             },
             {
@@ -244,7 +244,7 @@ export function IntermediateLesson24Part1() {
           items={[
             {
               en: "You enter the post office through the revolving door.",
-              ru: "В здание почты Вы входите через вращающуюся дверь.",
+              ru: "Вы входите на почту через вращающуюся дверь.",
             },
             { en: "Can you keep a secret?", ru: "Ты можешь хранить тайну?" },
             {
@@ -316,11 +316,11 @@ export function IntermediateLesson24Part1() {
             },
             { ru: "Мой телефон неисправен.", en: "My {{phone}} is out of order." },
             {
-              ru: "Телефонная трубка была положена неправильно.",
+              ru: "Телефонная трубка не была положена как следует.",
               en: "The {{receiver}} had not been properly put down.",
             },
             {
-              ru: "Моё правило - пользоваться телефоном только тогда, когда это необходимо.",
+              ru: "Моя политика - пользоваться телефоном только тогда, когда это необходимо.",
               en: "It is my {{policy}} to use the phone only when necessary.",
             },
             {
@@ -336,7 +336,7 @@ export function IntermediateLesson24Part1() {
               en: "There used to be a {{phone box}} here.",
             },
             {
-              ru: "Эти телефонные разговоры обошлись мне в целое состояние.",
+              ru: "Эти телефонные разговоры обходились мне в целое состояние.",
               en: "These {{telephone conversations}} were costing me a fortune.",
             },
           ]}
@@ -378,12 +378,12 @@ export function IntermediateLesson24Part1() {
             },
             {
               en: "Jan has a secret phone number.",
-              ru: "У Яна есть секретный телефонный номер.",
+              ru: "У Яна секретный телефонный номер.",
             },
             { en: "I have to make a call first.", ru: "Я должен сначала позвонить." },
             {
               en: "The number has been engaged all afternoon.",
-              ru: "(Этот) номер был занят всю вторую половину дня.",
+              ru: "(Этот) номер занят всю вторую половину дня.",
             },
             {
               en: "I was just going to lift the receiver when somebody entered.",
@@ -399,9 +399,9 @@ export function IntermediateLesson24Part1() {
             },
             {
               en: "He did the job in a clumsy way.",
-              ru: "Он сделал эту работу неуклюже.",
+              ru: "Он сделал работу неловко.",
             },
-            { en: "Will you answer the call, please?", ru: "Вы ответите на звонок?" },
+            { en: "Will you answer the call, please?", ru: "Вы ответите на звонок, пожалуйста?" },
             {
               en: "The man had an engaging smile.",
               ru: "(Этот) мужчина имел обаятельную улыбку.",
@@ -419,7 +419,7 @@ export function IntermediateLesson24Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Мы получили большой счет за телефон из-за большого количества междугородных переговоров.",
+              ru: "У нас был большой счет за телефон из-за большого количества междугородных разговоров.",
               en: "We had a large telephone bill because of the many {{long distance}} calls.",
             },
             {
@@ -448,7 +448,7 @@ export function IntermediateLesson24Part1() {
               en: "She welcomed the guests in an {{engaging}} way.",
             },
             {
-              ru: "Должен ли я искать этот номер для тебя?",
+              ru: "Найти для тебя номер?",
               en: "Shall I {{look up}} the number for you?",
             },
             {
@@ -456,7 +456,7 @@ export function IntermediateLesson24Part1() {
               en: "I will try later; it’s {{engaged}}.",
             },
             {
-              ru: "Как Вы можете получить секретный номер?",
+              ru: "Как Вы можете получить секретный телефонный номер?",
               en: "How can you get a {{secret}} phone number?",
             },
             {
@@ -483,7 +483,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               en: "I **regret** __to say__ it’s no use.",
-              ru: "Мне жаль так говорить, но это не имеет смысла.",
+              ru: "Мне жаль говорить, что это не имеет смысла.",
             },
             {
               en: "She **remembered** __to phone__ him before she left.",
@@ -518,7 +518,7 @@ export function IntermediateLesson24Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Никогда не забуду, как я был там целую неделю.",
+              ru: "Никогда не забуду, как я был там неделю.",
               en: "{{I will never forget being there for a week.}}",
             },
             {
@@ -530,11 +530,11 @@ export function IntermediateLesson24Part1() {
               en: "{{Please remember to register this letter.}}",
             },
             {
-              ru: "Я надеюсь, что ты не забудешь снять эти деньги со счета.",
+              ru: "Я надеюсь, что ты не забудешь снять деньги.",
               en: "{{I hope you will not forget to withdraw the money.}}",
             },
             {
-              ru: "Мне жаль забирать у ребенка эту игрушку, но я думаю, что она опасна.",
+              ru: "Мне жаль, что приходится забирать игрушку у ребенка, но я думаю, что она опасна.",
               en: "{{I regret having to take the toy from the child, but I think it’s dangerous.}}",
             },
             {
@@ -542,19 +542,19 @@ export function IntermediateLesson24Part1() {
               en: "{{I remember sitting there for hours every day.}}",
             },
             {
-              ru: "Я должен помнить о покраске этой двери.",
+              ru: "Я должен не забыть покрасить эту дверь.",
               en: "{{I must remember to paint this door.}}",
             },
             {
-              ru: "Мне жаль отправлять тебя обратно сейчас; ты можешь вернуться завтра.",
+              ru: "Мне жаль, что приходится отправлять тебя прочь сейчас; ты можешь вернуться завтра.",
               en: "{{I regret having to send you away now; you may come back tomorrow.}}",
             },
             {
-              ru: "Не забудь вернуть эту книгу до пятницы.",
+              ru: "Не забудь вернуть книгу до пятницы.",
               en: "{{Don’t forget to return the book before Friday.}}",
             },
             {
-              ru: "Помнишь ли ты, как первый раз входил в здание этой школы?",
+              ru: "Помнишь ли ты, как первый раз входил в здание школы?",
               en: "{{Do you remember entering the school building for the first time?}}",
             },
           ]}
@@ -594,7 +594,7 @@ export function IntermediateLesson24Part1() {
           items={[
             {
               en: "The secretary **forgot** __that__ the letter had already been dictated.",
-              ru: "Секретарша забыла, что это письмо уже было продиктовано.",
+              ru: "Секретарша забыла, что письмо уже было продиктовано.",
             },
           ]}
         />
@@ -612,12 +612,12 @@ export function IntermediateLesson24Part1() {
               ru: "Я не вижу причины, по которой мы должны это делать.",
             },
             { en: "Let me have a shot at it.", ru: "Разреши мне попробовать." },
-            { en: "You must wait your turn, sir.", ru: "Вы должны подождать своей очереди." },
+            { en: "You must wait your turn, sir.", ru: "Вы должны подождать своей очереди, сэр." },
             { en: "You needn’t have bothered.", ru: "Вам не стоило беспокоиться." },
-            { en: "I’m inclined to believe you.", ru: "Я склонен этому верить." },
-            { en: "As far as I’m concerned ...", ru: "Если это касается меня..." },
+            { en: "I’m inclined to believe you.", ru: "Я склонен вам верить." },
+            { en: "As far as I’m concerned ...", ru: "Что касается меня..." },
             { en: "I ran into her the other day.", ru: "Я встретил ее несколько дней назад." },
-            { en: "That reminds me!", ru: "Кстати! Вспомнил!" },
+            { en: "That reminds me!", ru: "Это мне напоминает!" },
           ]}
         />
       </Group>
@@ -678,7 +678,7 @@ export function IntermediateLesson24Part1() {
           items={[
             {
               en: "Those young criminals are **beyond** __saving__.",
-              ru: "Этих молодых преступников уже невозможно спасти.",
+              ru: "Тех молодых преступников невозможно спасти.",
             },
             {
               en: "The car is damaged **beyond** __repairing__.",
@@ -731,7 +731,7 @@ export function IntermediateLesson24Part1() {
               en: "{{He forgot that he had already spent all his money.}}",
             },
             {
-              ru: "Вам не стоило беспокоиться, покупая мне билет.",
+              ru: "Вам не стоило беспокоиться и покупать мне билет.",
               en: "{{You needn’t have bothered to buy a ticket for me.}}",
             },
             {
@@ -743,7 +743,7 @@ export function IntermediateLesson24Part1() {
               en: "{{That reminds me! I have to be at a meeting at eight.}}",
             },
             {
-              ru: "Это не выдерживает настоящей критики.",
+              ru: "Это не выдерживает оценки настоящего критика.",
               en: "{{It cannot bear judging by a real critic.}}",
             },
             {
@@ -796,7 +796,7 @@ export function IntermediateLesson24Part1() {
             },
             {
               en: "They **arrive** shortly after seven.",
-              ru: "Они приедут сразу после семи.",
+              ru: "Они приедут вскоре после семи.",
             },
           ]}
         />
@@ -813,7 +813,7 @@ export function IntermediateLesson24Part1() {
           items={[
             {
               en: "I will go as soon as I **have** the information.",
-              ru: "Я выйду, как только буду иметь эту информацию.",
+              ru: "Я пойду, как только получу информацию.",
             },
             {
               en: "Wait till they **get** there.",
@@ -859,7 +859,7 @@ export function IntermediateLesson24Part1() {
         <VocabList
           items={[
             { en: "He spoke in a low voice.", ru: "Он говорил тихим голосом." },
-            { en: "It’s my turn.", ru: "Сейчас моя очередь." },
+            { en: "It’s my turn.", ru: "Моя очередь." },
             { en: "Nothing of the kind.", ru: "Ничего подобного!" },
             { en: "It won’t do any harm.", ru: "Это не повредит." },
             { en: "How boring!", ru: "Как скучно!" },
@@ -883,7 +883,7 @@ export function IntermediateLesson24Part1() {
               en: "{{At the end of 1942 the war begins to go wrong for the Germans.}}",
             },
             {
-              ru: "Затем человек за стойкой говорит, что сейчас моя очередь.",
+              ru: "Затем человек за стойкой говорит, что моя очередь.",
               en: "{{Then the man behind the counter says it’s my turn.}}",
             },
             {
@@ -907,11 +907,11 @@ export function IntermediateLesson24Part1() {
               en: "{{The match begins at half past two.}}",
             },
             {
-              ru: "Тем людям уже нельзя помочь.",
+              ru: "Тем людям нельзя помочь.",
               en: "{{Those people are beyond helping.}}",
             },
             {
-              ru: "Эта ситуация неуправляема.",
+              ru: "Ситуация неуправляема.",
               en: "{{The situation is past control.}}",
             },
             {

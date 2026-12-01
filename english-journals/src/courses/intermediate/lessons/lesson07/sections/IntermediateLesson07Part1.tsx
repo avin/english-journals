@@ -44,7 +44,7 @@ export function IntermediateLesson07Part1() {
                 en: "She left for France a {{year}} ago.",
               },
               {
-                ru: "(Эта) Новость была сегодня по радио.",
+                ru: "(Эта) Новость была сегодня утром по радио.",
                 en: "The news was on the {{radio}} this morning.",
               },
               {
@@ -81,7 +81,7 @@ export function IntermediateLesson07Part1() {
               },
               { ru: "Ты еще не показал это.", en: "You haven’t {{shown}} it yet." },
               {
-                ru: "Я думаю, эта машина недостаточно быстрая.",
+                ru: "Я думаю, машина недостаточно быстрая.",
                 en: "I think the car isn’t {{fast}} enough.",
               },
               {
@@ -93,7 +93,7 @@ export function IntermediateLesson07Part1() {
                 en: "People were laughing all {{around}} me.",
               },
               {
-                ru: "Он не курил три недели.",
+                ru: "Он не курит три недели.",
                 en: "He hasn’t {{smoked}} for three weeks.",
               },
               {
@@ -134,7 +134,7 @@ export function IntermediateLesson07Part1() {
               en: "They have never been {{cheaper}}.",
             },
             {
-              ru: "Кто *самый старший* из этих людей?",
+              ru: "Кто *самый старый* из этих людей?",
               en: "Who is the {{oldest}} of these people?",
             },
             {
@@ -158,7 +158,7 @@ export function IntermediateLesson07Part1() {
               en: "Have you ever seen anything {{more impressive}}?",
             },
             {
-              ru: "Что было *самым неприятным* из того, что Вам приходилось делать?",
+              ru: "Что было *самым неприятным* из того, что Вам пришлось делать?",
               en: "What was the {{most unpleasant}} thing you had to do?",
             },
             {
@@ -194,7 +194,7 @@ export function IntermediateLesson07Part1() {
               en: "We want to have a {{larger}} garden.",
             },
             {
-              ru: "(Эти) Магазины располагаются на *самых широких* улицах.",
+              ru: "(Эти) Магазины находятся на *самых широких* улицах.",
               en: "The shops are in the {{widest}} streets.",
             },
             {
@@ -285,7 +285,7 @@ export function IntermediateLesson07Part1() {
             },
             {
               en: "“**Beast of prey**” is an older name for a predator.",
-              ru: "Beast of prey — старое название хищника.",
+              ru: "Beast of prey — более старое название хищника.",
             },
             {
               en: "Many **bears** live in cold climates.",
@@ -434,7 +434,7 @@ export function IntermediateLesson07Part1() {
             },
             {
               en: "The animals were **restless** in the oppressive heat.",
-              ru: "(Эти) Животные не находили себе места (досл.: были беспокойны) в этой гнетущей жаре.",
+              ru: "(Эти) Животные не находили себе места (досл.: были беспокойны) в гнетущей жаре.",
             },
             {
               en: "How long have mammals **existed**?",
@@ -465,7 +465,7 @@ export function IntermediateLesson07Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Лев метался по своей клетке.",
+              ru: "Лев беспокойно двигался в своей клетке.",
               en: "The lion was moving {{restlessly}} in its cage.",
             },
             {
@@ -473,7 +473,7 @@ export function IntermediateLesson07Part1() {
               en: "A wasp has {{stung}} the child.",
             },
             {
-              ru: "Люди могут быть такими же зверскими, как и животные.",
+              ru: "Люди могут быть такими же отвратительными, как и животные.",
               en: "People can be as {{beastly}} as animals.",
             },
             {
@@ -489,15 +489,15 @@ export function IntermediateLesson07Part1() {
               en: "Predators {{feed}} on other animals.",
             },
             {
-              ru: "Их полосатую шкуру можно легко увидеть на расстоянии.",
+              ru: "Их полосатые шкуры можно было легко увидеть на расстоянии.",
               en: "Their {{striped}} skins could easily be seen in the distance.",
             },
             {
-              ru: "Львы часто выслеживают свою добычу по двое.",
+              ru: "Львы часто подкрадываются к своей добыче по двое.",
               en: "Lions often {{stalk}} their prey in pairs.",
             },
             {
-              ru: "Конечно, это животное в клетке.",
+              ru: "Животное, конечно, в клетке.",
               en: "The animal is {{caged}}, of course.",
             },
             {
@@ -569,7 +569,7 @@ export function IntermediateLesson07Part1() {
           items={[
             {
               en: "He **is at his wits’ end** after losing his job.",
-              ru: "После потери работы он оказался в тупике.",
+              ru: "После потери работы он в тупике.",
             },
             {
               en: "I hope my daughter **will keep out of harm’s way**.",
@@ -589,7 +589,7 @@ export function IntermediateLesson07Part1() {
             },
             {
               en: "**For goodness’ sake**, can’t you wait a minute?",
-              ru: "Ради бога, подождите минутку!",
+              ru: "Ради бога, не можете подождать минутку?",
             },
             {
               en: "I think we have to do it **for our parents’ sake**.",
@@ -609,11 +609,11 @@ export function IntermediateLesson07Part1() {
           items={[
             {
               en: "**Their dog’s tail** is very long. **The tail of their dog** is very long.",
-              ru: "Хвост их собаки очень длинный.",
+              ru: "Хвост их собаки очень длинный. Хвост их собаки очень длинный.",
             },
             {
               en: "**The cat’s eyes** were closed. **The eyes of the cat** were closed.",
-              ru: "Глаза этого кота были закрыты.",
+              ru: "Глаза кота были закрыты. Глаза кота были закрыты.",
             },
           ]}
         />
@@ -648,7 +648,7 @@ export function IntermediateLesson07Part1() {
           direction="en-ru"
           excludeFromPractice
           items={[
-            { en: "a farmer’s wife", ru: "фермерская жена" },
+            { en: "a farmer’s wife", ru: "жена фермера" },
             { en: "a grocer’s shop", ru: "магазин бакалейщика" },
             { en: "children’s clothes", ru: "детская одежда" },
           ]}

@@ -45,7 +45,7 @@ export function IntermediateLesson03Part2() {
               },
               { ru: "В неделе семь дней.", en: "There are {{seven}} days in a week." },
               {
-                ru: "Из окна пробивался слабый свет.",
+                ru: "Через окно проникало лишь немного света.",
                 en: "Only a little light came {{through}} the window.",
               },
               {
@@ -65,7 +65,7 @@ export function IntermediateLesson03Part2() {
                 en: "They travelled {{through}} an old village.",
               },
               {
-                ru: "Летом он часто носит шорты.",
+                ru: "Летом он часто носит короткие брюки.",
                 en: "In summer he often wears {{short}} trousers.",
               },
               { ru: "Почему ты это сделал?", en: "Why did you {{do}} that?" },
@@ -82,7 +82,7 @@ export function IntermediateLesson03Part2() {
                 en: "This grass is no longer {{green}}.",
               },
               {
-                ru: "Книга упала за парту.",
+                ru: "Книга упала за ту парту.",
                 en: "The book has fallen {{behind}} that desk.",
               },
               {
@@ -105,7 +105,7 @@ export function IntermediateLesson03Part2() {
             { ru: "(Вы) Веселитесь?", en: "Are you enjoying {{yourself}}?" },
             { ru: "Он видит себя учителем.", en: "He sees {{himself}} as a teacher." },
             {
-              ru: "Им нужно укрыться на таком холоде.",
+              ru: "Им нужно укрыться на этом холоде.",
               en: "They have to cover {{themselves}} in this cold.",
             },
             {
@@ -137,7 +137,7 @@ export function IntermediateLesson03Part2() {
               en: "We repaired the car {{ourselves}}.",
             },
             {
-              ru: "Он и сам забыл это сделать.",
+              ru: "Он сам забыл это сделать.",
               en: "He {{himself}} has forgotten to do it.",
             },
             {
@@ -302,13 +302,13 @@ export function IntermediateLesson03Part2() {
               ru: "Наши попутчики были итальянцами.",
               en: "Our {{fellow-passengers}} were Italians.",
             },
-            { ru: "Не срывайте стоп-кран!", en: "Don’t pull the {{emergency}} brake!" },
+            { ru: "Не тяните стоп-кран!", en: "Don’t pull the {{emergency}} brake!" },
             {
               ru: "Я голоден. Идем в вагон-ресторан.",
               en: "I’m hungry, let’s go to the {{dining-car}}.",
             },
             {
-              ru: "Не кладите багаж в коридоре.",
+              ru: "Не кладите свой багаж в коридоре.",
               en: "Don’t put your luggage in the {{corridor}}.",
             },
             {
@@ -441,7 +441,7 @@ export function IntermediateLesson03Part2() {
               en: "This news is {{incomplete}}. I have to know more.",
             },
             {
-              ru: "Его задержали за контрабанду.",
+              ru: "Его арестовали за контрабанду.",
               en: "He has been arrested for {{smuggling}}.",
             },
             {
@@ -449,7 +449,7 @@ export function IntermediateLesson03Part2() {
               en: "It is difficult for a {{talkative}} person to be silent.",
             },
             {
-              ru: "Ей очень хочется прибыть на станцию назначения.",
+              ru: "Ей очень хочется прибыть в пункт назначения.",
               en: "She is {{anxious}} to arrive at her destination.",
             },
             {
@@ -465,7 +465,7 @@ export function IntermediateLesson03Part2() {
               en: "We had only a {{brief}} talk.",
             },
             {
-              ru: "Вы когда-нибудь видели такого застенчивого ребенка?",
+              ru: "Вы когда-нибудь видели такого робкого ребенка?",
               en: "Have you ever seen such a {{timid}} child?",
             },
             {
@@ -473,7 +473,7 @@ export function IntermediateLesson03Part2() {
               en: "I have just {{booked}} for Lviv.",
             },
             {
-              ru: "В данной ситуации он может действовать быстро.",
+              ru: "В такой ситуации он может действовать быстро.",
               en: "In such a situation he can {{act}} quickly.",
             },
             {
@@ -536,11 +536,11 @@ export function IntermediateLesson03Part2() {
             },
             {
               en: "Have you got a **sister**? I would like to meet **her**.",
-              ru: "У тебя есть *сестра*? Мне бы хотелось *её* видеть.",
+              ru: "У тебя есть *сестра*? Мне бы хотелось познакомиться с *ней*.",
             },
             {
               en: "**Anna** is very sad because **she** has lost **her** purse.",
-              ru: "*Анна* очень расстроена, так как *она* потеряла свой кошелек.",
+              ru: "*Анна* очень грустная, потому что *она* потеряла свой кошелек.",
             },
             {
               en: "That is a very good **cow**. Can I buy **her**?",
@@ -562,7 +562,7 @@ export function IntermediateLesson03Part2() {
           items={[
             {
               en: "How long have you had that **dog**? I have had **her** for six years.",
-              ru: "Как давно у Вас эта *собака*? *Она* живет у меня уже шесть лет.",
+              ru: "Как давно у Вас та *собака*? *Она* у меня шесть лет.",
             },
             {
               en: "Have you seen that **cat**? Yes, **she** was in the garden a few minutes ago.",
@@ -581,11 +581,11 @@ export function IntermediateLesson03Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Посмотрите на этого утенка. *Он* держится рядом со *своей* (его) матерью.",
+              ru: "Посмотрите на того утенка. *Он* держится рядом со *своей* (его) матерью.",
               en: "Look at that little duck. {{It}} stays close to {{its}} mother.",
             },
             {
-              ru: "Мне все еще нравится тот стол. *Ему* восемь лет.",
+              ru: "Мне все еще нравится тот стол. *Ему* сейчас восемь лет.",
               en: "I still like that table. {{It}} is eight years old now.",
             },
             {
@@ -609,7 +609,7 @@ export function IntermediateLesson03Part2() {
               en: "The cat looks after {{her}} young very well.",
             },
             {
-              ru: "Его жена преподает английский. *Она* хороший педагог.",
+              ru: "Его жена преподает английский. *Она* хороший учитель.",
               en: "His wife teaches English. {{She}} is a good teacher.",
             },
             {
@@ -617,7 +617,7 @@ export function IntermediateLesson03Part2() {
               en: "I knew there was a rat there but I didn’t see {{it}}.",
             },
             {
-              ru: "Вы не сможете купить ту корову. *Она* слишком дорогая.",
+              ru: "Вы не можете купить ту корову. *Она* слишком дорогая.",
               en: "You can’t buy that cow. {{She}} is too expensive.",
             },
           ]}
@@ -672,7 +672,7 @@ export function IntermediateLesson03Part2() {
               en: "{{I see, there is no money left.}}",
             },
             {
-              ru: "Это необходимо. Неужели ты не понимаешь?",
+              ru: "Это необходимо. Ты не понимаешь?",
               en: "{{It is necessary. Don’t you understand?}}",
             },
             {
@@ -684,11 +684,11 @@ export function IntermediateLesson03Part2() {
               en: "{{There is a mouse in the room. It is hiding somewhere.}}",
             },
             {
-              ru: "Выдра в основном живет в воде. Она хорошо плавает.",
+              ru: "Выдра в основном живет в воде. Она умеет хорошо плавать.",
               en: "{{An otter lives mainly in the water. It can swim well.}}",
             },
             {
-              ru: "Осторожно, оса! Ее укус очень болезненный.",
+              ru: "Берегись той осы! Ее укус очень болезненный.",
               en: "{{Watch out for that wasp! Its sting is very painful.}}",
             },
             { ru: "Я уверен, что ты помнишь.", en: "{{I’m sure you remember.}}" },
@@ -706,7 +706,7 @@ export function IntermediateLesson03Part2() {
               en: "{{Do you mind if I smoke?}}",
             },
             {
-              ru: "Орел ловит мышей. У него очень хорошее зрение.",
+              ru: "Орел ловит мышей. У него очень хорошие глаза.",
               en: "{{The eagle catches mice. It has very good eyes.}}",
             },
             {
@@ -726,7 +726,7 @@ export function IntermediateLesson03Part2() {
               en: "{{Ask mother. She will show you.}}",
             },
             {
-              ru: "Я купил ослика. Он может носить большие тяжести.",
+              ru: "Я купил осла. Он может носить тяжелые грузы.",
               en: "{{I’ve bought a donkey. It can carry heavy weights.}}",
             },
             {

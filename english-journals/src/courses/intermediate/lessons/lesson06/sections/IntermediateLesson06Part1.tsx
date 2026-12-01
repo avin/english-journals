@@ -193,7 +193,7 @@ export function IntermediateLesson06Part1() {
               en: "{{Last month’s weather was bad.}}",
             },
             {
-              ru: "Офис моего отца был закрыт.",
+              ru: "Офис моего отца закрыт.",
               en: "{{My father’s office has been closed.}}",
             },
           ]}
@@ -307,7 +307,7 @@ export function IntermediateLesson06Part1() {
               en: "Is there a {{zoo}} in the town you live in?",
             },
             {
-              ru: "Будь осторожнее: в траве змеи.",
+              ru: "Остерегайся змей в траве.",
               en: "Watch out for {{snakes}} in the grass.",
             },
             {
@@ -315,7 +315,7 @@ export function IntermediateLesson06Part1() {
               en: "{{Predators}} kill other animals for food.",
             },
             {
-              ru: "Человек - это тоже млекопитающее.",
+              ru: "Люди - тоже млекопитающие.",
               en: "People are {{mammals}} too.",
             },
             {
@@ -335,7 +335,7 @@ export function IntermediateLesson06Part1() {
               en: "The {{lion}} is sometimes called the king of all animals.",
             },
             {
-              ru: "Слоны могут помнить разные вещи долгое время.",
+              ru: "Слоны могут помнить вещи долгое время.",
               en: "{{Elephants}} can remember things for a long time.",
             },
             {
@@ -343,7 +343,7 @@ export function IntermediateLesson06Part1() {
               en: "The {{tiger}} is related to the cat and the lion.",
             },
             {
-              ru: "Не говори мне, что утки - четвероногие.",
+              ru: "Не говори мне, что утки - четвероногие!",
               en: "Don’t tell me that ducks are {{quadrupeds}}!",
             },
           ]}
@@ -453,7 +453,7 @@ export function IntermediateLesson06Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Выдры всегда в изобилии водились в этом озере.",
+              ru: "Выдры всегда в изобилии водятся в этом озере.",
               en: "Otters have always {{abounded}} in this lake.",
             },
             {
@@ -461,7 +461,7 @@ export function IntermediateLesson06Part1() {
               en: "Many kinds of animals have become {{extinct}}.",
             },
             {
-              ru: "Куда улетают эти дикие гуси?",
+              ru: "Куда мигрируют эти дикие гуси?",
               en: "Where do these wild geese {{migrate}}?",
             },
             {
@@ -481,11 +481,11 @@ export function IntermediateLesson06Part1() {
               en: "I like watching {{wild}} animals.",
             },
             {
-              ru: "Почему некоторые виды животных впадают в зимнюю спячку?",
+              ru: "Почему некоторые виды животных находятся в зимней спячке?",
               en: "Why do some kinds of animals {{hibernate}}?",
             },
             {
-              ru: "Не ешь это. Оно ядовитое.",
+              ru: "Не ешь это! Оно ядовитое.",
               en: "Don’t eat that! It is {{poisonous}}.",
             },
             {
@@ -609,7 +609,7 @@ export function IntermediateLesson06Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Семидесятилетний старик погиб в (этой) катастрофе.",
+              ru: "Семидесятилетний мужчина погиб в (этой) катастрофе.",
               en: "{{A seventy-year-old man lost his life in the accident.}}",
             },
             {
@@ -629,7 +629,7 @@ export function IntermediateLesson06Part1() {
               en: "{{Several articles of furniture have been damaged.}}",
             },
             {
-              ru: "Этой информации недостаточно.",
+              ru: "Этих единиц информации недостаточно.",
               en: "{{These pieces of information are not sufficient.}}",
             },
             {

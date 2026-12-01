@@ -19,7 +19,7 @@ export function IntermediateLesson16Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Я потерял одну из пуговиц на пальто.",
+                ru: "Я потерял одну из пуговиц на моем пальто.",
                 en: "I have lost one of the {{buttons}} on my coat.",
               },
               {
@@ -176,7 +176,7 @@ export function IntermediateLesson16Part1() {
               en: "Many prices {{have risen}} this year.",
             },
             {
-              ru: "Что ты делал, когда пошел дождь?",
+              ru: "Что ты сделал, когда пошел дождь?",
               en: "What {{did you do}} when it rained?",
             },
             {
@@ -274,7 +274,7 @@ export function IntermediateLesson16Part1() {
             },
             {
               en: "Where do we find the story about the **Creation** of the world?",
-              ru: "Где мы найдем историю о сотворении мира?",
+              ru: "Где мы находим историю о сотворении мира?",
             },
             {
               en: "The temptation was too strong for me.",
@@ -309,11 +309,11 @@ export function IntermediateLesson16Part1() {
               en: "Do you read the {{Bible}} regularly?",
             },
             {
-              ru: "Когда начнется святая месса?",
+              ru: "Во сколько начнется святая месса?",
               en: "What time will the {{Holy Mass}} begin?",
             },
             {
-              ru: "Мы видели в зоопарке очень странные создания.",
+              ru: "Мы видели в зоопарке самых странных созданий.",
               en: "We saw the strangest {{creatures}} at the zoo.",
             },
             {
@@ -377,7 +377,7 @@ export function IntermediateLesson16Part1() {
           items={[
             {
               en: "We heard an **edifying** sermon this morning.",
-              ru: "Сегодня утром мы слушали поучительную проповедь.",
+              ru: "Сегодня утром мы услышали поучительную проповедь.",
             },
             {
               en: "The Pope **blessed** the people in the square.",
@@ -390,7 +390,7 @@ export function IntermediateLesson16Part1() {
             },
             {
               en: "This is a beautiful **biblical** story.",
-              ru: "Это великолепная библейская история.",
+              ru: "Это прекрасная библейская история.",
             },
             {
               en: "God **created** the world in six days.",
@@ -457,7 +457,7 @@ export function IntermediateLesson16Part1() {
               en: "I {{tempted}} the dog with a piece of meat.",
             },
             {
-              ru: "Может ли милостивый Бог проклять вас навечно?",
+              ru: "Может ли милостивый Бог осудить вас навечно?",
               en: "Can a {{merciful}} God condemn you forever?",
             },
             {
@@ -469,7 +469,7 @@ export function IntermediateLesson16Part1() {
               en: "We did what we were {{commanded}} to do.",
             },
             {
-              ru: "Я не мог больше устоять перед соблазном открыть это.",
+              ru: "Я не мог больше устоять перед искушением открыть это.",
               en: "I could no longer {{resist}} the temptation to open it.",
             },
             {
@@ -492,7 +492,7 @@ export function IntermediateLesson16Part1() {
           items={[
             {
               en: "I **will do** it as soon as possible.",
-              ru: "Я *сделаю* это, как только смогу.",
+              ru: "Я *сделаю* это как можно скорее.",
             },
             {
               en: "We **will go** there tomorrow.",
@@ -603,7 +603,7 @@ export function IntermediateLesson16Part1() {
           items={[
             {
               en: "**If** he **should** ask, don’t tell him.",
-              ru: "Если он Вас спросит, не говорите ему.",
+              ru: "Если он спросит, не говорите ему.",
             },
             {
               en: "**If** that **should** happen, it would be better to leave.",
@@ -624,7 +624,7 @@ export function IntermediateLesson16Part1() {
           items={[
             {
               en: "Why **should** I do such a thing?",
-              ru: "*Зачем* мне это делать?",
+              ru: "*Зачем* мне делать такое?",
             },
           ]}
         />
@@ -747,7 +747,7 @@ export function IntermediateLesson16Part1() {
           items={[
             {
               en: "You **will** clean it before you leave.",
-              ru: "Вы уберете это, прежде чем уйдете.",
+              ru: "Вы почистите это, прежде чем уйдете.",
             },
             {
               en: "You **will** wait here.",
@@ -834,7 +834,7 @@ export function IntermediateLesson16Part1() {
               en: "{{He will understand that it couldn’t be done any sooner.}}",
             },
             {
-              ru: "Сначала мы получим свои деньги.",
+              ru: "Сначала у нас будут наши деньги.",
               en: "{{We will have our money first.}}",
             },
             {

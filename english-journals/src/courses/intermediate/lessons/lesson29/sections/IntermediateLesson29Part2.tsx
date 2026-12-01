@@ -21,7 +21,7 @@ export function IntermediateLesson29Part2() {
                 en: "I didn’t recognize her on that {{occasion}}.",
               },
               {
-                ru: "Он не сделал бы этого в присутствии своих родителей.",
+                ru: "Он не сделал бы такого в присутствии своих родителей.",
                 en: "He wouldn’t do such a thing in his parents’ {{presence}}.",
               },
               {
@@ -41,7 +41,7 @@ export function IntermediateLesson29Part2() {
                 en: "Is there a risk in buying a {{second-hand}} car?",
               },
               {
-                ru: "Он не может быть привлечен к ответственности за то, что случилось в его отсутствие.",
+                ru: "Он не может быть привлечен к ответственности за вещи, которые случились в его отсутствие.",
                 en: "He cannot be held responsible for the things that happened during his {{absence}}.",
               },
               {
@@ -53,7 +53,7 @@ export function IntermediateLesson29Part2() {
                 en: "There was an attractive {{display}} in the shop window.",
               },
               {
-                ru: "Задержка сделала их раздражительными.",
+                ru: "Задержка сделала их нетерпеливыми.",
                 en: "The {{delay}} made them impatient.",
               },
               {
@@ -91,11 +91,11 @@ export function IntermediateLesson29Part2() {
                 en: "The trade union has advised us not to {{strike}}.",
               },
               {
-                ru: "Уже позднее, чем я думал: мои часы отстают.",
+                ru: "Позднее, чем я думал: мои часы отстают.",
                 en: "It’s later than I thought: my watch {{is slow}}.",
               },
               {
-                ru: "Мы начнем ровно в три.",
+                ru: "Мы начнем ровно в три часа дня.",
                 en: "We will start at 3 p.m. {{sharp}}.",
               },
               {
@@ -105,7 +105,7 @@ export function IntermediateLesson29Part2() {
               { ru: "Цифровые часы точные.", en: "{{Digital}} watches are accurate." },
               { ru: "Ее голос звучал устало.", en: "Her voice {{sounded}} tired." },
               {
-                ru: "Осталось еще немного времени: твои часы спешат.",
+                ru: "Осталось немного времени: твои часы спешат.",
                 en: "There is some time left: your clock {{is fast}}.",
               },
               { ru: "Назначена ли уже дата?", en: "Has a date been {{fixed}} yet?" },
@@ -142,11 +142,11 @@ export function IntermediateLesson29Part2() {
             },
             { ru: "Они владеют большим количеством земли.", en: "{{They possess lots of land.}}" },
             {
-              ru: "Мы сидели и курили до позднего вечера.",
+              ru: "Мы сидели и курили до очень позднего вечера.",
               en: "{{We sat smoking until very late in the evening.}}",
             },
             {
-              ru: "Мы решили обследовать нашего ребенка немедленно.",
+              ru: "Мы решили немедленно провести обследование нашего ребенка.",
               en: "{{We decided to have our child examined immediately.}}",
             },
             {
@@ -162,7 +162,7 @@ export function IntermediateLesson29Part2() {
               en: "{{We know that there is some danger in it.}}",
             },
             {
-              ru: "Может, пойдешь со мной за покупками?",
+              ru: "Не пойдешь ли ты со мной за покупками?",
               en: "{{Won’t you come shopping with me?}}",
             },
             {
@@ -182,7 +182,7 @@ export function IntermediateLesson29Part2() {
               en: "{{He lay on his bed thinking for a long time.}}",
             },
             {
-              ru: "Они прибыли на десять минут позже.",
+              ru: "Они прибыли с опозданием на десять минут.",
               en: "{{They arrived ten minutes late.}}",
             },
             {
@@ -283,7 +283,7 @@ export function IntermediateLesson29Part2() {
             },
             {
               en: "This is a much talked about **topic**.",
-              ru: "На эту тему много говорят.",
+              ru: "Это тема, о которой много говорят.",
             },
             {
               en: "The **editorial** reflects the editor’s opinion.",
@@ -450,7 +450,7 @@ export function IntermediateLesson29Part2() {
               en: "She {{confirmed}} that she was going to get married soon.",
             },
             {
-              ru: "Бурная жизнь не оставит тебе много времени для беспокойства.",
+              ru: "Бурная жизнь не оставляет тебе много времени для беспокойства.",
               en: "An {{eventful}} life doesn’t leave you much time to worry.",
             },
             {
@@ -474,11 +474,11 @@ export function IntermediateLesson29Part2() {
               en: "His {{political}} career has come to an end.",
             },
             {
-              ru: "Почему ты издеваешься над людьми, которые не хотят нарушать закон?",
+              ru: "Зачем тебе высмеивать людей, которые не хотят нарушать закон?",
               en: "Why should you {{ridicule}} people who will not disobey the law?",
             },
             {
-              ru: "В конце концов, он решил поискать новую работу.",
+              ru: "В конце концов, он решил поискать другую работу.",
               en: "He {{eventually}} decided to look for another job.",
             },
             {
@@ -486,7 +486,7 @@ export function IntermediateLesson29Part2() {
               en: "He tried to {{distort}} his voice in order not to be recognized.",
             },
             {
-              ru: "Факт, что наша команда выиграла матч, был ничем иным, как сенсацией.",
+              ru: "Факт, что наша команда выиграла матч, был поистине сенсационным.",
               en: "The fact that our team won the match was nothing less than {{sensational}}.",
             },
           ]}
@@ -583,7 +583,7 @@ export function IntermediateLesson29Part2() {
               en: "{{Is there any book among these that you would like to have?}}",
             },
             {
-              ru: "Кроме работы, я должен сделать много других вещей.",
+              ru: "Кроме моей работы, я должен сделать много других вещей.",
               en: "{{Besides my work I have lots of other things to do.}}",
             },
             {
@@ -603,7 +603,7 @@ export function IntermediateLesson29Part2() {
               en: "{{They all liked it except John.}}",
             },
             {
-              ru: "Он имеет некоторый опыт в вождении автобуса.",
+              ru: "У него есть некоторый опыт работы водителем автобуса.",
               en: "{{He has some experience as a bus driver.}}",
             },
             {
@@ -611,7 +611,7 @@ export function IntermediateLesson29Part2() {
               en: "{{There is a lot of traffic between the two towns.}}",
             },
             {
-              ru: "Кроме родственников, мы также пригласили наших друзей и соседей.",
+              ru: "Кроме наших родственников, мы также пригласили наших друзей и соседей.",
               en: "{{Besides our relatives we invited our friends and neighbours too.}}",
             },
           ]}
@@ -654,7 +654,7 @@ export function IntermediateLesson29Part2() {
               en: "He felt the {{warmth}} of the sun on his skin.",
             },
             {
-              ru: "Много заботливых людей хотели мне помочь.",
+              ru: "Несколько заботливых людей хотели мне помочь.",
               en: "A number of {{solicitous}} people wanted to help me.",
             },
             {
@@ -666,7 +666,7 @@ export function IntermediateLesson29Part2() {
               en: "A {{wide}} valley lay before us.",
             },
             {
-              ru: "На какой глубине найдены останки корабля?",
+              ru: "На какой глубине найден затонувший корабль?",
               en: "At what {{depth}} has the wrecked ship been found?",
             },
             {
@@ -690,7 +690,7 @@ export function IntermediateLesson29Part2() {
               en: "She was very {{grateful}} for the help that was offered to her.",
             },
             {
-              ru: "Океан в этом месте глубже, чем где-либо.",
+              ru: "Океан здесь глубже, чем в любом другом месте.",
               en: "The ocean is {{deeper}} here than in any other place.",
             },
             {
@@ -725,7 +725,7 @@ export function IntermediateLesson29Part2() {
               en: "{{There have been frequent meetings this month.}}",
             },
             {
-              ru: "У известных людей мало личного пространства.",
+              ru: "У известных людей мало уединения.",
               en: "{{Famous people enjoy little privacy.}}",
             },
             {
@@ -737,7 +737,7 @@ export function IntermediateLesson29Part2() {
               en: "{{The streets were empty during the broadcast of the match.}}",
             },
             {
-              ru: "Ты не осознаешь срочности этого дела.",
+              ru: "Ты не имеешь представления о срочности этого дела.",
               en: "{{You have no idea of the urgency of this matter.}}",
             },
             {

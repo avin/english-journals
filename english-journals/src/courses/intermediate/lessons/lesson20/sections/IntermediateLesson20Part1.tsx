@@ -20,7 +20,7 @@ export function IntermediateLesson20Part1() {
             direction="ru-en"
             items={[
               {
-                ru: "Даже на переходе вы подвергаетесь опасности.",
+                ru: "Даже на пешеходном переходе вы не в безопасности.",
                 en: "Even on a {{zebra-crossing}} you are not safe.",
               },
               {
@@ -36,7 +36,7 @@ export function IntermediateLesson20Part1() {
                 en: "Why didn’t you stop? Didn’t you see the {{traffic-lights}}?",
               },
               {
-                ru: "На улице всегда много зевак, если что-то происходит.",
+                ru: "На улице всегда много зевак, когда что-то происходит.",
                 en: "There are always many {{onlookers}} in the street when something is going on.",
               },
               {
@@ -94,7 +94,7 @@ export function IntermediateLesson20Part1() {
                 en: "It could have been {{prevented}}",
               },
               {
-                ru: "Нам следует серьезно поговорить.",
+                ru: "Нам следует серьезно поговорить друг с другом.",
                 en: "We should have a {{serious}} talk together.",
               },
               {
@@ -102,11 +102,11 @@ export function IntermediateLesson20Part1() {
                 en: "The child was {{run}} over by a bus.",
               },
               {
-                ru: "Она без сознания уже много часов.",
+                ru: "Она без сознания много часов.",
                 en: "She has been {{unconscious}} for hours.",
               },
               {
-                ru: "Этот автомобиль врезался (досл.: ударился) в дом на противоположной стороне улицы.",
+                ru: "Автомобиль врезался (досл.: ударился) в дом на противоположной стороне улицы.",
                 en: "The car {{hit}} a house on the other side of the street.",
               },
               { ru: "Я напрасно их ждал.", en: "I waited for them {{in vain}}." },
@@ -115,7 +115,7 @@ export function IntermediateLesson20Part1() {
                 en: "For half an hour the traffic was {{directed}} by a policeman.",
               },
               {
-                ru: "Чем вызвано это происшествие?",
+                ru: "Что вызвало происшествие?",
                 en: "What {{caused}} the accident?",
               },
               {
@@ -153,7 +153,7 @@ export function IntermediateLesson20Part1() {
             },
             { ru: "Это еще неизвестно.", en: "{{It is not known yet.}}" },
             {
-              ru: "Мы не удивлены, что ты здесь.",
+              ru: "Мы не удивлены, что нашли тебя здесь.",
               en: "{{We are not surprised to find you here.}}",
             },
             { ru: "Все окна были закрыты.", en: "{{All the windows were closed.}}" },
@@ -254,7 +254,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "It’s a **relief** to hear it is nothing serious.",
-              ru: "Большое облегчение услышать, что нет ничего серьезного.",
+              ru: "Облегчение услышать, что нет ничего серьезного.",
             },
             {
               en: "I’m worried about that **cough** of yours.",
@@ -305,7 +305,7 @@ export function IntermediateLesson20Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "На его лице отразилось облегчение.",
+              ru: "На его лице отразилось его облегчение.",
               en: "His {{relief}} showed on his face.",
             },
             {
@@ -325,7 +325,7 @@ export function IntermediateLesson20Part1() {
               en: "I’m afraid his {{diagnosis}} is wrong.",
             },
             {
-              ru: "Ежедневные процедуры - это то, что Вам нужно.",
+              ru: "Ежедневное лечение - это то, что Вам нужно.",
               en: "Daily {{treatment}} is what you need.",
             },
             {
@@ -389,7 +389,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "Use your handkerchief to **sneeze** into.",
-              ru: "Чихай в носовой платок.",
+              ru: "Используй свой носовой платок, чтобы чихать в него.",
             },
             {
               en: "That disease used to be **deadly**.",
@@ -419,7 +419,7 @@ export function IntermediateLesson20Part1() {
             { en: "Flu is contagious.", ru: "Грипп заразен." },
             {
               en: "I hardly ever cough when I have a cold.",
-              ru: "Я редко кашляю, когда простужен.",
+              ru: "Я почти никогда не кашляю, когда простужен.",
             },
           ]}
         />
@@ -513,7 +513,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "We **suppose** her to be happy about the raise.",
-              ru: "Мы полагаем, что она счастлива своим повышением.",
+              ru: "Мы полагаем, что она счастлива из-за повышения зарплаты.",
             },
             {
               en: "He **considered** it to be old-fashioned.",
@@ -603,7 +603,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "You can **trust** __them to__ do it well.",
-              ru: "Можно верить, что они сделают это хорошо.",
+              ru: "Вы можете верить, что они сделают это хорошо.",
             },
           ]}
         />
@@ -632,7 +632,7 @@ export function IntermediateLesson20Part1() {
               en: "{{Do you think him to be prepared to do it?}}",
             },
             {
-              ru: "Она представляла себе, что ее приятель богат.",
+              ru: "Она представляла себе, что ее парень богат.",
               en: "{{She imagined her boy-friend to be rich.}}",
             },
             {
@@ -640,7 +640,7 @@ export function IntermediateLesson20Part1() {
               en: "{{I believe this book to be exciting.}}",
             },
             {
-              ru: "Он считает, что они сняли деньги со счета в прошлую пятницу.",
+              ru: "Он считает, что они сняли деньги в прошлую пятницу.",
               en: "{{He thinks that they withdrew the money last Friday.}}",
             },
             {
@@ -648,7 +648,7 @@ export function IntermediateLesson20Part1() {
               en: "{{I suppose they have arrived there now.}}",
             },
             {
-              ru: "Неужели ты не веришь, что я закончу вовремя?",
+              ru: "Неужели ты не веришь, что я закончу это вовремя?",
               en: "{{Don’t you trust me to finish it in time?}}",
             },
             {
@@ -686,7 +686,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "The operation can no longer be postponed.",
-              ru: "Операцию нельзя уже больше откладывать.",
+              ru: "Операцию больше нельзя откладывать.",
             },
           ]}
         />
@@ -709,7 +709,7 @@ export function IntermediateLesson20Part1() {
           items={[
             {
               en: "He **ordered** the tools __to be returned__.",
-              ru: "Он приказал вернуть эти инструменты.",
+              ru: "Он приказал вернуть инструменты.",
             },
             {
               en: "He **commanded** the town __to be attacked__.",
@@ -725,7 +725,7 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "We **preferred** the news __not to be revealed__.",
-              ru: "Мы предпочли, чтобы эти новости не разглашали.",
+              ru: "Мы предпочли, чтобы новости не разглашали.",
             },
             {
               en: "His behaviour **caused** him __to be taken__ to the police-station.",
@@ -733,11 +733,11 @@ export function IntermediateLesson20Part1() {
             },
             {
               en: "I couldn’t **get** her __to be helped__ by another nurse.",
-              ru: "Я не мог уговорить ее, чтобы за ней ухаживала другая медсестра.",
+              ru: "Я не мог добиться, чтобы ей помогла другая медсестра.",
             },
             {
               en: "They finally **persuaded** him __to be driven__ home.",
-              ru: "В конце концов они настояли на том, чтобы его отвезли домой.",
+              ru: "В конце концов они уговорили его, чтобы его отвезли домой.",
             },
             {
               en: "You can **trust** the children __to be taken__ good care of.",
@@ -787,7 +787,7 @@ export function IntermediateLesson20Part1() {
               en: "{{We couldn’t get him to be examined by a doctor.}}",
             },
             {
-              ru: "Он хотел, чтобы это стихотворение было напечатано.",
+              ru: "Он хотел, чтобы стихотворение было напечатано.",
               en: "{{He wanted the poem to be printed.}}",
             },
             {
@@ -832,7 +832,7 @@ export function IntermediateLesson20Part1() {
               en: "{{I understand that the wound hasn’t healed yet.}}",
             },
             {
-              ru: "Она уговорила врача, чтобы он выписал ей другие таблетки.",
+              ru: "Она уговорила врача выписать другие таблетки.",
               en: "{{She persuaded the doctor to prescribe other pills.}}",
             },
             {
@@ -840,7 +840,7 @@ export function IntermediateLesson20Part1() {
               en: "{{You can trust him to help.}}",
             },
             {
-              ru: "Она настояла, чтобы ее мужа лечили самые лучшие доктора.",
+              ru: "Она приказала, чтобы ее мужа лечили лучшие доктора.",
               en: "{{She ordered her husband to be treated by the best doctors.}}",
             },
             {
@@ -848,7 +848,7 @@ export function IntermediateLesson20Part1() {
               en: "{{I would like his pain to be relieved.}}",
             },
             {
-              ru: "Эта больная женщина не позволила поставить диагноз.",
+              ru: "Больная женщина не позволила поставить диагноз.",
               en: "{{The sick woman didn’t permit a diagnosis to be made.}}",
             },
             {
@@ -864,7 +864,7 @@ export function IntermediateLesson20Part1() {
               en: "{{I can’t get him to be examined.}}",
             },
             {
-              ru: "Могу ли я быть уверенным, что Вы будете употреблять эти таблетки ежедневно?",
+              ru: "Могу ли я действительно верить, что Вы будете принимать таблетки ежедневно?",
               en: "{{Can I really trust the pills to be taken daily by you?}}",
             },
             {

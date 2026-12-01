@@ -159,11 +159,11 @@ export function IntermediateLesson19Part1() {
               en: "{{The town had already been bombed twice that week.}}",
             },
             {
-              ru: "Ты же сказала, что напишешь нам, как только приедешь.",
+              ru: "Но ты сказала, что напишешь нам, как только приедешь.",
               en: "{{But you said you would write to us as soon as you had arrived.}}",
             },
             {
-              ru: "Приятно было прочесть в его письме, что неделю назад он получил новую работу.",
+              ru: "Приятно было прочесть в его письме, что на предыдущей неделе он получил новую работу.",
               en: "{{It was good to read in his letter that he had got a new job the week before.}}",
             },
             {
@@ -272,7 +272,7 @@ export function IntermediateLesson19Part1() {
             },
             {
               en: "You breathe air with your **lungs**.",
-              ru: "Вы дышите легкими.",
+              ru: "Вы дышите воздухом с помощью легких.",
             },
             {
               en: "I feel a **pain** in my leg.",
@@ -299,11 +299,11 @@ export function IntermediateLesson19Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Мозг не может долго жить без кислорода.",
+              ru: "Мозг не может очень долго жить без кислорода.",
               en: "The {{brain}} cannot live very long without oxygen.",
             },
             {
-              ru: "Что-то не в порядке, если Вы не чувствуете никакой боли.",
+              ru: "Что-то не в порядке, когда Вы не чувствуете никакой боли.",
               en: "There is something wrong when you can’t feel any {{pain}}.",
             },
             {
@@ -319,7 +319,7 @@ export function IntermediateLesson19Part1() {
               en: "It is clear why the {{skull}} has to be very hard.",
             },
             {
-              ru: "Открой рот, чтобы я мог осмотреть твое горло.",
+              ru: "Открой рот, чтобы я мог взглянуть на твое горло.",
               en: "Open your mouth to let me have a look at your {{throat}}.",
             },
             {
@@ -335,11 +335,11 @@ export function IntermediateLesson19Part1() {
               en: "His {{lungs}} need clear mountain air.",
             },
             {
-              ru: "Самые удивительные вещи были найдены в желудке акулы.",
+              ru: "Самые странные вещи были найдены в желудке акулы.",
               en: "The strangest things were found in the shark’s {{stomach}}.",
             },
             {
-              ru: "Он сказал, что переломает мне все кости.",
+              ru: "Он сказал, что переломает каждую кость в моем теле.",
               en: "He said he would break every {{bone}} in my body.",
             },
             {
@@ -409,7 +409,7 @@ export function IntermediateLesson19Part1() {
             },
             {
               en: "He cannot look round because he has a **stiff** neck.",
-              ru: "Он не может оглянуться, так как у него свело шею.",
+              ru: "Он не может оглянуться, так как у него не поворачивается шея.",
             },
             {
               en: "I have **warned** you more than once.",
@@ -417,7 +417,7 @@ export function IntermediateLesson19Part1() {
             },
             {
               en: "Your heart **pumps** blood through your body.",
-              ru: "Ваше сердце перекачивает кровь через все тело.",
+              ru: "Ваше сердце перекачивает кровь по вашему телу.",
             },
             {
               en: "Yours is not a **healthy** way of living.",
@@ -468,11 +468,11 @@ export function IntermediateLesson19Part1() {
               en: "You should {{chew}} it before swallowing.",
             },
             {
-              ru: "Она не видит: родилась слепой.",
+              ru: "Она не видит: она родилась слепой.",
               en: "She can’t see: she was born {{blind}}.",
             },
             {
-              ru: "Я не знал, откуда шел этот приглушенный звук.",
+              ru: "Я не знал, откуда шел приглушенный звук.",
               en: "I didn’t know where the {{dull}} sound came from.",
             },
           ]}
@@ -502,7 +502,7 @@ export function IntermediateLesson19Part1() {
             },
             {
               en: "We **saw** __them enter__ the shop.",
-              ru: "Мы видели, как они входили в магазин.",
+              ru: "Мы видели, как они вошли в магазин.",
             },
           ]}
         />
@@ -551,7 +551,7 @@ export function IntermediateLesson19Part1() {
           items={[
             {
               en: "**Let** __me drive__ the car, please.",
-              ru: "Позволь мне вести автомобиль.",
+              ru: "Позволь мне вести автомобиль, пожалуйста.",
             },
           ]}
         />
@@ -639,11 +639,11 @@ export function IntermediateLesson19Part1() {
           items={[
             {
               en: "I **heard** it __sung__ a long time ago.",
-              ru: "Я слышал, как это пелось много лет назад.",
+              ru: "Я слышал, как это пелось давно.",
             },
             {
               en: "We **saw** the luggage __taken away__.",
-              ru: "Мы видели, как забрали этот багаж.",
+              ru: "Мы видели, как забрали багаж.",
             },
           ]}
         />
@@ -684,7 +684,7 @@ export function IntermediateLesson19Part1() {
               en: "{{I saw him appear again after half an hour.}}",
             },
             {
-              ru: "Слышали ли Вы, что представление было отложено?",
+              ru: "Слышали ли Вы, что представление отложено?",
               en: "{{Have you heard that the performance has been postponed?}}",
             },
             {
@@ -700,7 +700,7 @@ export function IntermediateLesson19Part1() {
               en: "{{He heard her playing the piano.}}",
             },
             {
-              ru: "Я почувствовал, как она коснулась моей руки, когда я слушал речь.",
+              ru: "Я чувствовал, как она касалась моей руки, пока я слушал речь.",
               en: "{{I felt her touching my hand while I was listening to the speech.}}",
             },
             {
@@ -725,7 +725,7 @@ export function IntermediateLesson19Part1() {
               en: "{{I heard his name mentioned yesterday.}}",
             },
             {
-              ru: "Мы видели, как взлетал самолет.",
+              ru: "Мы видели, как взлетел самолет.",
               en: "{{We saw the plane take off.}}",
             },
           ]}

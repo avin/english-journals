@@ -47,7 +47,7 @@ export function IntermediateLesson05Part1() {
                 en: "We were there last {{Monday}}.",
               },
               {
-                ru: "Вы не сможете писать той ручкой.",
+                ru: "Вы не можете писать той ручкой.",
                 en: "You can’t write with that {{pen}}.",
               },
               {
@@ -142,9 +142,9 @@ export function IntermediateLesson05Part1() {
             { ru: "Многие автобусы опоздали.", en: "{{Many buses were late.}}" },
             { ru: "Мы посещали старые церкви.", en: "{{We visited old churches.}}" },
             { ru: "Эти офисы новые.", en: "{{These offices are new.}}" },
-            { ru: "Эти дома слишком маленькие.", en: "{{The houses are too small.}}" },
+            { ru: "Дома слишком маленькие.", en: "{{The houses are too small.}}" },
             {
-              ru: "Для этой работы нам нужно четверо мужчин.",
+              ru: "Нам нужно четверо мужчин, чтобы выполнить работу.",
               en: "{{We need four men to do the job.}}",
             },
             { ru: "Кто те женщины?", en: "{{Who are those women?}}" },
@@ -153,23 +153,23 @@ export function IntermediateLesson05Part1() {
             { ru: "Тебе нравятся гуси?", en: "{{Do you like geese?}}" },
             { ru: "Под полом есть мыши.", en: "{{There are mice under the floor.}}" },
             {
-              ru: "Они съедают две буханки в день.",
+              ru: "Они съедают две буханки хлеба в день.",
               en: "{{They eat two loaves of bread a day.}}",
             },
             { ru: "Книги на полках.", en: "{{The books are on the shelves.}}" },
             {
-              ru: "Ты сохранил эти две половинки?",
+              ru: "Ты сохранил две половинки?",
               en: "{{Have you kept the two halves?}}",
             },
             { ru: "Все листья опали.", en: "{{All the leaves have fallen.}}" },
             {
-              ru: "Мы можем привести с собой своих жен?",
+              ru: "Мы можем привести своих жен?",
               en: "{{Can we bring our wives?}}",
             },
             { ru: "Шесть человек погибли.", en: "{{Six people lost their lives.}}" },
             { ru: "Давайте воспользуемся ножами.", en: "{{Let’s use knives.}}" },
             {
-              ru: "Как тебе нравится этот картофель?",
+              ru: "Как тебе нравятся эти картофелины?",
               en: "{{How do you like these potatoes?}}",
             },
             {
@@ -257,7 +257,7 @@ export function IntermediateLesson05Part1() {
           items={[
             {
               en: "Gravity causes things to fall.",
-              ru: "Из-за силы тяжести все предметы падают вниз.",
+              ru: "Из-за силы тяжести предметы падают.",
             },
             {
               en: "What are the names of **the planets**?",
@@ -316,7 +316,7 @@ export function IntermediateLesson05Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Земля делает один оборот вокруг Солнца в течение года.",
+              ru: "Земля совершает оборот по своей орбите вокруг Солнца за один год.",
               en: "The Earth makes its {{orbit}} round the Sun in one year.",
             },
             {
@@ -467,7 +467,7 @@ export function IntermediateLesson05Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Сколько людей вмещает эта гостиница?",
+              ru: "Сколько людей может вместить эта гостиница?",
               en: "How many people can this hotel {{accommodate}}?",
             },
             {
@@ -483,15 +483,15 @@ export function IntermediateLesson05Part1() {
               en: "We were glad to be on {{solid}} ground again.",
             },
             {
-              ru: "Железо раскалилось докрасна.",
+              ru: "Железо раскалили докрасна.",
               en: "The iron was made {{red-hot}}.",
             },
             {
-              ru: "Судно на воздушной подушке парит на небольшом расстоянии от воды.",
+              ru: "Судно на воздушной подушке парит на небольшом расстоянии над водой.",
               en: "A hovercraft {{hovers}} a little distance over the water.",
             },
             {
-              ru: "Он очень сильный мужчина (человек).",
+              ru: "Он очень могущественный мужчина (человек).",
               en: "He is a very {{powerful}} man.",
             },
             {
@@ -503,7 +503,7 @@ export function IntermediateLesson05Part1() {
               en: "The rocket will not be {{launched}} today.",
             },
             {
-              ru: "При температуре ниже нуля вода перестает быть жидкостью.",
+              ru: "При температуре ниже нуля вода больше не жидкая.",
               en: "At temperatures below zero water is no longer {{liquid}}.",
             },
             {
@@ -605,7 +605,7 @@ export function IntermediateLesson05Part1() {
             },
             {
               en: "There were hardly any **male guests**.",
-              ru: "Среди гостей почти не было мужчин.",
+              ru: "Гостей-мужчин почти не было.",
             },
             {
               en: "He is a **male nurse**.",
@@ -613,7 +613,7 @@ export function IntermediateLesson05Part1() {
             },
             {
               en: "This book is by a **woman writer**.",
-              ru: "Это книга одной писательницы.",
+              ru: "Эта книга написана писательницей.",
             },
             {
               en: "I was helped by a **female nurse**.",
@@ -625,7 +625,7 @@ export function IntermediateLesson05Part1() {
             },
             {
               en: "His **female cousin** has a **female canary**.",
-              ru: "У его кузины есть самка канарейки.",
+              ru: "У его двоюродной сестры есть самка канарейки.",
             },
           ]}
         />
@@ -666,7 +666,7 @@ export function IntermediateLesson05Part1() {
           items={[
             {
               en: "We know that certain kinds of fish are **maneaters**.",
-              ru: "Известно, что некоторые виды рыб - людоеды.",
+              ru: "Мы знаем, что некоторые виды рыб - людоеды.",
             },
           ]}
         />
@@ -677,7 +677,7 @@ export function IntermediateLesson05Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Мой отец вдовец уже пять лет.",
+              ru: "Мой отец вдовец пять лет.",
               en: "{{My father has been a widower for five years.}}",
             },
             {
@@ -685,7 +685,7 @@ export function IntermediateLesson05Part1() {
               en: "{{Many women workers have been fired.}}",
             },
             {
-              ru: "Моя кузина вышла замуж за булочника на прошлой неделе.",
+              ru: "Моя двоюродная сестра вышла замуж за булочника на прошлой неделе.",
               en: "{{My cousin married a baker last week.}}",
             },
             {

@@ -16,13 +16,13 @@ export function IntermediateLesson14Part2() {
           items={[
             { ru: "Вы можете сесть.", en: "{{You may sit down.}}" },
             { ru: "Возможно, они ещё не знают.", en: "{{They may not know yet.}}" },
-            { ru: "Да сопутствует тебе успех!", en: "{{May you be successful!}}" },
+            { ru: "Пусть ты будешь успешным!", en: "{{May you be successful!}}" },
             {
               ru: "Он сказал, что нам нельзя ни с кем разговаривать.",
               en: "{{He said we might not speak to anybody.}}",
             },
             {
-              ru: "Прождав долгое время, я получил разрешение войти в комнату.",
+              ru: "После долгого ожидания мне разрешили войти в комнату.",
               en: "{{After waiting for a long time I was allowed to enter the room.}}",
             },
             {
@@ -37,7 +37,7 @@ export function IntermediateLesson14Part2() {
               ru: "Тебе разрешат продать эти билеты?",
               en: "{{Will you be permitted to sell these tickets?}}",
             },
-            { ru: "Можно я здесь закурю?", en: "{{May I smoke here?}}" },
+            { ru: "Можно я здесь буду курить?", en: "{{May I smoke here?}}" },
             { ru: "Сегодня может пойти снег.", en: "{{It might snow today.}}" },
             { ru: "Ты должен подождать!", en: "{{You must wait!}}" },
             {
@@ -62,7 +62,7 @@ export function IntermediateLesson14Part2() {
               en: "{{We have to clean it every day.}}",
             },
             {
-              ru: "Она сказала нам, что часто должна это делать.",
+              ru: "Она сказала нам, что ей часто приходилось это делать.",
               en: "{{She told us she had to do it frequently.}}",
             },
             {
@@ -70,11 +70,11 @@ export function IntermediateLesson14Part2() {
               en: "{{You will have to work harder.}}",
             },
             {
-              ru: "Нам приходится делать это уже многие годы.",
+              ru: "Нам приходится делать это многие годы.",
               en: "{{We have had to do that for years.}}",
             },
             {
-              ru: "Тебе не нужно тратить столько воды.",
+              ru: "Тебе не нужно тратить столько воды впустую.",
               en: "{{You need not waste so much water.}}",
             },
             { ru: "Он должен им это вернуть.", en: "{{He must return it to them.}}" },

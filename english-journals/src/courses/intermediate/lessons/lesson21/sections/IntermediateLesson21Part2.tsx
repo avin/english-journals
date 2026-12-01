@@ -29,7 +29,7 @@ export function IntermediateLesson21Part2() {
                 en: "The mechanic needs to check the {{oil}} level.",
               },
               {
-                ru: "Уже послали за технической помощью?",
+                ru: "Послали за машиной технической помощи?",
                 en: "Has a {{breakdown}} van been sent for?",
               },
               {
@@ -53,11 +53,11 @@ export function IntermediateLesson21Part2() {
                 en: "A jet engine doesn’t run on ordinary {{petrol}}.",
               },
               {
-                ru: "Эти индикаторы не работают.",
+                ru: "Индикаторы не работают.",
                 en: "The {{indicators}} are out of order.",
               },
               {
-                ru: "В воскресенье на дорогах немного грузовиков.",
+                ru: "По воскресеньям на дорогах немного грузовиков.",
                 en: "On Sundays there are not many {{lorries}} on the roads.",
               },
               {
@@ -88,7 +88,7 @@ export function IntermediateLesson21Part2() {
                 en: "The smallest cars are usually the most {{economical}}.",
               },
               {
-                ru: "Заправлена ли она полностью?",
+                ru: "Она уже заправлена?",
                 en: "Has it been {{filled up}} yet?",
               },
               {
@@ -136,7 +136,7 @@ export function IntermediateLesson21Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Шел дождь, когда они пошли в кино.",
+              ru: "Шел дождь, когда они отправились в кино.",
               en: "{{It was raining when they left for the cinema.}}",
             },
             {
@@ -164,15 +164,15 @@ export function IntermediateLesson21Part2() {
               en: "{{What friends are you going to visit tonight?}}",
             },
             {
-              ru: "Они были у своего дяди всю прошлую неделю.",
+              ru: "Они гостили у своего дяди всю прошлую неделю.",
               en: "{{They were staying at their uncle’s all last week.}}",
             },
             {
-              ru: "Неужели ты не поздравишь меня?",
+              ru: "Ты не собираешься поздравить меня?",
               en: "{{Aren’t you going to congratulate me?}}",
             },
             {
-              ru: "Во второй половине недели будет дождь.",
+              ru: "Во второй половине недели ожидается дождь.",
               en: "{{There’s going to be rain in the latter half of the week.}}",
             },
             {
@@ -180,7 +180,7 @@ export function IntermediateLesson21Part2() {
               en: "{{Don’t you think that this information is alarming?}}",
             },
             {
-              ru: "Это не так интересно, как тебе кажется.",
+              ru: "Это не так интересно, как ты, кажется, думаешь.",
               en: "{{It is not so interesting as you seem to think.}}",
             },
             { ru: "(Этот) Шум был оглушительным.", en: "{{The noise was deafening.}}" },
@@ -202,7 +202,7 @@ export function IntermediateLesson21Part2() {
               en: "{{That boy is very cunning for his age.}}",
             },
             {
-              ru: "Я все время наблюдал, как он боролся со смертью.",
+              ru: "Я постоянно наблюдал за ним, пока он боролся со смертью.",
               en: "{{I was constantly watching him as he struggled with death.}}",
             },
           ]}
@@ -261,7 +261,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               en: "The **estate** to be divided is not a large one.",
-              ru: "Имущество для раздела не очень большое.",
+              ru: "Имущество, которое предстоит разделить, невелико.",
             },
             {
               en: "The **funeral** procession was half a mile long.",
@@ -269,11 +269,11 @@ export function IntermediateLesson21Part2() {
             },
             {
               en: "**Corpses** were everywhere.",
-              ru: "Везде лежали трупы.",
+              ru: "Трупы были повсюду.",
             },
             {
               en: "How many **heirs** are there?",
-              ru: "Сколько здесь наследников?",
+              ru: "Сколько наследников?",
             },
             {
               en: "A **fortune** was left behind by the old woman.",
@@ -421,7 +421,7 @@ export function IntermediateLesson21Part2() {
           direction="ru-en"
           items={[
             {
-              ru: "Я случайно выбросил это письмо.",
+              ru: "Я случайно выбросил письмо.",
               en: "I {{accidentally}} threw the letter away.",
             },
             {
@@ -429,7 +429,7 @@ export function IntermediateLesson21Part2() {
               en: "The coffin was {{lowered}} into the grave.",
             },
             {
-              ru: "Он по-прежнему оплакивал ребенка, которого потерял уже давно.",
+              ru: "Он по-прежнему оплакивал ребенка, которого потерял так давно.",
               en: "He was still {{mourning}} the child he had lost so long ago.",
             },
             {
@@ -490,7 +490,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               en: "He **lay watching** television in an armchair.",
-              ru: "Он лежал в удобном кресле, смотря телевизор.",
+              ru: "Он лежал в кресле, смотря телевизор.",
             },
             {
               en: "He **sat knitting** a jersey.",
@@ -498,7 +498,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               en: "For a minute he **stood trying** to remember his visitor’s name.",
-              ru: "С минуту он стоял, вспоминая имя своего гостя.",
+              ru: "С минуту он стоял, пытаясь вспомнить имя своего гостя.",
             },
           ]}
         />
@@ -612,7 +612,7 @@ export function IntermediateLesson21Part2() {
             },
             {
               en: "His father **possesses** a great many houses.",
-              ru: "Его отец *владеет* многими домами.",
+              ru: "Его отец *владеет* очень многими домами.",
             },
             {
               en: "She doesn’t **resemble** her mother much.",
@@ -650,7 +650,7 @@ export function IntermediateLesson21Part2() {
               en: "{{The cheapest way would be for me to deliver it myself.}}",
             },
             {
-              ru: "Чтобы быть экономичным, (этот) самолет должен вмещать сто пассажиров.",
+              ru: "Чтобы быть экономичным, (этот) самолет должен был бы вмещать сто пассажиров.",
               en: "{{For the plane to be economical, it would have to accommodate a hundred passengers.}}",
             },
             {
@@ -660,7 +660,7 @@ export function IntermediateLesson21Part2() {
             { ru: "Она выключила радио.", en: "{{She switched off the radio.}}" },
             { ru: "Мы завтракаем в восемь.", en: "{{We have breakfast at eight.}}" },
             {
-              ru: "Эта деревня находится в прекрасной долине.",
+              ru: "Деревня находится в прекрасной долине.",
               en: "{{The village lies in a beautiful valley.}}",
             },
             {
@@ -668,7 +668,7 @@ export function IntermediateLesson21Part2() {
               en: "{{That family possesses lots of land.}}",
             },
             {
-              ru: "Ты похожа на кого-то, кого я знал очень давно.",
+              ru: "Ты похожа на кого-то, кого я знал давно.",
               en: "{{You resemble somebody I knew long ago.}}",
             },
             {
@@ -676,11 +676,11 @@ export function IntermediateLesson21Part2() {
               en: "{{The pop group consists of four members.}}",
             },
             {
-              ru: "Он очень хотел знать, что там находится.",
+              ru: "Он очень хотел знать, что оно содержит.",
               en: "{{He was anxious to know what it contained.}}",
             },
             {
-              ru: "Место этого ножа в кухонном шкафу.",
+              ru: "Место того ножа в кухонном шкафу.",
               en: "{{That knife belongs in the kitchen cupboard.}}",
             },
           ]}

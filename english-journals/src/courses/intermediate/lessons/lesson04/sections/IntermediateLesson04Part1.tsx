@@ -90,7 +90,7 @@ export function IntermediateLesson04Part1() {
               { ru: "Кому ты это отдал?", en: "Whom have you {{given}} it to?" },
               { ru: "Она нам часто пишет.", en: "She often {{writes}} to us." },
               {
-                ru: "Это займет только минутку.",
+                ru: "Это займет только минуту.",
                 en: "It will {{take}} only a minute.",
               },
               {
@@ -134,7 +134,7 @@ export function IntermediateLesson04Part1() {
               en: "They {{want}} to leave now.",
             },
             {
-              ru: "Он *ходит* туда каждый вечер.",
+              ru: "Он *ходит* туда каждую ночь.",
               en: "He {{goes}} there every night.",
             },
             {
@@ -158,7 +158,7 @@ export function IntermediateLesson04Part1() {
               en: "The weather {{changes}} very often.",
             },
             {
-              ru: "Она *платит* эти деньги вовремя.",
+              ru: "Она *платит* деньги вовремя.",
               en: "She {{pays}} the money in time.",
             },
             {
@@ -272,7 +272,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               en: "**Collisions** don’t happen very often.",
-              ru: "Столкновения происходят нечасто.",
+              ru: "Столкновения происходят не очень часто.",
             },
             {
               en: "Flying a **helicopter** is difficult.",
@@ -304,11 +304,11 @@ export function IntermediateLesson04Part1() {
             },
             {
               en: "The **hijacker** was killed.",
-              ru: "Угонщик был убит.",
+              ru: "Воздушный террорист был убит.",
             },
             {
               en: "You can’t fly in this fog without **instruments**.",
-              ru: "Вы не можете лететь в таком тумане без помощи приборов.",
+              ru: "Вы не можете лететь в этом тумане без приборов.",
             },
           ]}
         />
@@ -340,7 +340,7 @@ export function IntermediateLesson04Part1() {
               en: "He has never crossed the {{Atlantic Ocean}}.",
             },
             {
-              ru: "Угонщик сказал, что убьет бортпроводника.",
+              ru: "Воздушный террорист сказал, что убьет бортпроводника.",
               en: "The {{hijacker}} said he would kill the flight attendant.",
             },
             {
@@ -348,7 +348,7 @@ export function IntermediateLesson04Part1() {
               en: "It happened shortly before {{take-off}}.",
             },
             {
-              ru: "Капитану было приказано изменить высоту.",
+              ru: "Капитану сказали изменить высоту.",
               en: "The captain was told to change {{altitude}}.",
             },
             {
@@ -438,7 +438,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               en: "They have to be very **strict** with people who try to smuggle.",
-              ru: "Они должны быть очень строги с людьми, которые пытаются провезти контрабанду.",
+              ru: "Они должны быть очень строги с людьми, которые пытаются заниматься контрабандой.",
             },
             {
               en: "A **single-engined** plane will take you there.",
@@ -489,15 +489,15 @@ export function IntermediateLesson04Part1() {
               en: "What shall we do if the other engine {{fails}}?",
             },
             {
-              ru: "Нам придется изменить курс, чтобы избежать плохой погоды.",
+              ru: "Мы должны изменить курс, чтобы избежать плохой погоды.",
               en: "We have to {{change}} course to avoid bad weather.",
             },
             {
-              ru: "Угонщик заставил капитана вернуться.",
+              ru: "Воздушный террорист заставил капитана вернуться.",
               en: "The hijacker {{forced}} the captain to return.",
             },
             {
-              ru: "Воздушное движение становится все более интенсивным.",
+              ru: "Воздушное движение стало все более интенсивным.",
               en: "The air traffic has grown more and more {{intense}}.",
             },
             {
@@ -584,7 +584,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               en: "A man like **himself/him** is admired by many people.",
-              ru: "Такой человек, как он, нравится многим людям.",
+              ru: "Таким человеком, как он, восхищаются многие люди.",
             },
           ]}
         />
@@ -607,7 +607,7 @@ export function IntermediateLesson04Part1() {
           items={[
             {
               en: "He **resigns himself** to his loss.",
-              ru: "Он смирился с потерей.",
+              ru: "Он смиряется со своей потерей.",
             },
             {
               en: "We will **avail ourselves** of the opportunity.",
@@ -657,11 +657,11 @@ export function IntermediateLesson04Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ограничимся ли мы этим делом?",
+              ru: "Ограничимся ли мы этим вопросом?",
               en: "{{Shall we confine ourselves to the matter?}}",
             },
             {
-              ru: "Я не смог починить это вовремя, так как я проспал.",
+              ru: "Я не смог починить это вовремя, так как проспал.",
               en: "{{I couldn’t repair it in time because I overslept.}}",
             },
             {
@@ -673,7 +673,7 @@ export function IntermediateLesson04Part1() {
               en: "{{He could not leave as early as me.}}",
             },
             {
-              ru: "Мы смотрели на то, что было перед нами.",
+              ru: "Мы смотрели на картину перед нами.",
               en: "{{We looked at the scene before us.}}",
             },
             {
@@ -686,7 +686,7 @@ export function IntermediateLesson04Part1() {
               en: "{{She can do one hundred miles an hour.}}",
             },
             {
-              ru: "Самое плохое у нас уже позади.",
+              ru: "Самая плохая часть у нас позади.",
               en: "{{We have the worst part behind us.}}",
             },
             {
@@ -699,7 +699,7 @@ export function IntermediateLesson04Part1() {
             },
             { ru: "Он этим воспользуется.", en: "{{He will avail himself of it.}}" },
             {
-              ru: "Она всегда получала меньше тебя.",
+              ru: "Она всегда зарабатывала меньше тебя.",
               en: "{{She has always earned less than you.}}",
             },
           ]}
@@ -728,7 +728,7 @@ export function IntermediateLesson04Part1() {
             },
             {
               en: "What kind of **bird** is that? **It** is an eagle.",
-              ru: "Что то за птица? Это орёл.",
+              ru: "Что это за птица? Это орёл.",
             },
           ]}
         />
@@ -746,7 +746,7 @@ export function IntermediateLesson04Part1() {
           items={[
             {
               en: "Who are those **people**? **They** are customs officers.",
-              ru: "Кто те люди? Это (они) офицеры-таможенники.",
+              ru: "Кто те люди? Это (они) таможенники.",
             },
             {
               en: "What are **these**? **They** are batteries.",
@@ -838,7 +838,7 @@ export function IntermediateLesson04Part1() {
               en: "Who is that? {{It}} is one of the flight attendants.",
             },
             {
-              ru: "Что это за животные? Это (они) есть барсуки.",
+              ru: "Что это за животные? Это (они) барсуки.",
               en: "What animals are those? {{They}} are badgers.",
             },
             {
@@ -846,7 +846,7 @@ export function IntermediateLesson04Part1() {
               en: "I know that book. {{It}} is not worth buying.",
             },
             {
-              ru: "Кто те женщины перед магазином? Это миссис Смит и ее дочери.",
+              ru: "Кто женщины перед тем магазином? Это миссис Смит и ее дочери.",
               en: "Who are the women in front of that shop? {{It’s}} Mrs. Smith and her daughters.",
             },
             {
@@ -854,7 +854,7 @@ export function IntermediateLesson04Part1() {
               en: "I want to help that woman. {{She}} is carrying a very heavy bag.",
             },
             {
-              ru: "Кто та женщина, с которой Вы разговаривали несколько минут назад? Это одна из наших секретарей.",
+              ru: "Кто женщина, с которой Вы разговаривали несколько минут назад? Это одна из наших секретарей.",
               en: "Who is the woman you spoke to a few minutes ago? {{It’s}} one of our secretaries.",
             },
             {
@@ -862,7 +862,7 @@ export function IntermediateLesson04Part1() {
               en: "My mother will be glad to see you. {{She}} has been expecting you for a long time.",
             },
             {
-              ru: "Кто те люди, что стоят там? Они наши новые соседи.",
+              ru: "Кто люди вон там? Они наши новые соседи.",
               en: "Who are the people over there? {{They}} are our new neighbours.",
             },
             {
@@ -885,7 +885,7 @@ export function IntermediateLesson04Part1() {
           direction="ru-en"
           items={[
             {
-              ru: "Ты собираешься продать свою машину? - Да, она у меня уже двенадцать лет.",
+              ru: "Ты собираешься продать свою машину? - Да, она у меня двенадцать лет.",
               en: "{{Are you going to sell your car? - Yes, I’ve had it for twelve years.}}",
             },
             {
@@ -934,7 +934,7 @@ export function IntermediateLesson04Part1() {
               en: "{{I think I see your sister. She is coming towards us.}}",
             },
             {
-              ru: "Он не мог воспользоваться этой возможностью.",
+              ru: "Он не мог воспользоваться возможностью.",
               en: "{{He could not avail himself of the opportunity.}}",
             },
             {

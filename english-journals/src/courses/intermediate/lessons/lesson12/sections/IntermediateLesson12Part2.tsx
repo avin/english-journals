@@ -34,7 +34,7 @@ export function IntermediateLesson12Part2() {
               en: "{{Each of these sets has remote control.}}",
             },
             {
-              ru: "Каждый дом на этой улице был поврежден.",
+              ru: "Каждый дом на той улице был поврежден.",
               en: "{{Every house in that street was damaged.}}",
             },
             {
@@ -42,7 +42,7 @@ export function IntermediateLesson12Part2() {
               en: "{{He was given every opportunity to withdraw his money in time.}}",
             },
             {
-              ru: "В любом случае ты теряешь деньги.",
+              ru: "В любом случае ты потеряешь деньги.",
               en: "{{You will lose money in either case.}}",
             },
             {
@@ -68,11 +68,11 @@ export function IntermediateLesson12Part2() {
             },
             { ru: "Что можно сделать в одиночку?", en: "{{What can one do alone?}}" },
             {
-              ru: "Он не из тех, кто много жалуется.",
+              ru: "Он не тот, кто много жалуется.",
               en: "{{He is not the one who complains much.}}",
             },
             {
-              ru: "Завтра передач не будет.",
+              ru: "Завтра передачи не будет.",
               en: "{{There will be no broadcast tomorrow.}}",
             },
             {
@@ -126,7 +126,7 @@ export function IntermediateLesson12Part2() {
               en: "There was a shed behind {{each}} house.",
             },
             {
-              ru: "Каждый четверг (идет) новый фильм.",
+              ru: "Каждый четверг (идет) другой фильм.",
               en: "There is another film {{every}} Thursday.",
             },
             {
@@ -158,7 +158,7 @@ export function IntermediateLesson12Part2() {
               en: "{{None}} of these people know how it works.",
             },
             {
-              ru: "Старый аппарат ничуть не пострадал от переезда.",
+              ru: "Старый прибор ничуть не пострадал от переезда.",
               en: "The old set is {{none}} the worse for the move.",
             },
             {
@@ -166,7 +166,7 @@ export function IntermediateLesson12Part2() {
               en: "{{One}} cannot always prevent it.",
             },
             {
-              ru: "Не легко жить с тем, кто вечно жалуется.",
+              ru: "Нелегко жить с тем, кто всегда жалуется.",
               en: "{{One}} who always complains is not easy to live with.",
             },
             { ru: "Они скоро уходят?", en: "{{Are}} they leaving soon?" },
@@ -180,7 +180,7 @@ export function IntermediateLesson12Part2() {
               en: "They {{can}} tell you more about it.",
             },
             {
-              ru: "Мы смогли достать самые последние билеты.",
+              ru: "Мы смогли достать последние билеты.",
               en: "We {{were}} able to get the last tickets.",
             },
             {

@@ -27,7 +27,7 @@ export function IntermediateLesson25Part2() {
               },
               { ru: "Та черная птица — ворона?", en: "Is that black bird a {{crow}}?" },
               {
-                ru: "На этой ферме содержится пятьдесят голов скота.",
+                ru: "У нас на этой ферме пятьдесят голов скота.",
                 en: "We have fifty head of {{cattle}} on this farm.",
               },
               {
@@ -45,7 +45,7 @@ export function IntermediateLesson25Part2() {
               },
               { ru: "Крысы распространяют болезни.", en: "Rats spread diseases." },
               {
-                ru: "Мы содержим скот и выращиваем растения; это называется смешанным хозяйством.",
+                ru: "Мы содержим скот и выращиваем сельскохозяйственные культуры; это называется смешанным хозяйством.",
                 en: "We have cattle and we grow crops; this is called {{mixed farming}}.",
               },
               {
@@ -76,7 +76,7 @@ export function IntermediateLesson25Part2() {
                 en: "He was walking {{along}} a country road.",
               },
               {
-                ru: "Вся эта работа, которую мы сделали, не дала обильных результатов.",
+                ru: "Вся работа, которую мы сделали, не дала больших результатов.",
                 en: "All the work we have done has not {{yielded}} much.",
               },
               { ru: "Эти насекомые вредны.", en: "These insects are {{harmful}}." },
@@ -89,7 +89,7 @@ export function IntermediateLesson25Part2() {
                 en: "The climate in your country is even {{wetter}}.",
               },
               {
-                ru: "Должен ли я стричь эту овцу?",
+                ru: "Мне постричь овцу?",
                 en: "Shall I {{shear}} the sheep?",
               },
               { ru: "Почва сейчас слишком сухая.", en: "The soil is too {{dry}} now." },
@@ -131,7 +131,7 @@ export function IntermediateLesson25Part2() {
               en: "{{We understand you will pay in instalments.}}",
             },
             {
-              ru: "Я чувствую, что в этом конверте ничего нет.",
+              ru: "Я чувствую, что конверт пуст.",
               en: "{{I can feel the envelope is empty.}}",
             },
             {
@@ -152,7 +152,7 @@ export function IntermediateLesson25Part2() {
             },
             { ru: "Я тоже должен позвонить.", en: "{{I have to make a call too.}}" },
             {
-              ru: "Этот другой номер тоже находится в списке.",
+              ru: "Другой номер тоже указан в списке.",
               en: "{{The other number is listed too.}}",
             },
             {
@@ -228,7 +228,7 @@ export function IntermediateLesson25Part2() {
           items={[
             {
               en: "Was your **hint** understood?",
-              ru: "Понят ли твой намёк?",
+              ru: "Понята ли твоя подсказка?",
             },
             {
               en: "**Reason** tells me it cannot be done.",
@@ -252,7 +252,7 @@ export function IntermediateLesson25Part2() {
             },
             {
               en: "Let us send them another **reminder**.",
-              ru: "Давайте вышлем им очередное напоминание.",
+              ru: "Давайте вышлем им еще одно напоминание.",
             },
             {
               en: "The decision was sheer **insanity**.",
@@ -260,7 +260,7 @@ export function IntermediateLesson25Part2() {
             },
             {
               en: "The **psychiatric patients** may not leave the building.",
-              ru: "Пациенты психиатрической больницы не могут покидать это здание.",
+              ru: "Пациентам психиатрической больницы нельзя покидать здание.",
             },
             {
               en: "He showed great **presence of mind** when his house was on fire.",
@@ -367,11 +367,11 @@ export function IntermediateLesson25Part2() {
             },
             {
               en: "These things can be present in your **subconscious** mind without you knowing it.",
-              ru: "Даже если ты об этом не знаешь, эти вещи существуют в твоем подсознании.",
+              ru: "Эти вещи могут присутствовать в твоем подсознании без твоего ведома.",
             },
             {
               en: "He **alluded to** his father’s riches.",
-              ru: "Он намекал на богатства своего отца.",
+              ru: "Он намекнул на богатства своего отца.",
             },
             {
               en: "He was so **absent-minded** that he forgot to shave.",
@@ -433,7 +433,7 @@ export function IntermediateLesson25Part2() {
               en: "He {{reminded}} me of the meeting that would take place the next day.",
             },
             {
-              ru: "Наш разум очень активен на уровне подсознания.",
+              ru: "Наш разум очень активен на подсознательном уровне.",
               en: "Our minds are very active on the {{subconscious}} level.",
             },
             {
@@ -441,7 +441,7 @@ export function IntermediateLesson25Part2() {
               en: "The speaker {{alluded}} to the strike that was still going on.",
             },
             {
-              ru: "Рассеянные люди теряются в своих собственных мыслях.",
+              ru: "Рассеянные люди погружены в свои собственные мысли.",
               en: "{{Absent-minded}} people are lost in their own thoughts.",
             },
             {
@@ -449,7 +449,7 @@ export function IntermediateLesson25Part2() {
               en: "{{Mind}} you pay the money on time.",
             },
             {
-              ru: "Если ты хорошо помнишь разные вещи, то у тебя цепкая память.",
+              ru: "Если ты хорошо запоминаешь разные вещи, то у тебя хорошая память.",
               en: "If you are good at remembering things, your memory is {{retentive}}.",
             },
             {
@@ -469,7 +469,7 @@ export function IntermediateLesson25Part2() {
           items={[
             {
               en: "You can’t reason **with** him.",
-              ru: "С ним невозможно рассуждать.",
+              ru: "С ним невозможно спорить.",
             },
           ]}
         />
@@ -524,7 +524,7 @@ export function IntermediateLesson25Part2() {
         <VocabList
           items={[
             { en: "a silver wedding", ru: "серебряная свадьба" },
-            { en: "a wooden expression", ru: "невыразительное лицо" },
+            { en: "a wooden expression", ru: "деревянное выражение лица" },
           ]}
         />
       </Group>
@@ -537,9 +537,9 @@ export function IntermediateLesson25Part2() {
         </p>
         <VocabList
           items={[
-            { en: "sunken cheeks", ru: "ввалившиеся щеки" },
+            { en: "sunken cheeks", ru: "запавшие щеки" },
             { en: "a drunken driver", ru: "пьяный водитель" },
-            { en: "rotten apples", ru: "сгнившие яблоки" },
+            { en: "rotten apples", ru: "гнилые яблоки" },
             { en: "a clean-shaven face", ru: "выбритое лицо" },
             { en: "a swollen leg", ru: "опухшая нога" },
           ]}
@@ -595,7 +595,7 @@ export function IntermediateLesson25Part2() {
               en: "{{A lot of wax candles were stolen from the church last night.}}",
             },
             {
-              ru: "Эта свинцовая стена предохранит тебя от радиоактивного излучения.",
+              ru: "Эта свинцовая стена защитит тебя от излучения.",
               en: "{{This lead wall will protect you from radiation.}}",
             },
             {
@@ -603,7 +603,7 @@ export function IntermediateLesson25Part2() {
               en: "{{I’m looking forward to their golden wedding.}}",
             },
             {
-              ru: "Золотое сияние солнца сделало все вокруг еще прекрасней.",
+              ru: "Золотое солнечное сияние заставило все выглядеть еще прекраснее.",
               en: "{{The golden sunshine made everything look even more beautiful.}}",
             },
             {
