@@ -28,7 +28,6 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
   const titleId = useId();
   const [deck, setDeck] = useState<PracticePair[]>([]);
   const [index, setIndex] = useState(0);
-  const [round, setRound] = useState(1);
   const [isChangingRound, setIsChangingRound] = useState(false);
   const [revealed, setRevealed] = useState(false);
   const [sound, setSound] = useState(() => localStorage.getItem(soundStorageKey) !== "false");
@@ -60,7 +59,6 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
     }
     setDeck(next);
     setIndex(0);
-    setRound(1);
     setIsChangingRound(false);
     setRevealed(false);
     setAudioError("");
@@ -117,7 +115,6 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
       cancel();
       setDeck(nextDeck);
       setIndex(0);
-      setRound((value) => value + 1);
       setRevealed(false);
       setIsChangingRound(true);
       playRoundSound();
@@ -274,7 +271,7 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
               Тренировка<span className={styles.titleSuffix}> перевода</span>
             </h2>
             <span className={styles.progress}>
-              Круг {round} · {index + 1} / {deck.length}
+              {index + 1} / {deck.length}
             </span>
             <button
               type="button"
