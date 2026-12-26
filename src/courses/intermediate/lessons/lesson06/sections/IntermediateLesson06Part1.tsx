@@ -526,8 +526,8 @@ export function IntermediateLesson06Part1() {
         <div>
           <p>
             Неисчисляемые существительные <strong>furniture</strong> и <strong>information</strong>{" "}
-            остаются неисчисляемыми. Чтобы обозначить отдельный предмет или порцию информации,
-            можно использовать исчисляемые слова piece или bit:
+            остаются неисчисляемыми. Чтобы обозначить отдельный предмет или порцию информации, можно
+            использовать исчисляемые слова piece или bit:
           </p>
           <p>
             a piece of information　　один факт, одно сообщение
@@ -691,9 +691,10 @@ export function IntermediateLesson06Part1() {
             <strong>score</strong> стоят в единственном числе, а <strong>team</strong> после
             числительных больше единицы — во множественном. После слов <strong>gross</strong> и{" "}
             <strong>team</strong> употребляется предлог <strong>of</strong>, а после слов{" "}
-            <strong>dozen</strong> предлог <strong>of</strong> не употребляется. Без <strong>of</strong>{" "}
-            встречается и старинная форма <strong>score</strong> с числительным. В обычной речи{" "}
-            говорят <strong>sixty years</strong> вместо <strong>three score years</strong>:
+            <strong>dozen</strong> предлог <strong>of</strong> не употребляется. Без{" "}
+            <strong>of</strong> встречается и старинная форма <strong>score</strong> с числительным.
+            В обычной речи говорят <strong>sixty years</strong> вместо{" "}
+            <strong>three score years</strong>:
           </em>
         </p>
         <TransExercise

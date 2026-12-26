@@ -86,9 +86,10 @@ export function BeginnerLesson03Appendix() {
       </Group>
       <Group>
         <p>
-          3.5. Общие вопросы в Present Simple с большинством смысловых глаголов начинаются со вспомогательного глагола{" "}
-          <strong>do (does)</strong>. Смысловой глагол в таком случае не изменяется (употребляется
-          без частицы <strong>to</strong> и без окончания 3 лица <strong>-s</strong>):
+          3.5. Общие вопросы в Present Simple с большинством смысловых глаголов начинаются со
+          вспомогательного глагола <strong>do (does)</strong>. Смысловой глагол в таком случае не
+          изменяется (употребляется без частицы <strong>to</strong> и без окончания 3 лица{" "}
+          <strong>-s</strong>):
         </p>
         <TransExercise
           direction="en-ru"
@@ -120,9 +121,9 @@ export function BeginnerLesson03Appendix() {
       </Group>
       <Group>
         <p>
-          3.6. Часто сокращаются отрицательные формы глагола <strong>to be</strong> (<strong>are not</strong> и{" "}
-          <strong>is not</strong>) и вспомогательного глагола <strong>to do</strong> (
-          <strong>do not</strong> и <strong>does not</strong>):
+          3.6. Часто сокращаются отрицательные формы глагола <strong>to be</strong> (
+          <strong>are not</strong> и <strong>is not</strong>) и вспомогательного глагола{" "}
+          <strong>to do</strong> (<strong>do not</strong> и <strong>does not</strong>):
         </p>
         <TransExercise
           direction="en-ru"
@@ -229,9 +230,9 @@ export function BeginnerLesson03Appendix() {
       </Group>
       <Group>
         <p>
-          3.11. Слова <strong>often</strong> и <strong>also</strong> обычно стоят в предложении перед
-          глаголом. Исключение составляют предложения с глаголом <strong>to be</strong>, в которых
-          слова <strong>often</strong> и <strong>also</strong> стоят сразу за глаголом{" "}
+          3.11. Слова <strong>often</strong> и <strong>also</strong> обычно стоят в предложении
+          перед глаголом. Исключение составляют предложения с глаголом <strong>to be</strong>, в
+          которых слова <strong>often</strong> и <strong>also</strong> стоят сразу за глаголом{" "}
           <strong>to be</strong>:
         </p>
         <p>

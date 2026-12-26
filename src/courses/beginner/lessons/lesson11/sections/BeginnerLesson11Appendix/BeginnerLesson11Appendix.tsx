@@ -6,9 +6,9 @@ export function BeginnerLesson11Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 11</h2>
       <Group>
         <p>
-          11.1. Неопределенный артикль <strong>a</strong> обычно ставится перед исчисляемым названием профессии
-          или вероисповедания, если в предложении указывается профессия (вероисповедание)
-          конкретного человека:
+          11.1. Неопределенный артикль <strong>a</strong> обычно ставится перед исчисляемым
+          названием профессии или вероисповедания, если в предложении указывается профессия
+          (вероисповедание) конкретного человека:
         </p>
         <p>
           He is <strong>a firefighter</strong>.<br />
@@ -74,7 +74,10 @@ export function BeginnerLesson11Appendix() {
           <br />
           by train　by bicycle
         </p>
-        <p>В выражениях <strong>at the table</strong> и <strong>go to the market</strong> артикль сохраняется.</p>
+        <p>
+          В выражениях <strong>at the table</strong> и <strong>go to the market</strong> артикль
+          сохраняется.
+        </p>
       </Group>
       <Group>
         <p>

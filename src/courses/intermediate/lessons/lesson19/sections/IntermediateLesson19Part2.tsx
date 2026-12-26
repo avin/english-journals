@@ -169,7 +169,10 @@ export function IntermediateLesson19Part2() {
               ru: "Эта газета читается миллионами людей.",
               en: "{{This newspaper is read by millions of people.}}",
             },
-            { ru: "Он погиб в результате несчастного случая.", en: "{{He was killed in an accident.}}" },
+            {
+              ru: "Он погиб в результате несчастного случая.",
+              en: "{{He was killed in an accident.}}",
+            },
             {
               ru: "Много кораблей разбилось во время (того) урагана.",
               en: "{{Many ships were wrecked in the hurricane.}}",
@@ -487,7 +490,10 @@ export function IntermediateLesson19Part2() {
             { en: "She has had a tooth out.", ru: "Ей вырвали зуб." },
             { en: "The child is a little feverish.", ru: "У ребенка легкая горячка." },
             { en: "Prevention is better than cure.", ru: "Профилактика лучше лечения." },
-            { en: "on the grounds of ill-health", ru: "из-за плохого состояния здоровья (официальное)" },
+            {
+              en: "on the grounds of ill-health",
+              ru: "из-за плохого состояния здоровья (официальное)",
+            },
           ]}
         />
       </Group>
@@ -650,7 +656,10 @@ export function IntermediateLesson19Part2() {
               ru: "Позволь мне подержать это минутку.",
               en: "{{Let me hold it for a minute.}}",
             },
-            { ru: "Это заставило меня почувствовать себя счастливым.", en: "{{It made me feel happy.}}" },
+            {
+              ru: "Это заставило меня почувствовать себя счастливым.",
+              en: "{{It made me feel happy.}}",
+            },
             {
               ru: "Пожалуйста, сделай так, чтобы мне это доставили.",
               en: "{{Have it delivered to me, please.}}",

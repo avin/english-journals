@@ -449,7 +449,7 @@ export function AdvancedLesson14Part1() {
             },
             {
               en: 'In view of it, humans must learn that they should not "conquer" all things around them.',
-              ru: "В свете этого люди должны понять, что они не должны \"завоёвывать\" всё вокруг.",
+              ru: 'В свете этого люди должны понять, что они не должны "завоёвывать" всё вокруг.',
             },
             {
               en: "They must learn to be with all things because they are a part of all things around them.",
@@ -511,18 +511,19 @@ export function AdvancedLesson14Part1() {
           имя, именем (закона)
         </p>
         <p>
-          A woman by the name of Brown called you yesterday. — Женщина по фамилии Браун звонила вчера
-          тебе.
+          A woman by the name of Brown called you yesterday. — Женщина по фамилии Браун звонила
+          вчера тебе.
         </p>
         <p>Stop it in the name of the law! — Именем закона, прекрати это!</p>
       </Group>
       <Group>
         <p>
-          <strong>at the point of</strong> — буквально перед (книжное); <strong>to be on the point of</strong>{" "}
-          — как раз собираться что-то сделать
+          <strong>at the point of</strong> — буквально перед (книжное);{" "}
+          <strong>to be on the point of</strong> — как раз собираться что-то сделать
         </p>
         <p>
-          He is at the point of death. — Он при смерти. (досл.: Он уже буквально перед смертью; книжное выражение.)
+          He is at the point of death. — Он при смерти. (досл.: Он уже буквально перед смертью;
+          книжное выражение.)
         </p>
         <p>
           I was on the point of going to bed when my mother phoned. — Я как раз собирался пойти

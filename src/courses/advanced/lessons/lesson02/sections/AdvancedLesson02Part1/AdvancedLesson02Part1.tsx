@@ -288,10 +288,9 @@ export function AdvancedLesson02Part1() {
           <p>
             <strong>Experience:</strong>
             <br />
-            Worked at a school for disabled children of all ages (Paris). Made major
-            contributions to the organization and development of the school. Supervised the raising
-            of money for children in need. Maintained close relations with other schools of this
-            type.
+            Worked at a school for disabled children of all ages (Paris). Made major contributions
+            to the organization and development of the school. Supervised the raising of money for
+            children in need. Maintained close relations with other schools of this type.
             <br />
             1993-present: Voluntary social worker at local schools in Northampton. In charge of
             informal groups involved in voluntary social work.
@@ -349,11 +348,13 @@ export function AdvancedLesson02Part1() {
           </p>
           <p>
             <strong>1993 — по настоящее время:</strong> Работник социальной службы местных школ
-            Нортхэмптона. Руковожу неформальными группами, участвующими в добровольной социальной работе.
+            Нортхэмптона. Руковожу неформальными группами, участвующими в добровольной социальной
+            работе.
           </p>
           <p>
             <strong>Дополнительная информация:</strong> Путешествовал по Франции. Бегло говорю
-            по-французски, владею основами итальянского. Увлекаюсь парашютным спортом и дельтапланеризмом.
+            по-французски, владею основами итальянского. Увлекаюсь парашютным спортом и
+            дельтапланеризмом.
           </p>
           <p>
             <strong>Особые навыки:</strong> В настоящее время выполняю исследования, связанные со
@@ -741,14 +742,10 @@ export function AdvancedLesson02Part1() {
           </p>
           <div>
             <p>
-              <em>
-                После begin и start в форме длительного времени обычно употребляют инфинитив.
-              </em>
+              <em>После begin и start в форме длительного времени обычно употребляют инфинитив.</em>
             </p>
           </div>
-          <p>
-            He&apos;s beginning to work.
-          </p>
+          <p>He&apos;s beginning to work.</p>
         </Group>
       </ExerciseSection>
 

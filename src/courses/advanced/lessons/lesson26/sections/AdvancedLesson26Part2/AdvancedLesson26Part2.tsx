@@ -173,7 +173,10 @@ export function AdvancedLesson26Part2() {
               ru: "Я живу здесь с рождения.",
               en: "{{I've lived here since I was born.}}",
             },
-            { ru: "Я добьюсь, чтобы это было сделано к пятнице.", en: "{{I'll have it done by Friday.}}" },
+            {
+              ru: "Я добьюсь, чтобы это было сделано к пятнице.",
+              en: "{{I'll have it done by Friday.}}",
+            },
             {
               ru: "Она, должно быть, делает сейчас свое домашнее задание.",
               en: "{{She must be doing her homework now.}}",

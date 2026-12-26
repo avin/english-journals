@@ -127,9 +127,9 @@ export function BeginnerLesson06Part1() {
         <p>
           <em>
             Глагол <strong>to be</strong> - <strong>быть</strong> в настоящем завершённом времени
-            имеет форму <strong>have been</strong> или <strong>has been</strong>. Глагол в этом времени обозначает действие,
-            которое началось в прошлом, но результат его связан с моментом речи. Подробнее о
-            настоящем завершённом времени читайте в следующих уроках.
+            имеет форму <strong>have been</strong> или <strong>has been</strong>. Глагол в этом
+            времени обозначает действие, которое началось в прошлом, но результат его связан с
+            моментом речи. Подробнее о настоящем завершённом времени читайте в следующих уроках.
           </em>
         </p>
         <p>Проследим на примерах:</p>
@@ -247,10 +247,9 @@ export function BeginnerLesson06Part1() {
       <Group>
         <p>
           <em>
-            К существительным в ед. числе, оканчивающимся на{" "}
-            <strong>s, sh</strong> или <strong>ch</strong>, добавляется окончание{" "}
-            <strong>-es</strong> или <strong>-s</strong>, если слово оканчивается на{" "}
-            <strong>-e</strong>:
+            К существительным в ед. числе, оканчивающимся на <strong>s, sh</strong> или{" "}
+            <strong>ch</strong>, добавляется окончание <strong>-es</strong> или <strong>-s</strong>,
+            если слово оканчивается на <strong>-e</strong>:
           </em>
         </p>
         <p>
@@ -492,8 +491,8 @@ export function BeginnerLesson06Part1() {
         <p>
           <em>
             Глагол <strong>to be</strong> в простом прошедшем времени имеет формы{" "}
-            <strong>was</strong> (с I, he, she, it) и <strong>were</strong> (с you, we, they) и соответствует в русском
-            языке глаголам <strong>был, находился</strong>.
+            <strong>was</strong> (с I, he, she, it) и <strong>were</strong> (с you, we, they) и
+            соответствует в русском языке глаголам <strong>был, находился</strong>.
           </em>
         </p>
         <p>

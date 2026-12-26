@@ -21,9 +21,9 @@ export function IntermediateLesson27Appendix() {
       </Group>
       <Group>
         <p>
-          27.2. В обстоятельственных предложениях цели используются союзы{" "}
-          <strong>so that</strong> и более формальное <strong>in order that</strong>. В книжной
-          речи встречаются также <strong>that</strong> и <strong>lest</strong>:
+          27.2. В обстоятельственных предложениях цели используются союзы <strong>so that</strong> и
+          более формальное <strong>in order that</strong>. В книжной речи встречаются также{" "}
+          <strong>that</strong> и <strong>lest</strong>:
         </p>
         <TransExercise
           direction="en-ru"

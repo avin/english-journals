@@ -12,8 +12,8 @@ export function AdvancedLesson14Homework() {
           <li>My mother is at the point of death.</li>
           <li>It was quite a feat to ascend the mountain in winter.</li>
           <li>
-            In the eyes of the law they are all innocent, so there is no reason to take legal
-            action against them.
+            In the eyes of the law they are all innocent, so there is no reason to take legal action
+            against them.
           </li>
           <li>
             A man by the name of White claims that it was he who attempted to kill the president.

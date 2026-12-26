@@ -615,7 +615,9 @@ export function IntermediateLesson18Part1() {
           <em>
             В <strong>примерах группы B</strong> подчеркнутые выражения могут быть дополнены
             прилагательными или наречиями. В этом случае можно образовать{" "}
-            <u>предложение в страдательном залоге</u>. Иногда возможны две формы. Конструкция <strong>The poem has been found fault with</strong> звучит тяжеловесно. В обычной речи естественнее <strong>People have found fault with the poem</strong>.
+            <u>предложение в страдательном залоге</u>. Иногда возможны две формы. Конструкция{" "}
+            <strong>The poem has been found fault with</strong> звучит тяжеловесно. В обычной речи
+            естественнее <strong>People have found fault with the poem</strong>.
           </em>
         </p>
         <TransExercise
@@ -703,8 +705,8 @@ export function IntermediateLesson18Part1() {
       <Group>
         <p>
           <em>
-            Итак, некоторые глаголы состояния обычно не употребляются в страдательном залоге
-            в указанных ниже значениях. К ним относятся{" "}
+            Итак, некоторые глаголы состояния обычно не употребляются в страдательном залоге в
+            указанных ниже значениях. К ним относятся{" "}
             <strong>have, resemble, consist of, fit.</strong>
           </em>
         </p>
@@ -757,7 +759,10 @@ export function IntermediateLesson18Part1() {
             { en: "It’s a shame.", ru: "Стыдно." },
             { en: "On the contrary.", ru: "Напротив. Наоборот." },
             { en: "You are mistaken.", ru: "Ты ошибаешься." },
-            { en: "I’m much obliged to you. / Thank you very much.", ru: "Премного вам обязан (старомодное). / Большое спасибо (обычное)." },
+            {
+              en: "I’m much obliged to you. / Thank you very much.",
+              ru: "Премного вам обязан (старомодное). / Большое спасибо (обычное).",
+            },
           ]}
         />
       </Group>

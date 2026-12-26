@@ -502,8 +502,9 @@ export function IntermediateLesson01Part1() {
       <Group>
         <p>
           <em>
-            Неопределенный артикль <strong>a(an)</strong> может употребляться после <strong>as</strong> и{" "}
-            <strong>for</strong> перед исчисляемыми существительными в единственном числе:
+            Неопределенный артикль <strong>a(an)</strong> может употребляться после{" "}
+            <strong>as</strong> и <strong>for</strong> перед исчисляемыми существительными в
+            единственном числе:
           </em>
         </p>
         <TransExercise
@@ -572,8 +573,9 @@ export function IntermediateLesson01Part1() {
       <Group>
         <p>
           <em>
-            Неопределенный артикль также употребляется перед исчисляемыми существительными в единственном числе в
-            восклицаниях, начинающихся с <strong>what</strong> или <strong>such.</strong>
+            Неопределенный артикль также употребляется перед исчисляемыми существительными в
+            единственном числе в восклицаниях, начинающихся с <strong>what</strong> или{" "}
+            <strong>such.</strong>
           </em>
         </p>
         <TransExercise

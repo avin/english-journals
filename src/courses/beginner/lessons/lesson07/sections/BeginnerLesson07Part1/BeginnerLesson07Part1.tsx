@@ -316,7 +316,8 @@ export function BeginnerLesson07Part1() {
 
         <p>
           <em>
-            Если имя в единственном числе оканчивается на <strong>-s</strong>, возможны оба написания:
+            Если имя в единственном числе оканчивается на <strong>-s</strong>, возможны оба
+            написания:
           </em>
         </p>
         <VocabList items={[{ en: "Charles’ friend / Charles’s friend", ru: "друг Чарльза" }]} />

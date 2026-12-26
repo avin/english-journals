@@ -207,7 +207,7 @@ export function AdvancedLesson03Part2() {
             },
             {
               en: 'I didn\'t see that **notice**: "Beware of the dog."',
-              ru: "Я не видел той надписи *\"Остерегайтесь собаки.\"*",
+              ru: 'Я не видел той надписи *"Остерегайтесь собаки."*',
             },
             {
               en: "How can you **drag** me out to the theatre tonight? You know well I'm tired.",

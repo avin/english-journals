@@ -562,7 +562,8 @@ export function AdvancedLesson10Part1() {
           </p>
         </div>
         <p>
-          There must be a reason why he resigned. — Должна быть причина, по которой он ушел в отставку.
+          There must be a reason why he resigned. — Должна быть причина, по которой он ушел в
+          отставку.
         </p>
         <p>There may have been about a hundred people there. — Там могло быть около ста человек.</p>
         <p>
@@ -570,8 +571,8 @@ export function AdvancedLesson10Part1() {
           перед подлежащим:
         </p>
         <p>
-          Must there be a reason why he resigned? — Должна ли быть причина, по которой он
-          ушел в отставку?
+          Must there be a reason why he resigned? — Должна ли быть причина, по которой он ушел в
+          отставку?
         </p>
         <p>
           Could there have been about a hundred people there? — Могло ли там быть около ста человек?

@@ -710,8 +710,8 @@ export function IntermediateLesson07Part2() {
         />
         <p>
           <em>
-            Слово <strong>sick</strong> - это синоним слова <strong>ill больной</strong>. Оно
-            может употребляться перед существительным и после глагола:
+            Слово <strong>sick</strong> - это синоним слова <strong>ill больной</strong>. Оно может
+            употребляться перед существительным и после глагола:
           </em>
         </p>
         <TransExercise
@@ -725,8 +725,8 @@ export function IntermediateLesson07Part2() {
         />
         <p>
           <em>
-            В британском английском <strong>feel sick</strong> также означает «чувствовать
-            тошноту», а <strong>be sick</strong> — «испытать рвоту»:
+            В британском английском <strong>feel sick</strong> также означает «чувствовать тошноту»,
+            а <strong>be sick</strong> — «испытать рвоту»:
           </em>
         </p>
         <TransExercise

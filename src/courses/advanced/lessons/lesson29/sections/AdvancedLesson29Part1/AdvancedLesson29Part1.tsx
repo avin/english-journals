@@ -330,7 +330,8 @@ export function AdvancedLesson29Part1() {
             weak and quite busy breastfeeding. I must tell you our baby has a hearty appetite.
           </p>
           <p>
-            <strong>R:</strong> Kate's breastfeeding? That's great! Breast milk is nutritious and can help protect babies against some infections.
+            <strong>R:</strong> Kate's breastfeeding? That's great! Breast milk is nutritious and
+            can help protect babies against some infections.
           </p>
           <p>
             <strong>T:</strong> We've read a lot about that in medical guides for expectant parents.
@@ -546,7 +547,8 @@ export function AdvancedLesson29Part1() {
         />
 
         <p>
-          В неформальном разговоре в начале вопроса можно опустить have you. Это встречается в обоих вариантах:
+          В неформальном разговоре в начале вопроса можно опустить have you. Это встречается в обоих
+          вариантах:
         </p>
         <TransExercise
           direction="en-ru"
@@ -773,7 +775,10 @@ export function AdvancedLesson29Part1() {
             </tr>
           </tbody>
         </table>
-        <p>6. В разговорном английском like может заменять as или as if. Это встречается и в AE, и в BE:</p>
+        <p>
+          6. В разговорном английском like может заменять as или as if. Это встречается и в AE, и в
+          BE:
+        </p>
         <table>
           <thead>
             <tr>

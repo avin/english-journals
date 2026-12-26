@@ -38,9 +38,7 @@ export function BeginnerLesson23Homework() {
           <li>I'll do it when I have finished to eat.</li>
           <li>What an impressive mountains!</li>
           <li>I will bring them as soon as I will buy them.</li>
-          <li>
-            He has saw many slums today.
-          </li>
+          <li>He has saw many slums today.</li>
           <li>Is it dangerous to cross the throughfare?</li>
         </ol>
       </Group>

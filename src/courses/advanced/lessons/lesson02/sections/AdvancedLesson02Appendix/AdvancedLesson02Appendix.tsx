@@ -40,7 +40,8 @@ export function AdvancedLesson02Appendix() {
       </Group>
       <Group>
         <p>
-          <strong>2.3.</strong> После begin и start в форме длительного времени обычно употребляют инфинитив:
+          <strong>2.3.</strong> После begin и start в форме длительного времени обычно употребляют
+          инфинитив:
         </p>
         <p>
           He&apos;s <strong>beginning</strong> <em>to swim</em>.

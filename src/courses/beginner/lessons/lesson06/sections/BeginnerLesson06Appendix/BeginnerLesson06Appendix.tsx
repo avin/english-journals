@@ -52,7 +52,9 @@ export function BeginnerLesson06Appendix() {
         <p>
           6.3. Множественное число существительных, оканчивающихся на{" "}
           <strong>-s, -z, -ch, -sh</strong>, образуется прибавлением окончания <strong>-es</strong>,
-          которое произносится как <span data-transcription>[ɪz]</span>. В словах <strong>office</strong> и <strong>house</strong> на конце уже есть <strong>-e</strong>, поэтому добавляется только <strong>-s</strong>.
+          которое произносится как <span data-transcription>[ɪz]</span>. В словах{" "}
+          <strong>office</strong> и <strong>house</strong> на конце уже есть <strong>-e</strong>,
+          поэтому добавляется только <strong>-s</strong>.
         </p>
         <p>
           bus - buses; office - offices
@@ -106,8 +108,8 @@ export function BeginnerLesson06Appendix() {
       <Group>
         <p>
           6.7. Для описания предполагаемого действия часто используется <strong>would</strong>,
-          соответствующий русской частице <em>бы</em>. <strong>Should</strong> обычно выражает
-          совет или необходимость и переводится как <em>следовало бы</em>.
+          соответствующий русской частице <em>бы</em>. <strong>Should</strong> обычно выражает совет
+          или необходимость и переводится как <em>следовало бы</em>.
         </p>
         <TransExercise
           direction="en-ru"

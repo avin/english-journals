@@ -615,7 +615,8 @@ export function AdvancedLesson23Part1() {
 
         <p>
           <em>
-            В этих примерах отказ выражен через <strong>won’t</strong> или <strong>wouldn’t</strong>.
+            В этих примерах отказ выражен через <strong>won’t</strong> или <strong>wouldn’t</strong>
+            .
           </em>
         </p>
 

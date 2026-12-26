@@ -84,7 +84,8 @@ export function AdvancedLesson03Part1() {
       <Group>
         <p>
           <strong>B.</strong> В этом упражнении мы повторим использование местоимений{" "}
-          <strong>it</strong>, <strong>its</strong> и <strong>their</strong>. Переведите предложения на английский язык:
+          <strong>it</strong>, <strong>its</strong> и <strong>their</strong>. Переведите предложения
+          на английский язык:
         </p>
         <TransExercise
           direction="ru-en"
@@ -293,8 +294,8 @@ export function AdvancedLesson03Part1() {
           </p>
           <p>
             <strong>J:</strong> You know well that recently we've been finding it difficult to make
-            ends meet. I hate to say it, but we can only afford to spend our holidays in
-            England. You must come to terms with it.
+            ends meet. I hate to say it, but we can only afford to spend our holidays in England.
+            You must come to terms with it.
           </p>
           <p>
             <strong>A:</strong> Don't exaggerate. I said: &quot;If we saved a little harder...&quot;
@@ -326,7 +327,7 @@ export function AdvancedLesson03Part1() {
               en: "I was at a travel agency today, where I {{collected}} a few {{leaflets}}.",
             },
             {
-              ru: "Я боюсь, что мы не очень внимательно просмотрели эту листовку: \"специальные сниженные цены в межсезонье.\"",
+              ru: 'Я боюсь, что мы не очень внимательно просмотрели эту листовку: "специальные сниженные цены в межсезонье."',
               en: "I'm afraid we didn't look at the leaflet very carefully: \"special reduced {{off-season prices}}.\"",
             },
             {
@@ -393,7 +394,8 @@ export function AdvancedLesson03Part1() {
           ошибкам. Проанализируем наиболее характерные.
         </p>
         <p>
-          <strong>Actually</strong> в английском языке означает фактически, в действительности, в самом деле.
+          <strong>Actually</strong> в английском языке означает фактически, в действительности, в
+          самом деле.
         </p>
         <p>
           <strong>Ошибки в использовании actually</strong>

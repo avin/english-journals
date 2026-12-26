@@ -12,10 +12,7 @@ export function AdvancedLesson17Homework() {
         <ol>
           <li>The students will soon be flocking around her.</li>
           <li>He insists that the conference be held as quickly as possible.</li>
-          <li>
-            If anyone is found guilty, they will be immediately expelled from our
-            community.
-          </li>
+          <li>If anyone is found guilty, they will be immediately expelled from our community.</li>
           <li>No one demands that you should benefit from what happened.</li>
           <li>The referee should have awarded a penalty kick.</li>
           <li>Luxury goods are usually heavily taxed.</li>

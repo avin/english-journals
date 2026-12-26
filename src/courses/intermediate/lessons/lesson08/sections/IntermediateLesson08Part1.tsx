@@ -388,9 +388,7 @@ export function IntermediateLesson08Part1() {
         />
       </Group>
       <Group>
-        <p>
-          Некоторые слова в указанных ниже значениях обычно стоят перед существительным:
-        </p>
+        <p>Некоторые слова в указанных ниже значениях обычно стоят перед существительным:</p>
         <p>1) прилагательные, обозначающие материал, из которого сделан предмет:</p>
         <TransExercise
           direction="en-ru"
@@ -548,8 +546,8 @@ export function IntermediateLesson08Part1() {
         <p>
           <em>
             Формы <strong>elder старший, eldest самый старший</strong> (среди членов семьи: сестер,
-            братьев) являются сравнительной и превосходной степенью от <strong>old</strong> и
-            часто употребляются, когда речь идет о старшинстве в семье:
+            братьев) являются сравнительной и превосходной степенью от <strong>old</strong> и часто
+            употребляются, когда речь идет о старшинстве в семье:
           </em>
         </p>
         <TransExercise
@@ -866,7 +864,8 @@ export function IntermediateLesson08Part1() {
           ]}
         />
         <p>
-          Слово <strong>last</strong> может означать <em>последний по порядку</em> или <em>прошлый</em>:
+          Слово <strong>last</strong> может означать <em>последний по порядку</em> или{" "}
+          <em>прошлый</em>:
         </p>
         <TransExercise
           direction="en-ru"
@@ -983,8 +982,8 @@ export function IntermediateLesson08Part1() {
       <Group>
         <p>
           <em>
-            Словосочетание <strong>with difficulty с трудом</strong> - обстоятельственный оборот со значением, близким к
-            прилагательного <strong>difficult трудный</strong>:
+            Словосочетание <strong>with difficulty с трудом</strong> - обстоятельственный оборот со
+            значением, близким к прилагательного <strong>difficult трудный</strong>:
           </em>
         </p>
         <TransExercise
@@ -1000,8 +999,8 @@ export function IntermediateLesson08Part1() {
       <Group>
         <div>
           <p>
-            Наречия на{" "}
-            <strong>-ly</strong> иногда отличаются по значению от соответствующих форм без этого суффикса:
+            Наречия на <strong>-ly</strong> иногда отличаются по значению от соответствующих форм
+            без этого суффикса:
           </p>
           <VocabList
             items={[

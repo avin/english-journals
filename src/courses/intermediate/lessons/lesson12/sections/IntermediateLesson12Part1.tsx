@@ -11,8 +11,8 @@ export function IntermediateLesson12Part1() {
         <Group>
           <p>Дополните предложения одним из следующих слов:</p>
           <p>
-            1. floor　2. carpet　3. curtains　4. ceiling　5. fireplace　6. wallpaper　7.
-            ashtray　8. socket　9. picture　10. table-lamp　11. armchair　12. sofa
+            1. floor　2. carpet　3. curtains　4. ceiling　5. fireplace　6. wallpaper　7. ashtray　8.
+            socket　9. picture　10. table-lamp　11. armchair　12. sofa
           </p>
           <TransExercise
             direction="ru-en"
@@ -473,8 +473,9 @@ export function IntermediateLesson12Part1() {
       <Group>
         <p>
           Слово <strong>none</strong> — это отрицательное местоимение, обозначающее{" "}
-          <em>никто, ничто, ни один, никакой</em>. После неисчисляемого существительного глагол стоит в единственном числе; после
-          существительного во множественном числе возможны обе формы:
+          <em>никто, ничто, ни один, никакой</em>. После неисчисляемого существительного глагол
+          стоит в единственном числе; после существительного во множественном числе возможны обе
+          формы:
         </p>
         <TransExercise
           direction="en-ru"
@@ -556,7 +557,8 @@ export function IntermediateLesson12Part1() {
       <Group>
         <p>
           <em>
-            Выражение <strong>nothing much</strong> означает <strong>немногое, ничего особенного</strong>:
+            Выражение <strong>nothing much</strong> означает{" "}
+            <strong>немногое, ничего особенного</strong>:
           </em>
         </p>
         <TransExercise
@@ -588,8 +590,8 @@ export function IntermediateLesson12Part1() {
           ]}
         />
         <p>
-          2) в роли подлежащего в формальной речи, в предложениях, соответствующих в русском языке безличным
-          предложениям:
+          2) в роли подлежащего в формальной речи, в предложениях, соответствующих в русском языке
+          безличным предложениям:
         </p>
         <TransExercise
           direction="en-ru"

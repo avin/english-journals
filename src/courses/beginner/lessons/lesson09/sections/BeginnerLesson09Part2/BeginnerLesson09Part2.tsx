@@ -130,7 +130,8 @@ export function BeginnerLesson09Part2() {
       <Group>
         <p>
           <em>
-            В некоторых выражениях с названиями учреждений артикль <strong>the</strong> опускается, когда говорится об их основном назначении. Например:
+            В некоторых выражениях с названиями учреждений артикль <strong>the</strong> опускается,
+            когда говорится об их основном назначении. Например:
           </em>
         </p>
         <VocabList
@@ -142,7 +143,9 @@ export function BeginnerLesson09Part2() {
             { en: "market", ru: "рынок" },
           ]}
         />
-        <p>Слово <strong>market</strong> в значении «рынок» обычно употребляется с артиклем.</p>
+        <p>
+          Слово <strong>market</strong> в значении «рынок» обычно употребляется с артиклем.
+        </p>
         <p>
           The child goes to <strong>school</strong>.<br />
           On Sunday we go to <strong>church</strong>.<br />

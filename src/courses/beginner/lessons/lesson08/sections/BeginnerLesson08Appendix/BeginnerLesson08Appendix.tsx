@@ -15,7 +15,8 @@ export function BeginnerLesson08Appendix() {
           wom<u>a</u>n - wom<u>e</u>n
         </p>
         <p>
-          <strong>People</strong> в значении «люди» употребляется с глаголом во множественном числе; для одного человека используется <strong>person</strong>.
+          <strong>People</strong> в значении «люди» употребляется с глаголом во множественном числе;
+          для одного человека используется <strong>person</strong>.
         </p>
         <TransExercise
           direction="en-ru"

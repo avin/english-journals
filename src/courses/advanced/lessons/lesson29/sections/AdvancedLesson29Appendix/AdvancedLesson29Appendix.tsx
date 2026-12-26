@@ -65,7 +65,8 @@ export function AdvancedLesson29Appendix() {
         />
 
         <p>
-          В неформальном разговоре в начале вопроса можно опустить have you. Это встречается в обоих вариантах:
+          В неформальном разговоре в начале вопроса можно опустить have you. Это встречается в обоих
+          вариантах:
         </p>
         <TransExercise
           direction="en-ru"
@@ -203,7 +204,10 @@ export function AdvancedLesson29Appendix() {
             </tr>
           </tbody>
         </table>
-        <p>6. В разговорном английском like может заменять as или as if. Это встречается и в AE, и в BE:</p>
+        <p>
+          6. В разговорном английском like может заменять as или as if. Это встречается и в AE, и в
+          BE:
+        </p>
         <table>
           <thead>
             <tr>

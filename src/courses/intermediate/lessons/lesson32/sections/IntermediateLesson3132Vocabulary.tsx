@@ -32,7 +32,10 @@ export function IntermediateLesson3132Vocabulary() {
                 en: "to be in for",
                 ru: "иметь что-то перед собой, стоять перед чем-то, ожидать чего-либо",
               },
-              { en: "to be in want of", ru: "нуждаться в ком-либо, чем-либо (книжное; обычно need)" },
+              {
+                en: "to be in want of",
+                ru: "нуждаться в ком-либо, чем-либо (книжное; обычно need)",
+              },
               { en: "to be offended at", ru: "быть обиженным на..." },
               { en: "to be particular about", ru: "быть педантичным (по отношению к чему-то)" },
               { en: "to boast of", ru: "хвастаться, хвалиться" },

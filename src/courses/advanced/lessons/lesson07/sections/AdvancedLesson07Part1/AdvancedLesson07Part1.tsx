@@ -366,9 +366,9 @@ export function AdvancedLesson07Part1() {
             <strong>J:</strong> You must have felt pangs of conscience.
           </p>
           <p>
-            <strong>M:</strong> Exactly. Anyway, I rushed to my uncle to tell him about it. When
-            I was driving back home, I couldn&apos;t help thinking about that poor little creature.
-            I was overcome with a sense of guilt.
+            <strong>M:</strong> Exactly. Anyway, I rushed to my uncle to tell him about it. When I
+            was driving back home, I couldn&apos;t help thinking about that poor little creature. I
+            was overcome with a sense of guilt.
           </p>
           <p>
             <strong>J:</strong> I&apos;d have felt the same.

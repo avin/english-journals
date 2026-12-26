@@ -326,9 +326,9 @@ export function AdvancedLesson20Part1() {
             <strong>J.:</strong> Here's the list of the things we need.
           </p>
           <p>
-            <strong>T.:</strong> Don't you think it needs to be trimmed? I won't lug heavy loads like that.
-            I think we can go without rubber boots and thermal underwear. It's been sunny for over
-            two weeks.
+            <strong>T.:</strong> Don't you think it needs to be trimmed? I won't lug heavy loads
+            like that. I think we can go without rubber boots and thermal underwear. It's been sunny
+            for over two weeks.
           </p>
           <p>
             <strong>J.:</strong> What will we do if the weather lets us down? We don't know the

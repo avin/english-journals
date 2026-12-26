@@ -185,7 +185,10 @@ export function BeginnerLesson19Part1() {
             { ru: "В часе 60 минут.", en: "{{An hour has sixty minutes.}}" },
             { ru: "В июне 30 дней.", en: "{{June has thirty days.}}" },
             { ru: "У неё 40 книг.", en: "{{She has forty books.}}" },
-            { ru: "В феврале того года было 4 недели.", en: "{{There were four weeks in February that year.}}" },
+            {
+              ru: "В феврале того года было 4 недели.",
+              en: "{{There were four weeks in February that year.}}",
+            },
           ]}
         />
         <p>
@@ -302,7 +305,9 @@ export function BeginnerLesson19Part1() {
       <Group>
         <p>
           <em>
-            Большинство порядковых числительных образуется от количественных с помощью -th; first, second и third имеют особые формы. Перед порядковыми числительными часто употребляется артикль <strong>the</strong>, но возможны и другие определители: my first book.
+            Большинство порядковых числительных образуется от количественных с помощью -th; first,
+            second и third имеют особые формы. Перед порядковыми числительными часто употребляется
+            артикль <strong>the</strong>, но возможны и другие определители: my first book.
           </em>
         </p>
         <p>Запомните написание и произношение порядковых числительных от 1 до 90.</p>

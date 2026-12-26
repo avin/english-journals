@@ -648,15 +648,15 @@ export function IntermediateLesson27Part1() {
         <p>
           <em>
             Союз <strong>in order that</strong> выражает цель и звучит более формально, чем{" "}
-            <strong>so that</strong>. После него могут употребляться, например, <strong>can</strong>,{" "}
-            <strong>could</strong>, <strong>may</strong> или <strong>might</strong>.
+            <strong>so that</strong>. После него могут употребляться, например, <strong>can</strong>
+            , <strong>could</strong>, <strong>may</strong> или <strong>might</strong>.
           </em>
         </p>
         <p>
           <em>
-            В книжной речи встречается редкая конструкция{" "}
-            <strong>lest + should</strong> в значении <strong>чтобы не</strong>. В обычной речи
-            используют <strong>so that</strong> с отрицанием.
+            В книжной речи встречается редкая конструкция <strong>lest + should</strong> в значении{" "}
+            <strong>чтобы не</strong>. В обычной речи используют <strong>so that</strong> с
+            отрицанием.
           </em>
         </p>
 

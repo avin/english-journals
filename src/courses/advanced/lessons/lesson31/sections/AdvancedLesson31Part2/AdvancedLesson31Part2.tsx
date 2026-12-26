@@ -562,8 +562,7 @@ export function AdvancedLesson31Part2() {
         />
         <p>
           В косвенной речи обстоятельства времени меняются, когда нужна другая точка отсчёта.
-          Например, если пересказываем слова позже:{" "}
-          <strong>yesterday — the day before.</strong>
+          Например, если пересказываем слова позже: <strong>yesterday — the day before.</strong>
         </p>
       </Group>
       <Group>

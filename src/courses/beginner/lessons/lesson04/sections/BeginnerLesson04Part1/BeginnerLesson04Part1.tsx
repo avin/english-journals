@@ -225,13 +225,13 @@ export function BeginnerLesson04Part1() {
         <p>
           <em>
             Во втором и третьем предложении глагол употребляется в будущем времени, то есть со
-            вспомогательным глаголом <strong>will</strong>, в сокращенной форме{" "}
-            <strong>’ll</strong>.
+            вспомогательным глаголом <strong>will</strong>, в сокращенной форме <strong>’ll</strong>
+            .
           </em>
         </p>
         <p>
-          В <strong>Future Simple</strong> используется вспомогательный глагол <strong>will</strong>,
-          который в разговоре часто сокращают до <strong>’ll</strong>:
+          В <strong>Future Simple</strong> используется вспомогательный глагол <strong>will</strong>
+          , который в разговоре часто сокращают до <strong>’ll</strong>:
         </p>
         <p>
           <strong>I’ll</strong> <u>go</u>... — Я <em>пойду</em>...

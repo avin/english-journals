@@ -78,7 +78,10 @@ export function AdvancedLesson13Appendix() {
           давать показания); 3) говорить, сплетничать; 4) что-то обсуждать, дискутировать.
         </p>
         <ul>
-          <li>talk of the devil (брит.) / speak of the devil — поминать чёрта (ср. с русск.: легок на помине)</li>
+          <li>
+            talk of the devil (брит.) / speak of the devil — поминать чёрта (ср. с русск.: легок на
+            помине)
+          </li>
           <li>
             to talk through one's hat — говорить о чём-то, чего не понимаешь или о чём-то, о чём не
             имеешь понятия

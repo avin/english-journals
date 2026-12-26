@@ -568,9 +568,7 @@ export function IntermediateLesson13Part1() {
       </Group>
       <Group>
         <p>
-          <em>
-            «Might» употребляется для обозначения возможности:
-          </em>
+          <em>«Might» употребляется для обозначения возможности:</em>
         </p>
         <TransExercise
           direction="en-ru"

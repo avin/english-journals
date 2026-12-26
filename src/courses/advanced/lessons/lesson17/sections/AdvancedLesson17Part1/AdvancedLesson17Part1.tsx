@@ -375,8 +375,8 @@ export function AdvancedLesson17Part1() {
             <strong>R:</strong> A soccer match? I didn't know you were a soccer fan.
           </p>
           <p>
-            <strong>J:</strong> I am not. But my husband had managed to get two tickets and insisted I
-            join him. I had no choice. I had to go.
+            <strong>J:</strong> I am not. But my husband had managed to get two tickets and insisted
+            I join him. I had no choice. I had to go.
           </p>
           <p>
             <strong>R:</strong> And how was it?
@@ -676,8 +676,8 @@ export function AdvancedLesson17Part1() {
           <strong>5.</strong> После выражения п o ж e л а н и й и п р e д п o л о ж e н и й:
         </p>
         <p>
-          <strong>а)</strong> относящихся к настоящему времени —{" "}
-          <strong>Past Simple</strong> или <strong>Past Continuous</strong>:
+          <strong>а)</strong> относящихся к настоящему времени — <strong>Past Simple</strong> или{" "}
+          <strong>Past Continuous</strong>:
         </p>
         <TransExercise
           direction="en-ru"

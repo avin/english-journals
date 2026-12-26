@@ -44,9 +44,7 @@ export function IntermediateLesson12Appendix() {
         </p>
       </Group>
       <Group>
-        <p>
-          12.5. Вспомогательные глаголы помогают образовать форму смыслового глагола:
-        </p>
+        <p>12.5. Вспомогательные глаголы помогают образовать форму смыслового глагола:</p>
         <p>
           We <strong>have brought</strong> it with us.
         </p>

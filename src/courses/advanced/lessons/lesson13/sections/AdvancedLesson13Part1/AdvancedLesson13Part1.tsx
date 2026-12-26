@@ -393,8 +393,8 @@ export function AdvancedLesson13Part1() {
             activity threatens our future. Not only are the seas in peril but so are the mountains,
             from which the life-giving water we need for our existence flows. Many old people have
             personal memories of the harm done in their countries by unchecked and heedless
-            deforestation. A few years ago people around the world became alarmed by the interlinked problems of
-            deforestation and soil erosion.
+            deforestation. A few years ago people around the world became alarmed by the interlinked
+            problems of deforestation and soil erosion.
           </p>
         </div>
       </Group>
@@ -437,8 +437,8 @@ export function AdvancedLesson13Part1() {
           and heedless deforestation.
         </p>
         <p>
-          A few years ago people around the world became alarmed by the interlinked problems of deforestation and
-          soil erosion.
+          A few years ago people around the world became alarmed by the interlinked problems of
+          deforestation and soil erosion.
         </p>
       </Group>
       <Group>

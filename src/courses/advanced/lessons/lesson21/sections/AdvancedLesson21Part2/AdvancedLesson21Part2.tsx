@@ -373,8 +373,8 @@ export function AdvancedLesson21Part2() {
           </p>
           <p>
             <strong>J:</strong> Suddenly, I realized that I was surrounded by flames. I knew I was
-            trapped. I thought I'd never see my family again when the silhouettes of two firefighters
-            appeared in the smoke. They were trying to put out the fire.
+            trapped. I thought I'd never see my family again when the silhouettes of two
+            firefighters appeared in the smoke. They were trying to put out the fire.
           </p>
           <p>
             <strong>T:</strong> Did they extinguish it?
@@ -557,8 +557,8 @@ export function AdvancedLesson21Part2() {
           ]}
         />
         <p>
-          Запомните, что формы из колонки A редки и звучат очень формально.
-          В повседневной речи употребляют формы из колонки B.
+          Запомните, что формы из колонки A редки и звучат очень формально. В повседневной речи
+          употребляют формы из колонки B.
         </p>
       </Group>
       <Group>

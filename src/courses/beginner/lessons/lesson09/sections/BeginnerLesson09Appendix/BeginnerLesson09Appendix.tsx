@@ -7,8 +7,8 @@ export function BeginnerLesson09Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 9</h2>
       <Group>
         <p>
-          9.1. Определенный артикль <strong>the</strong> обычно не употребляется перед названиями приёмов
-          пищи, когда речь идёт о них в общем смысле.
+          9.1. Определенный артикль <strong>the</strong> обычно не употребляется перед названиями
+          приёмов пищи, когда речь идёт о них в общем смысле.
         </p>
         <TransExercise
           direction="en-ru"
@@ -35,8 +35,8 @@ export function BeginnerLesson09Appendix() {
         <p>
           9.3. В выражениях <strong>in prison</strong> и <strong>in hospital</strong> артикль обычно{" "}
           опускается, когда речь идёт о заключённом или пациенте. Для самого здания употребляется{" "}
-          <strong>the</strong>. В выражении <strong>go to the market</strong> (идти на рынок) артикль{" "}
-          обычно сохраняется.
+          <strong>the</strong>. В выражении <strong>go to the market</strong> (идти на рынок)
+          артикль обычно сохраняется.
         </p>
         <TransExercise
           direction="en-ru"
@@ -130,7 +130,8 @@ export function BeginnerLesson09Appendix() {
       </Group>
       <Group>
         <p>
-          9.8. <strong>Too</strong> в значении <em>тоже, также</em> ставится обычно в конце предложения:
+          9.8. <strong>Too</strong> в значении <em>тоже, также</em> ставится обычно в конце
+          предложения:
           <br />
           We read these books <strong>too</strong>.
         </p>

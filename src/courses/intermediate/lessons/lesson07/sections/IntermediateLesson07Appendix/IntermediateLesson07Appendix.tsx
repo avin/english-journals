@@ -69,8 +69,9 @@ export function IntermediateLesson07Appendix() {
         </p>
         <p>
           The <strong>sick woman</strong> was taken to hospital.
-          <br />После глагола <strong>sick</strong> может также означать плохое самочувствие; в
-          британском английском <strong>feel sick</strong> означает и тошноту:
+          <br />
+          После глагола <strong>sick</strong> может также означать плохое самочувствие; в британском
+          английском <strong>feel sick</strong> означает и тошноту:
           <br />
           Going by car made me <strong>feel sick</strong>.
         </p>

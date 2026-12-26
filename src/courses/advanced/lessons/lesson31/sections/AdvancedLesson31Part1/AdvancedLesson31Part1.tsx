@@ -377,8 +377,8 @@ export function AdvancedLesson31Part1() {
             up. As for myself, I was born into a very poor family. My parents had to work very hard
             from ten to twelve hours a day just to make ends meet. I could never come to terms with
             the way they had to live. Most probably, they never thought of changing it. What I
-            remember is that I used to daydream a lot. I couldn’t resist the overwhelming
-            impression that I deserved a better life. Some people would call it destiny.
+            remember is that I used to daydream a lot. I couldn’t resist the overwhelming impression
+            that I deserved a better life. Some people would call it destiny.
           </p>
           <p>
             <strong>J:</strong> Do you mean that you were destined for greatness?
@@ -400,8 +400,8 @@ export function AdvancedLesson31Part1() {
             months. I couldn’t afford to employ any more people. I couldn’t lure them with the
             promise of high wages because our income was small and the threat of bankruptcy was
             growing. I must tell you that during that time I managed to get a very favourable loan.
-            But the money from the loan was running out very quickly and so the chance of paying it back was very
-            slim.
+            But the money from the loan was running out very quickly and so the chance of paying it
+            back was very slim.
           </p>
           <p>
             <strong>J:</strong> How did you feel then - did you feel despair?
@@ -426,8 +426,8 @@ export function AdvancedLesson31Part1() {
           </p>
           <p>
             <strong>JW:</strong> Well, it depends. By saying that I am an honest man, I mean my
-            hands have always been clean, and the best advice I can give to budding entrepreneurs is:
-            keep trying to succeed, but remember - life has its ups and downs.
+            hands have always been clean, and the best advice I can give to budding entrepreneurs
+            is: keep trying to succeed, but remember - life has its ups and downs.
           </p>
         </div>
       </Group>

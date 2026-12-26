@@ -118,9 +118,9 @@ export function BeginnerLesson03Part2() {
       </Group>
       <Group>
         <p>
-          Общий вопрос в Present Simple с большинством смысловых глаголов начинается со <em>вспомогательного</em> глагола{" "}
-          <strong>do</strong> или <strong>does</strong>. <em>Смысловой</em> глагол имеет форму
-          инфинитива без частицы <strong>to</strong>.
+          Общий вопрос в Present Simple с большинством смысловых глаголов начинается со{" "}
+          <em>вспомогательного</em> глагола <strong>do</strong> или <strong>does</strong>.{" "}
+          <em>Смысловой</em> глагол имеет форму инфинитива без частицы <strong>to</strong>.
         </p>
         <p>Например:</p>
         <TransExercise

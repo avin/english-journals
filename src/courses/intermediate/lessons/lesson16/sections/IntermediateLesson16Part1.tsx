@@ -482,8 +482,8 @@ export function IntermediateLesson16Part1() {
       <Group>
         <p>
           <em>
-            Для образования будущего времени (<strong>Future Simple</strong>) во всех
-            лицах употребляется <strong>will</strong>. С <strong>I</strong> и <strong>we</strong>
+            Для образования будущего времени (<strong>Future Simple</strong>) во всех лицах
+            употребляется <strong>will</strong>. С <strong>I</strong> и <strong>we</strong>
             также возможно более формальное <strong>shall</strong>:
           </em>
         </p>
@@ -687,8 +687,8 @@ export function IntermediateLesson16Part1() {
       <Group>
         <p>
           <em>
-            Вспомогательный глагол <strong>will</strong> употребляется при образовании
-            простого будущего времени (<strong>Future Simple</strong>) во всех лицах:
+            Вспомогательный глагол <strong>will</strong> употребляется при образовании простого
+            будущего времени (<strong>Future Simple</strong>) во всех лицах:
           </em>
         </p>
         <TransExercise

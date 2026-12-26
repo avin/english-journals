@@ -144,8 +144,8 @@ export function BeginnerLesson16Part1() {
       <Group>
         <p>
           Для образования настоящего завершенного времени (<strong>Present Perfect Tense</strong>),
-          связывающего прошлое с настоящим, вспомогательным является глагол{" "}
-          <strong>to have</strong> в соответствующей форме спряжения.
+          связывающего прошлое с настоящим, вспомогательным является глагол <strong>to have</strong>{" "}
+          в соответствующей форме спряжения.
         </p>
         <p>
           <strong>have / has</strong> (для 3 лица ед. числа: <strong>he, she, it</strong>) + форма
@@ -272,7 +272,8 @@ export function BeginnerLesson16Part1() {
         <p>
           <em>
             1. Действие началось в прошлом и продолжается в момент речи. В этом случае употребляются
-            предлоги <strong>for</strong> для продолжительности или <strong>since</strong> для начального момента.
+            предлоги <strong>for</strong> для продолжительности или <strong>since</strong> для
+            начального момента.
           </em>
         </p>
         <TransExercise
@@ -485,9 +486,9 @@ export function BeginnerLesson16Part1() {
           <em>
             Вопросительное местоимение <strong>who</strong>, кроме притяжательной формы{" "}
             <strong>whose</strong>, выступающей в роли определения, имеет также форму дополнения{" "}
-            <strong>whom</strong>. Она используется преимущественно в формальной речи и на письме.
-            В обычной речи чаще употребляется <strong>who</strong>; в этих вопросах его можно
-            заменить формальным <strong>whom</strong>, например:
+            <strong>whom</strong>. Она используется преимущественно в формальной речи и на письме. В
+            обычной речи чаще употребляется <strong>who</strong>; в этих вопросах его можно заменить
+            формальным <strong>whom</strong>, например:
           </em>
         </p>
         <TransExercise

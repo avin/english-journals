@@ -6,7 +6,8 @@ export function IntermediateLesson03Appendix() {
       <h2>ПРИЛОЖЕНИЕ К УРОКУ 3</h2>
       <Group>
         <p>
-          <strong>3.1.</strong> После некоторых глаголов дополнение можно опустить, если из контекста ясно, о чём речь.
+          <strong>3.1.</strong> После некоторых глаголов дополнение можно опустить, если из
+          контекста ясно, о чём речь.
         </p>
         <p>
           You have <strong>to try (it)</strong> again.
@@ -17,7 +18,8 @@ export function IntermediateLesson03Appendix() {
       <Group>
         <p>
           <strong>3.2.</strong> Местоимения <strong>it</strong> и <strong>its</strong> обозначают
-          предмет или животное. О ребёнке можно сказать <strong>he</strong>, <strong>she</strong> или
+          предмет или животное. О ребёнке можно сказать <strong>he</strong>, <strong>she</strong>{" "}
+          или
           <strong> they</strong>, если пол неизвестен или не важен.
         </p>
         <p>

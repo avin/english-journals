@@ -130,7 +130,10 @@ export function BeginnerLesson09Part1() {
           She always makes <strong>breakfast</strong>.
         </p>
         <p>
-          <em>2) перед названиями времен года в их общем значении; также возможно употребление the, например:</em>
+          <em>
+            2) перед названиями времен года в их общем значении; также возможно употребление the,
+            например:
+          </em>
         </p>
         <p>
           Do you like <strong>summer</strong>?<br />
@@ -247,9 +250,9 @@ export function BeginnerLesson09Part1() {
         />
         <p>
           <em>
-            Некоторые существительные, оканчивающиеся на <strong>-f</strong> или <strong>-fe</strong>,
-            образуют множественное число путем изменения <strong>-f</strong> и <strong>-fe</strong>{" "}
-            на <strong>-ves</strong>:
+            Некоторые существительные, оканчивающиеся на <strong>-f</strong> или{" "}
+            <strong>-fe</strong>, образуют множественное число путем изменения <strong>-f</strong> и{" "}
+            <strong>-fe</strong> на <strong>-ves</strong>:
           </em>
         </p>
         <VocabList

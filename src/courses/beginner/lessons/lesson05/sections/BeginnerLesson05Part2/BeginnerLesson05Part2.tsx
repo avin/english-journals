@@ -118,10 +118,7 @@ export function BeginnerLesson05Part2() {
         </p>
       </Group>
       <Group>
-        <p>
-          Для вопроса о человеке можно использовать вопросительное
-          местоимения
-        </p>
+        <p>Для вопроса о человеке можно использовать вопросительное местоимения</p>
         <VocabList items={[{ en: "who", ru: "кто" }]} />
         <TransExercise
           direction="en-ru"

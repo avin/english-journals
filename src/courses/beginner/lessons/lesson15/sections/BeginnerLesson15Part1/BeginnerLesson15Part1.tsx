@@ -154,7 +154,8 @@ export function BeginnerLesson15Part1() {
         </p>
         <p>
           <em>
-            Форма большинства глаголов в простом прошедшем времени одинакова для всех лиц; исключение — to be: was и were. Например:
+            Форма большинства глаголов в простом прошедшем времени одинакова для всех лиц;
+            исключение — to be: was и were. Например:
           </em>
         </p>
         <p>
@@ -443,10 +444,7 @@ export function BeginnerLesson15Part1() {
           <br />
           <strong>last week — 2 days ago — in 1956 — yesterday</strong>
         </p>
-        <p>
-          Эта временная форма сообщает о событии в завершённом прошлом.
-          Например:
-        </p>
+        <p>Эта временная форма сообщает о событии в завершённом прошлом. Например:</p>
         <TransExercise
           direction="en-ru"
           items={[
@@ -501,7 +499,8 @@ export function BeginnerLesson15Part1() {
         </p>
         <p>
           <em>
-            Во втором случае <strong>if</strong> вводит косвенный вопрос; для будущего действия в нём возможно <strong>will</strong>.
+            Во втором случае <strong>if</strong> вводит косвенный вопрос; для будущего действия в
+            нём возможно <strong>will</strong>.
           </em>
         </p>
       </Group>
@@ -543,8 +542,8 @@ export function BeginnerLesson15Part1() {
           </em>
         </p>
         <p>
-          1. Как <span data-transcription>[s]</span> оно произносится после глухой согласной, кроме свистящих и шипящих,
-          например:
+          1. Как <span data-transcription>[s]</span> оно произносится после глухой согласной, кроме
+          свистящих и шипящих, например:
           <br />
           Jack’s books
           <br />
@@ -558,7 +557,8 @@ export function BeginnerLesson15Part1() {
           <br />
           my brother’s table
           <br />
-          3. Как <span data-transcription>[ɪz]</span> — после свистящих и шипящих: the horse’s owner.
+          3. Как <span data-transcription>[ɪz]</span> — после свистящих и шипящих: the horse’s
+          owner.
         </p>
       </Group>
     </>

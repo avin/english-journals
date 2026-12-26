@@ -585,7 +585,10 @@ export function IntermediateLesson21Part2() {
           ]}
         />
         <p>
-          <em>4. С некоторыми глаголами, которые в этих значениях обычно не употребляются в длительном времени:</em>{" "}
+          <em>
+            4. С некоторыми глаголами, которые в этих значениях обычно не употребляются в длительном
+            времени:
+          </em>{" "}
           <strong>
             to belong, to consist of, to contain, to know, to possess, to resemble, to understand
           </strong>

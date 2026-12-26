@@ -26,8 +26,8 @@ export function BeginnerLesson01Appendix() {
       </Group>
       <Group>
         <p>
-          1.2. Если следующее за артиклем слово начинается с гласного звука, то форма и произношение артиклей
-          меняются: <strong>a</strong> меняется на <strong>an</strong>{" "}
+          1.2. Если следующее за артиклем слово начинается с гласного звука, то форма и произношение
+          артиклей меняются: <strong>a</strong> меняется на <strong>an</strong>{" "}
           <span data-transcription>[ən]</span>; <strong>the</strong> произносится как{" "}
           <span data-transcription>[ðiː]</span>, например:
         </p>
@@ -87,9 +87,9 @@ export function BeginnerLesson01Appendix() {
       </Group>
       <Group>
         <p>
-          1.5. <strong>Форма большинства глаголов в Present Simple</strong> совпадает с инфинитивом (без
-          частицы <strong>to</strong>) во всех лицах, кроме 3 лица ед. ч., принимающего окончание{" "}
-          <strong>-s</strong>:
+          1.5. <strong>Форма большинства глаголов в Present Simple</strong> совпадает с инфинитивом
+          (без частицы <strong>to</strong>) во всех лицах, кроме 3 лица ед. ч., принимающего
+          окончание <strong>-s</strong>:
         </p>
         <p>to walk — I (we, you, they) walk; he (she, it) walks.</p>
       </Group>
@@ -102,8 +102,8 @@ export function BeginnerLesson01Appendix() {
       </Group>
       <Group>
         <p>
-          1.7. Для образования множественного числа к большинству существительных прибавляется окончание{" "}
-          <strong>-s</strong>:
+          1.7. Для образования множественного числа к большинству существительных прибавляется
+          окончание <strong>-s</strong>:
         </p>
         <p>
           a building — buildings
@@ -129,10 +129,13 @@ export function BeginnerLesson01Appendix() {
       <h3>Б. ПРОИЗНОШЕНИЕ</h3>
       <Group>
         <p>
-          1.9. Окончание 3 л. ед. ч. глаголов <strong>-s</strong> после шипящих и свистящих звуков произносится как <span data-transcription>[ɪz]</span>: watches <span data-transcription>[ˈwɒtʃɪz]</span>. После остальных глухих согласных окончание произносится как{" "}
-          <span data-transcription>[s]</span>, например, если слово оканчивается на звук:{" "}
-          <strong>k, f, p</strong> или <strong>t</strong>. После остальных звонких согласных и гласных
-          окончание <strong>-s</strong> произносится как <span data-transcription>[z]</span>.
+          1.9. Окончание 3 л. ед. ч. глаголов <strong>-s</strong> после шипящих и свистящих звуков
+          произносится как <span data-transcription>[ɪz]</span>: watches{" "}
+          <span data-transcription>[ˈwɒtʃɪz]</span>. После остальных глухих согласных окончание
+          произносится как <span data-transcription>[s]</span>, например, если слово оканчивается на
+          звук: <strong>k, f, p</strong> или <strong>t</strong>. После остальных звонких согласных и
+          гласных окончание <strong>-s</strong> произносится как <span data-transcription>[z]</span>
+          .
         </p>
         <p>
           <span data-transcription>[s]</span>: looks <span data-transcription>[lʊks]</span>, walks{" "}

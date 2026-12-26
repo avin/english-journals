@@ -49,8 +49,7 @@ export function IntermediateLesson23Appendix() {
       </Group>
       <Group>
         <p>
-          23.3. Примеры общего предпочтения с герундием и конкретного желания с
-          <b>would like to</b>:
+          23.3. Примеры общего предпочтения с герундием и конкретного желания с<b>would like to</b>:
         </p>
         <TransExercise
           direction="en-ru"
@@ -69,7 +68,8 @@ export function IntermediateLesson23Appendix() {
       <Group>
         <p>
           23.4. После глаголов <b>to need</b> и <b>to want</b> употребление отглагольного
-          существительного придаёт предложению <b>страдательное</b> значение. Вариант с <b>want</b> встречается в британской речи. Обычная форма — с <b>need</b>:
+          существительного придаёт предложению <b>страдательное</b> значение. Вариант с <b>want</b>{" "}
+          встречается в британской речи. Обычная форма — с <b>need</b>:
         </p>
         <TransExercise
           direction="en-ru"

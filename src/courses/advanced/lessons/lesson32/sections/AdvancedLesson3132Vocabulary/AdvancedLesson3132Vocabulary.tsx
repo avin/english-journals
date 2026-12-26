@@ -14,7 +14,10 @@ export function AdvancedLesson3132Vocabulary() {
               { en: "basically", ru: "прежде всего, главным образом, в основном" },
               { en: "budding", ru: "начинающий" },
               { en: "before one’s eyes", ru: "на чьих-то глазах" },
-              { en: "A&E (accident and emergency), also casualty", ru: "отделение неотложной помощи" },
+              {
+                en: "A&E (accident and emergency), also casualty",
+                ru: "отделение неотложной помощи",
+              },
               { en: "to come true", ru: "исполниться" },
               { en: "to crack", ru: "щелкать, колоть (орехи), трескаться" },
               { en: "to crack one’s head", ru: "разбить себе голову" },

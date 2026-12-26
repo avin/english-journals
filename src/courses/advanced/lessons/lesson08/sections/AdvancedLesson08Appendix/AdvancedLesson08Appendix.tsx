@@ -14,8 +14,8 @@ export function AdvancedLesson08Appendix() {
           <li>It was a lively discussion.</li>
         </ul>
         <p>
-          Некоторые прилагательные используются в обстоятельственных оборотах со словом <strong>way</strong>,{" "}
-          <strong>fashion</strong> или <strong>manner</strong>, например:
+          Некоторые прилагательные используются в обстоятельственных оборотах со словом{" "}
+          <strong>way</strong>, <strong>fashion</strong> или <strong>manner</strong>, например:
         </p>
         <ul>
           <li>He loves me in a brotherly way.</li>

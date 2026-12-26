@@ -6,9 +6,7 @@ export function AdvancedLesson2930Vocabulary() {
       <h2>СЛОВАРИК К УРОКАМ 29 И 30</h2>
       <Group>
         <div>
-          <p>
-            Пометы BE и AE указывают на британское и американское употребление.
-          </p>
+          <p>Пометы BE и AE указывают на британское и американское употребление.</p>
           <VocabList
             items={[
               { en: "baby bath", ru: "детская ванночка" },
@@ -32,7 +30,10 @@ export function AdvancedLesson2930Vocabulary() {
               { en: "garbage", ru: "мусор (AE)" },
               { en: "gasoline", ru: "бензин (AE)" },
               { en: "to have an affair", ru: "иметь роман, быть в любовной связи с кем-либо" },
-              { en: "hobbyhorse", ru: "любимая тема, которую часто обсуждают (книжное; обычно favourite topic)" },
+              {
+                en: "hobbyhorse",
+                ru: "любимая тема, которую часто обсуждают (книжное; обычно favourite topic)",
+              },
               { en: "home-made", ru: "кустарный, домашнего изготовления" },
               { en: "immunity", ru: "иммунитет" },
               { en: "janitor", ru: "дворник, сторож (AE)" },

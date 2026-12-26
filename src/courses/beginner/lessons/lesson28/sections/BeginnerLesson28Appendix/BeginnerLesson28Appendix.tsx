@@ -37,8 +37,8 @@ export function BeginnerLesson28Appendix() {
       </Group>
       <Group>
         <p>
-          <strong>28.2. Простое прошедшее время (Past Simple)</strong> можно употребить
-          для придания вежливого характера вопросу или просьбе:
+          <strong>28.2. Простое прошедшее время (Past Simple)</strong> можно употребить для придания
+          вежливого характера вопросу или просьбе:
         </p>
         <p>Could you tell me what time it is?</p>
       </Group>

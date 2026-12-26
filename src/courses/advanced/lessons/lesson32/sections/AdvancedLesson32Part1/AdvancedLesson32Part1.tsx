@@ -185,7 +185,10 @@ export function AdvancedLesson32Part1() {
           items={[
             { en: "to crack", ru: "щелкать, раскалывать (орехи), трескаться" },
             { en: "to crack one’s head", ru: "разбить себе голову" },
-            { en: "A&E (accident and emergency), also casualty", ru: "отделение неотложной помощи" },
+            {
+              en: "A&E (accident and emergency), also casualty",
+              ru: "отделение неотложной помощи",
+            },
             { en: "to jump headlong into", ru: "прыгнуть вниз головой" },
             { en: "to sprain", ru: "растягивать связки" },
             { en: "ligament", ru: "связка" },

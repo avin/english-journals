@@ -489,7 +489,8 @@ export function AdvancedLesson08Part1() {
           ]}
         />
         <p>
-          Некоторые из этих прилагательных можно использовать в обстоятельственных оборотах со словом <strong>way</strong>, <strong>fashion</strong> или <strong>manner</strong>,
+          Некоторые из этих прилагательных можно использовать в обстоятельственных оборотах со
+          словом <strong>way</strong>, <strong>fashion</strong> или <strong>manner</strong>,
           например:
         </p>
         <TransExercise

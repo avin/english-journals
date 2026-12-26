@@ -22,7 +22,8 @@ export function BeginnerLesson32Appendix() {
           Моя машина быстрее, чем (машина) <em>Адама.</em>
         </p>
         <p>
-          b) после слов <strong>some, any, these</strong> и <strong>those</strong>. После these и those также возможно ones, например these ones:
+          b) после слов <strong>some, any, these</strong> и <strong>those</strong>. После these и
+          those также возможно ones, например these ones:
         </p>
         <p>
           Foreign batteries are better than <strong>those.</strong>

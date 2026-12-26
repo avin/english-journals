@@ -406,7 +406,7 @@ export function AdvancedLesson21Part1() {
             { en: "It's an old banger.", ru: "{{Это - старый драндулет.}}" },
             {
               en: "I had to have it serviced yesterday because two days ago I bumped into the back of a brand-new Mercedes.",
-              ru: "{{Вчера мне пришлось отдать его на техническое обслуживание, так как два дня тому назад я врезался в заднюю часть совершенно нового \"мерседеса\".}}",
+              ru: '{{Вчера мне пришлось отдать его на техническое обслуживание, так как два дня тому назад я врезался в заднюю часть совершенно нового "мерседеса".}}',
             },
             {
               en: "It was stationary near the school.",
@@ -878,7 +878,7 @@ export function AdvancedLesson21Part1() {
           items={[
             {
               en: "“Do you want more?” the boy said **loudly**.",
-              ru: "\"Хочешь ли ты еще?\" - *громко* сказал мальчик.",
+              ru: '"Хочешь ли ты еще?" - *громко* сказал мальчик.',
             },
           ]}
         />

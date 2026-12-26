@@ -22,9 +22,7 @@ export function BeginnerLesson13Appendix() {
           <br />
           We <strong>live</strong> next to the post-office.
         </p>
-        <p>
-          c) описания восприятия в данный момент, например:
-        </p>
+        <p>c) описания восприятия в данный момент, например:</p>
         <p>
           We <strong>hear</strong> the plane.
           <br />

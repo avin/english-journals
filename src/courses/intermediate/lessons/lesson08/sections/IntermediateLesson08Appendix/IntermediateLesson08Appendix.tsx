@@ -14,7 +14,8 @@ export function IntermediateLesson08Appendix() {
       </Group>
       <Group>
         <p>
-          8.2. Образование степеней сравнения двусложных прилагательных различается в зависимости от слова:
+          8.2. Образование степеней сравнения двусложных прилагательных различается в зависимости от
+          слова:
         </p>
         <p>
           stupid　　<strong>more</strong> stupid　　<strong>the most</strong> stupid
@@ -76,9 +77,7 @@ export function IntermediateLesson08Appendix() {
         </p>
       </Group>
       <Group>
-        <p>
-          8.9. Прилагательные с определенным артиклем могут обозначать группу людей:
-        </p>
+        <p>8.9. Прилагательные с определенным артиклем могут обозначать группу людей:</p>
         <p>
           We have to help <strong>the poor</strong>.
         </p>

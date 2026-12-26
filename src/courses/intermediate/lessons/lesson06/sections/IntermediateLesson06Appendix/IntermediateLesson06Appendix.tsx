@@ -18,7 +18,8 @@ export function IntermediateLesson06Appendix() {
       <Group>
         <p>
           6.2. Неисчисляемые существительные <strong>furniture</strong> и{" "}
-          <strong>information</strong> остаются неисчисляемыми; для счёта используются слова piece и bit:
+          <strong>information</strong> остаются неисчисляемыми; для счёта используются слова piece и
+          bit:
         </p>
         <p>
           He needs a few more <strong>pieces of furniture</strong>.<br />
