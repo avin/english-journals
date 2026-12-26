@@ -1,8 +1,7 @@
-.idea
-
 # Dependencies and build
 node_modules/
 dist/
+dist-pwa/
 dist-ssr/
 *.local
 *.tsbuildinfo
@@ -10,15 +9,12 @@ dist-ssr/
 # Logs
 logs/
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
 
 # Environment
 .env
 .env.*
 !.env.example
+.delivery.config.cjs
 
 # OS
 .DS_Store
@@ -27,6 +23,7 @@ ehthumbs.db
 Desktop.ini
 
 # Editors
+.idea/
 .vscode/*
 !.vscode/extensions.json
 *.suo
@@ -35,6 +32,7 @@ Desktop.ini
 *.sln
 *.sw?
 
-# Lesson transcription scratch
+# Scratch
+tmp/
 _lesson*-pages/
 .foreman/

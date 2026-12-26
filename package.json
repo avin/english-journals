@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "build:pwa": "tsc -b && vite build --mode pwa",
     "lint": "oxlint",
+    "test": "node --test tools/*.test.mjs tools/*.test.ts",
     "preview": "vite preview",
     "format": "oxfmt",
     "format:check": "oxfmt --check"
