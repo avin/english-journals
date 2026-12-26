@@ -370,7 +370,7 @@ export function BeginnerLesson23Part2() {
         />
       </Group>
       <Group>
-        <p>Проверьте с помощью красного фильтра, знаете ли Вы новые слова:</p>
+        <p>Проверьте, знаете ли Вы новые слова, открывая скрытые ответы:</p>
         <TransExercise
           direction="ru-en"
           excludeFromPractice
@@ -562,7 +562,7 @@ export function BeginnerLesson23Part2() {
         />
       </Group>
       <Group>
-        <p>Вы уже запомнили формы новых глаголов? Проверьте себя. Используйте красный фильтр:</p>
+        <p>Вы уже запомнили формы новых глаголов? Проверьте себя, открывая скрытые ответы:</p>
         <TransExercise
           direction="ru-en"
           excludeFromPractice

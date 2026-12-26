@@ -566,7 +566,7 @@ export function IntermediateLesson02Part1() {
         />
       </Group>
       <Group>
-        <p>Переведите на русский язык. Используйте красный фильтр:</p>
+        <p>Переведите на русский язык. Проверьте себя, открывая скрытые ответы:</p>
         <TransExercise
           direction="en-ru"
           items={[

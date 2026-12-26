@@ -17,7 +17,7 @@ export function IntermediateLesson05Part2() {
             <br />
             11. month　12. plane　13. desk　14. name
           </p>
-          <p>Используйте красный фильтр:</p>
+          <p>Проверьте себя, открывая скрытые ответы:</p>
           <TransExercise
             direction="ru-en"
             items={[
