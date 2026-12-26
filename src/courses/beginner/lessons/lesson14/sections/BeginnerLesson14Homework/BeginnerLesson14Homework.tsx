@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson14Homework() {
   return (
@@ -18,6 +19,16 @@ export function BeginnerLesson14Homework() {
             <li>We have never felt so tired.</li>
             <li>Have you bought butter yet?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Они не почистили тарелки.",
+              "Что строили те люди?",
+              "Твой стакан уже пуст.",
+              "У него есть свой собственный стул.",
+              "Мы никогда не чувствовали себя такими усталыми.",
+              "Ты уже купил масло?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -33,6 +44,16 @@ export function BeginnerLesson14Homework() {
             <li>Ты когда-нибудь ходил через этот лес?</li>
             <li>Они уже убрали (почистили) кухню?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "They have sold everything.",
+              "The sun was shining when we got up.",
+              "He can’t find his own coat.",
+              "Whose vegetables were you selling?",
+              "Have you ever walked through this wood?",
+              "Have they already cleaned the kitchen?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -47,6 +68,15 @@ export function BeginnerLesson14Homework() {
             <li>He has yet poured the coffee.</li>
             <li>She drank a glas of milk.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Who has sold this to you?",
+              "I have a car of my own.",
+              "We were cleaning the room.",
+              "He has already poured the coffee.",
+              "She drank a glass of milk.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

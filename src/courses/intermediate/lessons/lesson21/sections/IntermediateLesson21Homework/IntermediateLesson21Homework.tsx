@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson21Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson21Homework() {
             <li>We sat in silence when the door was thrown open.</li>
             <li>I understand that this loss is hard to bear.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Они живут в двух шагах от железнодорожной станции.",
+              "Чтобы туман рассеялся, понадобится более сильный ветер.",
+              "Она смотрит телевизор, пока ей не придёт время ложиться спать.",
+              "Какое-то мгновение они стояли, наслаждаясь красотой своего сада.",
+              "Мы сидели молча, когда дверь распахнулась.",
+              "Я понимаю, что эту потерю тяжело перенести.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -32,6 +43,16 @@ export function IntermediateLesson21Homework() {
             <li>Мы проводим весь отпуск в Испании.</li>
             <li>Она с нетерпением ждала, чтобы вернулся её сын.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Who does this belong to?",
+              "It was impossible for her to work in two places.",
+              "It will be a good opportunity for you to stay with us.",
+              "He interrupted me to ask a question.",
+              "We spend our whole holiday in Spain.",
+              "She was longing for her son to return.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -44,6 +65,15 @@ export function IntermediateLesson21Homework() {
             <li>It’s to late for you to buy it now.</li>
             <li>That bag is containing potatoes.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "I know that you don’t want my friendship.",
+              "We sat smoking all night.",
+              "How much land do they possess?",
+              "It’s too late for you to buy it now.",
+              "That bag contains potatoes.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

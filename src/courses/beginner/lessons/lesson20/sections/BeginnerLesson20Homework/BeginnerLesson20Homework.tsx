@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson20Homework() {
   return (
@@ -18,6 +19,16 @@ export function BeginnerLesson20Homework() {
             <li>The underground will take you to your destination most easily.</li>
             <li>Which spectacles are more modern, John’s or Nick’s?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Кто из этих пешеходов свидетели?",
+              "Какие новости ты услышал по радио?",
+              "Кто ехал быстрее всех?",
+              "Я напрасно говорил им, что места заняты.",
+              "На метро Вы легче всего доберётесь до места назначения.",
+              "Какие очки более современные: Джона или Ника?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -33,6 +44,16 @@ export function BeginnerLesson20Homework() {
             <li>Кто из Вас имел преимущество проезда?</li>
             <li>Кто из свидетелей помнит, когда это произошло?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "We travelled only by plane.",
+              "Which of these policemen directed the traffic worst?",
+              "Our house is built on a dangerous corner.",
+              "Which man were you talking to?",
+              "Which of you had right of way?",
+              "Which of the witnesses remembers when it happened?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -47,6 +68,15 @@ export function BeginnerLesson20Homework() {
             <li>How much is this scissors?</li>
             <li>Which are you reads?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "She bought only necessary things.",
+              "Who hit him hardest?",
+              "Which of you has lost this time-table?",
+              "How much are these scissors?",
+              "Which are you reading?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

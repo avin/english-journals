@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson15Homework() {
   return (
@@ -18,6 +19,16 @@ export function BeginnerLesson15Homework() {
             <li>I remember her sad loss.</li>
             <li>Are these grapes sweeter?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Перемен было больше, чем когда-либо.",
+              "Легче ли вставать рано?",
+              "Случаются самые странные вещи.",
+              "Что ты делаешь во время перерывов?",
+              "Я помню её печальную утрату.",
+              "Этот виноград слаще?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -33,6 +44,16 @@ export function BeginnerLesson15Homework() {
             <li>В библиотеке недостаточно книг.</li>
             <li>Он потратил час на собрание.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "They have the heaviest chairs.",
+              "My room is as dark as his.",
+              "We live in the widest street.",
+              "I was at the butcher’s then.",
+              "There are not enough books in the library.",
+              "He spent an hour on the meeting.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -47,6 +68,15 @@ export function BeginnerLesson15Homework() {
             <li>She visitted us.</li>
             <li>These grapes are fresher then those.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The grocer is my brother.",
+              "They enjoyed the sunrise.",
+              "Is he richer than you?",
+              "She visited us.",
+              "These grapes are fresher than those.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

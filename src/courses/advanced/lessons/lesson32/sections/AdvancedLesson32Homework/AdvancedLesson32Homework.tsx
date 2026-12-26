@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 export function AdvancedLesson32Homework() {
   return (
@@ -16,6 +17,16 @@ export function AdvancedLesson32Homework() {
             <li>Don’t you think you’re asking for the impossible?</li>
             <li>I tore a ligament on a skiing holiday.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Мужчину переехал фургон на наших глазах.",
+              "Трудно присматривать за детьми, с которыми постоянно что-то случается.",
+              "Перепрыгивая через забор, он сломал ребро и растянул лодыжку.",
+              "Чем больше я об этом читаю, тем меньше понимаю.",
+              "Не кажется ли тебе, что ты просишь невозможного?",
+              "Я порвал связку во время лыжного отпуска.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function AdvancedLesson32Homework() {
             <li>Этот город расположен в каких-то двухстах милях на север от столицы.</li>
             <li>Какая-то госпожа Джонс ждет тебя.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "It is a Christmas we often remember.",
+              "A million and a half dollars was paid for this house.",
+              "Cars can now be hired at almost every airport in the world.",
+              "This meeting will be different from any that has taken place so far.",
+              "This town is situated some two hundred miles north of the capital.",
+              "A Mrs Jones is waiting for you.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -48,6 +69,7 @@ export function AdvancedLesson32Homework() {
               },
             ]}
           />
+          <HomeworkAnswers items={["a. the", "a. the", "a. some", "a. a"]} />
         </Group>
       </ExerciseSection>
       <p>

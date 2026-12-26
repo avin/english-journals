@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson16Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson16Homework() {
             <li>Shall I sell this amplifier?</li>
             <li>Why should you pay him so much?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Он не желает слушать наши советы.",
+              "Тебе следует хорошо заботиться о своём теле.",
+              "Если это вдруг случится, ты должен дать мне знать.",
+              "Купите мне билеты, пожалуйста.",
+              "Продать мне этот усилитель?",
+              "Почему ты должен так много ему платить?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson16Homework() {
             <li>Они должны сейчас быть готовыми.</li>
             <li>Зачем мне нужно было оставаться здесь еще на неделю?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "They will know when to begin.",
+              "Shall I book a table at the restaurant?",
+              "Check the tyres of my car.",
+              "He should be back at any moment.",
+              "They should be ready now.",
+              "Why should I have stayed here for another week?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson16Homework() {
             <li>Hardly we had left when it started raining.</li>
             <li>Why should they to ask her?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Shall he shut the door?",
+              "If he should ask for me, tell him I’m out of town.",
+              "He should know, he has children of his own.",
+              "Hardly had we left when it started raining.",
+              "Why should they ask her?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson04Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson04Homework() {
             <li>She can do ninety miles an hour.</li>
             <li>These are my friends. They are leaving now.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Механик говорит, что ей (машине) нужен новый двигатель.",
+              "Эти ручки для твоего брата и тебя.",
+              "Им придётся смириться с этим.",
+              "Новое расписание сейчас лежит перед тобой.",
+              "Она (машина) может развивать скорость девяносто миль в час.",
+              "Это мои друзья. Они сейчас уходят.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson04Homework() {
             <li>Почему Вы не воспользовались этой возможностью?</li>
             <li>Что ты прячешь позади себя?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "It can do a hundred miles an hour.",
+              "Is his wife older than he is?",
+              "I have often met those men. They like travelling as much as I do.",
+              "Do you know what kind of animal that is? - Yes, it is a squirrel.",
+              "Why didn’t you avail yourself of this opportunity?",
+              "What are you hiding behind you?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson04Homework() {
             <li>I’ll buy the tickets in my way home.</li>
             <li>Does he speak it fluent?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The information I got was incomplete.",
+              "We pride ourselves on our beautiful house.",
+              "The door is behind you.",
+              "I’ll buy the tickets on my way home.",
+              "Does he speak it fluently?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

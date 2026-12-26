@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson16Homework() {
   return (
@@ -18,6 +19,16 @@ export function BeginnerLesson16Homework() {
             <li>I have bought this for less money.</li>
             <li>This handbag is worse than hers.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Если ты можешь подождать, я их примерю.",
+              "Ты носишь это уже много лет.",
+              "Она связала мне этот свитер на прошлой неделе.",
+              "Мы продали самые дорогие шляпы.",
+              "Я купил это за меньшие деньги.",
+              "Эта сумочка хуже, чем её.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -33,6 +44,16 @@ export function BeginnerLesson16Homework() {
             <li>С прошлого года ты вырос.</li>
             <li>Не носи промокшей одежды.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The cheapest clothes are not fashionable.",
+              "They now make blouses with fewer pockets.",
+              "Have you dressed yet?",
+              "She was wearing the ugly necklace.",
+              "You have grown since last year.",
+              "Don’t wear wet clothes.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -47,6 +68,15 @@ export function BeginnerLesson16Homework() {
             <li>I try to spend few money.</li>
             <li>I like woolen jeseys.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "I tried on many blouses.",
+              "We have known her a long time.",
+              "She wore it yesterday.",
+              "I try to spend little money.",
+              "I like woollen jerseys.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson28Homework() {
   return (
@@ -16,6 +17,16 @@ export function BeginnerLesson28Homework() {
           <li>He is still the religious man he was then.</li>
           <li>This is the criminal we have been looking for all this time.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "На прошлой неделе исполнилось двадцать лет, как они женаты.",
+            "В том году было много краж.",
+            "Это все доказательства, которые я смог найти.",
+            "Я пришёл сообщить об ограблении.",
+            "Он по-прежнему такой же религиозный человек, каким был тогда.",
+            "Это преступник, которого мы искали всё это время.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -29,6 +40,16 @@ export function BeginnerLesson28Homework() {
           <li>Мне сказали, что я буду освобождён, как только заплачу штраф.</li>
           <li>Когда я его видел в прошлом месяце, он мне сказал, что развёлся со своей женой.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "He would pay you if he had the money.",
+            "These are the tools I made the table with.",
+            "He was arrested for a crime he had not committed.",
+            "What do you think of their behaviour?",
+            "I was told that I would be released as soon as I had paid the fine.",
+            "When I saw him last month, he told me that he had divorced his wife.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -41,6 +62,15 @@ export function BeginnerLesson28Homework() {
           <li>Who is the woman which we saw?</li>
           <li>When they left it has snowed.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "They were incredibly happy.",
+            "We had been married for five years yesterday.",
+            "He is obviously guilty.",
+            "Who is the woman that we saw?",
+            "When they left it had snowed.",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

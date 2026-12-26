@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 export function AdvancedLesson03Homework() {
   return (
@@ -21,6 +22,16 @@ export function AdvancedLesson03Homework() {
             can be easily robbed.
           </li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Вообще-то я не уверен, есть ли в номерах люкс той гостиницы кондиционеры.",
+            "Едва я произнёс эти слова, как они начали смеяться.",
+            "Когда Джон наконец приехал, он сказал, что опоздал, так как не учёл задержек на дорогах.",
+            "Мне с трудом верится, что Мэри бросила своего мужа.",
+            "Если ты будешь продолжать так много работать, ты заболеешь.",
+            "Тебе лучше следить за своими вещами, потому что поезд переполнен и тебя могут легко обокрасть.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -33,6 +44,16 @@ export function AdvancedLesson03Homework() {
           <li>Твоя логика довольно странная.</li>
           <li>У меня нет денег, и кроме того, я не хочу туда ехать в разгар сезона.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "You haven’t done your homework? It’s so typical!",
+            "At present it’s a distant prospect.",
+            "I’m not going for a walk but staying at home.",
+            "These are historical documents.",
+            "Your logic is rather strange.",
+            "I have no money, and besides, I don’t want to go there at the height of the season.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -54,6 +75,7 @@ export function AdvancedLesson03Homework() {
             },
           ]}
         />
+        <HomeworkAnswers items={["b. economical", "b. historical", "a. hard", "a. possibly"]} />
       </Group>
       <p>Удачи!</p>
     </>

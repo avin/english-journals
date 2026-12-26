@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson26Homework() {
   return (
     <>
@@ -19,13 +20,23 @@ export function AdvancedLesson26Homework() {
               Though now under control, cholera is still one of the most debilitating illnesses.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Внезапное изменение в питании может вызвать расстройство желудка.",
+              "Ни один из нотариусов, которых я знаю, не засвидетельствовал подписание этих документов.",
+              "Незабудки можно узнать по их крошечным голубым цветкам.",
+              "На прошлой неделе в тяжёлой промышленности было объявлено ещё о 800 увольнениях.",
+              "Мы собираемся вложить крупные суммы за границей.",
+              "Хотя холера сейчас находится под контролем, она по-прежнему одна из самых изнурительных болезней.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
         <Group>
           <p>
             Переведите предложения на английский язык. Там, где это возможно, используйте слова, с
-            которыми вы познакомились в этой тетради:
+            которыми вы познакомились в последних уроках:
           </p>
           <ol>
             <li>Много генеральных прокуроров в этой стране содействовали укреплению закона.</li>
@@ -38,6 +49,16 @@ export function AdvancedLesson26Homework() {
               коллег.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Many attorneys general in this country have contributed to strengthening the law.",
+              "Sons-in-law, as a rule, don’t like their mothers-in-law.",
+              "Children and grown-ups were playing in the playground yesterday.",
+              "None of the passers-by stopped and gave first aid to the wounded man.",
+              "These coffees are more expensive than those sold in the supermarket.",
+              "It is hardly possible to believe that his behaviour posed a danger to his colleagues.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -73,6 +94,9 @@ export function AdvancedLesson26Homework() {
               b. mother-in-laws
             </li>
           </ol>
+          <HomeworkAnswers
+            items={["a. forget-me-nots", "b. passers-by", "a. grown-ups", "a. mothers-in-law"]}
+          />
         </Group>
       </ExerciseSection>
       <p>

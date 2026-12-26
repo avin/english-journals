@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson25Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson25Homework() {
             <li>The enemy planes were ready to take off from their aircraft carriers.</li>
             <li>Are you sure this wooden bridge is strong enough to bear the heavy lorries?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Мужчина с гладко выбритым лицом сказал нам, что положение довольно безнадёжное.",
+              "У нас нет в продаже шёлковых рубашек.",
+              "По воскресеньям они молились в деревенской церкви.",
+              "Свинцовое небо предупреждало нас, что приближается гроза.",
+              "Вражеские самолёты были готовы взлететь со своих авианосцев.",
+              "Ты уверен, что этот деревянный мост достаточно прочный, чтобы выдержать тяжёлые грузовики?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson25Homework() {
             <li>Эти мои родственники всегда просили денег. (раздражение)</li>
             <li>Будешь ли ты присутствовать на нашей серебряной свадьбе?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "I have brought something for you in this plastic bag.",
+              "The children wanted to sit by the window.",
+              "This is our golden opportunity to get promotion.",
+              "Have you ever been to a London theatre?",
+              "These relatives of mine were always asking for money.",
+              "Will you be present at our silver wedding?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson25Homework() {
             <li>I think it’s hopeles.</li>
             <li>This brazen lamp was used on a ship a long time ago.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "How much did you pay for this gold watch?",
+              "I need a pair of woollen socks to keep my feet warm.",
+              "You can tell by his face that he is drunk.",
+              "I think it’s hopeless.",
+              "This brass lamp was used on a ship a long time ago.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

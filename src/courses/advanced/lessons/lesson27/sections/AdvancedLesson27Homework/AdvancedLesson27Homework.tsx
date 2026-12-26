@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson27Homework() {
   return (
     <>
@@ -28,6 +29,16 @@ export function AdvancedLesson27Homework() {
               Cut it out! You have no commitments which could keep you from handling the problem.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Меня выписали из больницы на прошлой неделе, но нога всё ещё болит.",
+              "Думаю, я постепенно забываю всё, что узнал в вашей стране много лет назад, когда искал преступника, который убил вашего премьер-министра.",
+              "Буду ли я продолжать эксперименты в это же время в следующем году или нет, по-прежнему остаётся открытым вопросом.",
+              "Завтра я буду обсуждать эти вопросы с премьер-министром, а затем постараюсь развеять все ваши сомнения.",
+              "Он бесследно исчез, и нет никакой возможности связаться с ним.",
+              "Прекрати! У тебя нет обязательств, которые могли бы помешать тебе заняться этой проблемой.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -52,6 +63,16 @@ export function AdvancedLesson27Homework() {
               Я сыт по горло этими книжными червями. Они не могут предложить ничего интересного.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "I haven’t put on weight since I weighed myself three months ago.",
+              "I feel that a doctor should be called: I feel sick, my chest hurts and I can’t breathe.",
+              "Is it true that you’ll be talking to the Prince of Wales tomorrow?",
+              "We hope that he will be acting in the latest play by this outstanding playwright.",
+              "He is a carefree person. He dropped out of school and doesn’t want to have a steady job.",
+              "I’m fed up with these bookworms. They can’t offer anything interesting.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -87,6 +108,14 @@ export function AdvancedLesson27Homework() {
               b. are being
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "b. silly",
+              "a. write about that",
+              "a. will be opening / b. will open (возможны оба варианта)",
+              "a. are / b. are being (возможны оба варианта)",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

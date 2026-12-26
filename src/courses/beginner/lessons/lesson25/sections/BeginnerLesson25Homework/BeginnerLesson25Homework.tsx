@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson25Homework() {
   return (
@@ -16,6 +17,16 @@ export function BeginnerLesson25Homework() {
           <li>Without fertilizer the crop will fail.</li>
           <li>The dairy makes butter and cheese.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Мы собрали всё наше зерно, кроме ржи.",
+            "Скот всё ещё пасётся?",
+            "Если ты используешь хорошие семена, эти поля дадут хороший урожай.",
+            "Грызуны съедают много хранящегося зерна.",
+            "Без удобрений урожай погибнет.",
+            "Молочный завод производит масло и сыр.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -29,6 +40,16 @@ export function BeginnerLesson25Homework() {
           <li>Мы посадили достаточно картофеля?</li>
           <li>Вороны - вредные птицы.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Mixed farming is not profitable here.",
+            "Next week we will shear the sheep.",
+            "We cannot go in for growing wheat only.",
+            "You are always telling me what I have to do!",
+            "Have we planted enough potatoes?",
+            "Crows are harmful birds.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -41,6 +62,15 @@ export function BeginnerLesson25Homework() {
           <li>These fields are fertil.</li>
           <li>We have taken the milk to the dairy yesterday.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Are they enjoying themselves?",
+            "The corn has dried.",
+            "We have shorn the sheep.",
+            "These fields are fertile.",
+            "We took the milk to the dairy yesterday.",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

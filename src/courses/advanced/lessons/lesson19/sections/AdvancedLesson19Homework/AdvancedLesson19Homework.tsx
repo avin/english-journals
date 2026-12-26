@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 export function AdvancedLesson19Homework() {
   return (
@@ -21,6 +22,16 @@ export function AdvancedLesson19Homework() {
           </li>
           <li>Beyond all doubt he will soon be at the head of the party.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Я точно знаю, что моя зарплата вырастет наполовину, если я приму его предложение.",
+            "Всякий раз, когда он пытается сыграть мелодию на слух, он играет её фальшиво.",
+            "Как ему удалось заполучить в своё распоряжение столько людей и столько оборудования, выше моего понимания.",
+            "В этой стране температура воздуха редко бывает ниже точки замерзания.",
+            "Я с первого взгляда понял, что он рассеян и не обращает внимания на мои слова.",
+            "Вне всякого сомнения, он скоро будет во главе партии.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -41,6 +52,16 @@ export function AdvancedLesson19Homework() {
           </li>
           <li>Он кричал, хоть никто и не причинил ему боль.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "It is beyond belief that he managed to catch a whole herd of wild animals by surprise.",
+            "His remarks are getting beyond a joke; he is very malicious by nature.",
+            "I was delighted beyond measure to see my sister, even though I met her by chance.",
+            "It is beyond me why she didn’t pay by cheque.",
+            "Our neighbour will probably take us to court soon, because our dogs caused havoc in his garden.",
+            "He was shouting although nobody had hurt him.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -68,6 +89,7 @@ export function AdvancedLesson19Homework() {
             },
           ]}
         />
+        <HomeworkAnswers items={["a. chance", "b. cheque", "a. weight", "a. at", "b. beyond"]} />
       </Group>
       <p>
         <em>Удачи!</em>

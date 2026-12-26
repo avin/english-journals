@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson05Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson05Homework() {
             <li>What are these aircraft used for?</li>
             <li>The public don’t know what to do.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Моя племянница умерла на прошлой неделе.",
+              "Она больше не хочет быть учительницей.",
+              "Её успехи были медленными.",
+              "Он всегда был женоненавистником.",
+              "Для чего используются эти самолёты?",
+              "Общественность не знает, что делать.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson05Homework() {
             <li>(Эта) Армия была атакована на рассвете.</li>
             <li>(Эта) Общественность не знает, чего ожидать.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "This information was given by her fiancé.",
+              "The police work at night.",
+              "Wages have risen quickly.",
+              "His riches are enormous.",
+              "The army was attacked at dawn.",
+              "The public don’t know what to expect.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson05Homework() {
             <li>My wages is very low.</li>
             <li>The revenue are hardly sufficient.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "She wants to be a doctor.",
+              "Her fiancé is a nice man.",
+              "How many men doctors are there?",
+              "My wages are very low.",
+              "The revenue is hardly sufficient.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

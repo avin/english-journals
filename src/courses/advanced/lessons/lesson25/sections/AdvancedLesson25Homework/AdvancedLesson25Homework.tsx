@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson25Homework() {
   return (
     <>
@@ -18,6 +19,16 @@ export function AdvancedLesson25Homework() {
               people.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Думаю, я смогу забрать этот узел белья на обратном пути с работы.",
+              "Погода принесла рои летающих насекомых, которые сейчас нас мучают.",
+              "На вечеринку сегодня вечером, вероятно, придёт стайка красивых девушек.",
+              "Он не был похож на человека, который растерялся.",
+              "Я должен вести протокол наших дебатов.",
+              "Он говорит, что никогда не чувствует усталости в пути и всегда готов знакомиться с новыми людьми.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -43,6 +54,16 @@ export function AdvancedLesson25Homework() {
               меня.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "I don’t like talking to her because she gives herself airs.",
+              "Our mother’s ashes will be buried in her family tomb.",
+              "On the way back to the island we noticed two big shoals of fish.",
+              "We must receive another batch of samples by the end of next week if we want the research to be completed this month.",
+              "Now, as a result of the economic crisis, many organisations have to change their internal structure.",
+              "You must have mistaken me for one of my relatives who look very much like me.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -87,6 +108,7 @@ export function AdvancedLesson25Homework() {
               c. range
             </li>
           </ol>
+          <HomeworkAnswers items={["a. great pains", "b. works", "a. grass", "b. pack"]} />
         </Group>
       </ExerciseSection>
       <p>

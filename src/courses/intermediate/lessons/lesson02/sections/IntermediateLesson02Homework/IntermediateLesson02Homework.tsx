@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson02Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson02Homework() {
             <li>They had to walk double the distance.</li>
             <li>The Dutchmen are on duty.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Носить шляпу больше не модно.",
+              "Его выбрали за счёт его друга.",
+              "Мы смогли обратить врага в бегство.",
+              "У меня есть полбутылки испанского вина.",
+              "Им пришлось пройти двойное расстояние.",
+              "Голландцы на дежурстве.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson02Homework() {
             <li>Датчане поймали вдвое больше рыбы.</li>
             <li>Не что иное, как мир, поставлен на карту.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "To everyone’s surprise, she spoke Spanish.",
+              "They lost patience when the Germans didn’t answer.",
+              "We will soon lose sight of the Norwegian coast.",
+              "She felt better when she had drunk half a glass of water.",
+              "The Danes caught double the amount of fish.",
+              "Nothing less than peace is at stake.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson02Homework() {
             <li>As the rule I go alone.</li>
             <li>Those Germen are late.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "She got it on the occasion of her birthday.",
+              "Do you speak Danish?",
+              "He put his life at stake.",
+              "As a rule I go alone.",
+              "Those Germans are late.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

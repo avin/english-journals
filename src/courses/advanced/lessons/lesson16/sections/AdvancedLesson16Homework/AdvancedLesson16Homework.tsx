@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson16Homework() {
   return (
     <>
@@ -19,6 +20,16 @@ export function AdvancedLesson16Homework() {
           </li>
           <li>How did you dare to tell him that nothing was the matter with us?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "У нас не было этого товара на складе с прошлого года.",
+            "Интересно, что с ним вчера было.",
+            "Он сказал это спокойно и твёрдо, будничным голосом.",
+            "Я несколько раз втирал эту мазь, но сыпь ещё не исчезла.",
+            "Вчера я попал в аварию. В довершение всего я поссорился с женой, потому что пришёл домой позже обычного.",
+            "Как ты посмел сказать ему, что с нами всё в порядке?",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -39,6 +50,16 @@ export function AdvancedLesson16Homework() {
           </li>
           <li>Несмотря на то, что ты хорошо плаваешь, ты никогда меня не победишь.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "This work should be finished quickly.",
+            "No matter what you think of him, never tell him that you have a low opinion of him.",
+            "These events matter a great deal to me.",
+            "I saw a lot of red spots on his body.",
+            "It was a matter of life and death for me, so I had to accept his offer.",
+            "No matter how well you swim, you will never beat me.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -52,6 +73,15 @@ export function AdvancedLesson16Homework() {
           <li>That's the __________ of the matter.</li>
           <li>It doesn't matter __________ me.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "It’s only a matter of time before they catch the thief.",
+            "I hope nothing is the matter with your hand.",
+            "No matter how hard I try, I always lose.",
+            "That’s the end of the matter.",
+            "It doesn’t matter to me.",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

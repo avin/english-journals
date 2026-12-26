@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson23Homework() {
   return (
@@ -16,6 +17,16 @@ export function BeginnerLesson23Homework() {
           <li>Have you got a hammer for me?</li>
           <li>We will wait till they have given the information.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Корабли продолжали пользоваться гаванью.",
+            "Бесполезно чинить это сегодня.",
+            "Какая это красивая столица!",
+            "Мы сегодня говорили со многими жителями.",
+            "У тебя есть для меня молоток?",
+            "Мы подождём, пока они не дадут эту информацию.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -29,6 +40,16 @@ export function BeginnerLesson23Homework() {
           <li>Какие обширные окрестности!</li>
           <li>Не возражаешь, если мы пересечем эту долину пешком?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "I prefer to wait until he has written.",
+            "What beautiful glasses you have!",
+            "She meant that she had stopped painting.",
+            "Many people have preferred this department store this week.",
+            "What extensive outskirts!",
+            "Do you mind if we cross this valley on foot?",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -41,6 +62,15 @@ export function BeginnerLesson23Homework() {
           <li>He has saw many slums today.</li>
           <li>Is it dangerous to cross the throughfare?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "I’ll do it when I have finished eating.",
+            "What impressive mountains!",
+            "I will bring them as soon as I have bought them.",
+            "He has seen many slums today.",
+            "Is it dangerous to cross the thoroughfare?",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

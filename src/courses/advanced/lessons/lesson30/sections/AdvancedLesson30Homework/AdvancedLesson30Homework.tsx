@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson30Homework() {
   return (
     <>
@@ -15,6 +16,16 @@ export function AdvancedLesson30Homework() {
             <li>His stammering made it difficult for him to find a well-paid job.</li>
             <li>You’ll be informed about the results of the test by letter.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Когда он наконец преодолеет свою застенчивость и скажет нам правду?",
+              "Насколько я помню, он всегда держался особняком.",
+              "Ничто не может помешать ему заводить многочисленные романы с коллегами-женщинами.",
+              "Мы собираемся организовать встречу для всех наших одноклассников.",
+              "Из-за заикания ему было трудно найти хорошо оплачиваемую работу.",
+              "О результатах теста Вам сообщат письмом.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -33,6 +44,16 @@ export function AdvancedLesson30Homework() {
             </li>
             <li>Не будь с ними слишком строгим.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Most of my classmates own prosperous businesses.",
+              "He was made redundant two years before retirement.",
+              "Methods of bringing up children were much stricter in the past than today.",
+              "There are many famous people among the former pupils of this convent school.",
+              "We will keep in touch by letter if you leave our town.",
+              "Don’t be too strict with them.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -50,6 +71,17 @@ export function AdvancedLesson30Homework() {
             <li>centre</li>
             <li>levelling</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "AE (BE - to practise)",
+              "AE (BE - a licence)",
+              "BE (AE - realize)",
+              "BE (AE - program)",
+              "BE (AE - plow)",
+              "BE (AE - center)",
+              "BE (AE - leveling)",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

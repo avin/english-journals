@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson18Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson18Homework() {
           <li>What’s the use of writing it again?</li>
           <li>I don’t care if it will be performed.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "На остальных не обратили внимания.",
+            "Над ней будут смеяться в офисе.",
+            "О ребёнке будут хорошо заботиться.",
+            "На дверь повесили расписание.",
+            "Какой смысл писать это снова?",
+            "Мне всё равно, будут ли это исполнять.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -29,6 +40,16 @@ export function IntermediateLesson18Homework() {
           <li>Ты ошибаешься: он не является автором этого романа.</li>
           <li>Кто поджёг этот дом?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Has it already been demanded?",
+            "No attention is paid to it.",
+            "Some kind of shed has been built behind the house.",
+            "I thought that the shop assistant would see to it.",
+            "You are mistaken: he is not the author of this novel.",
+            "Who set fire to this house?",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -41,6 +62,15 @@ export function IntermediateLesson18Homework() {
           <li>She has layed claim to her husband’s money.</li>
           <li>No attention was paid their behaviour.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "What has been found fault with?",
+            "They haven’t taken notice of it.",
+            "A book was put on the table.",
+            "She has laid claim to her husband’s money.",
+            "No attention was paid to their behaviour.",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

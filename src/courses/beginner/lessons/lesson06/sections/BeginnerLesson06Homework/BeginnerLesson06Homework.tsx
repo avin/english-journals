@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson06Homework() {
   return (
@@ -17,6 +18,15 @@ export function BeginnerLesson06Homework() {
             <li>He would be in the garden at ten in the morning.</li>
             <li>Tomorrow I’ll know the names of the seven daughters.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Моя сестра знает не один путь до станции.",
+              "Это уже давно большой вопрос для неё.",
+              "Я плачу им деньги за много рыб и нескольких дорогих животных.",
+              "Он был бы в саду в десять утра.",
+              "Завтра я буду знать имена этих семи дочерей.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -32,6 +42,16 @@ export function BeginnerLesson06Homework() {
             <li>Они хотят попытаться держать их животных в этом саду.</li>
             <li>В воскресенье этот мужчина всегда берет своего сына в эту часовню.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "It will take a long time to write more than twelve books.",
+              "We would have to pay together for these expensive fish.",
+              "Sometimes she would like to work in their garden.",
+              "Yesterday my sister and her daughter were in that cheap shop.",
+              "They want to try to keep their animals in this garden.",
+              "On Sunday this man always takes his son to this chapel.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -45,6 +65,14 @@ export function BeginnerLesson06Homework() {
             <li>There are many girls who’ll like to hear my.</li>
             <li>She always takes two busses on the way to her sister.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "It will take much time to take the babies to these houses.",
+              "Sometimes you’ll be in an expensive hotel for more than ten days.",
+              "There are many girls who’ll like to hear me.",
+              "She always takes two buses on the way to her sister.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

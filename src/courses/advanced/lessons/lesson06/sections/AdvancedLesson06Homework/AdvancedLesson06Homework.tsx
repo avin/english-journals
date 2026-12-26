@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson06Homework() {
   return (
     <>
@@ -16,6 +17,16 @@ export function AdvancedLesson06Homework() {
           </li>
           <li>I&apos;m addicted to nicotine.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Сколько приступов у Вас было с тех пор, как я осматривал Вас в последний раз?",
+            "Я не имею ни малейшего представления, как справиться с этой проблемой.",
+            "Вы не можете здесь больше оставаться, потому что подвергаетесь опасности их нападения.",
+            "Тебе не следует смотреть на них свысока только потому, что они неграмотные.",
+            "Правда ли, что всё больше женщин хотят рожать естественным путём?",
+            "У меня никотиновая зависимость.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -33,6 +44,16 @@ export function AdvancedLesson06Homework() {
           <li>Сколько времени тебе понадобится для получения степени магистра?</li>
           <li>Не считаешь ли ты, что по телевидению идет слишком много рекламы?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "I never have breakfast.",
+            "Your wife has had an accident. She is still in hospital.",
+            "Only half of these children are literate.",
+            "I have never seen such a strange commercial before.",
+            "How long will it take you to get a master’s degree?",
+            "Don’t you think there is too much advertising on television?",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -46,6 +67,9 @@ export function AdvancedLesson06Homework() {
           <li>theses</li>
           <li>crisis</li>
         </ol>
+        <HomeworkAnswers
+          items={["phenomena (ед. число - phenomenon)", "theses (ед. число - thesis)"]}
+        />
       </Group>
     </>
   );

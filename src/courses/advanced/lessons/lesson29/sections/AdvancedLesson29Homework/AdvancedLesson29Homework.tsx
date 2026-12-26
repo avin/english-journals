@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson29Homework() {
   return (
     <>
@@ -26,6 +27,16 @@ export function AdvancedLesson29Homework() {
               You look real young for your age. What's your recipe for keeping fit and healthy?
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Когда его представили мне много лет назад, я не знал, что разговариваю с будущим лауреатом Нобелевской премии.",
+              "Если ты не отдашь полки в кладовой в ремонт на этой неделе, нам негде будет хранить наше домашнее вино.",
+              "Обследования, проведённые дважды в этом месяце, показывают, что рацион пациента должен быть более питательным.",
+              "Он порвал свои совершенно новые брюки, когда был в поездке за городом.",
+              "Сколько времени нужно, чтобы доехать на метро из этой части города до той?",
+              "Ты выглядишь очень молодо для своего возраста. Каков твой рецепт сохранения формы и здоровья?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -56,6 +67,16 @@ export function AdvancedLesson29Homework() {
               против того, как с ними обращаются учителя.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "We hope that no failure will discourage anyone from continuing this scientific research.",
+              "In my free time I love doing minor repairs.",
+              "The vessels used in the experiment had not been sterilized well enough.",
+              "They have just run out of diapers. The next delivery will be next week.",
+              "You must read this book from page ten through page one hundred ten, even if you have to give up going to the movies.",
+              "All the students of this school are going to stay home this week to protest the way the teachers treat them.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -73,6 +94,16 @@ export function AdvancedLesson29Homework() {
               carefully.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "e. freeway",
+              "f. meet",
+              "a. cookies",
+              "b. fall",
+              "c. garbage collectors",
+              "d. intersection",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

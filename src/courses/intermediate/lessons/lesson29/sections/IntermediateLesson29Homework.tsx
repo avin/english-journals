@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function IntermediateLesson29Homework() {
   return (
     <>
@@ -15,6 +16,16 @@ export function IntermediateLesson29Homework() {
           <li>Curtains of sufficient length will have to be bought.</li>
           <li>The warmth of his smile caused everybody to like him instantly.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Сегодняшняя температура не поднимется выше нуля.",
+            "Как пилот авиалинии, ты должен брать на себя огромную ответственность.",
+            "Те люди слишком порядочные, чтобы сделать такое.",
+            "Среди яблок, которые я купил, было одно гнилое.",
+            "Нужно будет купить шторы достаточной длины.",
+            "Теплота его улыбки сразу располагала к нему всех.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -28,6 +39,16 @@ export function IntermediateLesson29Homework() {
           <li>Он любит вести уединенный образ жизни.</li>
           <li>Я не знаю, как проявить свою благодарность.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "The father divided the money between the two children.",
+            "Have you ever seen such stubbornness in a small child?",
+            "I am going to ask for an ex-directory number.",
+            "The town was bombed several times during the war.",
+            "He likes to lead a secluded life.",
+            "I don’t know how to show my gratitude.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -40,6 +61,15 @@ export function IntermediateLesson29Homework() {
           <li>He worked there like a secretary.</li>
           <li>My privasy is very important to me.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "He has lived here for four years.",
+            "The distance between your house and mine is 2 miles.",
+            "I don’t have much strength left.",
+            "He worked there as a secretary.",
+            "My privacy is very important to me.",
+          ]}
+        />
       </Group>
       <p>
         <em>Успехов!</em>

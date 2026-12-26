@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 export function AdvancedLesson17Homework() {
   return (
@@ -17,6 +18,16 @@ export function AdvancedLesson17Homework() {
           <li>The referee should have awarded a penalty kick.</li>
           <li>Luxury goods are usually heavily taxed.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Студенты скоро будут толпиться вокруг неё.",
+            "Он настаивает, чтобы конференция была проведена как можно скорее.",
+            "Если кого-либо признают виновным, его немедленно исключат из нашего сообщества.",
+            "Никто не требует, чтобы ты извлекал выгоду из того, что случилось.",
+            "Судье следовало назначить пенальти.",
+            "Предметы роскоши обычно облагаются высокими налогами.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -31,6 +42,16 @@ export function AdvancedLesson17Homework() {
           <li>Он был оштрафован за превышение (ограничения) скорости.</li>
           <li>Наш дом находится по соседству с полицейским участком.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "There is no guarantee that he is telling the truth.",
+            "When the bus came, the crowd would move forward.",
+            "I wish I hadn’t married him for money.",
+            "He looked as if he had seen a ghost.",
+            "He was fined for exceeding the speed limit.",
+            "Our house is next door to the police station.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -51,6 +72,9 @@ export function AdvancedLesson17Homework() {
             },
             { prompt: "He has never ______ alcohol.", options: ["a. abused", "b. abuse"] },
           ]}
+        />
+        <HomeworkAnswers
+          items={["a. had been", "a. we join", "b. Try as", "b. didn’t tell", "a. abused"]}
         />
       </Group>
       <p>

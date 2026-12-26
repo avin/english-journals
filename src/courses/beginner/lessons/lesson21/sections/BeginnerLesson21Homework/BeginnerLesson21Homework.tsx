@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson21Homework() {
   return (
@@ -16,6 +17,16 @@ export function BeginnerLesson21Homework() {
           <li>We smoke as little as they do.</li>
           <li>It is getting more and more cloudy.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Который из этих двух фильмов более захватывающий?",
+            "Быстрые очень дорогие.",
+            "Сцена была очень трогательной.",
+            "Я сделаю эту работу для тебя.",
+            "Мы курим так же мало, как и они.",
+            "Становится всё более и более облачно.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -31,6 +42,16 @@ export function BeginnerLesson21Homework() {
             Я все чаще и чаще испытываю сонливость (<em>досл.:</em> чувствую себя сонным).
           </li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "I asked him to choose, and he did.",
+            "I would like this one, the economical one.",
+            "He earns less than she does.",
+            "Is this spare tyre reliable?",
+            "What does this mechanic do?",
+            "I feel sleepy more and more often.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -43,6 +64,15 @@ export function BeginnerLesson21Homework() {
           <li>I can do it more easier.</li>
           <li>Is the engine accelerating good?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "This is a useless task.",
+            "I drink less than he does.",
+            "The red one is sweeter.",
+            "I can do it more easily.",
+            "Is the engine accelerating well?",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

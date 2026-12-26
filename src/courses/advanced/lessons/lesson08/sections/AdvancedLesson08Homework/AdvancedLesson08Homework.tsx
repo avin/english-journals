@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson08Homework() {
   return (
     <>
@@ -14,6 +15,16 @@ export function AdvancedLesson08Homework() {
           <li>I nearly missed my ship owing to a traffic hold-up.</li>
           <li>I&apos;ve bought a lot of stuff in that department store.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Позволь мне дать тебе отеческий совет.",
+            "Он ко всему проявлял живой интерес.",
+            "Возможно, она долго стояла в очереди в кассу.",
+            "Я чувствую себя измотанным после двух бессонных ночей.",
+            "Я чуть не опоздал на свой корабль из-за дорожной пробки.",
+            "Я купил много всякой всячины в том универмаге.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -28,6 +39,16 @@ export function AdvancedLesson08Homework() {
           <li>Моя жена часто болеет (болезненная).</li>
           <li>Каков твой ежемесячный доход?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "What changes are likely?",
+            "I subscribe to two weeklies.",
+            "We had a heavenly day on the beach.",
+            "I hate driving in the city too.",
+            "My wife is sickly.",
+            "What is your monthly income?",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -43,6 +64,15 @@ export function AdvancedLesson08Homework() {
             tonight.
           </li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "c) We should treat them in a friendly manner.",
+            "d) Those products are delivered daily.",
+            "a) After a lively discussion we reached an agreement.",
+            "e) His cowardly behaviour did not surprise me.",
+            "b) He has just returned from his business trip so presumably he’ll be too tired to join us tonight.",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

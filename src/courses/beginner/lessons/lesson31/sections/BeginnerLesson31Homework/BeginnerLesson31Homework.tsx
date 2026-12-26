@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson31Homework() {
   return (
@@ -16,6 +17,16 @@ export function BeginnerLesson31Homework() {
           <li>The allies agreed on the use of the atomic bomb.</li>
           <li>Are trenches still used in modern wars?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Эти вопросы должны решаться военно-морским флотом.",
+            "Самолёты вооружены ядерным оружием.",
+            "Инцидент почти не заметили.",
+            "Есть жалобы на наши военно-морские самолёты.",
+            "Союзники договорились об использовании атомной бомбы.",
+            "Окопы всё ещё используются в современных войнах?",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -29,6 +40,16 @@ export function BeginnerLesson31Homework() {
           <li>Самолеты тяжело вооружены.</li>
           <li>Мир - идея абстрактная.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Even the civilian population joined the struggle.",
+            "We were shot at.",
+            "The enemy surrendered after a long battle.",
+            "It doesn’t matter.",
+            "The planes are heavily armed.",
+            "Peace is an abstract idea.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -41,6 +62,15 @@ export function BeginnerLesson31Homework() {
           <li>She has three one.</li>
           <li>This is a peacefull village.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "The tables’ legs are too long.",
+            "They have their own.",
+            "We had three hours’ rest.",
+            "She has three.",
+            "This is a peaceful village.",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

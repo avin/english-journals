@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson09Homework() {
   return (
@@ -18,6 +19,16 @@ export function BeginnerLesson09Homework() {
             <li>The bus has forty seats.</li>
             <li>We eat bread in the morning.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Они всё ещё в больнице?",
+              "Мы видели красные и белые галстуки.",
+              "Я знал его родителей.",
+              "Они завтракают в девять.",
+              "В автобусе сорок мест.",
+              "Утром мы едим хлеб.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -33,6 +44,16 @@ export function BeginnerLesson09Homework() {
             <li>Двери снова открыты.</li>
             <li>Надень (на ноги) эти носки.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The bookcase is in the corner.",
+              "Are you busy?",
+              "I have never driven a car before.",
+              "Every child has to go to school.",
+              "The doors are open again.",
+              "Put on these socks.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -47,6 +68,15 @@ export function BeginnerLesson09Homework() {
             <li>Are there your knifes?</li>
             <li>Breakfast are at eight.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "These firemen have come in time.",
+              "There is a cellar in the prison.",
+              "I have often seen oxen.",
+              "Are these your knives?",
+              "Breakfast is at eight.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

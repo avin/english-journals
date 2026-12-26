@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson32Homework() {
   return (
@@ -16,6 +17,16 @@ export function BeginnerLesson32Homework() {
           <li>It is useless to attack a tank with rifles.</li>
           <li>People who sell weapons can be found anywhere.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Когда цель была уничтожена, самолёты вернулись.",
+            "Так как танк был повреждён, мы не могли его использовать.",
+            "Если у наших союзников достаточно самолётов, они дадут нам несколько.",
+            "Многие люди говорят, что космические путешествия слишком дорогие.",
+            "Бесполезно атаковать танк с винтовками.",
+            "Людей, которые продают оружие, можно найти везде.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -29,6 +40,16 @@ export function BeginnerLesson32Homework() {
           <li>Много судов не досчитались в шестичасовой морской битве.</li>
           <li>Из всех фактов эти самые невероятные.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "These submarine attacks are an urgent matter.",
+            "The navy’s planes being armoured, it is difficult to shoot them down.",
+            "Our army’s tanks played a decisive role in that battle.",
+            "Everyone knows that their planes are the best.",
+            "Many ships were lost in the six-hour naval battle.",
+            "Of all the facts these are the most incredible.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -41,14 +62,20 @@ export function BeginnerLesson32Homework() {
           <li>How much aircraft were lost?</li>
           <li>What time will they take of?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Theirs are good, but ours are the fastest.",
+            "The rifles you bought last week are Spanish.",
+            "We will have to defend ourselves.",
+            "How many aircraft were lost?",
+            "What time will they take off?",
+          ]}
+        />
       </Group>
       <p>
         <em>
-          <strong>Я желаю Вам удачи и еще раз благодарю Вас за приятное сотрудничество.</strong>
+          <strong>Поздравляем с окончанием курса и желаем Вам удачи!</strong>
         </em>
-      </p>
-      <p>
-        <em>Ваш учитель.</em>
       </p>
     </>
   );

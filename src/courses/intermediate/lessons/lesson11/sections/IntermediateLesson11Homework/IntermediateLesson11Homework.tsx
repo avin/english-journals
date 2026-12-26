@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson11Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson11Homework() {
             <li>We are disappointed in every respect.</li>
             <li>There are fields on either side of the country road.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Вот две книги. Ты можешь взять любую.",
+              "Багаж каждого пассажира был проверен.",
+              "Тем лучше для нашего бизнеса.",
+              "Все станции прервали свои передачи, чтобы сообщить новость о его смерти.",
+              "Мы разочарованы во всех отношениях.",
+              "По обе стороны просёлочной дороги находятся поля.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson11Homework() {
             <li>Все радиоприемники в этом магазине высочайшего качества.</li>
             <li>И Анна, и Ольга уехали в Англию.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "You have every right to be surprised.",
+              "Every house in this street has a garden.",
+              "Each of us wants to give you something.",
+              "He has every reason to order this programme.",
+              "All the radios in this shop are of the highest quality.",
+              "Both Anna and Olga have left for England.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson11Homework() {
             <li>Either of those five people will be asked to help.</li>
             <li>It weared out soon.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "All people want to be happy.",
+              "We go there each day.",
+              "This set is no longer for sale. Neither is that one.",
+              "Any of those five people will be asked to help.",
+              "It wore out soon.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

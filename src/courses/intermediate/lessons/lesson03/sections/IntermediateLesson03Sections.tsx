@@ -81,10 +81,6 @@ export function IntermediateLesson03Part1() {
         </Group>
       </ExerciseSection>
       <Group>
-        <p>
-          Упражнение на этой странице связано с разделом «Грамматического справочника», пункты
-          которого отмечены на полях.
-        </p>
         <p>Переведите следующие предложения на английский язык.</p>
         <TransExercise
           direction="ru-en"

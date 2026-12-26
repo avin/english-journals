@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function IntermediateLesson31Homework() {
   return (
     <>
@@ -15,6 +16,16 @@ export function IntermediateLesson31Homework() {
           <li>She refrained from saying anything in reply.</li>
           <li>They tell me he is very much attached to the old house.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Вы можете не сообщать нам всех подробностей.",
+            "В письме речь идёт только о личных делах.",
+            "Услышав это, он направился в ближайший магазин грампластинок.",
+            "Судя по их лицам, они совсем не были рады.",
+            "Она воздержалась от какого-либо ответа.",
+            "Мне говорят, что он очень привязан к старому дому.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -28,6 +39,16 @@ export function IntermediateLesson31Homework() {
           <li>Приходило ли тебе на ум, что они могут быть утомлены ожиданием?</li>
           <li>Я не знаю, могу ли я ему это сказать.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "You can’t imagine the difficulties we had to cope with.",
+            "These waters teem with all kinds of fish.",
+            "Mum scolded her daughter for wearing a dirty skirt.",
+            "The new laws don’t apply to these cases.",
+            "Has it occurred to you that they may be tired of waiting?",
+            "I don’t know whether I can tell him this.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -40,6 +61,15 @@ export function IntermediateLesson31Homework() {
           <li>What is she refering to?</li>
           <li>We payed no attention to his remarks.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Have they caught up with them yet?",
+            "The place teems with mice.",
+            "I prevented him from doing it.",
+            "What is she referring to?",
+            "We paid no attention to his remarks.",
+          ]}
+        />
       </Group>
       <p>
         <em>Успехов!</em>

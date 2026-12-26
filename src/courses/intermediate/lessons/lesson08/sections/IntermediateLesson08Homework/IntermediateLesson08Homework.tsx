@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson08Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson08Homework() {
             <li>My elder son is very keen on parrots.</li>
             <li>They were most helpful to us.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Его собственность была публично продана.",
+              "Самое приятное то, что она вернётся.",
+              "Чем больше я стараюсь, тем труднее это становится.",
+              "Эти котята более игривые, чем котята Анны.",
+              "Мой старший сын очень увлечён попугаями.",
+              "Они нам чрезвычайно помогли.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson08Homework() {
             <li>Чем раньше они уйдут, тем лучше.</li>
             <li>Вчера последние солдаты ушли домой.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "I think hippopotamuses are more interesting.",
+              "The injured man lives in my street.",
+              "We have never met a more unpleasant person.",
+              "The door opens automatically.",
+              "The sooner they leave, the better.",
+              "The last soldiers went home yesterday.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson08Homework() {
             <li>I shall take a latter train.</li>
             <li>We can impossibly come.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The poor asked me for some money.",
+              "Is it much farther?",
+              "What is the latest news?",
+              "I shall take a later train.",
+              "We cannot possibly come.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

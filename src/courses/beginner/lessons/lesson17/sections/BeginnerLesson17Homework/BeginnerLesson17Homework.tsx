@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson17Homework() {
   return (
@@ -18,6 +19,16 @@ export function BeginnerLesson17Homework() {
             <li>A large discount was given.</li>
             <li>Are all customers served nicely?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Мы полностью его поддерживаем.",
+              "Работа делается легко.",
+              "Нечего доставлять.",
+              "Книги были завёрнуты.",
+              "Была предоставлена большая скидка.",
+              "Всех ли покупателей хорошо обслуживают?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="Б.">
@@ -33,6 +44,16 @@ export function BeginnerLesson17Homework() {
             <li>День был удивительно солнечным.</li>
             <li>Она была дорого одета.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "We will gladly help you.",
+              "The information is handed in weekly.",
+              "There are hardly any trolleys in this shop.",
+              "We are applying for the same job.",
+              "The day was surprisingly sunny.",
+              "She was expensively dressed.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="В.">
@@ -47,6 +68,15 @@ export function BeginnerLesson17Homework() {
             <li>There are something I want to show you.</li>
             <li>It is reduced yesterday.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "I haven’t seen anybody.",
+              "Their wages are rising.",
+              "The employees were fired.",
+              "There is something I want to show you.",
+              "It was reduced yesterday.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>Удачи!</p>

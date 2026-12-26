@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson04Homework() {
   return (
     <>
@@ -23,6 +24,16 @@ export function AdvancedLesson04Homework() {
           <li>I&apos;m nearly driven to distraction by your ignorance.</li>
           <li>Do you think my degree will be recognized in England?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Как ты смеешь говорить, что безумно любишь свою жену? Ты ушёл от неё год назад.",
+            "Если ты хочешь сохранить дружбу с этими людьми, тебе не следует ограничиваться обсуждением с ними экономических вопросов.",
+            "Я был бы очень признателен, если бы Вы сообщили мне об этом как можно скорее.",
+            "Такой научный эксперимент требует большого терпения и точности.",
+            "Твоё невежество почти сводит меня с ума.",
+            "Как ты думаешь, мой диплом признают в Англии?",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -35,6 +46,16 @@ export function AdvancedLesson04Homework() {
           <li>Я не думаю, что смогу уговорить его на такое длинное путешествие.</li>
           <li>Оба автомобиля были совершенно разбиты в том лобовом столкновении.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "I don’t know whether I’ll recognise him. I haven’t seen him for twenty years.",
+            "We are now taking part in a historic event.",
+            "You are asking for trouble when you drive so carelessly.",
+            "Give my regards to your parents.",
+            "I don’t think I can talk him into such a long journey.",
+            "Both cars were completely wrecked in that head-on collision.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -60,6 +81,14 @@ export function AdvancedLesson04Homework() {
         <p>
           <strong>Ответы:</strong> a) ... b) ... c) ... d) ...
         </p>
+        <HomeworkAnswers
+          items={[
+            "a) 2. I appreciate that you did it for me.",
+            "b) 1. Actually, I need more time to get it done.",
+            "c) 4. This cannot be regarded as historical evidence.",
+            "d) 3. I love this girl to distraction.",
+          ]}
+        />
       </Group>
       <p>Удачи!</p>
     </>

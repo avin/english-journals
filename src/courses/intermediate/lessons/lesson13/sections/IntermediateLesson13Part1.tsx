@@ -112,10 +112,7 @@ export function IntermediateLesson13Part1() {
         </Group>
       </ExerciseSection>
       <Group>
-        <p>
-          Следующее упражнение содержит материал пунктов грамматики, указанных на полях. Переведите
-          на английский:
-        </p>
+        <p>Переведите на английский:</p>
         <TransExercise
           direction="ru-en"
           items={[

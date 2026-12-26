@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson31Homework() {
   return (
     <>
@@ -21,6 +22,16 @@ export function AdvancedLesson31Homework() {
             <li>As a last resort I can turn for information and help to my ex-wife.</li>
             <li>I was overcome with joy when I saw hope surge up in him.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Дальнейших общественных беспорядков не ожидается, если только правительство не нарушит своих обещаний.",
+              "Доступ к этим данным закрыт для любого, кто не является владельцем такой магнитной карты.",
+              "Почему он сказал, что они никогда не дадут ей согласия на брак с этим мужчиной?",
+              "К тому времени, когда ты примешь решение, дом купит кто-то другой.",
+              "В крайнем случае я могу обратиться за информацией и помощью к своей бывшей жене.",
+              "Меня охватила радость, когда я увидел, как в нём вспыхнула надежда.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -34,6 +45,16 @@ export function AdvancedLesson31Homework() {
             <li>Не мечтай, а берись за работу.</li>
             <li>Твои шансы сдать экзамены минимальны.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "This medicine is considered to be the best for such an ailment.",
+              "Some reduction of staff in the company is said to be unavoidable.",
+              "We all wondered whether he was seriously injured.",
+              "Nobody supposed that they would make the final decision only tomorrow.",
+              "Don’t daydream; get down to work.",
+              "Your chances of passing the exams are minimal.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -51,6 +72,14 @@ export function AdvancedLesson31Homework() {
             <li>join us soon.</li>
             <li>doubt turn to me.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "She has been granted a scholarship.",
+              "They said they’d join us soon.",
+              "Whenever you’re in doubt turn to me.",
+              "When the document has been drawn up it must be submitted.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

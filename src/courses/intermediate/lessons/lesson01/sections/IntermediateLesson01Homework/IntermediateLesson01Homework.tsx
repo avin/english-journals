@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson01Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson01Homework() {
             <li>Life is very pleasant here.</li>
             <li>I’ll buy her a season ticket for a present.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Они купили свои билеты в туристическом агентстве.",
+              "Все пассажиры должны сделать здесь пересадку.",
+              "Мы только что попрощались с ними.",
+              "Он проводит тебя в аэропорту.",
+              "Жизнь здесь очень приятная.",
+              "Я куплю ей в подарок сезонный билет.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson01Homework() {
             <li>Со смертью трудно смириться.</li>
             <li>Вы не можете получить свои деньги обратно без квитанции.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "What a carefree child she is!",
+              "They made trips to Germany twice a week.",
+              "She had a headache during the trip.",
+              "Can you be quiet for a change?",
+              "It is difficult to resign oneself to death.",
+              "You cannot get your money back without a receipt.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson01Homework() {
             <li>What a beautiful flowers!</li>
             <li>Do you take interest in it?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The room can be used as a library.",
+              "He went out without a hat.",
+              "Life is not easy.",
+              "What beautiful flowers!",
+              "Do you take an interest in it?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

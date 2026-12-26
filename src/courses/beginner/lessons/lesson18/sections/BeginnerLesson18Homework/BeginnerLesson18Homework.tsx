@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson18Homework() {
   return (
@@ -18,6 +19,16 @@ export function BeginnerLesson18Homework() {
             <li>We were shown a fast car.</li>
             <li>They left earlier.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Эти дома сдаются?",
+              "Это можно легко погладить.",
+              "Ей предложили дешёвый холодильник.",
+              "Я нигде не могу найти швабру.",
+              "Нам показали быструю машину.",
+              "Они ушли раньше.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="Б.">
@@ -33,6 +44,16 @@ export function BeginnerLesson18Homework() {
             <li>Он не любит её меньше.</li>
             <li>Ему обещана более высокая зарплата.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The song was sung beautifully.",
+              "I have left it somewhere.",
+              "We have been given a large discount.",
+              "She worked hardest.",
+              "He doesn’t love her less.",
+              "He has been promised a higher salary.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="В.">
@@ -47,6 +68,15 @@ export function BeginnerLesson18Homework() {
             <li>It is usualy out of order.</li>
             <li>He bought it most cheap.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "She was given a radio.",
+              "We will go earlier.",
+              "I haven’t seen it anywhere.",
+              "It is usually out of order.",
+              "He bought it cheapest.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

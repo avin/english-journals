@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 export function AdvancedLesson20Homework() {
   return (
@@ -20,6 +21,16 @@ export function AdvancedLesson20Homework() {
           <li>If you happen to have some time to spare, please, trim the grass in the garden.</li>
           <li>Did he say we should take two changes of thermal underwear?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Я терпеть не могу с ним разговаривать, потому что он всегда спорит ради спора.",
+            "Вы хотите, чтобы мы работали по отдельности или совместно?",
+            "В случае местных военных конфликтов наши жизни будут в опасности.",
+            "Я не сомневаюсь, что этот анализ не следует применять к такой большой группе людей.",
+            "Если у тебя вдруг найдётся свободное время, подстриги, пожалуйста, траву в саду.",
+            "Он сказал, что мы должны взять две смены тёплого белья?",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -36,6 +47,15 @@ export function AdvancedLesson20Homework() {
           <li>На него всегда можно положиться. Он еще никого не подвел.</li>
           <li>Они целый день обходились без воды.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "On the grounds that he was a foreigner, nobody believed him or wanted to help.",
+            "For my parents’ sake I don’t want to quarrel with him.",
+            "On the basis of what we had been told, we came to the conclusion that he couldn’t manage our project.",
+            "You can always rely on him. He has never let anyone down.",
+            "They did without water all day.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -54,6 +74,7 @@ export function AdvancedLesson20Homework() {
             { prompt: "He spoke _______ behalf of the committee.", options: ["a. in", "b. on"] },
           ]}
         />
+        <HomeworkAnswers items={["b. with", "a. with", "a. in", "a. to", "b. on"]} />
       </Group>
       <p>
         <em>Удачи!</em>

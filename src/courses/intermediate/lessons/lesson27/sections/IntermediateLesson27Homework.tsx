@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function IntermediateLesson27Homework() {
   return (
     <>
@@ -15,6 +16,16 @@ export function IntermediateLesson27Homework() {
             <li>Though it was still dark, many people had got up already.</li>
             <li>It was a far larger amount of money than I expected.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Я помогу тебе при условии, что ты перестанешь меня критиковать.",
+              "Он подождал, пока не стемнело, чтобы его не увидели.",
+              "Потом он умер, поэтому его книга так и не была закончена.",
+              "Казалось, будто они никогда не перестанут задавать вопросы.",
+              "Хотя было ещё темно, многие люди уже встали.",
+              "Это была намного бо́льшая сумма денег, чем я ожидал.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -31,6 +42,16 @@ export function IntermediateLesson27Homework() {
             <li>Насколько мы знаем, проблем больше не было.</li>
             <li>Мы сделали работу так, как нас научили ее делать.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "As they grew richer, they had more and more friends.",
+              "He phones me as often as possible.",
+              "This village is not as quiet as it used to be.",
+              "She is kind, though a little vain.",
+              "As far as we know, there were no more problems.",
+              "We did the work as we had been taught to do it.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -43,6 +64,15 @@ export function IntermediateLesson27Homework() {
             <li>It’s more expensive as you think.</li>
             <li>He would do it if he knows how.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Take some money with you in case you should need it.",
+              "If it rains, we’ll stay at home.",
+              "He was so tired that he fell asleep immediately.",
+              "It’s more expensive than you think.",
+              "He would do it if he knew how.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

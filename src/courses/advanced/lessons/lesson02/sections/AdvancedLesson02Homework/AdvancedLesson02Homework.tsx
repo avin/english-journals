@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson02Homework() {
   return (
     <>
@@ -15,6 +16,15 @@ export function AdvancedLesson02Homework() {
           </li>
           <li>I prefer watching TV to walking.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Я не предполагаю совершать какую-либо поездку во Францию в этом месяце.",
+            "С сожалением сообщаю Вам, что Вы больше не студент.",
+            "Мою одежду нужно постирать.",
+            "Когда я был в Англии два года назад, я посещал лекции этого профессора.",
+            "Я предпочитаю смотреть телевизор, а не гулять.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -29,6 +39,16 @@ export function AdvancedLesson02Homework() {
           </li>
           <li>Извините, что я Вас прерываю, но я хочу сказать Вам что-то очень важное.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "I will never get used to working in this place.",
+            "I dread to think what will happen when I meet him.",
+            "Why do you deny getting letters from her?",
+            "Could you stop talking, as I can’t hear anything?",
+            "It is likely to rain today.",
+            "I’m sorry to interrupt you, but I want to tell you something very important.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -40,6 +60,15 @@ export function AdvancedLesson02Homework() {
           <li>Would you like to playing bridge?</li>
           <li>I&apos;m just starting write a letter to him.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Please, remember to talk to him.",
+            "He used to play the piano when he was a child.",
+            "My socks need mending.",
+            "Would you like to play bridge?",
+            "I’m just starting to write a letter to him.",
+          ]}
+        />
       </Group>
     </>
   );

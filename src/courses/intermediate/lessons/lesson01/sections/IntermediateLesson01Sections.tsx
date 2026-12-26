@@ -105,8 +105,8 @@ export function IntermediateLesson01Part1() {
       </ExerciseSection>
       <Group>
         <p>
-          Повторите сведения о неопределенном артикле (соответствующий параграф «Грамматического
-          справочника» указан на полях) и вставьте <strong>a (an)</strong> в следующие предложения:
+          Повторите сведения о неопределенном артикле и вставьте <strong>a (an)</strong> в следующие
+          предложения:
         </p>
         <TransExercise
           direction="ru-en"

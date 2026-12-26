@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson18Homework() {
   return (
     <>
@@ -22,6 +23,16 @@ export function AdvancedLesson18Homework() {
             landlord's property.
           </li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Мы настаиваем, чтобы все подробности были записаны на компьютере.",
+            "У меня складывается впечатление, что за последние несколько лет технология не продвинулась вперёд.",
+            "Если ты вступишь с ними в конфликт, все откажутся тебя поддержать.",
+            "Вчера тысячи людей вышли на улицы, чтобы протестовать против социальной политики правительства.",
+            "Будь осторожен с той стиральной машиной - она совершенно новая.",
+            "Все жильцы отказываются оплачивать счета за электричество и умышленно портят имущество домовладельца.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -39,6 +50,16 @@ export function AdvancedLesson18Homework() {
           <li>Жаль, что в нашей квартире нет встроенных шкафов.</li>
           <li>Хотя это новая газовая плита, она уже испорчена.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "All the workers protested against the rise in prices.",
+            "I still get huge telephone and electricity bills.",
+            "The landlord doesn’t want to give me back my deposit, although nothing was damaged in the flat.",
+            "I suppose they are looking for a spacious flat overlooking the forest.",
+            "It’s a pity there are no built-in wardrobes in our flat.",
+            "Although this is a new gas cooker, it is already out of order.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -54,6 +75,15 @@ export function AdvancedLesson18Homework() {
           <li>conflict -</li>
           <li>export -</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "[ˈprəʊtest] - существительное, [prəˈtest] - глагол",
+            "[ˈkɒndʌkt] - существительное, [kənˈdʌkt] - глагол",
+            "[ˈprəʊɡres] - существительное, [prəˈɡres] - глагол",
+            "[ˈkɒnflɪkt] - существительное, [kənˈflɪkt] - глагол",
+            "[ˈekspɔːt] - существительное, [ɪkˈspɔːt] - глагол",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

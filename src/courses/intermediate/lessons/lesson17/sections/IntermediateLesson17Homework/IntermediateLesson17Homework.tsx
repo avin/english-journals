@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson17Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson17Homework() {
           <li>A doctor will have to be sent for.</li>
           <li>Will you be kind enough to explain that to me?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Критик сказал, что не будет рецензировать эту пьесу.",
+            "Он, бывало, вставал раньше всех остальных.",
+            "Он с нетерпением ждёт встречи со своими родственниками.",
+            "Ты совершенно прав; тебе не следует открывать им это.",
+            "Придётся послать за врачом.",
+            "Не будете ли Вы так добры объяснить мне это?",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -29,6 +40,16 @@ export function IntermediateLesson17Homework() {
           <li>Говорили об их путешествии.</li>
           <li>Вам подходит в субботу вечером?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "They are used to reading fairy tales to the children every evening.",
+            "His wife was entrusted with this letter.",
+            "He has always been considered their friend.",
+            "I asked them to stay longer, but they didn’t want to.",
+            "Their journey was talked about.",
+            "Does Saturday evening suit you?",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -41,6 +62,15 @@ export function IntermediateLesson17Homework() {
           <li>They said it suited them very good.</li>
           <li>We were refered to somebody else.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "We asked them to come, but they didn’t want to.",
+            "The book was dedicated to him.",
+            "I happened to meet her in the market square yesterday.",
+            "They said it suited them very well.",
+            "We were referred to somebody else.",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

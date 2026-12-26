@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson12Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson12Homework() {
             <li>I could have heard it if I had turned on my radio earlier.</li>
             <li>None of the witnesses knew which direction he had come from.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Мне нисколько не лучше после такого долгого сна.",
+              "Тот, кому не нравятся другие люди, не может нравиться самому себе.",
+              "Я не смог найти эту улицу.",
+              "Она говорит, что заплатила, но она не заплатила.",
+              "Я мог бы это услышать, если бы включил своё радио раньше.",
+              "Никто из свидетелей не знал, с какой стороны он пришёл.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson12Homework() {
             <li>Я не смог услышать музыку, потому что они продолжают разговаривать.</li>
             <li>В тот жаркий день нам разрешили пойти поплавать.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "None of these programmes is topical.",
+              "She is one of those who drive well.",
+              "You may go if you are back before eleven.",
+              "Dad said that he could play for half an hour longer.",
+              "I couldn’t hear the music because they kept talking.",
+              "We were allowed to go swimming on that hot day.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson12Homework() {
             <li>Cans she read this signature?</li>
             <li>You could have teached me if you had wanted to.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "We need sugar, but there is none too much of it.",
+              "You saw it yesterday.",
+              "None of these seven people earns enough.",
+              "Can she read this signature?",
+              "You could have taught me if you had wanted to.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

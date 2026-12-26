@@ -1,12 +1,16 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 
 export function BeginnerLesson01Homework() {
   return (
     <>
       <h2>ДОМАШНЕЕ ЗАДАНИЕ К УРОКУ 1</h2>
-      <p>Выполните следующие упражнения и вышлите работу на проверку.</p>
+      <p>
+        Выполните следующие упражнения, а затем сверьтесь с ответами под каждым из них. Возможны и
+        другие верные варианты перевода.
+      </p>
       <ExerciseSection title="А.">
         <Group>
           <p>
@@ -19,6 +23,15 @@ export function BeginnerLesson01Homework() {
             <li>We have to have an apartment.</li>
             <li>She goes to the shopping streets.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Я езжу на автобусе.",
+              "У неё есть машина.",
+              "Итак, она навещает мальчика.",
+              "У нас должна быть квартира.",
+              "Она ходит на торговые улицы.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="В.">
@@ -33,6 +46,15 @@ export function BeginnerLesson01Homework() {
             <li>Итак, мы идём до церковной башни.</li>
             <li>Мы видим жилой дом (apartment building).</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The boy opens the door.",
+              "He goes on foot to the tower.",
+              "The railway station has doors.",
+              "So we go to the church tower.",
+              "We see an apartment building.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="С.">
@@ -64,6 +86,13 @@ export function BeginnerLesson01Homework() {
                   "d. He has a car.",
                 ],
               },
+            ]}
+          />
+          <HomeworkAnswers
+            items={[
+              "c. stations",
+              "b. He has and she has.",
+              "a. She has an car. (Правильно: She has a car.)",
             ]}
           />
         </Group>

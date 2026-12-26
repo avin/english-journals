@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 export function AdvancedLesson01Homework() {
   return (
@@ -18,6 +19,16 @@ export function AdvancedLesson01Homework() {
           <li>Why do you insist on buying such expensive food?</li>
           <li>I am afraid the salary they offer is not commensurate with my experience.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Кто из вас знает, как справиться с этой проблемой?",
+            "Вчера у нас не было достаточно времени, чтобы подать наши заявления.",
+            "Честно говоря, меня не радует перспектива провести две недели в таком скучном месте.",
+            "Все восхищаются его умением обращаться с детьми с инвалидностью.",
+            "Почему ты настаиваешь на покупке такой дорогой еды?",
+            "Боюсь, что зарплата, которую они предлагают, не соответствует моему опыту.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -32,6 +43,16 @@ export function AdvancedLesson01Homework() {
           <li>Я не мог удержаться от слез, когда увидел маму через двадцать лет.</li>
           <li>Ты не должен избегать ответа на (этот) вопрос.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "We must congratulate him on graduating.",
+            "We are exempt from writing the last test.",
+            "He is reading history.",
+            "To put it mildly, he can’t be trusted.",
+            "I couldn’t help crying when I saw my mother after twenty years.",
+            "You mustn’t avoid answering the question.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -53,6 +74,7 @@ export function AdvancedLesson01Homework() {
             },
           ]}
         />
+        <HomeworkAnswers items={["a) go", "b) smoking", "c) to say", "a) becoming"]} />
       </Group>
       <p>Удачи!</p>
     </>

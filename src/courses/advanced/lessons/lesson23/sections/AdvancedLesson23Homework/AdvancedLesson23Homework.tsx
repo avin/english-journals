@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson23Homework() {
   return (
     <>
@@ -21,6 +22,16 @@ export function AdvancedLesson23Homework() {
               unsuccessful.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Если Вы подождёте несколько минут, я немедленно свяжусь с ним.",
+              "Я пробовал несколько раз, но машина не заводится.",
+              "Президент надеется установить хорошие дипломатические отношения со всеми нашими бывшими противниками и следовать политике неприсоединения.",
+              "Он находится на посту премьер-министра два года.",
+              "Не объясните ли Вы мне, почему хотите уйти с работы?",
+              "К счастью, все попытки убить министра иностранных дел были безуспешными.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -39,6 +50,16 @@ export function AdvancedLesson23Homework() {
               в Москве, будет посвящена проблемам международного экономического сотрудничества.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Would you be so kind as to phone the boss and tell him about our decision?",
+              "A coup d’état seems inevitable.",
+              "He suffers from frequent toothache.",
+              "I think that your attitude to the problem of political prisoners doesn’t serve our cause.",
+              "It seems to me that this alliance will soon break up.",
+              "The international summit conference which is to be held in Moscow in two weeks will be devoted to the problems of international economic cooperation.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -51,6 +72,15 @@ export function AdvancedLesson23Homework() {
             <li>He used to travelled to Spain ten times a year.</li>
             <li>When I was young, I would have a big car.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Why not go to the cinema?",
+              "Yesterday morning my car wouldn’t start.",
+              "The meeting will be held in Japan.",
+              "He used to travel to Spain ten times a year.",
+              "When I was young, I used to have a big car.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

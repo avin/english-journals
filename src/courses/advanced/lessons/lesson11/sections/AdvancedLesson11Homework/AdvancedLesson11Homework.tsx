@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson11Homework() {
   return (
     <>
@@ -14,6 +15,16 @@ export function AdvancedLesson11Homework() {
           <li>Don't tell me you've lost all your money.</li>
           <li>It's no use telling him the truth.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "По правде говоря, я не верю в терапию с помощью животных.",
+            "Я никогда не могу отличить этих близнецов друг от друга.",
+            "Вот что я тебе скажу: пойдём сегодня на рыбалку.",
+            "Эта терапия эффективна при лечении неврологических расстройств.",
+            "Только не говори мне, что ты потерял все свои деньги.",
+            "Бесполезно говорить ему правду.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -31,6 +42,16 @@ export function AdvancedLesson11Homework() {
             В этом месяце мой учитель отчитывал меня несколько раз за невыполнение домашних заданий.
           </li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "There are no instructions as to what should be done in this situation.",
+            "Do you know the results of this research?",
+            "Except for one woman, there was nobody on the bus.",
+            "They told us that they needed neither food nor new clothes.",
+            "He has been undergoing rehabilitation for about two months.",
+            "My teacher has told me off several times this month for not doing my homework.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -46,6 +67,16 @@ export function AdvancedLesson11Homework() {
           <li>to say the time</li>
           <li>He told about it to me.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "to tell a story",
+            "it is fun",
+            "it is hot",
+            "to tell a lie",
+            "to tell the time",
+            "He told me about it.",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

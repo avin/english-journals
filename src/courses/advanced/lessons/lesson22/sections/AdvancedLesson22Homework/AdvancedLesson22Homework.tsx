@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson22Homework() {
   return (
     <>
@@ -26,13 +27,23 @@ export function AdvancedLesson22Homework() {
             </li>
             <li>He is renowned for his inventions throughout the country.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "В доме было довольно много снега из-за того, что Джон оставил дверь открытой.",
+              "Вчера наш парламент решил окончательно разорвать дипломатические отношения с той страной.",
+              "Она велела своему парню полностью сбрить бороду.",
+              "То, что ты ещё не получил этой квалификации, не означает, что ты не можешь быть учителем английского языка.",
+              "То, что ей не нравится, когда с ней так разговаривают, никого не удивляет.",
+              "Он известен своими изобретениями по всей стране.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
         <Group>
           <p>
             Переведите предложения на английский язык. Там, где это возможно, используйте слова и
-            грамматические конструкции, с которыми Вы познакомились в уроках этой тетради:
+            грамматические конструкции, с которыми Вы познакомились в последних уроках:
           </p>
           <ol>
             <li>
@@ -52,6 +63,16 @@ export function AdvancedLesson22Homework() {
               Почему он не может удержаться, чтобы не делать такие пренебрежительные замечания?
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The fact that she hasn’t written you a single letter for two months doesn’t mean that she is busy.",
+              "I don’t think his idea is to catch them by surprise or to frighten them.",
+              "Who is responsible for the fact that the bridge collapsed under the weight of several lorries?",
+              "Neither of the two policemen paid attention to the fact that the criminals had no weapons.",
+              "I’ve been trying to understand how to do it for two hours.",
+              "Why can’t he refrain from making such disparaging remarks?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -69,6 +90,14 @@ export function AdvancedLesson22Homework() {
             <li>that she was wearing a mini-skirt.</li>
             <li>began to explain his plan.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The fact that she is pretty is indisputable.",
+              "I don’t want to really visit him.",
+              "He nervously began to explain his plan.",
+              "I paid no attention to the fact that she was wearing a mini-skirt.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

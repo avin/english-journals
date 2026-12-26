@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson09Homework() {
   return (
     <>
@@ -14,6 +15,16 @@ export function AdvancedLesson09Homework() {
           <li>I have enough money to get by.</li>
           <li>The fashion magazine shows what sophisticated women should wear this summer.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Ты должен знать, что твои слова доходят до людей.",
+            "Ты собираешься уехать на рождественские каникулы?",
+            "С тех пор как мы переехали сюда в прошлом месяце, в нашем доме было несколько краж со взломом.",
+            "Он схватил драгоценности и скрылся.",
+            "У меня достаточно денег, чтобы прожить.",
+            "Журнал мод показывает, что следует носить этим летом утончённым женщинам.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -29,6 +40,16 @@ export function AdvancedLesson09Homework() {
           <li>Встретимся сегодня утром, чтобы об этом поговорить.</li>
           <li>Я чувствую себя лучше, но по-прежнему мне больно глотать.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "I know what you’re getting at, and you are right.",
+            "Don’t eat so much, as you won’t get into your clothes.",
+            "I must get it over with.",
+            "I’ve been trying to get through to him all day.",
+            "Let’s get together this morning to talk about it.",
+            "I’m getting better, but it still hurts to swallow.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -37,6 +58,14 @@ export function AdvancedLesson09Homework() {
         <p>2. get off — b. get along</p>
         <p>3. get on — c. get across</p>
         <p>4. get over — d. drive at</p>
+        <HomeworkAnswers
+          items={[
+            "1d. get at = drive at - клонить к чему-то",
+            "2a. get off = get away - убежать, вырваться",
+            "3b. get on = get along - ладить, справляться",
+            "4c. get over = get across - донести, передать (мысль)",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

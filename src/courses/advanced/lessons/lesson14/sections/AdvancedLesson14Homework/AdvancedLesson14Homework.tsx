@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 export function AdvancedLesson14Homework() {
   return (
@@ -20,6 +21,16 @@ export function AdvancedLesson14Homework() {
           </li>
           <li>Our new lawyer is expected to arrive at our office within the next two hours.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Хватит ли у них мудрости сделать правильный выбор?",
+            "Моя мать при смерти.",
+            "Подняться на гору зимой было настоящим подвигом.",
+            "В глазах закона все они невиновны, поэтому нет причин подавать на них в суд.",
+            "Человек по фамилии Уайт утверждает, что именно он пытался убить президента.",
+            "Ожидается, что наш новый адвокат прибудет в наш офис в течение ближайших двух часов.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -41,6 +52,16 @@ export function AdvancedLesson14Homework() {
             суровым.
           </li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "This road will soon link Manchester and Birmingham.",
+            "No sooner had the country gained independence than it was conquered again by a foreign invader.",
+            "On the face of it, it looks like a good offer.",
+            "I was in this country at the time of the last civil war.",
+            "After many attempts I managed to find inner peace and serenity.",
+            "In view of his youth, I think that the punishment should not be severe.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -64,6 +85,15 @@ export function AdvancedLesson14Homework() {
               prompt: "He will arrive ________ the next three hours.",
               options: ["a. in", "b. within"],
             },
+          ]}
+        />
+        <HomeworkAnswers
+          items={[
+            "a. in the face",
+            "a. on time",
+            "b. at the sight",
+            "a. on the point",
+            "b. within",
           ]}
         />
       </Group>

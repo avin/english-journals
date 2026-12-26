@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson24Homework() {
   return (
     <>
@@ -18,6 +19,16 @@ export function AdvancedLesson24Homework() {
             <li>I think all these measures are disincentives to work.</li>
             <li>I've never tried singing in such a high voice.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Понадобится две недели, чтобы составить отчёт и опубликовать его.",
+              "Сегодня я поговорил с несколькими предпринимателями, которые готовы принять на работу некоторых выпускников нашего университета этого года.",
+              "Я никогда не был у моря - я никогда не видел моря собственными глазами.",
+              "Его ударили камнем, и сейчас ему делают операцию в больнице.",
+              "Я думаю, что все эти меры отбивают желание работать.",
+              "Я никогда не пробовал петь таким высоким голосом.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -34,6 +45,16 @@ export function AdvancedLesson24Homework() {
             <li>Он дрожит от холода, а она красная от злости.</li>
             <li>Этот стол я сделал такими простыми инструментами.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "“I don’t believe in any authorities,” said the man in the black hat.",
+              "Should I sign these documents with a fountain pen or a ballpoint pen?",
+              "In the absence of so many sick employees we can’t guarantee that we’ll finish this work by the end of the week.",
+              "He is still angry with me.",
+              "He is shivering with cold, and she is red with anger.",
+              "I made this table with such simple tools.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -46,6 +67,15 @@ export function AdvancedLesson24Homework() {
             <li>He is white with embarassment.</li>
             <li>This teacher is really patient to the children.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "She was red with anger.",
+              "He was hit with a hammer.",
+              "Why are you singing in such a low voice?",
+              "He is white with embarrassment.",
+              "This teacher is really patient with the children.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

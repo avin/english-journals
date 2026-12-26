@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson23Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson23Homework() {
             <li>Have you tried going to bed a little earlier?</li>
             <li>I want to know if they have a phone.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Моя жена предложила поехать поездом.",
+              "Он будет откладывать оплату так долго, как сможет.",
+              "Если тебе всё равно, я продолжу с ней видеться.",
+              "Они предпочитают остаться дома, поэтому я пойду с тобой.",
+              "Ты пробовал ложиться спать немного раньше?",
+              "Я хочу знать, есть ли у них телефон.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson23Homework() {
             <li>Я надеюсь, что ты не забудешь написать свой адрес на конверте.</li>
             <li>Он отрицает, что имеет много долгов.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "I have been trying to get in touch with him all afternoon.",
+              "My glasses need cleaning.",
+              "It’s no use worrying about your health every day.",
+              "I would like to see them perform.",
+              "I hope you won’t forget to write your address on the envelope.",
+              "He denies having many debts.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson23Homework() {
             <li>He tried hearing what they were saying, but there was too much noise.</li>
             <li>He had omited to switch off the lights.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "He resented being disinherited by his father.",
+              "Someone is on the phone for you.",
+              "I wanted to hear more about it, but he hung up.",
+              "He tried to hear what they were saying, but there was too much noise.",
+              "He had omitted to switch off the lights.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

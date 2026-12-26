@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function IntermediateLesson10Homework() {
   return (
@@ -16,6 +17,16 @@ export function IntermediateLesson10Homework() {
             <li>Are the shops closed? They seem to be so.</li>
             <li>Your father says it is too late, and so it is.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Ты не слишком устал, не так ли?",
+              "Твой доход значительно вырос, не так ли?",
+              "Нам не нужны ни его совет, ни его лекарства.",
+              "Он мёртв? Боюсь, что да.",
+              "Магазины закрыты? Похоже, что да.",
+              "Твой отец говорит, что слишком поздно, и так оно и есть.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -29,6 +40,16 @@ export function IntermediateLesson10Homework() {
             <li>Ваш доход значительно вырос, не так ли?</li>
             <li>Это ещё не распродано, не так ли?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Will he prescribe anything? I think so.",
+              "It is not damaged yet, and I hope it will remain so.",
+              "The other dockers can’t unload it either.",
+              "They will dismiss neither you nor him.",
+              "Your income has risen considerably, hasn’t it?",
+              "It isn’t sold out yet, is it?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -41,6 +62,15 @@ export function IntermediateLesson10Homework() {
             <li>That business is reasonable profitable.</li>
             <li>We cannot compete neither.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "We like neither him nor her.",
+              "Have they left? I think so.",
+              "He is a painter, isn’t he?",
+              "That business is reasonably profitable.",
+              "We cannot compete either.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

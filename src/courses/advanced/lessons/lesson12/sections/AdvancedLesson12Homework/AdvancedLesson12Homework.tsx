@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson12Homework() {
   return (
     <>
@@ -14,12 +15,22 @@ export function AdvancedLesson12Homework() {
           <li>What would you say to getting together at my place tomorrow?</li>
           <li>I can hardly believe that pet owners are less prone to heart disease.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Само собой разумеется, что мы её сейчас не оставим.",
+            "Он утверждает, что всегда молится вечером.",
+            "Его право собственности на это имущество более чем сомнительно.",
+            "Мой муж сильно пострадал, не говоря уже о повреждении машины.",
+            "Что бы ты сказал, если бы мы собрались завтра у меня?",
+            "Мне с трудом верится, что владельцы домашних животных менее подвержены болезням сердца.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
         <p>
           Переведите предложения на английский язык. Там, где это возможно, используйте слова, с
-          которыми Вы познакомились в этой тетради с уроками:
+          которыми Вы познакомились в последних уроках:
         </p>
         <ol>
           <li>Приходи на обед, скажем, в два часа.</li>
@@ -34,6 +45,16 @@ export function AdvancedLesson12Homework() {
           <li>Необходимы ли сейчас профилактические исследования в медицине?</li>
           <li>Он сказал, что мы должны будем писать новые отчеты.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Come to dinner at, say, two o’clock.",
+            "Do you know the chemical composition of these compounds?",
+            "This well-known pharmaceutical company will probably put a new drug on the market soon.",
+            "I believe that this invention can be regarded as a breakthrough in the treatment of heart disease.",
+            "Is preventive research necessary in medicine now?",
+            "He said that we would have to write new reports.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -46,6 +67,16 @@ export function AdvancedLesson12Homework() {
           <li>say what you ______</li>
           <li>there is ______ saying</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "to say the least - мягко говоря",
+            "there is no saying - трудно сказать (как и в пункте 6)",
+            "to say nothing of - не говоря уже о",
+            "to say to oneself - сказать самому себе",
+            "say what you like - говори что хочешь",
+            "there is no saying - трудно сказать",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

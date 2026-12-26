@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function IntermediateLesson30Homework() {
   return (
     <>
@@ -15,6 +16,16 @@ export function IntermediateLesson30Homework() {
           <li>We saw them coming down the platform.</li>
           <li>He was very candid about these private matters.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Вода была всюду, насколько хватало глаз.",
+            "Были приняты меры против приближающегося урагана.",
+            "Ты оставил всё включённым.",
+            "Это наименее доступное из всех предложенных мест.",
+            "Мы видели, как они шли по платформе.",
+            "Он был очень откровенен в этих личных делах.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -28,6 +39,16 @@ export function IntermediateLesson30Homework() {
           <li>Они сражались с необычайным мужеством.</li>
           <li>Он хочет сейчас же увидеть какие-нибудь ощутимые результаты.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Do you know what is in this box?",
+            "She ran into the burning house.",
+            "Wait here until I come back.",
+            "I’ll let you know the result before ten o’clock.",
+            "They fought with extraordinary courage.",
+            "He wants to see some tangible results immediately.",
+          ]}
+        />
       </Group>
       <Group>
         <p>
@@ -40,6 +61,15 @@ export function IntermediateLesson30Homework() {
           <li>We enjoyed the splendid of it all.</li>
           <li>Are they edable?</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "We shall continue till Sunday.",
+            "She was found dead in the bedroom.",
+            "Are you against the death penalty?",
+            "We enjoyed the splendour of it all.",
+            "Are they edible?",
+          ]}
+        />
       </Group>
       <p>
         <em>Успехов!</em>

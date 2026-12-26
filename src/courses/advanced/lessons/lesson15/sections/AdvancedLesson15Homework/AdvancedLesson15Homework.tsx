@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 export function AdvancedLesson15Homework() {
   return (
@@ -17,6 +18,16 @@ export function AdvancedLesson15Homework() {
           <li>I've been investigating the case for two years or so.</li>
           <li>I've gone down with a cold twice within the last six months.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Думаю, тебе будет интересно узнать, что она осмелилась сказать.",
+            "Я внимательно посмотрел на это, но ничего не смог увидеть.",
+            "Он вскоре покинет нашу страну.",
+            "Доктор Браун не может сказать нам, когда началась болезнь.",
+            "Я расследую это дело около двух лет.",
+            "За последние шесть месяцев я дважды простудился.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -31,6 +42,16 @@ export function AdvancedLesson15Homework() {
           <li>Твое поведение отвратительно.</li>
           <li>Представление было очень забавным.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "His jokes are irritating.",
+            "I feel tired and I need a holiday.",
+            "We are dissatisfied with our athletes’ results.",
+            "You would never have caught this infection if you had dressed warmly.",
+            "Your behaviour is disgusting.",
+            "The performance was very amusing.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -46,6 +67,7 @@ export function AdvancedLesson15Homework() {
             { prompt: "The leaflet is __________.", options: ["a. free", "b. freely"] },
           ]}
         />
+        <HomeworkAnswers items={["a. deeply", "a. freely", "a. short", "a. cold", "a. free"]} />
       </Group>
       <p>
         <em>Удачи!</em>

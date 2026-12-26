@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson28Homework() {
   return (
     <>
@@ -20,13 +21,23 @@ export function AdvancedLesson28Homework() {
             <li>How much money do we need to raise to bail them out?</li>
             <li>They are the sort of criminals who have no right to apply for parole.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Собственность должна быть передана местной общине сразу же после моей смерти.",
+              "Согласно одному из правил студенческого общежития, посетители не допускаются после десяти вечера, кроме экстренных случаев.",
+              "Они отказались назвать имена людей, подозреваемых в вымогательстве.",
+              "Скоро исполнится два года, как она погибла в авиакатастрофе.",
+              "Сколько денег нам нужно собрать, чтобы внести за них залог?",
+              "Это такие преступники, которые не имеют права просить о досрочном освобождении.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
         <Group>
           <p>
             Переведите предложения на английский язык. Там, где это возможно, используйте слова, с
-            которыми Вы познакомились в этой тетради:
+            которыми Вы познакомились в последних уроках:
           </p>
           <ol>
             <li>С тех пор как они пришли к власти, преступность резко снизилась.</li>
@@ -41,6 +52,16 @@ export function AdvancedLesson28Homework() {
               склонить нас к своим планам.
             </li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Since they came to power, the crime rate has dropped sharply.",
+              "It’s getting cloudier and cloudier. It’s probably going to rain.",
+              "The conditions of publication of this book are that it shall contain no descriptions of violence.",
+              "By the time he is arrested, he will have deceived many people and burgled many houses.",
+              "We will have paid this tax by the end of next month.",
+              "Although they have many problems to solve, they have not given up and are still trying to win us over to their plans.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -86,6 +107,7 @@ export function AdvancedLesson28Homework() {
               c. will have been
             </li>
           </ol>
+          <HomeworkAnswers items={["a. Shall", "a. shall", "c. protests", "c. will have been"]} />
         </Group>
       </ExerciseSection>
       <p>

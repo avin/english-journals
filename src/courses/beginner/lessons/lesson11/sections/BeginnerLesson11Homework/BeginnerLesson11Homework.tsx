@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson11Homework() {
   return (
@@ -18,6 +19,16 @@ export function BeginnerLesson11Homework() {
             <li>This cold is bad for my feet.</li>
             <li>Have you bought this novel?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Мы ходили на рынок в ветреный день.",
+              "Они работают на улице.",
+              "Он пекарь.",
+              "Сейчас облачно или солнечно?",
+              "Этот холод вреден для моих ног.",
+              "Ты купил этот роман?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -33,6 +44,16 @@ export function BeginnerLesson11Homework() {
             <li>Я заплатил ей (эти) деньги.</li>
             <li>Ты показал свои почтовые марки?</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "The secretary has forgotten her purse.",
+              "Is her husband a doctor?",
+              "The telephone is in the corner.",
+              "They have eaten the apples.",
+              "I have paid her the money.",
+              "Have you shown your stamps?",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -47,6 +68,15 @@ export function BeginnerLesson11Homework() {
             <li>We have payed for the tickets.</li>
             <li>They sung a nice song.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "I have drunk coffee.",
+              "Her daughter is a secretary.",
+              "Was it a foggy day?",
+              "We have paid for the tickets.",
+              "They sang a nice song.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>

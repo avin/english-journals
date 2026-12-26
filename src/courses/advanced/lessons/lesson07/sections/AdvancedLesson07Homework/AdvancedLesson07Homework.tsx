@@ -1,4 +1,5 @@
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 export function AdvancedLesson07Homework() {
   return (
     <>
@@ -14,6 +15,16 @@ export function AdvancedLesson07Homework() {
           <li>Watch out for the vehicle on the right.</li>
           <li>You needn&apos;t have rushed to your uncle. He knew you would come a bit later.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "Должно быть, он пошёл на север.",
+            "Все мои попытки завести машину были тщетны.",
+            "Ты мог бы сообщить мне, что собираешься изменить свои планы.",
+            "Ты отпустил сцепление слишком быстро.",
+            "Берегись машины справа.",
+            "Тебе не нужно было мчаться к своему дяде. Он знал, что ты придёшь немного позже.",
+          ]}
+        />
       </Group>
       <h3>B.</h3>
       <Group>
@@ -28,6 +39,16 @@ export function AdvancedLesson07Homework() {
           <li>Он, наверное, не сбил этого пешехода.</li>
           <li>Не забудь включить указатель перед поворотом вправо.</li>
         </ol>
+        <HomeworkAnswers
+          items={[
+            "I picked up the newspaper that was lying on the chair.",
+            "I have noticed a serious mistake in your thesis.",
+            "Hang on a minute, I’ll bring the coffee.",
+            "The police are going to search his house.",
+            "He can’t have knocked down this pedestrian.",
+            "Don’t forget to switch on the indicator before turning right.",
+          ]}
+        />
       </Group>
       <h3>C.</h3>
       <Group>
@@ -40,6 +61,14 @@ export function AdvancedLesson07Homework() {
           <li>съехать на обочину — ______</li>
           <li>остерегаться — ______</li>
         </ul>
+        <HomeworkAnswers
+          items={[
+            "1b. knock down - сбить",
+            "2c. ease off - уменьшать",
+            "3d. pull over - съехать на обочину",
+            "4a. watch out - остерегаться",
+          ]}
+        />
       </Group>
       <p>
         <em>Удачи!</em>

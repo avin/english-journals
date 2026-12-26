@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 import { MultipleChoice } from "@/components/common/MultipleChoice/MultipleChoice";
 export function AdvancedLesson21Homework() {
   return (
@@ -25,6 +26,16 @@ export function AdvancedLesson21Homework() {
             <li>It seems there is only a superficial resemblance between those two strangers.</li>
             <li>We saw the silhouette of the tower against the sky.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Ни в одной другой стране за последние несколько лет не было столько случаев сердечных приступов или рака.",
+              "Трудно себе представить, что за четыре дня нашего пути домой он не произнёс ни единого слова.",
+              "Мне не нравится, когда он смотрит на меня свысока.",
+              "Мне в общем-то неинтересно, с энтузиазмом ли они относятся к кампании, которую мы собираемся начать.",
+              "Кажется, между теми двумя незнакомцами есть лишь поверхностное сходство.",
+              "Мы видели силуэт башни на фоне неба.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -47,6 +58,16 @@ export function AdvancedLesson21Homework() {
             <li>Его соседка упала вчера с лестницы и сломала два ребра.</li>
             <li>Мы бы не погасили пожар, если бы не ваша помощь.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Hardly had he entered the house when he noticed somebody jumping out of the window.",
+              "No sooner had he seen us from a distance than he said loudly, “Well, start!”",
+              "None of us knew how long it had taken him to reach his destination.",
+              "I doubt whether it has occurred to him to discuss this issue with our employer.",
+              "His neighbour fell down the stairs yesterday and broke two ribs.",
+              "We wouldn’t have put out the fire had it not been for your help.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -69,6 +90,9 @@ export function AdvancedLesson21Homework() {
                 options: ["a. did begin", "b. began"],
               },
             ]}
+          />
+          <HomeworkAnswers
+            items={["b. he said to me", "b. he comes", "a. Neither can they.", "b. began"]}
           />
         </Group>
       </ExerciseSection>

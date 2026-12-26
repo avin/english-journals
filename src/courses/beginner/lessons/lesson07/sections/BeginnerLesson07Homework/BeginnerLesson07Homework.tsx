@@ -1,5 +1,6 @@
 import { ExerciseSection } from "@/components/common/ExerciseSection/ExerciseSection";
 import { Group } from "@/components/common/Group/Group";
+import { HomeworkAnswers } from "@/components/common/HomeworkAnswers/HomeworkAnswers";
 
 export function BeginnerLesson07Homework() {
   return (
@@ -18,6 +19,15 @@ export function BeginnerLesson07Homework() {
             <li>Why does he worry?</li>
             <li>She saw their cat.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Некоторые из этих животных умеют летать.",
+              "Я хочу купить радио.",
+              "Кто лучше: брат или друг?",
+              "Почему он беспокоится?",
+              "Она видела их кота.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="B.">
@@ -33,6 +43,16 @@ export function BeginnerLesson07Homework() {
             <li>Они ждали в парке.</li>
             <li>Я видел (этот) корабль пять раз.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Why don’t you show your feet?",
+              "The best horse is too expensive.",
+              "I know that he will listen.",
+              "My father’s office is a tall building.",
+              "They waited in the park.",
+              "I saw the ship five times.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <ExerciseSection title="C.">
@@ -48,6 +68,16 @@ export function BeginnerLesson07Homework() {
             <li>It were too long ago.</li>
             <li>I have two foots.</li>
           </ol>
+          <HomeworkAnswers
+            items={[
+              "Why doesn’t she drink coffee?",
+              "He worries about the cat.",
+              "Which is better, water or tea?",
+              "They saw him last night.",
+              "It was too long ago.",
+              "I have two feet.",
+            ]}
+          />
         </Group>
       </ExerciseSection>
       <p>
