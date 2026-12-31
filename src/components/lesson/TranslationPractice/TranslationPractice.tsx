@@ -187,7 +187,7 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
 
   // Касание раскрывает перевод сразу, не дожидаясь возможного второго.
   const countTap = () => {
-    if (!current || isChangingRound) {
+    if (!current || isChangingRound || !isMobileDevice()) {
       return;
     }
     const last = lastTapRef.current;
@@ -381,8 +381,8 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
               className={styles.card}
               tabIndex={-1}
               onMouseDown={(event) => {
-                // Двойной щелчок меняет избранное и не должен выделять слово.
-                if (event.detail > 1) {
+                // Двойное касание меняет избранное и не должен выделять слово.
+                if (event.detail > 1 && isMobileDevice()) {
                   event.preventDefault();
                 }
               }}
