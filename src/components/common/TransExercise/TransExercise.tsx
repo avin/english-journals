@@ -1,9 +1,12 @@
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { renderTextParts } from "@/components/common/EnLine/EnLine";
+import { FavoriteButton } from "@/components/common/FavoriteButton/FavoriteButton";
 import { MaskedText } from "@/components/common/MaskedText/MaskedText";
 import { useRegisterPracticePairs } from "@/components/lesson/TranslationPracticeProvider/TranslationPracticeProvider";
 import { cn } from "@/lib/cn";
+import { isFavorite, useFavorites } from "@/lib/favorites";
 import { fmt, isMaskPart, text } from "@/lib/lesson-text";
+import { toPracticePair } from "@/lib/translation-practice";
 import styles from "./TransExercise.module.scss";
 
 export interface TransExerciseItem {
@@ -17,20 +20,35 @@ type Props =
       direction: "en-ru" | "ru-en";
       vocabulary?: boolean;
       excludeFromPractice?: boolean;
+      favoritesOnly?: boolean;
     }
   | {
       items: { en: string; en2: string }[];
       direction: "en-en2";
       vocabulary?: never;
       excludeFromPractice?: never;
+      favoritesOnly?: never;
     };
 
 export function TransExercise(props: Props) {
-  useRegisterPracticePairs(
+  const favorites = useFavorites();
+  const practiceItems =
     props.direction !== "en-en2" && !props.vocabulary && !props.excludeFromPractice
       ? props.items
-      : null,
+      : null;
+  const practicePairs = useMemo(() => practiceItems?.map(toPracticePair), [practiceItems]);
+  const { favoritesOnly = false } = props;
+  const registeredItems = useMemo(
+    () =>
+      favoritesOnly && practiceItems
+        ? practiceItems.filter((item) => {
+            const pair = toPracticePair(item);
+            return pair && isFavorite(favorites, pair);
+          })
+        : practiceItems,
+    [favoritesOnly, practiceItems, favorites],
   );
+  useRegisterPracticePairs(registeredItems);
   const { items, direction, vocabulary = false } = props;
   const pairs = items.map((item) => {
     const english = vocabulary ? [fmt(item.en, { bold: true })] : text(item.en);
@@ -44,7 +62,7 @@ export function TransExercise(props: Props) {
   const [swapped, setSwapped] = useState(false);
   const [translationVisibility, setTranslationVisibility] = useState<
     "original" | "hidden" | "revealed"
-  >("original");
+  >(favoritesOnly ? "hidden" : "original");
   const [maskVersion, setMaskVersion] = useState(0);
   const hideTranslation = translationVisibility === "hidden";
   const hasMaskedWords = pairs.some((item) => (swapped ? item.left : item.right).some(isMaskPart));
@@ -70,8 +88,13 @@ export function TransExercise(props: Props) {
           const item = pairs[index];
           const left = swapped ? item.right : item.left;
           const right = swapped ? item.left : item.right;
+          const practicePair = practicePairs?.[index];
+          const favorite = !!practicePair && isFavorite(favorites, practicePair);
+          if (favoritesOnly && !favorite) {
+            return null;
+          }
           return (
-            <li key={index} className={styles.row}>
+            <li key={index} className={cn(styles.row, practicePair && styles.favoriteRow)}>
               <span>{renderTextParts(left, true)}</span>
               {vocabulary && " — "}
               <span key={maskVersion}>
@@ -81,6 +104,13 @@ export function TransExercise(props: Props) {
                   renderTextParts(right, translationVisibility === "revealed")
                 )}
               </span>
+              {practicePair && (
+                <FavoriteButton
+                  pair={practicePair}
+                  pressed={favorite}
+                  className={styles.favorite}
+                />
+              )}
             </li>
           );
         })}

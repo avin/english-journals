@@ -94,6 +94,34 @@
   }
 }
 
+.favoriteRow {
+  position: relative;
+  padding-right: 8px;
+}
+
+.favorite {
+  position: absolute;
+  top: 0;
+  left: calc(100% - 8px);
+  z-index: 1;
+  width: 24px;
+  height: 24px;
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  @media (hover: hover) {
+    opacity: 0;
+
+    .favoriteRow:hover &,
+    &:focus-visible {
+      opacity: 1;
+    }
+  }
+}
+
 .vocabulary {
   padding-left: 1.25rem;
   list-style: disc;
@@ -146,5 +174,26 @@
   .row {
     grid-template-columns: 1fr;
     gap: 0.25rem;
+  }
+
+  .favoriteRow {
+    grid-template-columns: 1fr auto;
+    padding-right: 0;
+
+    > span {
+      grid-column: 1;
+    }
+  }
+
+  .favorite {
+    position: static;
+    grid-area: 1 / 2 / span 2;
+    width: 36px;
+    height: 36px;
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
   }
 }

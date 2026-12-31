@@ -17,14 +17,20 @@ function plainText(source: string) {
     .trim();
 }
 
+/** Пара без разметки урока; null, если одной из сторон нет. */
+export function toPracticePair(item: PracticePair): PracticePair | null {
+  const en = plainText(item.en);
+  const ru = plainText(item.ru);
+  return en && ru ? { en, ru } : null;
+}
+
 export function collectPracticePairs(groups: Iterable<PracticePair[]>) {
   const pairs = new Map<string, PracticePair>();
   for (const group of groups) {
     for (const item of group) {
-      const en = plainText(item.en);
-      const ru = plainText(item.ru);
-      if (en && ru) {
-        pairs.set(JSON.stringify([en, ru]), { en, ru });
+      const pair = toPracticePair(item);
+      if (pair) {
+        pairs.set(JSON.stringify([pair.en, pair.ru]), pair);
       }
     }
   }

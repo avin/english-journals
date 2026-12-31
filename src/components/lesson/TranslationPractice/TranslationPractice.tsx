@@ -1,6 +1,23 @@
-import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
+import {
+  useCallback,
+  useContext,
+  useEffect,
+  useImperativeHandle,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import type { CSSProperties, KeyboardEvent, TouchEvent } from "react";
-import { usePracticePairs } from "@/components/lesson/TranslationPracticeProvider/TranslationPracticeProvider";
+import { FavoriteButton } from "@/components/common/FavoriteButton/FavoriteButton";
+import { PracticeTrigger } from "@/components/lesson/PracticeTrigger/PracticeTrigger";
+import {
+  usePracticePairs,
+  usePracticeStart,
+} from "@/components/lesson/TranslationPracticeProvider/TranslationPracticeProvider";
+import { cn } from "@/lib/cn";
+import { isMobileDevice } from "@/lib/device";
+import { playFavoriteCue } from "@/lib/favorite-cue";
+import { FavoriteSectionContext, isFavorite, toggleFavorite, useFavorites } from "@/lib/favorites";
 import { shufflePracticePairs } from "@/lib/translation-practice";
 import type { PracticePair } from "@/lib/translation-practice";
 import type { SpeechLanguage, useSpeechSynthesis } from "@/lib/use-speech-synthesis";
@@ -9,6 +26,7 @@ import styles from "./TranslationPractice.module.scss";
 const soundStorageKey = "english-journals-practice-speech";
 const swipeThreshold = 48;
 const tapThreshold = 10;
+const doubleTapDuration = 300;
 const roundTransitionDuration = 1800;
 
 interface Props {
@@ -19,13 +37,17 @@ interface Props {
 
 export function TranslationPractice({ speech, maskColor, maskedTextColor }: Props) {
   const pairs = usePracticePairs();
+  const practiceStart = usePracticeStart();
+  const favoriteSection = useContext(FavoriteSectionContext);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const cardRef = useRef<HTMLDivElement>(null);
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+  const lastTapRef = useRef<{ time: number; pair: PracticePair } | null>(null);
+  const fullscreenRef = useRef(false);
   const audioRef = useRef<AudioContext | null>(null);
   const roundTimeoutRef = useRef<number | undefined>(undefined);
   const lastSpokenRef = useRef<{ text: string; language: SpeechLanguage } | null>(null);
-  const titleId = useId();
+  const favorites = useFavorites();
   const [deck, setDeck] = useState<PracticePair[]>([]);
   const [index, setIndex] = useState(0);
   const [isChangingRound, setIsChangingRound] = useState(false);
@@ -33,6 +55,7 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
   const [sound, setSound] = useState(() => localStorage.getItem(soundStorageKey) !== "false");
   const [audioError, setAudioError] = useState("");
   const current = deck[index];
+  const favorite = !!current && isFavorite(favorites, current);
   const { cancel } = speech;
 
   const stop = useCallback(() => {
@@ -40,6 +63,10 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
     cancel();
     void audioRef.current?.close();
     audioRef.current = null;
+    if (fullscreenRef.current && document.fullscreenElement === document.documentElement) {
+      void document.exitFullscreen().catch(() => {});
+    }
+    fullscreenRef.current = false;
   }, [cancel]);
 
   useEffect(() => stop, [stop]);
@@ -52,10 +79,28 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
     }
   };
 
-  const open = () => {
-    const next = shufflePracticePairs(pairs);
+  const open = async (source: PracticePair[]) => {
+    if (fullscreenRef.current) {
+      return;
+    }
+    const next = shufflePracticePairs(source);
     if (!next.length) {
       return;
+    }
+    const page = document.documentElement;
+    if (isMobileDevice() && !document.fullscreenElement && page.requestFullscreen) {
+      fullscreenRef.current = true;
+      try {
+        await page.requestFullscreen();
+      } catch {
+        fullscreenRef.current = false;
+      }
+      if (!dialogRef.current) {
+        if (document.fullscreenElement === page) {
+          void document.exitFullscreen().catch(() => {});
+        }
+        return;
+      }
     }
     setDeck(next);
     setIndex(0);
@@ -63,10 +108,13 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
     setRevealed(false);
     setAudioError("");
     lastSpokenRef.current = null;
+    lastTapRef.current = null;
     dialogRef.current?.showModal();
     cardRef.current?.focus();
     say(next[0].ru, "ru", sound);
   };
+
+  useImperativeHandle(practiceStart, () => (source) => void open(source));
 
   const playRoundSound = () => {
     try {
@@ -137,6 +185,24 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
     say(current.en, "en", enabled);
   };
 
+  // Касание раскрывает перевод сразу, не дожидаясь возможного второго.
+  const countTap = () => {
+    if (!current || isChangingRound) {
+      return;
+    }
+    const last = lastTapRef.current;
+    const time = performance.now();
+    if (last?.pair === current && time - last.time <= doubleTapDuration) {
+      lastTapRef.current = null;
+      if (!favorite) {
+        playFavoriteCue();
+      }
+      toggleFavorite(current, favoriteSection);
+    } else {
+      lastTapRef.current = { time, pair: current };
+    }
+  };
+
   const onTouchStart = (event: TouchEvent<HTMLDivElement>) => {
     const touch = event.touches[0];
     touchStartRef.current =
@@ -168,6 +234,7 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
     ) {
       event.preventDefault();
       reveal(revealed || sound);
+      countTap();
     }
   };
 
@@ -244,32 +311,26 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
 
   return (
     <>
-      <button
-        type="button"
-        className={styles.trigger}
-        aria-label="Тренировка перевода"
-        title={pairs.length ? "Тренировка перевода предложений этого урока" : undefined}
+      <PracticeTrigger
+        title={
+          pairs.length && favoriteSection
+            ? "Тренировка перевода предложений этого урока"
+            : undefined
+        }
         disabled={!pairs.length}
-        onClick={open}
-      >
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M7 3h14v14H7zM3 7v14h14M10 8h8M10 12h5" />
-        </svg>
-      </button>
+        onClick={() => void open(pairs)}
+      />
       <dialog
         ref={dialogRef}
         className={styles.dialog}
         style={dialogStyle}
-        aria-labelledby={titleId}
+        aria-label="Тренировка перевода"
         onKeyDown={onKeyDown}
         onCancel={() => stop()}
         onClose={() => stop()}
       >
         <div className={styles.layout}>
           <div className={styles.toolbar}>
-            <h2 id={titleId}>
-              Тренировка<span className={styles.titleSuffix}> перевода</span>
-            </h2>
             <span className={styles.progress}>
               {index + 1} / {deck.length}
             </span>
@@ -319,6 +380,19 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
               ref={cardRef}
               className={styles.card}
               tabIndex={-1}
+              onMouseDown={(event) => {
+                // Двойной щелчок меняет избранное и не должен выделять слово.
+                if (event.detail > 1) {
+                  event.preventDefault();
+                }
+              }}
+              onClick={() => {
+                if (window.getSelection()?.isCollapsed === false) {
+                  lastTapRef.current = null;
+                } else {
+                  countTap();
+                }
+              }}
               onTouchStart={onTouchStart}
               onTouchEnd={onTouchEnd}
               onTouchCancel={() => {
@@ -379,6 +453,13 @@ export function TranslationPractice({ speech, maskColor, maskedTextColor }: Prop
               </svg>
             </button>
           </div>
+          {current && (
+            <FavoriteButton
+              pair={current}
+              pressed={favorite}
+              className={cn(styles.favorite, isChangingRound && styles.hiddenFavorite)}
+            />
+          )}
         </div>
       </dialog>
     </>

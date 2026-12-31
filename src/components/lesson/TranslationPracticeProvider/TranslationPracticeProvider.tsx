@@ -1,10 +1,21 @@
-import { createContext, useCallback, useContext, useEffect, useId, useMemo, useState } from "react";
-import type { ReactNode } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
+import type { ReactNode, RefObject } from "react";
 import { collectPracticePairs } from "@/lib/translation-practice";
 import type { PracticePair } from "@/lib/translation-practice";
 
 type Register = (id: string, pairs: PracticePair[]) => () => void;
 const RegistrationContext = createContext<Register | null>(null);
+type StartPractice = (pairs: PracticePair[]) => void;
+const StartContext = createContext<RefObject<StartPractice | null> | null>(null);
 const PairsContext = createContext<PracticePair[]>([]);
 
 interface Props {
@@ -23,11 +34,14 @@ export function TranslationPracticeProvider({ children }: Props) {
       });
     };
   }, []);
+  const startRef = useRef<StartPractice>(null);
   const pairs = useMemo(() => collectPracticePairs(groups.values()), [groups]);
 
   return (
     <RegistrationContext value={register}>
-      <PairsContext value={pairs}>{children}</PairsContext>
+      <StartContext value={startRef}>
+        <PairsContext value={pairs}>{children}</PairsContext>
+      </StartContext>
     </RegistrationContext>
   );
 }
@@ -40,6 +54,11 @@ export function useRegisterPracticePairs(pairs: PracticePair[] | null) {
       return register?.(id, pairs);
     }
   }, [register, id, pairs]);
+}
+
+/** Открывает тренировку с переданными парами. */
+export function usePracticeStart() {
+  return useContext(StartContext);
 }
 
 export function usePracticePairs() {

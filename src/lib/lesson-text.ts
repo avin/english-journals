@@ -15,6 +15,11 @@ export function fmt(value: string, style: RunStyle): TextPart {
   return { text: value, ...style };
 }
 
+/** Экранирует разметку, чтобы строка вывелась буквально. */
+export function escapeText(value: string) {
+  return value.replace(/[\\*_{}]/g, "\\$&");
+}
+
 const styleMarkers = [
   ["**", "bold"],
   ["__", "underline"],

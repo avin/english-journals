@@ -26,7 +26,14 @@
     padding-left: 1rem;
   }
 
+  // Фон строки при наведении доходит до рамки.
+  > [data-translation-exercise] {
+    --row-hover-left: 1rem;
+    --row-hover-right: 1rem;
+  }
+
   > [data-translation-exercise] > [data-vocabulary] {
+    --row-hover-left: 2rem;
     padding-left: 1rem;
   }
 }
@@ -46,11 +53,17 @@
   }
 
   .group.group > [data-translation-exercise] {
+    --row-hover-left: 0.5rem;
+    --row-hover-right: 0.5rem;
     padding-right: 0;
     padding-bottom: 0;
 
     > :is([data-columns], [data-vocabulary]) {
       padding-right: 0.5rem;
+    }
+
+    > [data-vocabulary] {
+      --row-hover-left: 1.5rem;
     }
   }
 }

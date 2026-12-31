@@ -1,5 +1,6 @@
 export const routes = {
   home: "/",
+  favorites: "/favorites",
   course: "/courses/:courseId",
   section: "/courses/:courseId/sections/:sectionId",
 } as const;

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { courses } from "@/constants/courses";
-import { coursePath } from "@/constants/routes";
+import { coursePath, routes } from "@/constants/routes";
 import styles from "./HomePage.module.scss";
 
 export function HomePage() {
@@ -16,6 +16,11 @@ export function HomePage() {
             </Link>
           </li>
         ))}
+        <li>
+          <Link className={styles.link} to={routes.favorites}>
+            Избранное
+          </Link>
+        </li>
       </ul>
     </main>
   );
