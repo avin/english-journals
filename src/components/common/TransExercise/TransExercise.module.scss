@@ -115,7 +115,7 @@
   @media (hover: hover) {
     opacity: 0;
 
-    .favoriteRow:hover &,
+    &:hover,
     &:focus-visible {
       opacity: 1;
     }
